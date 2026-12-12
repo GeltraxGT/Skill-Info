@@ -1,0 +1,32 @@
+/**
+ * ResolutionHd (sharp-stroke) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { ResolutionHd } from "@keyline-icons/react/sharp"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function ResolutionHd({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M2 4L22 4L22 20L2 20L2 4Z" />
+      <path d="M5.75 7.25L5.75 16.75M10.25 7.25L10.25 16.75M5.75 12L10.25 12M13.75 8L16 8C17.2426 8 18.25 9.0074 18.25 10.25L18.25 13.75C18.25 14.9926 17.2426 16 16 16L13.75 16Z" strokeWidth={1.5} />
+    </svg>
+  );
+}
+
+export default ResolutionHd;
