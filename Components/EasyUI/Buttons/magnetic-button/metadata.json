@@ -1,0 +1,45 @@
+{
+ "slug": "magnetic-button",
+ "name": "Magnetic Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A responsive button with subtle proximity-based physics that pulls towards the cursor on hover and snaps back on departure.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "magnetic-button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MagneticButton.tsx",
+   "target": "components/ui/magnetic-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/magnetic-button",
+ "registry": "https://easyui.site/r/magnetic-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MagneticButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Cursor-aware spring translation physics",
+ "badges": [
+  "Spring Physics",
+  "Micro-interaction",
+  "Tailwind"
+ ],
+ "createdAt": "2026-08-18"
+}

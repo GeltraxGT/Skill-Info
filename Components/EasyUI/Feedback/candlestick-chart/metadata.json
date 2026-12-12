@@ -1,0 +1,35 @@
+{
+ "slug": "candlestick-chart",
+ "name": "Candlestick Chart",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A production-ready financial candlestick chart powered by TradingView lightweight-charts, with an OHLCV crosshair, volume bars, wheel zoom, drag panning, range presets, theme-aware styling, and loading, empty, and error states.",
+ "dependencies": [
+  "lightweight-charts"
+ ],
+ "files": [
+  "candlestick-chart.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/CandlestickChart.tsx",
+   "target": "components/ui/candlestick-chart.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/candlestick-chart",
+ "registry": "https://easyui.site/r/candlestick-chart.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/CandlestickChart.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Professional OHLCV candlestick chart with crosshair, volume, and zoom",
+ "badges": [
+  "Financial",
+  "Candlestick",
+  "TradingView",
+  "Interactive",
+  "Data Visualization"
+ ],
+ "createdAt": "2026-12-07"
+}

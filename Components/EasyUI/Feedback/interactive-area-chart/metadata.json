@@ -1,0 +1,34 @@
+{
+ "slug": "interactive-area-chart",
+ "name": "Interactive Area Chart",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A hand-written, dependency-free interactive SVG area chart with interruptible dataset morphing, Catmull-Rom spline resampling, scrubbing tooltip, and keyboard accessibility.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "interactive-area-chart.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/InteractiveAreaChart.tsx",
+   "target": "components/ui/interactive-area-chart.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/interactive-area-chart",
+ "registry": "https://easyui.site/r/interactive-area-chart.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/InteractiveAreaChart.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Zero-dependency interactive SVG area chart with range morphing and scrubbing",
+ "badges": [
+  "SVG",
+  "Area Chart",
+  "Data Visualization",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-13"
+}

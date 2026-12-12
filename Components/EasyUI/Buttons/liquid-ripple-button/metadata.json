@@ -1,0 +1,46 @@
+{
+ "slug": "liquid-ripple-button",
+ "name": "Liquid Ripple Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A tactile button whose pointer-origin ripple and subtle wave layer make press feedback feel fluid.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "liquid-ripple-button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/LiquidRippleButton.tsx",
+   "target": "components/ui/liquid-ripple-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/liquid-ripple-button",
+ "registry": "https://easyui.site/r/liquid-ripple-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/LiquidRippleButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Pointer-origin liquid press feedback",
+ "badges": [
+  "Button",
+  "Pointer Feedback",
+  "Reduced Motion"
+ ],
+ "createdAt": "2026-08-28"
+}

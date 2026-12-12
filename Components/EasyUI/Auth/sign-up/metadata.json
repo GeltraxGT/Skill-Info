@@ -1,0 +1,59 @@
+{
+ "slug": "sign-up",
+ "name": "Sign Up",
+ "category": "Auth",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A comprehensive registration card with live password strength metrics, password confirmation matching, terms validation, and social onboarding.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "sign-up.tsx",
+  "utils.ts",
+  "motion-tokens.ts",
+  "button.tsx",
+  "form.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SignUp.tsx",
+   "target": "components/ui/sign-up.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/components/ui/Button.tsx",
+   "target": "components/ui/button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/components/ui/Form.tsx",
+   "target": "components/ui/form.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/sign-up",
+ "registry": "https://easyui.site/r/sign-up.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SignUp.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Multi-step capable user registration with strength telemetry",
+ "badges": [
+  "Registration",
+  "Forms",
+  "Password Strength",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-19"
+}

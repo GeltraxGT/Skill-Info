@@ -1,0 +1,41 @@
+{
+ "slug": "advanced-data-table",
+ "name": "Advanced Data Table",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A powerful, accessible data table component with multi-column sorting, faceted filters, global search, row selection, bulk actions, expandable sub-rows, and pagination.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "advanced-data-table.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AdvancedDataTable.tsx",
+   "target": "components/ui/advanced-data-table.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/advanced-data-table",
+ "registry": "https://easyui.site/r/advanced-data-table.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AdvancedDataTable.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Enterprise-grade data table with sorting, filtering, selection, and expandable rows",
+ "badges": [
+  "Table",
+  "Interactive",
+  "Enterprise",
+  "Accessible"
+ ],
+ "createdAt": "2026-09-21"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "activity-feed",
+ "name": "Activity Feed",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A developer telemetry and audit log stream featuring category filtering, live real-time event simulation with Framer Motion slide insertions, and expandable JSON payloads.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "activity-feed.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ActivityFeed.tsx",
+   "target": "components/ui/activity-feed.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/activity-feed",
+ "registry": "https://easyui.site/r/activity-feed.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ActivityFeed.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Real-time telemetry event stream with expandable audit payloads",
+ "badges": [
+  "Audit Logs",
+  "Live Stream",
+  "JSON Inspector"
+ ],
+ "createdAt": "2026-08-19"
+}

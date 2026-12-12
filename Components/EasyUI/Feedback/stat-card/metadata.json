@@ -1,0 +1,47 @@
+{
+ "slug": "stat-card",
+ "name": "Stat Card",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A KPI tile with a count-up headline number, a direction-aware delta pill, and a scrubable sparkline. Pair several with StatGrid for a responsive metrics row that works from phones to wide dashboards.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "stat-card.tsx",
+  "chart-primitives.tsx",
+  "dashboard-chart-utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StatCard.tsx",
+   "target": "components/ui/stat-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/dashboard-chart-utils.ts",
+   "target": "lib/dashboard-chart-utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/stat-card",
+ "registry": "https://easyui.site/r/stat-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StatCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "KPI tile with count-up, delta pill, and scrubable sparkline",
+ "badges": [
+  "KPI",
+  "Sparkline",
+  "Data Visualization",
+  "Interactive",
+  "SVG"
+ ],
+ "createdAt": "2026-10-23"
+}

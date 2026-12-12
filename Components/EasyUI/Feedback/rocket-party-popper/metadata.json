@@ -1,0 +1,47 @@
+{
+ "slug": "rocket-party-popper",
+ "name": "Rocket Party Popper",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive black rocket launch that blasts into a colorful party popper confetti shower to reveal celebratory milestones.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "rocket-party-popper.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/RocketPartyPopper.tsx",
+   "target": "components/ui/rocket-party-popper.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/rocket-party-popper",
+ "registry": "https://easyui.site/r/rocket-party-popper.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/RocketPartyPopper.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Lift-off milestone celebration with colorful confetti blast",
+ "badges": [
+  "Party Popper",
+  "Confetti Blast",
+  "Interactive Motion",
+  "Milestones"
+ ],
+ "createdAt": "2026-08-28"
+}

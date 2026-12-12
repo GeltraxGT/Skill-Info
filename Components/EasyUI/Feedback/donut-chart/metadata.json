@@ -1,0 +1,41 @@
+{
+ "slug": "donut-chart",
+ "name": "Donut Chart",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A hand-written SVG donut and half-ring gauge with animated arcs, a live center readout, hover highlighting, and a legend that filters slices without collapsing the ring.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "donut-chart.tsx",
+  "chart-primitives.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DonutChart.tsx",
+   "target": "components/ui/donut-chart.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/donut-chart",
+ "registry": "https://easyui.site/r/donut-chart.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DonutChart.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Animated SVG donut and gauge chart with a live center value",
+ "badges": [
+  "SVG",
+  "Donut Chart",
+  "Gauge",
+  "Data Visualization",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-23"
+}

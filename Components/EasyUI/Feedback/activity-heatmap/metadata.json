@@ -1,0 +1,41 @@
+{
+ "slug": "activity-heatmap",
+ "name": "Activity Heatmap",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A GitHub-style contribution calendar and weekday-by-hour activity grid with automatic column fitting, quarterly color levels, hover tooltips, and keyboard navigation.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "activity-heatmap.tsx",
+  "chart-primitives.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ActivityHeatmap.tsx",
+   "target": "components/ui/activity-heatmap.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/activity-heatmap",
+ "registry": "https://easyui.site/r/activity-heatmap.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ActivityHeatmap.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Responsive contribution calendar and weekday-by-hour activity grid",
+ "badges": [
+  "SVG",
+  "Heatmap",
+  "Data Visualization",
+  "Calendar",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-23"
+}

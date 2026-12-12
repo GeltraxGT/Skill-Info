@@ -1,0 +1,40 @@
+{
+ "slug": "book-call-button",
+ "name": "Book Call Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A premium \"Book a call\" pill with a green expanding capsule. At rest, a 36% accent capsule holds a dotted arrow + label; on hover, the capsule fills the pill, the label slides out, and a phone icon with ringing lines fades in centered.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "book-call-button.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/BookCallButton.tsx",
+   "target": "components/ui/book-call-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/book-call-button",
+ "registry": "https://easyui.site/r/book-call-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/BookCallButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Expanding accent pill with phone hover state",
+ "badges": [
+  "Spring",
+  "State Choreography",
+  "Reduced Motion",
+  "Responsive"
+ ],
+ "createdAt": "2026-08-31"
+}

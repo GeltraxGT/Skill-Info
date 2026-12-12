@@ -1,0 +1,41 @@
+{
+ "slug": "combobox",
+ "name": "Combobox",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A searchable select where one highlight glides between options as you move (keyboard or mouse), the match underlines as you type, and the check pops in on selection.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "combobox.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/combobox.tsx",
+   "target": "components/ui/combobox.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/combobox",
+ "registry": "https://easyui.site/r/combobox.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/combobox.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Gliding highlight & type-to-match underline",
+ "badges": [
+  "Layout Springs",
+  "Keyboard Friendly",
+  "Searchable",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "undo-toast",
+ "name": "Undo Toast",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An advanced undo notification toast featuring an interactive progress countdown, pause-on-hover mechanics, action reversal animation, and versatile position anchoring.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "undo-toast.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/UndoToast.tsx",
+   "target": "components/ui/undo-toast.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/undo-toast",
+ "registry": "https://easyui.site/r/undo-toast.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/UndoToast.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Refined undo notification with real-time countdown progress and reversal animation",
+ "badges": [
+  "Notification",
+  "Feedback",
+  "Timer Physics"
+ ],
+ "createdAt": "2026-08-21"
+}

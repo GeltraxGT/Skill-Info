@@ -1,0 +1,35 @@
+{
+ "slug": "not-found",
+ "name": "Not Found",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A minimal, production-ready 404 / route error component featuring floating spring-physics proximity displacement on individual glyphs, clear typography hierarchy, and accessible recovery actions.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "not-found.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/NotFound.tsx",
+   "target": "components/ui/not-found.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/not-found",
+ "registry": "https://easyui.site/r/not-found.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/NotFound.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Minimal spring-displaced 404 error experience with tactile proximity physics",
+ "badges": [
+  "404 Page",
+  "Spring Physics",
+  "Proximity Response",
+  "Micro-interactions",
+  "Accessible"
+ ],
+ "createdAt": "2026-09-23"
+}

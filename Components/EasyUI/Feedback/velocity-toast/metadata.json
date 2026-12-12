@@ -1,0 +1,47 @@
+{
+ "slug": "velocity-toast",
+ "name": "VelocityToast",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A toast that enters with velocity and settles, with a progress indicator that responds naturally \u2014 pauses on hover, resumes with no jump, and eases slightly in the final 10% so dismissal feels intentional.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "velocity-toast.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/VelocityToast.tsx",
+   "target": "components/ui/velocity-toast.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/velocity-toast",
+ "registry": "https://easyui.site/r/velocity-toast.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/VelocityToast.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Enters with velocity, settles naturally",
+ "badges": [
+  "Velocity Entry",
+  "Natural Progress",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

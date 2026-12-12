@@ -1,0 +1,41 @@
+{
+ "slug": "badge",
+ "name": "Badge",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An animated status badge where numbers and strings roll on value change, with live status pulse dot, removable chip actions, and rich tone variants.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "badge.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/badge.tsx",
+   "target": "components/ui/badge.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/badge",
+ "registry": "https://easyui.site/r/badge.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/badge.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Rolling number animation & live status pulse",
+ "badges": [
+  "Roll Animation",
+  "Status Dot",
+  "Removable Chip",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

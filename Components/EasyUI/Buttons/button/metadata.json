@@ -1,0 +1,47 @@
+{
+ "slug": "button",
+ "name": "Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A versatile, production-ready button system with 8 visual variants, 4 sizes, loading spinner states, icon slots, and spring tap feedback.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Button.tsx",
+   "target": "components/ui/button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/button",
+ "registry": "https://easyui.site/r/button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Button.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Multi-variant button system with tactile physics",
+ "badges": [
+  "Multi-variant",
+  "Spring Tap",
+  "Micro-interactions",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-19"
+}

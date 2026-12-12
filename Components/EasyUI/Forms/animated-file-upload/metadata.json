@@ -1,0 +1,46 @@
+{
+ "slug": "animated-file-upload",
+ "name": "Animated File Upload",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A minimal, physical drag-and-drop file uploader with smooth drop reaction, independent file upload tracking, progressive state morphing, and accessible retry flows.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "animated-file-upload.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AnimatedFileUpload.tsx",
+   "target": "components/ui/animated-file-upload.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/animated-file-upload",
+ "registry": "https://easyui.site/r/animated-file-upload.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AnimatedFileUpload.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Physical drag-and-drop file uploader with per-file progress morphing",
+ "badges": [
+  "Drag & Drop",
+  "Forms",
+  "Spring Physics"
+ ],
+ "createdAt": "2026-08-21"
+}

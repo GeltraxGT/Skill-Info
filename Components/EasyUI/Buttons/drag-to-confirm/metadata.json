@@ -1,0 +1,47 @@
+{
+ "slug": "drag-to-confirm",
+ "name": "Drag to Confirm",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A minimalist physical drag-to-confirm slider for high-stakes and destructive actions, equipped with progressive track fill physics, spring snapback resistance, full light/dark theme adaptation, and accessible keyboard controls.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "drag-to-confirm.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DragToConfirm.tsx",
+   "target": "components/ui/drag-to-confirm.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/drag-to-confirm",
+ "registry": "https://easyui.site/r/drag-to-confirm.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DragToConfirm.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Spring-resistant slider for confirming destructive or critical operations",
+ "badges": [
+  "Confirmation",
+  "Gesture Physics",
+  "Safety Controls",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-08-21"
+}

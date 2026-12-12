@@ -1,0 +1,47 @@
+{
+ "slug": "notification-bell",
+ "name": "Notification Bell",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive notification trigger with animated badge counter, arrival shake feedback, and dropdown panel.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "notification-bell.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/NotificationBell.tsx",
+   "target": "components/ui/notification-bell.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/notification-bell",
+ "registry": "https://easyui.site/r/notification-bell.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/NotificationBell.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Adaptive notification badge & animated alert drawer",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Feedback",
+  "Overlays"
+ ],
+ "createdAt": "2026-08-24"
+}

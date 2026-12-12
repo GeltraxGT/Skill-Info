@@ -1,0 +1,47 @@
+{
+ "slug": "live-line-chart",
+ "name": "Live Line Chart",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A real-time line chart that scrolls right-to-left, with a large current-value readout, a live delta, and a pause control. Hover or touch the chart to freeze the stream and scrub it with a crosshair tooltip.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "live-line-chart.tsx",
+  "chart-primitives.tsx",
+  "dashboard-chart-utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/LiveLineChart.tsx",
+   "target": "components/ui/live-line-chart.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/dashboard-chart-utils.ts",
+   "target": "lib/dashboard-chart-utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/live-line-chart",
+ "registry": "https://easyui.site/r/live-line-chart.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/LiveLineChart.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Scrolling real-time line chart with pause, scrub, and live readout",
+ "badges": [
+  "SVG",
+  "Live Data",
+  "Line Chart",
+  "Data Visualization",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-23"
+}

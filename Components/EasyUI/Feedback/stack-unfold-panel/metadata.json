@@ -1,0 +1,47 @@
+{
+ "slug": "stack-unfold-panel",
+ "name": "Stack Unfold Panel",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A vertically stacked card deck that unfolds progressively with spring physics, shifting adjacent panels with zero layout jank.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "stack-unfold-panel.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StackUnfoldPanel.tsx",
+   "target": "components/ui/stack-unfold-panel.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/stack-unfold-panel",
+ "registry": "https://easyui.site/r/stack-unfold-panel.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StackUnfoldPanel.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Progressive disclosure card stack with spring height animation",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Accordion",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

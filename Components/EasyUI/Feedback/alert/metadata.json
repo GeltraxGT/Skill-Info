@@ -1,0 +1,41 @@
+{
+ "slug": "alert",
+ "name": "Alert",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An alert component that collapses smoothly in height and opacity on dismissal, with tone-aware icons, action slot, and accessibility roles.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "alert.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/alert.tsx",
+   "target": "components/ui/alert.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/alert",
+ "registry": "https://easyui.site/r/alert.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/alert.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Smooth height collapse on dismissal with tone styling",
+ "badges": [
+  "Height Collapse",
+  "Dismissible",
+  "Accessible Roles",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

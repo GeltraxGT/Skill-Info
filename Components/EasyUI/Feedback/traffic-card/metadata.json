@@ -1,0 +1,41 @@
+{
+ "slug": "traffic-card",
+ "name": "Traffic Card",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A compact traffic block with a count-up visit total, a Day / Week switcher, and a stacked column chart where every channel is its own rounded capsule. Built with hand-written SVG, light and dark themes, and full keyboard support.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "traffic-card.tsx",
+  "chart-primitives.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/TrafficCard.tsx",
+   "target": "components/ui/traffic-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/traffic-card",
+ "registry": "https://easyui.site/r/traffic-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/TrafficCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Traffic total with a Day / Week switcher and stacked capsule columns",
+ "badges": [
+  "KPI",
+  "Stacked Chart",
+  "Data Visualization",
+  "Interactive",
+  "SVG"
+ ],
+ "createdAt": "2026-11-17"
+}

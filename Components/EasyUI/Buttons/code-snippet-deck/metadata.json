@@ -1,0 +1,46 @@
+{
+ "slug": "code-snippet-deck",
+ "name": "Code Snippet Deck",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive multi-runtime developer code snippet deck with runtime switching (cURL, TypeScript, Python, Go, Rust), live dynamic parameter customizations, and line highlighting.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "code-snippet-deck.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/CodeSnippetDeck.tsx",
+   "target": "components/ui/code-snippet-deck.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/code-snippet-deck",
+ "registry": "https://easyui.site/r/code-snippet-deck.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/CodeSnippetDeck.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Multi-language code runner snippet deck with live variable tuning",
+ "badges": [
+  "Code Runner",
+  "Multi-Runtime",
+  "Live Customizer"
+ ],
+ "createdAt": "2026-08-19"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "earnings",
+ "name": "Earnings",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An earnings summary card that counts up the total, plots a scrubable trend line, and breaks income down by source with a hoverable split bar and a 7D / 30D / 12M period switcher. Light and dark themes, fully responsive.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "earnings.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Earnings.tsx",
+   "target": "components/ui/earnings.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/earnings",
+ "registry": "https://easyui.site/r/earnings.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Earnings.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Earnings summary card with count-up total, scrubable trend, and source breakdown",
+ "badges": [
+  "Data Visualization",
+  "Earnings",
+  "SVG",
+  "Split Bar",
+  "Interactive"
+ ],
+ "createdAt": "2026-11-02"
+}

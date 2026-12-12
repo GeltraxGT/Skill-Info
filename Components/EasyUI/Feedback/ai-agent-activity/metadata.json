@@ -1,0 +1,41 @@
+{
+ "slug": "ai-agent-activity",
+ "name": "AI Agent Activity",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A timeline component for tracking AI agent reasoning, tool calls, API queries, database fetches, and execution states with inspectable parameters and results.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "ai-agent-activity.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AIAgentActivity.tsx",
+   "target": "components/ui/ai-agent-activity.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/ai-agent-activity",
+ "registry": "https://easyui.site/r/ai-agent-activity.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AIAgentActivity.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Real-time AI agent tool call execution trace and reasoning timeline",
+ "badges": [
+  "AI",
+  "Agent",
+  "Timeline",
+  "Interactive"
+ ],
+ "createdAt": "2026-09-21"
+}

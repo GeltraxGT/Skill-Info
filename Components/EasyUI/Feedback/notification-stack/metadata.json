@@ -1,0 +1,46 @@
+{
+ "slug": "notification-stack",
+ "name": "Notification Stack",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A stacked notification card system with physical spring stacking elevation, swipe-to-dismiss drag, and simulation triggers.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "notification-stack.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/NotificationStack.tsx",
+   "target": "components/ui/notification-stack.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/notification-stack",
+ "registry": "https://easyui.site/r/notification-stack.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/NotificationStack.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Physics swipe-to-dismiss toast stack",
+ "badges": [
+  "Drag Physics",
+  "Elevation Stacking",
+  "Interactive"
+ ],
+ "createdAt": "2026-08-04"
+}

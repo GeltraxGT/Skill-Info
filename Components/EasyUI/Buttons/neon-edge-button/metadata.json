@@ -1,0 +1,39 @@
+{
+ "slug": "neon-edge-button",
+ "name": "Neon Edge Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A button with a restrained light source travelling around the border while the label remains primary.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  "neon-edge-button.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/NeonEdgeButton.tsx",
+   "target": "components/ui/neon-edge-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/neon-edge-button",
+ "registry": "https://easyui.site/r/neon-edge-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/NeonEdgeButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Precise travelling edge light button",
+ "badges": [
+  "Button",
+  "CSS Motion",
+  "Reduced Motion"
+ ],
+ "createdAt": "2026-08-28"
+}

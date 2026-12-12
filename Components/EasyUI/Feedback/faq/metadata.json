@@ -1,0 +1,48 @@
+{
+ "slug": "faq",
+ "name": "FAQ",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An expandable accordion FAQ component with smooth spring height calculation, single/multi-open modes, category filtering, search, and full ARIA keyboard accessibility.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "faq.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/FAQ.tsx",
+   "target": "components/ui/faq.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/faq",
+ "registry": "https://easyui.site/r/faq.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/FAQ.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Expandable spring-physics accordion with search & category filtering",
+ "badges": [
+  "FAQ",
+  "Accordion",
+  "Spring Physics",
+  "Searchable",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-19"
+}

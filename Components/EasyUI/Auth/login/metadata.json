@@ -1,0 +1,59 @@
+{
+ "slug": "login",
+ "name": "Login",
+ "category": "Auth",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A production-ready authentication card built with the EasyUI form system, featuring password show/hide, remember me, validation states, and social logins.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "login.tsx",
+  "utils.ts",
+  "motion-tokens.ts",
+  "button.tsx",
+  "form.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Login.tsx",
+   "target": "components/ui/login.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/components/ui/Button.tsx",
+   "target": "components/ui/button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/components/ui/Form.tsx",
+   "target": "components/ui/form.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/login",
+ "registry": "https://easyui.site/r/login.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Login.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Refined authentication card with validation & social SSO",
+ "badges": [
+  "Authentication",
+  "Forms",
+  "Responsive",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-19"
+}

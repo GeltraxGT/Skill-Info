@@ -1,0 +1,37 @@
+{
+ "slug": "orbital-loading-ring",
+ "name": "Orbital Loading Ring",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A lightweight loading indicator with layered rings and orbiting particles that communicate active processing.",
+ "dependencies": [],
+ "files": [
+  "orbital-loading-ring.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/OrbitalLoadingRing.tsx",
+   "target": "components/ui/orbital-loading-ring.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/orbital-loading-ring",
+ "registry": "https://easyui.site/r/orbital-loading-ring.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/OrbitalLoadingRing.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Layered orbital processing indicator",
+ "badges": [
+  "CSS Motion",
+  "Accessible",
+  "Lightweight"
+ ],
+ "createdAt": "2026-08-28"
+}

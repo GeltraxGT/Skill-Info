@@ -1,0 +1,36 @@
+{
+ "slug": "product-tour",
+ "name": "Product Tour",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive product walkthrough with spring-animated spotlight cutout, auto-scrolling targets, responsive bottom-sheet docking, and keyboard navigation.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "product-tour.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ProductTour.tsx",
+   "target": "components/ui/product-tour.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/product-tour",
+ "registry": "https://easyui.site/r/product-tour.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ProductTour.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive walkthrough with spring spotlight cutout and responsive docking",
+ "badges": [
+  "Walkthrough",
+  "Spotlight",
+  "Spring Physics",
+  "Keyboard Nav",
+  "Portal"
+ ],
+ "createdAt": "2026-10-13"
+}

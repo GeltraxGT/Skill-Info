@@ -1,0 +1,41 @@
+{
+ "slug": "calendar",
+ "name": "Calendar",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A dependency-free calendar with a selected-day pill that glides from date to date, range support with a live hover preview band, and months that slide in the direction you navigate.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "calendar.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/calendar.tsx",
+   "target": "components/ui/calendar.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/calendar",
+ "registry": "https://easyui.site/r/calendar.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/calendar.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Gliding selection pill & directional month slides",
+ "badges": [
+  "Layout Springs",
+  "Keyboard Friendly",
+  "Light & Dark",
+  "Zero Dependencies"
+ ],
+ "createdAt": "2026-10-11"
+}

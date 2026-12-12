@@ -1,0 +1,46 @@
+{
+ "slug": "morphing-button",
+ "name": "Morphing Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A layout-stable interactive action button that smoothly transitions between Idle, Loading, Success, and Error states without jarring jumps or dimension shifts.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "morphing-button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MorphingButton.tsx",
+   "target": "components/ui/morphing-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/morphing-button",
+ "registry": "https://easyui.site/r/morphing-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MorphingButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Dimension-preserving state morphing button with fluid icon transitions",
+ "badges": [
+  "Buttons",
+  "Micro-interactions",
+  "State Morphing"
+ ],
+ "createdAt": "2026-08-21"
+}

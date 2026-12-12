@@ -1,0 +1,46 @@
+{
+ "slug": "smooth-accordion",
+ "name": "Smooth Accordion",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An accordion component with physics height transition, rotating chevron indicators, and accessible keyboard toggles.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "smooth-accordion.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SmoothAccordion.tsx",
+   "target": "components/ui/smooth-accordion.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/smooth-accordion",
+ "registry": "https://easyui.site/r/smooth-accordion.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SmoothAccordion.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Zero-jank spring collapsible content panels",
+ "badges": [
+  "Spring Height",
+  "Zero Layout Shift",
+  "Multi or Single"
+ ],
+ "createdAt": "2026-08-05"
+}

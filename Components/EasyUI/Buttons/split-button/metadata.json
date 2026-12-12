@@ -1,0 +1,39 @@
+{
+ "slug": "split-button",
+ "name": "Split Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A primary action fused with a chevron trigger that reveals related actions in a spring-timed dropdown, sharing a single pill silhouette.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "split-button.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SplitButton.tsx",
+   "target": "components/ui/split-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/split-button",
+ "registry": "https://easyui.site/r/split-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SplitButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "A primary action with a chevron trigger for related actions.",
+ "badges": [
+  "Framer Motion",
+  "Floating UI"
+ ],
+ "createdAt": "2026-09-16"
+}

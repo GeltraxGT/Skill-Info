@@ -1,0 +1,47 @@
+{
+ "slug": "recovery-ledger",
+ "name": "Recovery Ledger",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An archival audit timeline and state recovery ledger with chronological snapshot markers, diff inspection, and one-click rollback triggers.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "recovery-ledger.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/RecoveryLedger.tsx",
+   "target": "components/ui/recovery-ledger.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/recovery-ledger",
+ "registry": "https://easyui.site/r/recovery-ledger.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/RecoveryLedger.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Version history timeline & state recovery ledger",
+ "badges": [
+  "Framer Motion",
+  "Timeline",
+  "Audit Log",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

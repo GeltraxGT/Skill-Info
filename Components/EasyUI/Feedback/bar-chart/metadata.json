@@ -1,0 +1,40 @@
+{
+ "slug": "bar-chart",
+ "name": "Bar Chart",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A hand-written, dependency-free SVG bar chart with grouped and stacked layouts, morphing bar transitions, interactive legend toggles, and accessible hover and keyboard tooltips.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "bar-chart.tsx",
+  "chart-primitives.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/BarChart.tsx",
+   "target": "components/ui/bar-chart.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/chart-primitives.tsx",
+   "target": "lib/chart-primitives.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/bar-chart",
+ "registry": "https://easyui.site/r/bar-chart.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/BarChart.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Animated grouped and stacked SVG bar chart with legend filtering",
+ "badges": [
+  "SVG",
+  "Bar Chart",
+  "Data Visualization",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-23"
+}

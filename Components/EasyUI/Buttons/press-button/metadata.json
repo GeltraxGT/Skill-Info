@@ -1,0 +1,46 @@
+{
+ "slug": "press-button",
+ "name": "PressButton",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A button that compresses slightly on press and settles with a tiny natural overshoot for a tactile, physical feel.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "press-button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/PressButton.tsx",
+   "target": "components/ui/press-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/press-button",
+ "registry": "https://easyui.site/r/press-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/PressButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Compresses slightly on press, then settles",
+ "badges": [
+  "Spring Press",
+  "Squash Physics",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "typewriter-button",
+ "name": "Typewriter Button",
+ "category": "Buttons",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive button that reveals its label character-by-character with optional synthesized mechanical audio feedback.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "typewriter-button.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/TypewriterButton.tsx",
+   "target": "components/ui/typewriter-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/typewriter-button",
+ "registry": "https://easyui.site/r/typewriter-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/TypewriterButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Character-by-character reveal with mechanical sound feedback",
+ "badges": [
+  "Web Audio API",
+  "Framer Motion",
+  "Tactile Audio",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

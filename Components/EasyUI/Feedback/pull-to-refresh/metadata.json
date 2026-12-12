@@ -1,0 +1,47 @@
+{
+ "slug": "pull-to-refresh",
+ "name": "Pull to Refresh",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A physical pull-to-refresh component and container featuring realistic elastic resistance curves, smooth cubic bezier line chart visualization with interactive point scrubbing, high/low metrics, and seamless light & dark mode compatibility.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "pull-to-refresh.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/PullToRefresh.tsx",
+   "target": "components/ui/pull-to-refresh.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/pull-to-refresh",
+ "registry": "https://easyui.site/r/pull-to-refresh.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/PullToRefresh.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Elastic pull gesture with smooth interactive line charts and async lifecycle feedback",
+ "badges": [
+  "Gesture Physics",
+  "Interactive Chart",
+  "Light & Dark",
+  "Touch & Pointer"
+ ],
+ "createdAt": "2026-09-24"
+}

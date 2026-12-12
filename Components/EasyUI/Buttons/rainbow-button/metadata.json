@@ -1,0 +1,38 @@
+{
+ "slug": "rainbow-button",
+ "name": "Rainbow Button",
+ "category": "Buttons",
+ "category_source": "inferred",
+ "type": "component",
+ "description": "A vibrant button featuring an animated chromatic rainbow gradient border, dynamic 3D surface reflections, and an ambient blurred rainbow underglow.",
+ "dependencies": [],
+ "files": [
+  "rainbow-button.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/RainbowButton.tsx",
+   "target": "components/ui/rainbow-button.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/rainbow-button",
+ "registry": "https://easyui.site/r/rainbow-button.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/RainbowButton.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Vibrant chromatic rainbow border button with animated glowing under-reflection",
+ "badges": [
+  "Button",
+  "Gradient",
+  "Interactive",
+  "New"
+ ],
+ "createdAt": "2026-09-20"
+}

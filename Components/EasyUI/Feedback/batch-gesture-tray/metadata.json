@@ -1,0 +1,47 @@
+{
+ "slug": "batch-gesture-tray",
+ "name": "Batch Gesture Tray",
+ "category": "Feedback",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A touch-ready contextual tray that slides into view upon item selection, presenting bulk actions and real-time count telemetry.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "batch-gesture-tray.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/BatchGestureTray.tsx",
+   "target": "components/ui/batch-gesture-tray.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/batch-gesture-tray",
+ "registry": "https://easyui.site/r/batch-gesture-tray.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/BatchGestureTray.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Spring floating tray with multi-select batch actions",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Batch Actions",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}
