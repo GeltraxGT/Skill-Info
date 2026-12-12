@@ -1,5 +1,4 @@
 {
- "Poteto Mode": "Agents-Workflows",
  "a-b-test-design": "Product-Business",
  "adaptive": "Code/Mobile",
  "agent-payment-x402": "Code/Backend",
@@ -154,6 +153,7 @@
  "plankton-code-quality": "Code/Testing-QA",
  "play-billing-library-version-upgrade": "Code/Mobile",
  "play-policy-insights": "Code/Mobile",
+ "Poteto Mode": "Agents-Workflows",
  "prediction-market-risk-review": "Code/Security",
  "principle-migrate-callers-then-delete-legacy-apis": "Code/Languages-Frameworks",
  "product-capability": "Product-Business",
@@ -184,6 +184,7 @@
  "slides": "Design",
  "social-graph-ranker": "Product-Business",
  "social-publisher": "Product-Business",
+ "software-factory": "Agents-Workflows",
  "strategic-compact": "Agents-Workflows",
  "survey-design": "Research-Writing",
  "taste-distillation": "Video",

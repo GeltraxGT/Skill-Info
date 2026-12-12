@@ -826,9 +826,82 @@ LIBRARY_INFO = {
                  "`npm i @keyline-icons/react`. MIT License.",
         "refresh": "python3 scripts/pull-keyline-icons.py",
     },
+    "EasyUI": {
+        "folder": "EasyUI",
+        "blurb": "Animated React components from "
+                 "[EasyUI](https://easyui.site) "
+                 "(github.com/Surajmaurya1/easyui), pulled from its "
+                 "shadcn registry + repo tarball as data, with upstream "
+                 "usage examples, props and accessibility notes. "
+                 "MIT License, © Suraj Maurya.",
+        "refresh": "python3 scripts/pull-easyui-pinui.py",
+    },
+    "PinUI": {
+        "folder": "PinUI",
+        "blurb": "Components and Blocx blocks from "
+                 "[PinUI](https://www.pinui.xyz), pulled from its "
+                 "shadcn registry as data. MIT per pinui.xyz/terms "
+                 "(redistribution expressly contemplated; Pin UI "
+                 "name/mark and demo media not covered).",
+        "refresh": "python3 scripts/pull-easyui-pinui.py",
+    },
+    "OpenSourceUI": {
+        "folder": "OpenSourceUI",
+        "blurb": "Copy-paste React components from "
+                 "[OpenSourceUI](https://opensourceui.in) "
+                 "(github.com/bidyut10/opensourceui), catalogued from "
+                 "its showcase registry with usage per component. "
+                 "MIT License.",
+        "refresh": "python3 scripts/pull-opensourceui-panelui.py",
+    },
+    "PanelUI": {
+        "folder": "PanelUI",
+        "blurb": "Web (React) and Native (React Native/Expo) "
+                 "components plus native blocks from PanelUI "
+                 "(github.com/panel-ui/PanelUI) by Khalid Abdi, with "
+                 "upstream reference docs per item. Scaffold a project "
+                 "with `npx create-panelui-app@latest` (documented as "
+                 "text, never run here). MIT License.",
+        "refresh": "python3 scripts/pull-opensourceui-panelui.py",
+    },
+    "Liquid-Glass": {
+        "folder": "Liquid-Glass",
+        "blurb": "The `@samasante/liquid-glass` React component "
+                 "(install with `pnpm add @samasante/liquid-glass`): "
+                 "exact dist files plus original TS sources recovered "
+                 "from the bundle sourcemap, full props/optics table "
+                 "in its README. Zero runtime deps, react peer. "
+                 "MIT License, © Sam Asante.",
+        "refresh": "python3 scripts/pull-liquid-glass-toolcraft.py",
+    },
+    "Toolcraft": {
+        "folder": "Toolcraft",
+        "blurb": "UI primitives/composites/controls, runtime modules "
+                 "and the starter app from `@pixel-point/toolcraft` "
+                 "(scaffold with `npx @pixel-point/toolcraft create`, "
+                 "documented as text, never run here), vendored from "
+                 "the npm tarball; CLI generator, e2e/check harnesses "
+                 "and prebuilt artefacts excluded (listed in the "
+                 "manifest). MIT License, © Pixel Point.",
+        "refresh": "python3 scripts/pull-liquid-glass-toolcraft.py",
+    },
+    "Penpot": {
+        "folder": "Penpot",
+        "blurb": "**Index only — no Penpot source in this repo.** "
+                 "[Penpot](https://penpot.app) is the open-source "
+                 "design tool (github.com/penpot/penpot, MPL-2.0 "
+                 "monorepo). This section maps its frontend design "
+                 "system, design-token tooling, templates/libraries, "
+                 "plugin system and self-hosting, with paths into a "
+                 "private local clone at `~/workspace/penpot-local/` "
+                 "(never publish that clone as part of this repo).",
+        "refresh": "python3 scripts/pull-penpot-index.py",
+    },
 }
 LIBRARY_ORDER = ["Motion Brew", "Velora", "React Bits", "shadcn-ui",
-                 "coss-ui", "Keyline Icons"]
+                 "coss-ui", "Keyline Icons", "EasyUI", "PinUI",
+                 "OpenSourceUI", "PanelUI", "Liquid-Glass", "Toolcraft",
+                 "Penpot"]
 
 
 def load_component_libraries():
@@ -858,7 +931,10 @@ def load_extras():
     """Inspiration + mattpocock manifests and ShapeFS connector status."""
     extras = {}
     for key, fname in (("inspiration", "inspiration-manifest.json"),
-                       ("mattpocock", "mattpocock-skills.json")):
+                       ("mattpocock", "mattpocock-skills.json"),
+                       ("round3", "skills-round3.json"),
+                       ("fonts", "fonts-fontshare.json"),
+                       ("inspo", "inspo-manifest.json")):
         path = os.path.join(OUT, "docs", fname)
         if os.path.exists(path):
             try:
@@ -867,6 +943,8 @@ def load_extras():
                 pass
     extras["shapefs_connected"] = os.path.exists(os.path.join(
         WS, "custom-connectors", "custom.shapefs", "CONNECTOR.md"))
+    extras["inspo_connected"] = os.path.exists(os.path.join(
+        WS, "custom-connectors", "custom.inspo", "CONNECTOR.md"))
     return extras
 
 
@@ -963,12 +1041,24 @@ def write_know(entries, system, summary, libraries=None, extras=None):
         "separate entries in this library and are not duplicated inside the "
         "parent folder.\n")
 
+    round3_status = {}
+    for sk in (extras.get("round3") or {}).get("skills", []):
+        if sk.get("inProgress"):
+            round3_status[sk["name"]] = (
+                "**Status:** in-progress upstream (mattpocock/skills, "
+                "installed on request; expect changes)")
+        elif sk.get("mattpocockBucket") == "misc":
+            round3_status[sk["name"]] = (
+                "**Status:** misc/frozen upstream (mattpocock/skills, "
+                "installed on request)")
     for cat in CATEGORIES:
         skills = sorted(by_cat.get(cat, []), key=lambda e: e["name"].lower())
         out.append(f"## {cat} ({len(skills)} skills)\n")
         for e in skills:
             out.append(f"### {e['name']}\n")
             meta = [f"**Path:** `{e['dest']}/`"]
+            if e["name"] in round3_status:
+                meta.append(round3_status[e["name"]])
             if e["tags"] and e["tags"] != ["fallback"]:
                 meta.append("**Also fits:** " + ", ".join(e["tags"]))
             meta.append(f"**Size:** {e['files']} files, {fmt_size(e['bytes'])}")
@@ -1076,6 +1166,89 @@ def write_know(entries, system, summary, libraries=None, extras=None):
                        f"{img.get('shows', '')}")
         out.append("")
 
+    fonts = extras.get("fonts")
+    if fonts:
+        out.append("## Inspiration: Fontshare fonts (index only)\n")
+        out.append(
+            f"All **{fonts.get('total_families', fonts.get('total'))} "
+            "Fontshare families** "
+            f"({fonts.get('total_styles')} styles) indexed in "
+            "`Inspiration/Fonts/README.md` with category, styles, "
+            "designer/publisher, CSS `@import` snippet, download URL "
+            "and licence per family. **No font binaries in this "
+            "repo**: 64 families are ITF Free Font License, which "
+            "forbids redistributing the font files (repositories "
+            "explicitly named); 36 are SIL OFL. Binaries for all 100 "
+            "live in a private local mirror at "
+            "`~/workspace/Fonts-Local/Fontshare/` — download your own "
+            "copy from [fontshare.com](https://www.fontshare.com). "
+            "Manifest: `docs/fonts-fontshare.json`. Refresh with "
+            "`python3 scripts/pull-fontshare.py`.\n")
+        out.append("| Family | Category | What it is | Index |")
+        out.append("|---|---|---|---|")
+        for comp in fonts.get("components", []):
+            out.append(
+                f"| {comp.get('name', '')} | {comp.get('category', '')} "
+                f"| {comp_blurb(comp)} | `{comp.get('path', '')}` |")
+        out.append("")
+
+    inspo = extras.get("inspo")
+    if inspo:
+        out.append("## Inspiration: Inspo archive (index only)\n")
+        out.append(
+            f"[Inspo](https://inspomcp.dev) is a curated archive of "
+            f"**{inspo.get('total')} production sites / "
+            f"{inspo.get('total_screens')} screens**. Every site is "
+            "indexed in `Inspiration/Inspo/README.md` (grouped by "
+            "industry, with palette, fonts, macrostructure and mode) "
+            "and `docs/inspo-manifest.json`; detailed entry for the "
+            "owner-linked example: "
+            "`Inspiration/Inspo/daybridge-com.md`. Screenshots belong "
+            "to their respective owners: **none are stored in this "
+            "repo**; 832 preview thumbnails live in a private local "
+            "mirror at `~/workspace/Inspo-Local/`. Refresh with "
+            "`python3 scripts/pull-inspo.py`.\n")
+        out.append("| Industry | Sites |")
+        out.append("|---|---:|")
+        for cat, count in inspo.get("categories", {}).items():
+            out.append(f"| {cat} | {count} |")
+        out.append("")
+        out.append("Every indexed site (name — category — palette — "
+                   "fonts):\n")
+        for comp in inspo.get("components", []):
+            palette = " ".join(comp.get("palette") or [])
+            fonts_list = ", ".join(comp.get("fonts") or [])
+            out.append(
+                f"- **{comp.get('name', '')}** "
+                f"({comp.get('category', '')}) — "
+                f"{clean_md(comp.get('description', ''), 200)} "
+                f"Palette: {palette}. Fonts: {fonts_list}. "
+                f"Inspo: {comp.get('inspo_url', '')}")
+        out.append("")
+
+    round3 = extras.get("round3")
+    if round3:
+        out.append("## Skills added in round 3\n")
+        out.append(
+            "Installed into the owner's custom skills from upstream "
+            "repos as data (no install commands run), so they appear "
+            "in the category sections above. Manifest: "
+            "`docs/skills-round3.json`.\n")
+        for sk in round3.get("skills", []):
+            status = sk.get("status", "")
+            extra = ""
+            if sk.get("inProgress"):
+                extra = " **[in-progress upstream]**"
+            elif sk.get("mattpocockBucket") == "misc":
+                extra = " **[misc/frozen upstream]**"
+            reason = f" — {sk['reason']}" if sk.get("reason") else ""
+            out.append(
+                f"- **{sk.get('name', '')}** ({status}){extra} — "
+                f"{clean_md(sk.get('description', ''), 300)} "
+                f"Source: {sk.get('source', '')}; "
+                f"{sk.get('license', '')}{reason}")
+        out.append("")
+
     mp = extras.get("mattpocock")
     if mp:
         installed = mp.get("installed", [])
@@ -1090,7 +1263,11 @@ def write_know(entries, system, summary, libraries=None, extras=None):
                + ", ".join(c.get("name", "") for c in
                            mp.get("skipped_collisions", [])) + ". "
                if mp.get("skipped_collisions") else "")
-            + "Manifest: `docs/mattpocock-skills.json`.\n")
+            + "The 13 previously excluded in-progress/misc skills "
+              "were installed in round 3 on request and are marked "
+              "**in-progress** / **misc/frozen** in their entries "
+              "above and in the round-3 section. "
+              "Manifest: `docs/mattpocock-skills.json`.\n")
         for sk in installed:
             out.append(f"- **{sk.get('name', '')}** \u2014 "
                        f"{clean_md(sk.get('description', ''), 300)}")
@@ -1121,6 +1298,32 @@ def write_know(entries, system, summary, libraries=None, extras=None):
             "[ShapeFS](https://shapefs.app/mcp) is a file-workspace MCP "
             "server (OAuth, scope `shape:mcp`). Connection pending user "
             "sign-in; not yet verified.\n")
+
+    out.append("## Inspo MCP\n")
+    if extras.get("inspo_connected"):
+        out.append(
+            "[Inspo](https://inspomcp.dev) is a curated archive of "
+            "832 production sites / 2,320 screens with design-system, "
+            "palette, macrostructure and reference-component data. "
+            "Its hosted MCP server (`https://inspomcp.dev/api/mcp`, "
+            "public, no key, stateless) is **connected to Muse** as "
+            "the `custom.inspo` connector and verified 2026-12-12: "
+            "`list-tools` returned 15 read-only tools "
+            "(`search_screens`, `recommend`, `get_screen`, "
+            "`get_design_system`, `find_similar`, `compare`, "
+            "`find_by_color`, `find_examples_for_macrostructure`, "
+            "`list_collections`, `get_collection`, `get_filters`, "
+            "`get_site_pages`, `find_components`, "
+            "`find_reference_components`, `get_reference_jsx`) and "
+            "live search/get calls succeeded. Connector doc and "
+            "helper live outside this repo in "
+            "`~/workspace/custom-connectors/custom.inspo/`. The "
+            "archive index is in `Inspiration/Inspo/` (see above); "
+            "screenshots stay in the local-only mirror.\n")
+    else:
+        out.append(
+            "[Inspo](https://inspomcp.dev) MCP connection pending; "
+            "archive index in `Inspiration/Inspo/`.\n")
 
     out.append("## Appendix: Muse system skills (not in this repo)\n")
     out.append(
@@ -1221,8 +1424,16 @@ def write_readme(entries, summary, libraries=None, extras=None):
                 lines.append(f"│   {stem}   {sub} {cat}/  ({count})")
     if extras.get("inspiration"):
         n = extras["inspiration"].get("total_images", 0)
-        lines.append(f"├── Inspiration/    brand-guideline boards "
-                     f"({n} images) + maxxing playbook")
+        bits = [f"brand-guideline boards ({n} images) + maxxing playbook"]
+        if extras.get("fonts"):
+            bits.append(
+                f"Fonts/ index of {extras['fonts'].get('total_families')} "
+                "Fontshare families (binaries local-only)")
+        if extras.get("inspo"):
+            bits.append(
+                f"Inspo/ index of {extras['inspo'].get('total')} sites "
+                "(screenshots local-only)")
+        lines.append("├── Inspiration/    " + "; ".join(bits))
     lines.append("├── know.md          every skill + component explained")
     lines.append("├── docs/           manifest.json + components-*.json")
     lines.append("└── scripts/         build + push tooling")
@@ -1256,6 +1467,20 @@ def write_readme(entries, summary, libraries=None, extras=None):
             "`custom.shapefs` (OAuth, read tools only; writes blocked "
             "until approved) and verified 2026-12-12. Details in "
             "know.md.\n")
+    if extras.get("inspo_connected"):
+        lines.append(
+            "- **Inspo** design-archive MCP is connected to Muse as "
+            "`custom.inspo` (public hosted MCP, 15 read-only tools) "
+            "and verified 2026-12-12; archive index in "
+            "`Inspiration/Inspo/`, screenshots local-only. Details "
+            "in know.md.\n")
+    if extras.get("fonts"):
+        lines.append(
+            "- **Fontshare fonts** are index-only here "
+            "(`Inspiration/Fonts/`): ITF Free Font License forbids "
+            "redistributing font files, so binaries live in a "
+            "private local mirror; download your own copy from "
+            "fontshare.com.\n")
     with open(os.path.join(OUT, "README.md"), "w") as fh:
         fh.write("\n".join(lines))
 
