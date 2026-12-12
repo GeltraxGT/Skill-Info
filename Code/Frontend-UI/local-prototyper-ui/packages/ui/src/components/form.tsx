@@ -1,0 +1,19 @@
+"use client";
+
+import { Form as FormPrimitive } from "@base-ui/react/form";
+
+import { cn } from "../lib/utils";
+
+function Form({ className, ...props }: FormPrimitive.Props) {
+  return (
+    <FormPrimitive
+      data-slot="form"
+      className={cn("flex flex-col gap-6", className)}
+      {...props}
+    />
+  );
+}
+
+export { Form };
+
+export type FormProps = React.ComponentProps<typeof Form>;

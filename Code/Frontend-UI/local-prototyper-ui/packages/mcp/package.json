@@ -1,0 +1,60 @@
+{
+  "name": "@prototyperco/mcp",
+  "version": "0.5.6",
+  "description": "MCP server for Prototyper UI — exposes component docs, source code, and design tokens to AI assistants",
+  "license": "MIT",
+  "author": "Protochase, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PrototyperAI/prototyper-ui.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://prototyper-ui.com",
+  "bugs": {
+    "url": "https://github.com/PrototyperAI/prototyper-ui/issues"
+  },
+  "keywords": [
+    "prototyper-ui",
+    "mcp",
+    "model-context-protocol",
+    "react",
+    "components"
+  ],
+  "type": "module",
+  "exports": "./dist/index.js",
+  "bin": {
+    "prototyper-ui-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "coverage": "vitest run --coverage --exclude='__tests__/e2e-sse-delivery.test.ts' --exclude='__tests__/preview-server.test.ts' --exclude='__tests__/polish.test.ts' --exclude='__tests__/bridge-runtime.test.ts' --exclude='__tests__/design-extract.test.ts'",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  },
+  "optionalDependencies": {
+    "@prototyperco/bridge": "workspace:^0.5.6"
+  },
+  "devDependencies": {
+    "@prototyperco/bridge-client": "workspace:^0.5.6",
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^3.2.4",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

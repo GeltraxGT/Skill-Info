@@ -1,0 +1,22 @@
+name: local_prototyper_ui
+title: Prototyper UI Components
+description: Build React interfaces with Prototyper UI's accessible Base UI components instead of hand-rolling primitives like dropdowns, dialogs, and toasts.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - inventory:local_prototyper_ui@116d421405f41429429450ebabddebb4bb18807c5d01f2934b72713079dd5bfc
+  - /home/hatch/workspace/custom-skills/local-prototyper-ui/SKILL.md
+  - sirun_961307f7fc234d7fb6621036ed7db228
+  - sirun_082a6dee17b94c6c9e106d15ad990f7e
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Over 21 days, React UI tasks loading local_prototyper_ui follow its motion hand-off to motion_design, with zero loads of the retired local-animate or local-accessible-animation names traced to this skill and no new accessibility findings of the class the library covers.
+    window_days: 21
+  rationale: 'Read in full, local_prototyper_ui/SKILL.md still says: when adding motion beyond the library CSS-first defaults, use local-animate for the build sequence and local-accessible-animation for reduced-motion tiering. Both skills were retired in the 2026-10-17 motion_design merge (sirun_961307f7fc234d7fb6621036ed7db228), which superseded them with motion_design. The same stale hand-off was already fixed in interface_polish and in local_skills (sirun_082a6dee17b94c6c9e106d15ad990f7e, 2026-11-05), leaving local_prototyper_ui as the remaining carrier. Its measurement window expired 2026-11-06T08:50:04Z, so it is now eligible for the same one-line repoint to motion_design. No wider UI merge is proposed: the 10 active skills were read and their jobs are distinct (polish review, motion method, cross-domain orchestration, Apple platform conventions, component library, Figma generation), and the window carries no confusion evidence between them. The 59 terminal tool failures in chunk 2 carry no detail or transcripts and map to no skill gap, and the Shadows spec-restraint instance is not re-proposed as a new skill because it would add an 11th skill under a consolidate-first mandate on a single instance while the directly affected asset skill remains inside its measurement window.'
+  review_after: 2026-11-27T09:37:12.259111+00:00
+  reviewed_at: 2026-11-06T09:37:12.259111+00:00
+  run_id: sirun_04eb38ab9d9b4e418baca5dc1761d709
