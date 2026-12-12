@@ -1,0 +1,399 @@
+{
+ "slug": "lora",
+ "name": "Lora",
+ "category": "Serif",
+ "version": "3.004",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Cyreal",
+  "Olga Karpushina",
+  "Alexei Vanyashin"
+ ],
+ "publisher": null,
+ "tags": [
+  "Publishing",
+  "Legible",
+  "Websites",
+  "Clean"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 400.0,
+   "range_right": 700.0,
+   "range_default": 460.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YQA3KKRVULCXJDCXSAONFQCA74AMMQFS/RGNGUOW44MB34GT7X2FQPGZNLW2Z3P3F/ZAXBVAFTWGWMVEZN7M2EPCUJJ4KGZZCI"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TKLVZDTQCUHIWAN3QIZGCNX4HOOUXHFA/JM2JUOZH27EVDC6FKNUOYGZ3IADBKMM3/DJA2WADOVWLNFBBL4PE4KM6NGVIOXNBS"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UZVLDSVSCU6EHBA34MAMH3Z2RHDHB3QE/2GS24NKY26JCCD3ZHG5B4BSZKB4M5UH3/FKKAYEWGEGLZTIS3AJ3RN5KHPKRTYLGL"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KLOD6VKCOK74SPLRCH3FTIRNKDK5X55V/FD7N5U2P6254FPQEXIDJ4NHL3GRV4LQV/EW63T7YXBPCICKVXWTFFEJZQTQXMHWBE"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LEPTJ56CXEIFZS2BZMKVGQGQR3J75WRT/47CWKKJO46R4EDFFM7QZRCL3WAPMSJU2/36HN3YOOACEGVWTJT3K4CDUJYXSWVW5S"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7C4VS62NCQPV3CJ5SFQ2F466ZNIRVF5K/X4L3UTMLGZSBERUPLBIV3SMB7CD2ILCJ/XROJ63A7IJJOK367Y3DCKMYZLKIB36UF"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XKPJY3ZSUVQFS2W4WC5RDSDQZMJCKM2K/LN3QKDXOGSZ4KFDCY6RFVWPIXHDZPZVG/MDERQV6X2U5ARGQRZSXHPLMPXHJIHIQI"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MR5BT2YPOEXTQ4MEELWWJJ7NTKX2G5PM/KTOVFALLVL2MWILR5BZG42LMYPMDBWMV/EXS4XC5TKOJSULVQYC7H3KETY6RINWLE"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/BEF6HCXH6DLUZCRZAJXBTU4D2XYC4MLK/3H7JPS7OK4VC25ZPP42R3AUOM26H2ZYJ/55MSZOSZ5T47G6XFMR5RGZQWHVIRNEAO"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/YPI76C3RQ26O57U26WZX7IOIDD4RSAUR/UTZPHVWUH3T3K67SKGOOFHICM6N6OPZX/DVIEI2QUYNHA7OI7IVVN3RVJNGS6P5OM"
+  }
+ ],
+ "description": "<div>Lora is a well-balanced contemporary serif with roots in calligraphy.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=lora@1,2,400,401,500,501,600,601,700,701&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/lora",
+ "page_url": "https://www.fontshare.com/fonts/lora",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/lora/",
+ "zip_size": 4148938,
+ "formats": {
+  "css": 1,
+  "eot": 10,
+  "md": 1,
+  "otf": 8,
+  "ttf": 12,
+  "txt": 1,
+  "woff": 10,
+  "woff2": 10
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Lora-VariableItalic.ttf",
+   "size": 228480,
+   "sha256": "ee412d9e783b948b27a46f6cdc1af6424ea26534b86392051ef36201b9313e1e"
+  },
+  {
+   "path": "Fonts/TTF/Lora-Variable.ttf",
+   "size": 216332,
+   "sha256": "3582e54df742053fe1f1a211985468ef48a499e7a5ecc8e4bede8c1e4d1f061d"
+  },
+  {
+   "path": "Fonts/OTF/Lora-BoldItalic.otf",
+   "size": 105544,
+   "sha256": "e59da282f57936ae659c340810c9068e7a6ee0a178c671c83e2e660a2ae63412"
+  },
+  {
+   "path": "Fonts/OTF/Lora-Bold.otf",
+   "size": 101992,
+   "sha256": "dd9c7c96226a73ed97fb0c4080bf391697155ec27ef47d94841be7580eb23646"
+  },
+  {
+   "path": "Fonts/OTF/Lora-SemiBoldItalic.otf",
+   "size": 119712,
+   "sha256": "c4b080fb75e472237fd333c19f883d261aa8b54f7113a3d76c6c219070042904"
+  },
+  {
+   "path": "Fonts/OTF/Lora-SemiBold.otf",
+   "size": 109756,
+   "sha256": "a0984018342f43a692b0f32aef1c9fbc01c3260640162eb32e2c2c15dd5022bf"
+  },
+  {
+   "path": "Fonts/OTF/Lora-MediumItalic.otf",
+   "size": 120676,
+   "sha256": "933eef549dbb38bdc91c944d5c41dba74bec26b5360e7eba29198b87c9285a0a"
+  },
+  {
+   "path": "Fonts/OTF/Lora-Medium.otf",
+   "size": 109008,
+   "sha256": "ea885dfebc42fb49c8ca6b3d823c458c626b20cd0d3b5a660c1a19fd1eb56858"
+  },
+  {
+   "path": "Fonts/OTF/Lora-Italic.otf",
+   "size": 106632,
+   "sha256": "94c94dccf65b15ff28f99c98bc163c3a53ed175b6357417c35ef707edb18a738"
+  },
+  {
+   "path": "Fonts/OTF/Lora-Regular.otf",
+   "size": 98768,
+   "sha256": "ab94fd5970e2f8f98f7a22ac1f24f811d152267e7f8334f04302f47da5be903a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-VariableItalic.eot",
+   "size": 228648,
+   "sha256": "f3742bb0e984ee43e77c26f9d6076bfc9ef9f77ebff92a4ae4cd5116d0dcd321"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-VariableItalic.woff2",
+   "size": 90540,
+   "sha256": "2d6e1f9205ddd45d90cf12196edf5db4b761fde631f401742534d51ddb153958"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-VariableItalic.woff",
+   "size": 80084,
+   "sha256": "d4e32bd8b2b09d0ff0081c5d58f7fbdd72527fbe481852d0fbfdd06e067d2057"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-VariableItalic.ttf",
+   "size": 228480,
+   "sha256": "ee412d9e783b948b27a46f6cdc1af6424ea26534b86392051ef36201b9313e1e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Variable.eot",
+   "size": 216504,
+   "sha256": "e3d64f5f277c1ed96c2ea822d909c94696051ed705d32da03efe9d9a9b50115e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Variable.woff2",
+   "size": 83536,
+   "sha256": "ed49f9b87715acf29c18d0c7d20ebd5549c9c9f22e37245a58c7df991133c598"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Variable.woff",
+   "size": 158732,
+   "sha256": "a80af878c05028d87a39e7ee686d117b290777ff9e442978d387f46e02e6aa6f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Variable.ttf",
+   "size": 216332,
+   "sha256": "3582e54df742053fe1f1a211985468ef48a499e7a5ecc8e4bede8c1e4d1f061d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-BoldItalic.eot",
+   "size": 105732,
+   "sha256": "1ec7c63f2f6cc47ce3a285585135e88fc9e3c3d5e16a008a7103b8f1a546e870"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-BoldItalic.woff2",
+   "size": 54732,
+   "sha256": "935a0f8b5b1f0aac5b406e027a32595003ca4f6e4dfe5c424e1610485c9592c5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-BoldItalic.woff",
+   "size": 70912,
+   "sha256": "f711d8823a95be6a50058c5d946588b97b5ac58533856fea67cab06cfe4b17b0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-BoldItalic.ttf",
+   "size": 189700,
+   "sha256": "f24812615f3b1b017a308f51597baae6034b78ad0a96e71ced2caca79e66f1ff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Bold.eot",
+   "size": 102152,
+   "sha256": "004b183cda3fd318f041614e461b85d0f516d61344e63fab57818e63298b0493"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Bold.woff2",
+   "size": 51600,
+   "sha256": "b8acf91ad2776ce2b9406bbaec4f60767d559767c6c30c4466435cfd8507824b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Bold.woff",
+   "size": 67380,
+   "sha256": "84957fba7d023abd9111a58183a7a8f5cbc379e5d2c6d178f1bc9114de353c0c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Bold.ttf",
+   "size": 182848,
+   "sha256": "73f445aa95a4e9115c61c7a48c2c9a9f00a516202bdc56d1692e255edf989feb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBoldItalic.eot",
+   "size": 119916,
+   "sha256": "f1b31caefc850f01d8203c9c346615cf2b7da1a47c93d5572de3974937b78a00"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBoldItalic.woff2",
+   "size": 62416,
+   "sha256": "738ddc7f08a78249c30925192baa0b44bcf71bb6278286b304e0d828715f6dcd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBoldItalic.woff",
+   "size": 80456,
+   "sha256": "ad8e2cf3e713451cd1a5bb107b853cff0dcccb62f20b6def483f91746f948afd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBoldItalic.ttf",
+   "size": 195144,
+   "sha256": "917de5e1746c5ad776c0e8674e0680a970db1a02047aa2aa1fedf4d007aa3eda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBold.eot",
+   "size": 109948,
+   "sha256": "77299c780e6cd9429e97928bf8cb539477a234771860305da21baa32d12458ba"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBold.woff2",
+   "size": 56836,
+   "sha256": "22700eb1b64a3b34151bae28292772f733b76cf817a92b34233fc0c4d6a31d8b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBold.woff",
+   "size": 73456,
+   "sha256": "615ca17fab5fdf127c9478243fad72934d373e90d19fa11f91c669d83d7be66e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-SemiBold.ttf",
+   "size": 184344,
+   "sha256": "b3b3139b4b707bfa172a0250a75ebe5a0cd9440f0181dbe6d40a5cf370240879"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-MediumItalic.eot",
+   "size": 120872,
+   "sha256": "7952a5cef2c19b4293dc2a921c3006608411487f693dca5d8d69d8f2adb8d99a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-MediumItalic.woff2",
+   "size": 62584,
+   "sha256": "270c1ea1e80dafa9ccd03c414fc2d491c4e8133c027d3df0e6dd7786d313edbc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-MediumItalic.woff",
+   "size": 80716,
+   "sha256": "956caa443d4e1efc482027780cc14ae196a0d84c677992453aed99d0499df276"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-MediumItalic.ttf",
+   "size": 196192,
+   "sha256": "22a3e16aae5cf7dec2d11f26263605650800c57b806d4ce59132f5e7e879d145"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Medium.eot",
+   "size": 109192,
+   "sha256": "543d2b25da4af35071bdc7aed01443c61258050778ec954db371bd321961e25c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Medium.woff2",
+   "size": 56732,
+   "sha256": "0649c971d149346ff8ff96df08cd085feda4ba7bd21286b74e1b89258b44d0ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Medium.woff",
+   "size": 73440,
+   "sha256": "d587b9621651f827c8560b66ef2a52527a820b3b1133129937f1ad2d3b378191"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Medium.ttf",
+   "size": 187272,
+   "sha256": "d70031300c9fb0eaa53683e788b1ff8d375b33e699aaeb30a15c776352bc1aaf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Italic.eot",
+   "size": 106800,
+   "sha256": "0dde9b0b1cf51cf18fc53d8c54713198e70f7fba51897faeb840ae26455a0432"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Italic.woff2",
+   "size": 54588,
+   "sha256": "6236eeb9d7f6149856158fe219d171d4b4bbe22784de5405afd12d3c3c84043f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Italic.woff",
+   "size": 70716,
+   "sha256": "b11b360f7e153cae3c229c3419939b21232f2987e313c41932829d6e07d548ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Italic.ttf",
+   "size": 195664,
+   "sha256": "36279f11ec88d08476008e30cd2596eded71d77d75fbc6f1b0c7a43c323df4b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Regular.eot",
+   "size": 98940,
+   "sha256": "f6dc6d3b10bd4dd5d3f9dbb6f540fe6b05014d02a3757f734f0119a3a74fecfd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Regular.woff2",
+   "size": 51044,
+   "sha256": "d31df3547ed72d21a29f99e50a0611a7250254ff2ed5e1988fd8a8d2ae5e4bcb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Regular.woff",
+   "size": 65132,
+   "sha256": "30bb9afdda06c0a5208a6ec1fd8cd0277326a99a7d84d7a1b41c773cb6bd9c99"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Lora-Regular.ttf",
+   "size": 187252,
+   "sha256": "ab7f2d76a5cdee7f7520f1b18fd1cc1158253f61523ae1eb9a45c39433b534e8"
+  },
+  {
+   "path": "Fonts/WEB/css/lora.css",
+   "size": 3678,
+   "sha256": "b2f8b14e96a456e24fe6281f397e5c5539161d3ceb5f2b0e0b3d9e0a62117508"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 888,
+   "sha256": "3d44778b7ceec945a1e4dd03c7e9a548ae7f366d491d0b8f984035deaf3f7120"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4234,
+   "sha256": "7e4188296e45f8418e627aa09d789919ba103188ca8a46f63ace3545df3206ab"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/lora/"
+}
