@@ -1,0 +1,23 @@
+name: generated_sprite_verification
+title: Generated Sprite Verification
+description: Verify AI generated game sprites for real transparency, single figure framing, per direction costume consistency, and measured pose angles before integrating them.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - Geltrax69/Paper ac1ebdd
+  - Geltrax69/Paper 3273a56
+  - Geltrax69/Paper 6f109f2
+  - /home/hatch/workspace/custom-skills/free_game_asset_sourcing/SKILL.md
+  - skill_search generated sprite consistency image alpha transparency
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Over 21 days, generated sprite tasks load generated_sprite_verification, drifted variants are rejected before integration, and no integrated sprite ships with unreported transparency, costume, or pose-angle drift.
+    window_days: 21
+  needs_review: false
+  rationale: 'Paper repeated the same generated-art failure class across separate passes rather than once. The first generated images failed real transparency, with RGB files lacking an alpha channel and a runner painted with a checkerboard that only looked transparent. The directional pass then shipped costume drift across directions, with a front-right hooded tunic and claw feet against a back-left bandit wrap and barefoot variants plus slicing edge fragments, honestly reported but not prevented. The fire clip first mismatched idle by about 22 degrees, was cleaned to about a 5 degree gap, and a later near-vertical punchy fire variant was rejected with the old diagonal clip kept. Those mitigations were invented per pass and the drift was reported after generation. Skill search found no generated-sprite verification skill, and free_game_asset_sourcing covers sourced packs with licence and clip checks, not generated sprite transparency, direction consistency, or pose measurement, so this is a distinct new skill rather than an update to it. Other signals were checked and rejected: the 36 terminal failures in chunk 2 carry no detail beyond tool names and match the interrupted-run class already covered by resilient_long_runs in its window to 2026-11-14, the deterministic handoff-suppression candidates are objective-loop policy outside managed docs, and the needs_review notes local_apple_design_skill and local_pstack were kept as sound with no new evidence against them. Active learned count remains below the 10-skill consolidation threshold, so one evidence-called addition is allowed.'
+  review_after: 2026-11-21T09:39:01.170411+00:00
+  reviewed_at: 2026-10-31T09:39:01.170411+00:00
+  run_id: sirun_d6bd704159a645b7a545a75ca448b631

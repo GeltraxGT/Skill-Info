@@ -1,0 +1,22 @@
+name: free_game_asset_sourcing
+title: Free Game Asset Sourcing
+description: Source free game assets with a verified licence and format, exhaust public mirrors before asking the user to upload, and integrate only after clip and scale checks.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-283c7101-5929-4eba-31dc-66b8103d8092
+  - message:assistant-msg-535dd9b7-54e0-132d-6881-772c1cab2dcb
+  - message:assistant-msg-8b557aa8-10cb-017a-c2c2-af657507f05f
+  - message:assistant-msg-645db6c1-b30b-3a7b-a302-11a9201b0949
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Over 21 days, free game-asset tasks that load this skill verify licence and redistribution rights, format, clip names and scale before integration, and record no user upload request or no-mirror claim made before a public mirror search. A window with no such task is inconclusive rather than a pass.
+    window_days: 21
+  needs_review: false
+  rationale: 'The window''s clearest soft failure is the KayKit Adventurers sourcing task. After the itch storefront download failed (message:assistant-msg-8b557aa8-10cb-017a-c2c2-af657507f05f), the agent told the user there was no mirror and asked the user to download and upload the 12 MB pack (message:assistant-msg-283c7101-5929-4eba-31dc-66b8103d8092). The next day it corrected itself: the Godot Asset Library page linked to the author''s GitHub repo, from which it pulled a verified CC0 pack with 5 GLBs and 76 clips each and completed the swap (message:assistant-msg-535dd9b7-54e0-132d-6881-772c1cab2dcb). The integration method itself worked, so the gap is narrow and specific: mirror search before user escalation, plus licence redistribution and clip and scale verification before integration. Skill search found no existing skill for asset sourcing, and the lesson recurs for this user across Kenney and KayKit game work, so a new narrow skill is warranted rather than a vaguer general rule. The deterministic candidates were rejected: handoff suppressions across objectives are objective-loop policy outside the managed documents this loop can change, the single goals_bookkeeping recurring failure carries no detail, the 12 terminal tool failures carry no detail or transcripts and the interrupted-run class is already covered by resilient_long_runs, and cron runs show 0 failures. The two needs_review notes read in full, local_apple_design_skill and local_pstack, are substantive and sound, so they are kept as-is. The active learned count is 8, below the 10-skill consolidation threshold, and interface_polish remains inside its measurement window to 2026-11-17, so it is not re-proposed.'
+  review_after: 2026-11-20T09:33:46.190054+00:00
+  reviewed_at: 2026-10-30T09:33:46.190054+00:00
+  run_id: sirun_e19627ba47274d10b15041040ad5215c
