@@ -1,0 +1,32 @@
+/**
+ * FileMdx (stroke) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { FileMdx } from "@keyline-icons/react"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function FileMdx({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M4 11V6C4 3.79086 5.79086 2 8 2H14L20 8V11M14 2V5C14 6.65685 15.3431 8 17 8H20" />
+      <path d="M1.75 22.25L1.75 15.25L4.3462 19.59L6.9423 15.25L6.9423 22.25M10.4421 15.25L12.519 15.25C13.6661 15.25 14.5959 16.1799 14.5959 17.3269L14.5959 20.1731C14.5959 21.3201 13.6661 22.25 12.519 22.25L10.4421 22.25ZM18.0961 15.25L22.25 22.25M22.25 15.25L18.0961 22.25" strokeWidth={1.5} />
+    </svg>
+  );
+}
+
+export default FileMdx;
