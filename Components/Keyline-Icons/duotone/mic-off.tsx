@@ -1,0 +1,33 @@
+/**
+ * MicOff (duotone) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { MicOff } from "@keyline-icons/react/duotone"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function MicOff({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M14.2841 14.2841C13.6365 14.7354 12.8492 15 12 15V15C9.7909 15 8 13.2091 8 11V8L14.2841 14.2841ZM8.6086 4.366C8.304 4.0615 8.2287 3.5961 8.4216 3.211C9.0781 1.8999 10.434 1 12 1V1C14.2091 1 16 2.7909 16 5V9.3431C16 9.7476 15.7564 10.1122 15.3827 10.267C15.009 10.4218 14.5789 10.3362 14.2929 10.0502L8.6086 4.366Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M16.4246 16.4246C15.2187 17.4094 13.6783 18 12 18M12 18C8.134 18 5 14.866 5 11M12 18L12 22M8 22L16 22" strokeOpacity={0.4} />
+      <path d="M2 2L22 22" />
+    </svg>
+  );
+}
+
+export default MicOff;
