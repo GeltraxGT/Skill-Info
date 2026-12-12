@@ -4,7 +4,7 @@
 
 ## Why there is no source code here
 
-React Bits is **MIT + Commons Clause License Condition v1.0** (Copyright (c) 2026 David Haz). The Commons Clause restriction: "You may use this Software, including for any commercial purpose, so long as you do not sell, sublicense, or redistribute the components themselves-whether alone, in a bundle, or as a ported version." The same restriction covers the sound library. Copying the source into this public repository would be exactly that redistribution, so this tree is an index: description, dependencies, variants, and the install command for every component. Install components from upstream into your own app (explicitly allowed use). Full license: `LICENSE-React-Bits.md`.
+React Bits is **MIT + Commons Clause License Condition v1.0** (Copyright (c) 2026 David Haz). The Commons Clause restriction: "You may use this Software, including for any commercial purpose, so long as you do not sell, sublicense, or redistribute the components themselves-whether alone, in a bundle, or as a ported version." The same restriction covers the sound library. Copying the source into this public repository would be exactly that redistribution, so this tree is an index: description, dependencies, variants, and the install command for every component. Install components from upstream into your own app (explicitly allowed use). Full license: `LICENSE-React-Bits.md`. A private local-only source mirror (all 424 components, TS-TW/TS variants) lives outside this repo at `~/workspace/React-Bits-Local/` and refreshes with its `pull-local.py` — never publish it.
 
 ## Setup
 
