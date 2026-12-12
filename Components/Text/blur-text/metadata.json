@@ -1,0 +1,20 @@
+{
+ "slug": "blur-text",
+ "name": "BlurText",
+ "category": "Text",
+ "path": "Components/Text/blur-text",
+ "blurb": "Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place.",
+ "description": "Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place.",
+ "trigger": "in view, once (or on mount with `trigger=\"mount\"`). Screen readers get the plain sentence. Reduced motion shows the text at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/blur-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 3449,
+ "license": "MIT (Md Eftakher)"
+}

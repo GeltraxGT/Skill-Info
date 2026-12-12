@@ -1,0 +1,20 @@
+{
+ "slug": "rotating-text",
+ "name": "RotatingText",
+ "category": "Text",
+ "path": "Components/Text/rotating-text",
+ "blurb": "Text set on a circle spins slowly around a center badge.",
+ "description": "Text set on a circle spins slowly around a center badge. Hovering speeds the spin up and turns the arrow; leaving eases the spin back down without restarting.",
+ "trigger": "hover. It is one labelled image for screen readers. Reduced motion keeps the ring still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/rotating-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 8245,
+ "license": "MIT (Md Eftakher)"
+}

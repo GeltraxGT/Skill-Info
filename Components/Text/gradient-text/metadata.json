@@ -1,0 +1,20 @@
+{
+ "slug": "gradient-text",
+ "name": "GradientText",
+ "category": "Text",
+ "path": "Components/Text/gradient-text",
+ "blurb": "A slow gradient flows through the letters on a seamless loop, clipped to the glyphs.",
+ "description": "A slow gradient flows through the letters on a seamless loop, clipped to the glyphs. The text stays real and selectable.",
+ "trigger": "timeline, looping. Reduced motion holds the gradient still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/gradient-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 2182,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "annotation-text",
+ "name": "AnnotationText",
+ "category": "Text",
+ "path": "Components/Text/annotation-text",
+ "blurb": "Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled.",
+ "description": "Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled. Chain several with `delay`.",
+ "trigger": "in view, once. The marks are decorative; the words stay plain text. Reduced motion shows the marks already drawn.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/annotation-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 4432,
+ "license": "MIT (Md Eftakher)"
+}

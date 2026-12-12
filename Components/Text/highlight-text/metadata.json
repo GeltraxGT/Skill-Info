@@ -1,0 +1,20 @@
+{
+ "slug": "highlight-text",
+ "name": "HighlightText",
+ "category": "Text",
+ "path": "Components/Text/highlight-text",
+ "blurb": "A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew.",
+ "description": "A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew. The text stays plain and readable.",
+ "trigger": "in view, once. Reduced motion shows the highlights already drawn.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/highlight-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 3434,
+ "license": "MIT (Md Eftakher)"
+}

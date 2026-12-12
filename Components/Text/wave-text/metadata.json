@@ -1,0 +1,20 @@
+{
+ "slug": "wave-text",
+ "name": "WaveText",
+ "category": "Text",
+ "path": "Components/Text/wave-text",
+ "blurb": "A heading whose words warp like liquid when you touch them.",
+ "description": "A heading whose words warp like liquid when you touch them. Each word carries its own SVG filter, where fractal noise drives a displacement map that bends the glyphs into flowing bands. Hovering a word ramps the warp up and keeps the noise drifting so it flows; leaving eases it back to crisp type. The filter is only attached while a word is warping, so idle text costs nothing.",
+ "trigger": "hover (a tap ripples a word once on touch). It stays a real heading for screen readers. Reduced motion leaves the type still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/wave-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 5427,
+ "license": "MIT (Md Eftakher)"
+}

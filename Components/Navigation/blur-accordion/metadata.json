@@ -1,0 +1,20 @@
+{
+ "slug": "blur-accordion",
+ "name": "BlurAccordion",
+ "category": "Navigation",
+ "path": "Components/Navigation/blur-accordion",
+ "blurb": "An accordion whose panels open on a spring and smear with a vertical motion blur while they move.",
+ "description": "An accordion whose panels open on a spring and smear with a vertical motion blur while they move. The blur follows the speed of the height change, so it peaks mid-travel and clears as the panel settles. The plus folds into a minus, the open row picks up a soft tint, and the content rises out of a light blur.",
+ "trigger": "press (Enter or Space on a header). Arrow keys, Home and End move between headers; each header is a real button with `aria-expanded` and a labelled region. Reduced motion opens instantly with no blur.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/blur-accordion",
+ "fetched": "2026-12-12",
+ "source_bytes": 9594,
+ "license": "MIT (Md Eftakher)"
+}

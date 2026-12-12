@@ -1,0 +1,20 @@
+{
+ "slug": "profile-menu",
+ "name": "ProfileMenu",
+ "category": "Navigation",
+ "path": "Components/Navigation/profile-menu",
+ "blurb": "A white profile menu card for a workspace app.",
+ "description": "A white profile menu card for a workspace app. When it scrolls into view the card rises in and its rows follow one after another. A soft gray pill glides between rows under the pointer, and every row's animated icon plays while its row is hovered: the house, the opening folder, the people, the envelope, the card and the pulse line each have their own move. Thin lines run edge to edge between the groups. In the Appearance switch a white pill slides to the choice while the sun's rays turn, the moon tips, or the screen lights up, and the card itself fades to dark for Dark or follows the device for System, live. Log out steps its arrow out through the door.",
+ "trigger": "hover and press (plus keys and in view). It is a real `role=\"menu\"`: the arrow keys move through the rows, and the appearance switch is a radio group. Reduced motion keeps the states without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/profile-menu",
+ "fetched": "2026-12-12",
+ "source_bytes": 81499,
+ "license": "MIT (Md Eftakher)"
+}
