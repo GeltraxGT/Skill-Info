@@ -1,0 +1,670 @@
+{
+ "slug": "nunito",
+ "name": "Nunito",
+ "category": "Sans",
+ "version": "3.602",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Vernon Adams",
+  "Cyreal",
+  "Jacques Le Bailly"
+ ],
+ "publisher": null,
+ "tags": [
+  "Invitation",
+  "Films",
+  "friendly",
+  "Headline"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 1000,
+   "range_default": 280.0
+  },
+  {
+   "name": "Italic",
+   "property": "ital",
+   "range_left": 0.0,
+   "range_right": 1.0,
+   "range_default": 0.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/K3FZGAMZHXYCAYVWB5XVIFTU6FAA27QP/SNUJGXPWA2IQGVJBHFFSROKQGTV2JZZP/6JNTWMTEUOTR4GUOXVU6O2YKYIJZRWVR"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YIUN2MMNA5AVYF75JIQZT7OF76EPMOJA/RX5QE5XTWB7HCEHQO4S66P6HDBHP242B/CCTYOXEYX736UMVKESUCELBJKGO2IDH5"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/3R2ABJ3B7Q35YCOO4CSYQ5BJZMVCPUUI/C6G7CI5ORJLN2T7XCJKMM73NPBZ7GJ7L/WZ4OYS2KWISFAVJNZL5CQB57TJWEGLFO"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6ZT7XFUNKC5RRTKE24KAKVOSWESBHOZE/T3ZMFUW266EEGIQU4RH5DT3SQJSMFETU/USE6YUSUV6AZJ5ML2UJZPG4SYKABIPFA"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TLYIEBMLK2WJ52NPZGXWE4JFG7QMD4YE/ZWEB6SEZRQRYG74CNM4GTGHBKMZNOJGI/JU4XHYYDF6C56R3QGL2R44ZSIUFUMIKR"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6BENSZXZKA5ZKMKZD3Z2V5O4LXH7NQTS/O73KIRHRXE4XZ3K3LDQZW2EBTXDJDZFB/N4IXOG2FT7XTVRLHZRI2FMPXFBNOEECJ"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/OQIJU46XPDYYTUFMTVYVDUPKAW6KQYM7/B3TA7L6LQ6VQFDLLG6PF6LJGAIWGM6HW/XZA7IBHUHTN5TQGW7L7CCGBY3MTQ4TPH"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DF4J7FJ4CNCAKSIZVTZ5MWOSU7MXLPJJ/GSFEX2Y2OIWNFX7EMRJ7WSXDUYFT3WHK/KWSE3KJXUOFYT7FDMQ5E3H2FWXRFOBLM"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LX36A2EOUCLIDVM4XR3ZIWY6CX4DQYKE/YM36K55HS52MFB6AKX3BB366JCLDQFJF/MKTS7VJCH3IMUVTV3MN54KOVFE4Y43BD"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/O7HGVKWX7JR32YG6AHEKV2TIURTPCXBV/QMDNUSJVTGNJOGNZLNHRW4P62SHZNX7Y/3VCPBSCR4RRWG4A4M6ZMRM3SZAKCFBP7"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4Q5HYDBTANL3ERCJ43BT3T6PCABTP525/2J7UE7LIQPPQNRFDSDUVDGBPVBD5BTAO/4V6IAVOQFOLXHZMSUY7BQKCWJG5N4TWB"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZZMLMSMEJTLFNZEOVT36X3VDA6HGI7ZB/CVMEN5NITTSFAYNNKBZNZWMQCZ4NOCOA/FUD5SY5VEKJEDKZF5ZUB5YQAALZHFVA2"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/C5YEK76LISOF25EX4WE77GVWE767BBIS/DITQRI6CWRXCHM5QOYRUPL4DYIUTMLZO/DA6SBKJCYG2VMA5IQWRWJEW6ZUKE3654"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/66MHCAGULLTK6RRQBRKVEDN2GQEEOMM5/OIEAD6QOUXUSQFIH7Y5E33DJJVKYX3QD/YNKUR7NBQLUEJ7UN6USHDLLSDGYOPN2U"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MEHW73B2QOGW4XSMTMRZNTT456RGFGZR/NNG35T3CNIFFCM6HZDK3AGZYCYRADBUB/W5V7CAN3UXPRAAGP4NZQP6AVRBJRK74M"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TRWFCBZCBPQZM5UVMJUHVOEKZQZ7KLLJ/B5PESYVOAZZYVDSLL6JEDUW7ACGS4RWS/JMCFS67KTH6KLI427VFPMDSLJB3WMR3A"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/MWG5DLPIH5I57R25JC3PH45EUD7YJGLS/JSIYSGYNDRAPOUG2GALR6JON5GMTOM7Z/ZCFREYKOJQIIZXKQHSQ6JHOJURBOO3IN"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/3ELHQZVSS3OU2OPB2XB7MLAEOT2OWBKO/CSX2TZ3TBAWV5K4SA6FW6MU7G5NKYM7N/DASEWVU3TS2YXN5DFOHIYWMRM433LYCT"
+  }
+ ],
+ "description": "<div>Nunito is a well balanced Sans Serif with rounded terminals.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=nunito@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/nunito",
+ "page_url": "https://www.fontshare.com/fonts/nunito",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/nunito/",
+ "zip_size": 7361040,
+ "formats": {
+  "css": 1,
+  "eot": 18,
+  "md": 1,
+  "otf": 16,
+  "ttf": 20,
+  "txt": 1,
+  "woff": 18,
+  "woff2": 18
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Nunito-VariableItalic.ttf",
+   "size": 467648,
+   "sha256": "d59ca04a4dc241f8456b1c90fa255d10ea79bb3018bd3932498e87063a5bc624"
+  },
+  {
+   "path": "Fonts/TTF/Nunito-Variable.ttf",
+   "size": 434560,
+   "sha256": "6b41e13e288c2aa62f8abc6fca00a28bfaebad90ad200cbd2a8c4f6bbbcb47f9"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-BlackItalic.otf",
+   "size": 115908,
+   "sha256": "aa6fdbffad9ad9edf223acac4cf7db5d694a4e732c6adc2a7b46ad582a181dec"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Black.otf",
+   "size": 110128,
+   "sha256": "c7cb784a7e51c2737303333dbc8dec8c3d28f7f6737a83893337520e48b1ab11"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-ExtraBoldItalic.otf",
+   "size": 115540,
+   "sha256": "1157ec3f352d118398b075bdb008b7c3024e6329f3655e014c0f7b15843d2f5e"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-ExtraBold.otf",
+   "size": 110520,
+   "sha256": "a7e5380545b8a6c04dad8531298549df63591ede54b6d06e48b2dc6fffb9bb67"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-BoldItalic.otf",
+   "size": 105912,
+   "sha256": "50c4bcfafb343c06b9cc036774158f862fa50547e25bec0675254276715153cb"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Bold.otf",
+   "size": 101068,
+   "sha256": "f373495c016c104edba4f87297471840f9f86fd69945fba582b8cfca549686c3"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-SemiBoldItalic.otf",
+   "size": 115208,
+   "sha256": "57d8313bdfaccb2f7db7d804500797fadbd6c51ed32945d26f5d6176d5fb94b6"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-SemiBold.otf",
+   "size": 109384,
+   "sha256": "4f49a120cff73c6f2e4bf63187b36a94d9e1593895a1f7b7fe560cc4dc73ef48"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-MediumItalic.otf",
+   "size": 114900,
+   "sha256": "3fc85852cd55dcbcf7716f6ffcee8ce8f0cb29a56385477139a783ec9cf1b490"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Medium.otf",
+   "size": 110124,
+   "sha256": "263dc3c9c1b3f8bc0fd78e63fea8d66ea5877479388cc2e55221e992cf54a782"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Italic.otf",
+   "size": 114884,
+   "sha256": "1232e301bd86163fd3161278de3224c767ebd5a1a8242b1e54bc1b32868b41a0"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Regular.otf",
+   "size": 109500,
+   "sha256": "73155ae0c7303ef6e36ad5f7ee58a4005a42e7f1e2faaad2bb12cd6c6a2448da"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-LightItalic.otf",
+   "size": 113844,
+   "sha256": "65df64017ee98a70b4d825f8634760e01d39dd349d6f260d2ab26bcc8d45d026"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-Light.otf",
+   "size": 110116,
+   "sha256": "7802fbca84307b2600b2c06bc6a71ae5e1916326614339f6c43d8052dca485e6"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-ExtraLightItalic.otf",
+   "size": 97728,
+   "sha256": "01d2f7dc52faf34a7e21ad2f50af5a0f9cf2ce92164d2f9bbe1db4c746879389"
+  },
+  {
+   "path": "Fonts/OTF/Nunito-ExtraLight.otf",
+   "size": 95060,
+   "sha256": "5d0aebd452405b9f8367bf5bd822d1f60e19a77bd595929481606f046c4456b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-VariableItalic.eot",
+   "size": 467908,
+   "sha256": "9f1cfb3b3bf90049906e38c4b8698dca92786af63c1adec74dee9e6d89fe649c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-VariableItalic.woff2",
+   "size": 137668,
+   "sha256": "185f760d778e2e6b0a2d0710de46c9f193c695a07c367e9cca222b9b092e2a00"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-VariableItalic.woff",
+   "size": 76080,
+   "sha256": "400e4a0fc795d7ebd2a1e6935202163292e2d6a7d1adfda1d026d5d698389cfe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-VariableItalic.ttf",
+   "size": 467648,
+   "sha256": "d59ca04a4dc241f8456b1c90fa255d10ea79bb3018bd3932498e87063a5bc624"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Variable.eot",
+   "size": 434764,
+   "sha256": "a6a78d9c6cbcbc151d9d9164fd99acf19085cd9887ed158f068c175e613beb5c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Variable.woff2",
+   "size": 121364,
+   "sha256": "8758a17ceb7599f006ef54b92cebdad74554adc56f469a86d90b461aea085914"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Variable.woff",
+   "size": 74908,
+   "sha256": "975c47f28135279dced01894c586d8a3474db5e32b0b2715f08707aa42000118"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Variable.ttf",
+   "size": 434560,
+   "sha256": "6b41e13e288c2aa62f8abc6fca00a28bfaebad90ad200cbd2a8c4f6bbbcb47f9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BlackItalic.eot",
+   "size": 116108,
+   "sha256": "1b87622ba5f158540701b22f78879063e973f5c5073a577a92b77193223f7f8d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BlackItalic.woff2",
+   "size": 60380,
+   "sha256": "518f4dc29ec1fc64ecbe2c4679922f66652d3f6118ed56337733c8cba0fd1357"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BlackItalic.woff",
+   "size": 72980,
+   "sha256": "7d25ca4896d4a1150eeabf347ab3127241d0b263d768bfcd5f2c1af36dd8652b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BlackItalic.ttf",
+   "size": 203136,
+   "sha256": "7cfbf7dd47cd37096b2865620e18802d6e7cd4985b0b98c4e86e9efa4403edbb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Black.eot",
+   "size": 110316,
+   "sha256": "e7655ee8903c9429735981996e84afdaed6cb731ea8acfbf39632261298cd4af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Black.woff2",
+   "size": 55656,
+   "sha256": "794b8885c4a795d841c4640a90169d96be36a0a88d310eb5473055cd12adec36"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Black.woff",
+   "size": 67316,
+   "sha256": "200dfaae5363a0b6a5bdbebb0abbc62af018b5e3627e0c5fe36f865cbe3bab47"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Black.ttf",
+   "size": 189088,
+   "sha256": "1100950e881b0dac5499e76f647ac2310eb4a788ebc3623216b50fd18e80e8fc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBoldItalic.eot",
+   "size": 115756,
+   "sha256": "ca6aa2f5d82599497ce7105fae340daa0deaa585685b685c973222ea3ec93ef7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBoldItalic.woff2",
+   "size": 59820,
+   "sha256": "33170d22d3d9b297546847a68d6ad7ca494ce7c349c5276bd216c7cf28b99731"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBoldItalic.woff",
+   "size": 72592,
+   "sha256": "dc5155e92674ff59ffbd1cce5348494d5412ae82b624bde78193bda2d2dbc680"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBoldItalic.ttf",
+   "size": 201968,
+   "sha256": "404d91e155f23b3b71373977f13c29d994a4635703954d2aa5e7ac18302fb4f2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBold.eot",
+   "size": 110724,
+   "sha256": "1b81549c5ac354964231ad0e685f750c9671f9b65e37a1d7f0928ce34e349b8b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBold.woff2",
+   "size": 55636,
+   "sha256": "da966669556f953a0b487a9bcb18a293b3edc3eeb1835f27149357392b5377bb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBold.woff",
+   "size": 67308,
+   "sha256": "cec06f8dfcf14e7ee53fc123f766080c64352e413ec3d008946acbe41a22b5b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraBold.ttf",
+   "size": 187452,
+   "sha256": "2f5e4e017e188aa0a61b3f490e2571c58092e47d8db0c4e76089b7b8cbc5c167"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BoldItalic.eot",
+   "size": 106108,
+   "sha256": "a45a4214c7df2fa89e192ef5590f561a0ee6b65a03fcbf9c28d67e1094fce7d5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BoldItalic.woff2",
+   "size": 52860,
+   "sha256": "e48ba805aaeac0056472f5d671ff594dc46b67d6e7895764b9187a2bb14af1ab"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BoldItalic.woff",
+   "size": 64240,
+   "sha256": "833d06d1b63ee968f932ab26ffee40c031a509aca0172fb06da5f52bec42a5d7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-BoldItalic.ttf",
+   "size": 199412,
+   "sha256": "213894d4d8f0fb0df05e90de70c2bb2c21a71822a32d13a4f2cb64308831025e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Bold.eot",
+   "size": 101236,
+   "sha256": "d467b567b7e51ba74d011b241d8b8b16a0ec2f6815d73fc34288597557858e7b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Bold.woff2",
+   "size": 49596,
+   "sha256": "345dafe331c4d0f71561938a6cd7f549c1eb96701316caf50cae7a8367b27aad"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Bold.woff",
+   "size": 60108,
+   "sha256": "bd2fb7908a9a82a44ddbb3195db4983139a2045449b330063457b3e330b7c169"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Bold.ttf",
+   "size": 183472,
+   "sha256": "82ba2c8807af297f7a0733597af76b3ea4fa5ea39072103f4157080d0e84e670"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBoldItalic.eot",
+   "size": 115420,
+   "sha256": "15119a617511fc57520cb9de90e2ddfa3fbdd69251802c7c9d13af17a0c4c483"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBoldItalic.woff2",
+   "size": 59624,
+   "sha256": "0a3438dc6feca2e9e8d395ad9ba23d41f08ab5a58fd4a3976bb94b2ea944e9c5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBoldItalic.woff",
+   "size": 72124,
+   "sha256": "9c3560394d1472c3a38a55c3de76f6a541ad78a52f96d4c9b3d184b828d6cc24"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBoldItalic.ttf",
+   "size": 198156,
+   "sha256": "6ab3ff56005ff4dfd54e93b305cedc5d42da1603d2bed06f2e088001a909d05f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBold.eot",
+   "size": 109584,
+   "sha256": "81af95f403043044c8d1618b4e7bca6d95c916f1fe4a4640f19e301a79d1caf3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBold.woff2",
+   "size": 55204,
+   "sha256": "93c99500089d6ba7347187fb14e10fc7641a1049324d7ecf34c310da6eb1e3f2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBold.woff",
+   "size": 66392,
+   "sha256": "e2d16a759b8acd42a2e570129d5ddf61843783698f495466c0d6062af70bada5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-SemiBold.ttf",
+   "size": 182324,
+   "sha256": "786800d962d8b30ab8ee59781fe2109e25946cac2cdf5007bdd09a805120b3b1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-MediumItalic.eot",
+   "size": 115104,
+   "sha256": "7f0a8cc499a12a1d1f8f1a69576fca02c6ad58ef89b95bbbe8f382a86be35713"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-MediumItalic.woff2",
+   "size": 59352,
+   "sha256": "c8722f833682686a8a317dd8a800741fc7bc44c1a448abdb3fd8a51b4eba3f89"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-MediumItalic.woff",
+   "size": 71720,
+   "sha256": "134dcc753c49068b0516454382a3b06646e8a499921b4eaa1d328b3e530e3703"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-MediumItalic.ttf",
+   "size": 197020,
+   "sha256": "b9956ea5d29d47d0d5bdfbf26d0a29910883a69f0a4bf9765a68f54513e1a289"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Medium.eot",
+   "size": 110316,
+   "sha256": "f3f496735a7202dbc188b14e504d93c44a3f98aba2f826f9eeb084da48cc6623"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Medium.woff2",
+   "size": 55148,
+   "sha256": "4b1374356540faf5a904d602517665b4f9f3104ae4e17f35c3c6c05b5735ba85"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Medium.woff",
+   "size": 66708,
+   "sha256": "f57adafc450ae2e600449e724459edd40aff6a0d2c7bf67c6f2d695cc8c8f83b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Medium.ttf",
+   "size": 182704,
+   "sha256": "6d936192c61e8caa17a22dd726cd202f4acbd94ac6b4a10b11fc3aa6097e7232"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Italic.eot",
+   "size": 115060,
+   "sha256": "c4f73744c495129438d1b14c1ba32e7f56efc56c457f7a89daba8fbd2a5ecf31"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Italic.woff2",
+   "size": 58992,
+   "sha256": "23860edaf115e465746b2eec1d603571aaa817c032785067baa3dc5fc3d616b8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Italic.woff",
+   "size": 70840,
+   "sha256": "c22c99c6b5cae663cf72c7541af19fb1d1d7f034d7a031eea1ce73941679d93c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Italic.ttf",
+   "size": 196220,
+   "sha256": "b7a22e106a6b519ee6bb3ce92208ae712f01857b7e174d8c4c76df0a17f32fde"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Regular.eot",
+   "size": 109680,
+   "sha256": "fb2fcd1ca3fcd2e38a7238fd4f807e23b11a0e8214d83194c423a90c6ce4e03c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Regular.woff2",
+   "size": 55264,
+   "sha256": "20cc42e2831e32608d856652e52f470339c0a0b62b9212e8af1d21f0688af58c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Regular.woff",
+   "size": 66224,
+   "sha256": "d6095420f0a732c3514e55a66c1ac6f9911ae2a2cf1ee0ede27303375c7dab1a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Regular.ttf",
+   "size": 182448,
+   "sha256": "ac82ef80a50238bb57ca7772e33390d8b0f1f5f8320becf4a4f7f0c493418929"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-LightItalic.eot",
+   "size": 114044,
+   "sha256": "723e173d67bf48b0d747ee18e5f51aa9bad33b87eabf41e68736c346332d6606"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-LightItalic.woff2",
+   "size": 57916,
+   "sha256": "37259ef0d98c19a045c1a81fe9f7ebf6d0620a8c52faa870a6f380176de894b8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-LightItalic.woff",
+   "size": 69424,
+   "sha256": "fd92550f12976e1b76c495df72075b1971ae47549b4ce7f9d1a7c8e0b31769c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-LightItalic.ttf",
+   "size": 191780,
+   "sha256": "e7bfc9c4da254c257ad596fd395559f1daf75616dd5b6e757166425a676a7027"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Light.eot",
+   "size": 110304,
+   "sha256": "282a75b4c0fd365ba98f82645d417c4eb0714d8a0c44266f44f5409b7b99856f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Light.woff2",
+   "size": 54380,
+   "sha256": "880064e1dfd6457917be0d24c5217bd5b637580c73c4f24f3ce69592a0f004e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Light.woff",
+   "size": 65224,
+   "sha256": "f64f20ad02207aae19628fd0c29711ab59dcad65c83919faf3ecc55abddc9400"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-Light.ttf",
+   "size": 182340,
+   "sha256": "cc224a582cd8d5d41d99e0b40e19a39be7e6dc811ec4656a43551cd52e34305c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLightItalic.eot",
+   "size": 97948,
+   "sha256": "aa1ae9adfe2420f7f009dc6e91ec221cce130f197513906bc7644c8eb49b27bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLightItalic.woff2",
+   "size": 48492,
+   "sha256": "4f4768a012fce7f87c8429c5ca2c44b4f87ce8c4e3d313052ff5650d8e7cae44"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLightItalic.woff",
+   "size": 58484,
+   "sha256": "a863408f69adcc4269462b36b180e35306c0f0ab9f241326b2c4b65a80ec9a19"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLightItalic.ttf",
+   "size": 188324,
+   "sha256": "62e89872cc109bf00ab378ebbae283cea1ffa6a07a059846c1ddcc344f18b965"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLight.eot",
+   "size": 95268,
+   "sha256": "5fe3364ac1a42399817f14c433c261de200d14ef5cf13590105cdf2fe106d75b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLight.woff2",
+   "size": 45960,
+   "sha256": "2b13f54f2fa9a8a3079d79b0f5bde1f0ccdf580f0636ff09136e0c92a1fe470a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLight.woff",
+   "size": 55120,
+   "sha256": "82889fc0e79210b69251ddaf229a9fb889871650a3555606478fe220dec33961"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Nunito-ExtraLight.ttf",
+   "size": 177008,
+   "sha256": "51e02b1baf9aa1d0bcfd66d384c82991fda830bce69b7622ea57e417860a1f07"
+  },
+  {
+   "path": "Fonts/WEB/css/nunito.css",
+   "size": 6482,
+   "sha256": "d35bf657c10259451ccef90fc55d75a53fbbae1211182b158a74c180bfa1c017"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1213,
+   "sha256": "0759a459818af6423df6353ec801064d1e66e9327c8b16ab54e7819aea69df28"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4226,
+   "sha256": "ea1c00525eeeb9e34a485e18a141053b257e2c9f9992aef0ad78adc9ab6e58f6"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/nunito/"
+}
