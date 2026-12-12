@@ -1,0 +1,529 @@
+{
+ "slug": "merriweather-sans",
+ "name": "Merriweather Sans",
+ "category": "Sans",
+ "version": "2.001",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Eben Sorkin",
+  "Sorkin Type"
+ ],
+ "publisher": null,
+ "tags": [
+  "Branding",
+  "Legible",
+  "Readable"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 800.0,
+   "range_default": 450.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UPHTCEVPWNWIDWKBQZZT24OZGPOLG4MM/TANSNG4E5MFMO65EHQPEO7W6GI7A2Y4C/FQXTYOQ7YT3GEPOPLSMJTBVF34Q4OZIS"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FKGZ7GGEIN22OLGOC6OWSHGJLYAVSHXW/PV3AQ26CHXIY6P66YA3Y4PZ4GC6DZ3J4/R5SHUXEHNYMDVYB2S5C7CANEJ6BK2GYW"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/EDV3XDJUWGHJADP4YDT5AQ3DNHY2KG2N/XEMNDHLDDUFHRDSGWVZFKHD7NCGJJFOW/F6VEEEYQIMRSMJNQP4YEEIRUPJQNIEJB"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/D7KHZMS4DTIGOU6AYLKMLGK6NSQLFXUV/XTO3R5HAM3S4HDSDGYAYM5AZUGMGWKXK/AHS4Y7TKITOMTJYGE6GHP562HS3DFC67"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZTJ7DBGNJOFILY46SHYTWBWVYCIJR46G/55O6WJPGECAUN5I5UOTT2ONAAZ5IF6TA/HVA4PGVXBEXW4QRMEKTO5VL2FVFM6U3Z"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BHTYDWX5CKIGB7EQVK5HHBT4PQR4DSQX/XGZTP57EU7TZI3FL4OB5XXQAOFOBGMKK/FDC5E2YAVLQTEZ6P4ZLD2GRU3ZC433UN"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LXTU6SR7CKPMGQ3YLCY6CKG554DW2AA6/QSWKTGQQ64RJGPQ7AFRS6WHSHP7S23FY/6C74OQWVMBRJGPO7BBIWFQVXQ6JM47L2"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RIORLFMU47FO53GB5Z3OMC3RN2ZMYA7N/UAAW2GLN3EAJ5Z4K2O5UPLJPILEMMRXK/SHK32GHFQ4D3JD5KTGEW3QEIRQHND6T6"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SFZL3XZJP24EWWX7ILYK4BSPIH2QMR3Y/DXH3AAUEQAB3ESPGSTI4ZOCDXOIODVQP/FA67PLGPRMMP3DQBREPMIVNZFB7AGVA3"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/76RF2JU4OYLQ2VWBNQ6Q7WUKIEEKTNMY/7HJA2HBMCACWECAX5MZMYRXTJUDLF6KV/7KPZYVVCCQF3HLGYRCQIRAIBQW26DYAU"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HJ2BYUHPPZB2HQBBDGE2YGTFMUPSY7AK/JYK6QGV6LPJQEPPOLZPNLCHYBBUCXWMZ/5WQS2LQELKCKJVNUMECOMSO4W4FGYNCA"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UWIWPXJO4JZBS6TTDZ3US27MC4EAGFLO/WV4TLNZHGOZFAV25JJ2SLVJI6GHB5OJL/SWUKDE3REJI7IX35J4VMTEPW4CWM5I6A"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/TPW66ES5D6RXKCS6YWMRCZXVLERPD4JW/CHAJLGK7LD2HAJSZSNPPP54KGEUEYM22/QGTV6QEC5XWWXGUZFRS5VZU2LQHL4JUQ"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/VINETPSQFNVCV3ORYQR3DW5GLH2YMBQ4/75R6AJC5GMF6PNHOTEGK4NOTSRRB5XLE/7FEPEM3AZ2IRUWT6DABZKSROWKDZGMCX"
+  }
+ ],
+ "description": "<div>Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=merriweather-sans@1,2,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/merriweather-sans",
+ "page_url": "https://www.fontshare.com/fonts/merriweather-sans",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/merriweather-sans/",
+ "zip_size": 5661334,
+ "formats": {
+  "css": 1,
+  "eot": 14,
+  "md": 1,
+  "otf": 12,
+  "ttf": 16,
+  "txt": 1,
+  "woff": 14,
+  "woff2": 14
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/MerriweatherSans-VariableItalic.ttf",
+   "size": 456992,
+   "sha256": "356ebd76b7a27428063cd445241c3ed5b87e5d69f161d658a72c82346a8689b3"
+  },
+  {
+   "path": "Fonts/TTF/MerriweatherSans-Variable.ttf",
+   "size": 490568,
+   "sha256": "bfe45c089c1098f96b2cc323f3a5b93aa0237ac0b21e157641875b14e1020d4e"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-ExtraBoldItalic.otf",
+   "size": 101180,
+   "sha256": "9524538270e0cb54c6b08aba929a27a2836d0f019f1debd0e6537a7d80e677f8"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-ExtraBold.otf",
+   "size": 112820,
+   "sha256": "94cef60f4bbaeb44d7b19f8ed95b902e0863c0477538897104e31158d7b65110"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-BoldItalic.otf",
+   "size": 113468,
+   "sha256": "7a273a1e81913494097009196b647802fbd41f28a3c9d1ddd8765e12bb054098"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-Bold.otf",
+   "size": 123652,
+   "sha256": "441bb4845d0c60555e961a1ca342e764cce817569fedc67a1ce03002a65a4f62"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-SemiBoldItalic.otf",
+   "size": 113460,
+   "sha256": "5c82f552d82dda048e8f6204bc290b83c42c87a74510847ab35470abb86c4fc1"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-SemiBold.otf",
+   "size": 123088,
+   "sha256": "54102eed6dcf7d8b237ddbc47ba54263fb8272f693d725cc877f1661eb5edc92"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-MediumItalic.otf",
+   "size": 113216,
+   "sha256": "d4b90a04dcee7d54dbb9536681497e70da141ccd9523055640a1229efa3e5df4"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-Medium.otf",
+   "size": 123388,
+   "sha256": "9e5388eb3344adb6b014d3b3bc8edf885708926f2d3d648b960433912865efe3"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-Italic.otf",
+   "size": 108396,
+   "sha256": "125461bd66210b5c43855fc858162449c1d63850a0428df58e7c71cba8f45285"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-Regular.otf",
+   "size": 122416,
+   "sha256": "39fa5a4faa0fd5f53d6908efeff0fcb61354b129b2784b88628db85be12ea12b"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-LightItalic.otf",
+   "size": 95332,
+   "sha256": "2d804785044991d0a63a78a3583f81a891f2eb4314017297dff6cc11ab5c54a8"
+  },
+  {
+   "path": "Fonts/OTF/MerriweatherSans-Light.otf",
+   "size": 111036,
+   "sha256": "4f8627326b8a9a65efc1990d6721b1d9979ed6c00ec74f02339f50d5e806a889"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-VariableItalic.eot",
+   "size": 457266,
+   "sha256": "9395b5c05f43afa2b8568a2bca9b9013bc715d0b9aa3232663a2d7c687e38a46"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-VariableItalic.woff2",
+   "size": 118856,
+   "sha256": "e1d9d1f4532cdc94f65f4919a732411a5016f398b20e64ef167546e8d0cabe24"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-VariableItalic.woff",
+   "size": 71944,
+   "sha256": "740389d4010f85ff5a9af6b08a4fbe0ba862c3bd79b6bab8105efaf1a976d93d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-VariableItalic.ttf",
+   "size": 456992,
+   "sha256": "356ebd76b7a27428063cd445241c3ed5b87e5d69f161d658a72c82346a8689b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Variable.eot",
+   "size": 490828,
+   "sha256": "4c0cd03f30ea178d07b1a2d8ff6120e82c76f8d568da80237ddfbd32c26f1351"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Variable.woff2",
+   "size": 118988,
+   "sha256": "30a1bd0e58822a563b0ec8234c68d13a1638dbf9685eac7b4246590bd79d39f6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Variable.woff",
+   "size": 73220,
+   "sha256": "9f05b97fc68ec39022b5613bc41a5e29131cc35cc4c96af83cea33dc044c0211"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Variable.ttf",
+   "size": 490568,
+   "sha256": "bfe45c089c1098f96b2cc323f3a5b93aa0237ac0b21e157641875b14e1020d4e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBoldItalic.eot",
+   "size": 101440,
+   "sha256": "52b439ea982575c977cab9a08f1624cdb8c65254ca62ced31faf707f6c41a2ca"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBoldItalic.woff2",
+   "size": 44428,
+   "sha256": "2b0b2229e4f6fb38c9601c2dc3be1a3dc38b5bdead8e7da8f8eadcc32dde8153"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBoldItalic.woff",
+   "size": 55192,
+   "sha256": "f264e2d6b0113376f119d4dfad5438bb8dbf0b5fd454ea4308b71d2350e2148a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBoldItalic.ttf",
+   "size": 199904,
+   "sha256": "5b1374afe67205cb6decc982c3f594d8b091c72584bef39de244f832b3dd425b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBold.eot",
+   "size": 113068,
+   "sha256": "3dfcfbb726c1bd72665a0af8a197d87a1b8be5c1bf4146ae1cb997c861a94cea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBold.woff2",
+   "size": 44168,
+   "sha256": "f9603297237fdd4e4bef380981d2effc7c54141ed79d68fe5b1a9a77ecb622ce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBold.woff",
+   "size": 56140,
+   "sha256": "cb40757c93812a6c2d7020d467aa3cacef1faba20d6484dc3983841ad6173c84"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-ExtraBold.ttf",
+   "size": 208696,
+   "sha256": "b47bd467e1fcf02b6efe24691bff9e1bc9f72bf6ec28b66d8e1be64176de07af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-BoldItalic.eot",
+   "size": 113708,
+   "sha256": "6f39b827ef82a61f2a7cd499d55c6f111d061f6859624e7b2574eb56bec45501"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-BoldItalic.woff2",
+   "size": 53188,
+   "sha256": "3aab1ee4f74438dd2a67e6ac5390d093be7a5c6f7bd17748025987d61bcff041"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-BoldItalic.woff",
+   "size": 63460,
+   "sha256": "f8d5117659ac8b59afc5c54f8a1281b23247fb8fb407032ba324ec14ffb63530"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-BoldItalic.ttf",
+   "size": 200176,
+   "sha256": "d1b55c9061f0110b6f2aec39fd5c54901aef2f4651ca1ccb8319c17ad34cde51"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Bold.eot",
+   "size": 123864,
+   "sha256": "acdbe42d53ced734fdae4979ff89907a71d10e35ddc39ab05005819e838e0815"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Bold.woff2",
+   "size": 51964,
+   "sha256": "7c9b98093a860ed24b4327fd0d691f8b84fd20741a79dcd77f7d1267af35d325"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Bold.woff",
+   "size": 63960,
+   "sha256": "d98703e20117a89860823bd6b84c45db26948cb45625a1c0449fc03dccaa5454"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Bold.ttf",
+   "size": 209928,
+   "sha256": "03f9ab32f643fbe4afe0deff28043b508c50b4e9581509f528401992d65cb1c7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBoldItalic.eot",
+   "size": 113716,
+   "sha256": "5409c40d339927589e440741610aa5810f08a7d20aa65621bdd85e0a95bf6898"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBoldItalic.woff2",
+   "size": 53596,
+   "sha256": "dfd8d1e74278823b33aa653b3d89750d014da466bd5ba601e5c79045491b32ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBoldItalic.woff",
+   "size": 64060,
+   "sha256": "e76a1b772e8434100a69f0315dc6182f25d8072394fcedbba3dcbdc0d293a837"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBoldItalic.ttf",
+   "size": 196980,
+   "sha256": "a662edc8ce2c1ba501bbc7e3f382f4434baf68abf1d07c6893b8b49268b6a1ce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBold.eot",
+   "size": 123332,
+   "sha256": "55219b1d7b718e12d47039e7f2fdaed97a2e5a29aba87e9977e4c47381cdc942"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBold.woff2",
+   "size": 52148,
+   "sha256": "0364484baa22d98b3ed800bb315ce2ed17f702a1f396b0433b970f6794295b0f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBold.woff",
+   "size": 63920,
+   "sha256": "91b40e65c4554065a11be156041ad68fb067e44eb078aac51082ab2849db7cbe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-SemiBold.ttf",
+   "size": 212828,
+   "sha256": "e85e7c9c193be9c7a895e07cde7f84ecdbc6914737d3ae15648155c35e359f77"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-MediumItalic.eot",
+   "size": 113464,
+   "sha256": "3a296da1f0deeb1184cbd19d456053b0bd35b30f0a83b2244c56b7aee150e9c9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-MediumItalic.woff2",
+   "size": 52984,
+   "sha256": "3314e5fa2169795a861f18e184fc210835d960b5f021692209499bdb57bb4ec9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-MediumItalic.woff",
+   "size": 63604,
+   "sha256": "f612151d9711c5faf387bc56fc121e79a0dc263f14b5abd1e34a6a96241dd920"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-MediumItalic.ttf",
+   "size": 195796,
+   "sha256": "22156c6147a01f51f3ee7e79999cea7fa49ec6d43574a008ed95bc4ef5a1deb8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Medium.eot",
+   "size": 123624,
+   "sha256": "13e1200d5f1ba39280c13cccf0543a014c06ddbf261b7b072399c8de6dbff0d6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Medium.woff2",
+   "size": 52000,
+   "sha256": "308168420b98decf1cbcb96068db621696592e298b8e8deaaad00d0ec813e6ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Medium.woff",
+   "size": 64024,
+   "sha256": "420a0f91248acc26e2ebde8032e73439d2fe1b6f3bf42dee7302297812e0a823"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Medium.ttf",
+   "size": 213492,
+   "sha256": "e29338825e6d0345b9e0bda3d1796ca1353980488f919ad8996816746ce3d68f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Italic.eot",
+   "size": 108616,
+   "sha256": "383e617d108fb6c68162696a154f4ea38e60ed2106f26f9c8f45ef112845abbc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Italic.woff2",
+   "size": 52676,
+   "sha256": "1e5d55e1fc7a89b5c01c8ed9e54f09ea62afcc5d50d744f65cf6e0027e490616"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Italic.woff",
+   "size": 64204,
+   "sha256": "1aa68e4baba873ffe834c930f37796bb263b64ccd1e1e9320b5f3439d8a27327"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Italic.ttf",
+   "size": 191372,
+   "sha256": "9f61944c6783993348e50b1247a047cae202695ea19683ddbe82ef713078047a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Regular.eot",
+   "size": 122640,
+   "sha256": "8f7ffbab6f9cda564fd6a11a130367812bbbf6b0699c90c22997ca0627ea8879"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Regular.woff2",
+   "size": 51984,
+   "sha256": "a7e75848f32839f112c80f0805dea4d3abf43174f90c8a915cc74a78c7820932"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Regular.woff",
+   "size": 63876,
+   "sha256": "45aa25c07120a2d8fa4364b9c60f8c86caf5ebd78be58a501051599553726644"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Regular.ttf",
+   "size": 213740,
+   "sha256": "f8f903356395113c143a3540b62a064f4c6dbc0bb5de24914d243e8a6d7119eb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-LightItalic.eot",
+   "size": 95576,
+   "sha256": "a5ebb20e5500f9361727635f48cb50e9d3da25f89f48d438e14e2498aaf11db1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-LightItalic.woff2",
+   "size": 43908,
+   "sha256": "23c6b54cd8572a1bea8b33269e703adca85c99d850c35799cb5e13ba366fa701"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-LightItalic.woff",
+   "size": 55604,
+   "sha256": "394b5288991d2d8c25ba465406734b4f2145f823cedc9d5db044cf81e9b9ee0b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-LightItalic.ttf",
+   "size": 195528,
+   "sha256": "86b0e455aef63dbd909c5c0baf773551372155dfd9c997336766970dad10da77"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Light.eot",
+   "size": 111268,
+   "sha256": "149984446b9ff7db0342893fa6078173f5051f470525915885732d89909d182e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Light.woff2",
+   "size": 43940,
+   "sha256": "6d9aab12ecbfdfdbda58f515b0c6d660f195ab05cb9579bfd875994f375e8f1c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Light.woff",
+   "size": 55892,
+   "sha256": "f7a3b172b6a6d38e6c1957f1525a6cb607c83e7713b759d4b5cb38ab6e072f8b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/MerriweatherSans-Light.ttf",
+   "size": 214888,
+   "sha256": "66393f8c0dba3294260fb1389050021ee7566a0c9433ea373b6cd4a6a4c4c39f"
+  },
+  {
+   "path": "Fonts/WEB/css/merriweather-sans.css",
+   "size": 5809,
+   "sha256": "f4387af310df14d2f0b0c6dd5a82219d1e02265220b9e23c543c4d5732969a73"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1241,
+   "sha256": "dc9051ab5e5f527e3e81ab6655a38df9fed4ea34ae056e66c7964240583e5fb5"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4223,
+   "sha256": "6db8316699cac22920377649017d07abe6918373f4f0c40009adfb512fc7ddce"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/merriweather-sans/"
+}
