@@ -1,0 +1,660 @@
+{
+ "slug": "crimson-pro",
+ "name": "Crimson Pro",
+ "category": "Serif",
+ "version": "1.003",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Jacques Le Bailly"
+ ],
+ "publisher": null,
+ "tags": [
+  "Magazines",
+  "Publishing",
+  "Editorial"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 900.0,
+   "range_default": 480.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GMSCAW2CGXHAHCYFGA57E2PIRSUSMDY5/TJMZCOF7OBHMY44UXIS7ZKAHICPXOULW/JXJRBC3NVK327JUARQUH2BWUX76GCZLZ"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/O6FB6JCRMGZ3V2O7HHZHD6LQ7LNCLIEN/YGTO2FJUEBGW5EX5I22RWSHE6URNW6Q2/Z5W656QYXDGWXLIGAWJMZEHZ6WVFJ6NV"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5PY6TF52FDSBR3XPZBCZLEUNAZJVVI23/7LTLWWIV525JGOSJIAHCEI3JYPLLVFEO/PVRDS7QNBFKSUJLOWV4NHXUUVXJBZPBN"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MHTYFNHDBP2GU2IWU6C7WV7J5XAHWJRE/VCLGCSAVMTLFDZCQUQVRLTE26DC4QNXX/AAS3QMM42URYSJUCROX6J4XJOIZQIHOU"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TV3CIAONQYQOIDC5NTWUB4GTCP262L2W/O7LZXQFCCEG75NZL2TSURZXHMQGARSU7/C7YLQ72UPV6COCJTPLXJQK7FBF4ZLD7O"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6FLTIKGAX3X3IUIUP5JVTZ5A52JX3XS7/DEP3SOQXY6PJ6AU74VWFMD25I6NE4ANT/MBBEZAMYBGGI36GFER74NXYTZC53AXLB"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WJFPIMP4Z4DX4SEQBJK6CPJ3CTHLWWYI/5NGSF4TE6JWWK7PKLCLXLXKVDYO5M77O/I6OQLSBVBSOUCRFJHHEXO3T3SJMZLBSO"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NWEAL7YYCSUE7U446LV4MPH54HVRP4B2/XYOA6BNAN7AY3MXPC4WSZDY4MON5IIDA/VYXCEWW5WAP2E7PTFWRBOTF2IYLUG6MI"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5QFL6VF6KIQDHB7PQWWUHFVPYXIOQFBA/DPUZOMDUNRBS4RA5ROVS7JVFUBIEEYDX/A5JH3KUY2CRDMLXRICBDJFQGZ2LD5HSD"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LQCTFMY7YKPCRDXOX6M4QOJIXBMH3GN7/O2B5H54MGR5WTF4YGUQR6JP4FLO7HFLB/CPRAEZUBIZRO3RYWATQOKE4UF6V5CD2P"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/L4QBIX7C7SA2IDY46ULDZZNBKU6WX2EL/63AUVAWO5PQNR3XVESJ4262WNEUTP4UG/GCQQA5TCI3PCZLKNTWS4LWAGGWWOKQ3S"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/U4YLVRBR2Z3FXIQJ2TPY5ME3OROSOWPZ/DINID5O3CNXZGOCHP442RIOLEHW4GPSX/DN3OIO2LUZVS7UEF463JDAUSJJL3CZVN"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UD5PIONQKYWDFDCT66YP56EP4HM3IOIS/KDQ3OKK353SSUJBGWA76XXC5NMZ5OAJV/RDF7QBYPS5OAJVZ637MNRLWT5UDZPLR2"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/W2F6VIWAMVAIAAN36VBF4QGM7YKVZSMH/RXALDRPJ7BNYQJ4YLFOLMQADIW2VK43H/ZID3LXGHH6WRJ6ZK72ZE4N3S2A77QVJF"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SLM4JHX66Z7EPFX4HZHAQTTWWXVQING5/JZRVHZHGDWPEOYRYVT5TWIQ7K5THSRGY/WSGFKXRLHOJDXPVCPGY4N55H2SV6GSYH"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JB2PMCE4TQ5HQTLLXMLVCYPCGSBLVPW2/SLUOUSN53W6F4VV4534QCLBJFLCBJKXA/NQE5UQ6UKEBQIBOEHLQ3ONHKPX7A2AMK"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/IU3LNWUV23XCPPDOQ5D7OD5Z5OGD2KPQ/XYMA3BNEXXLQACMCGS4NRIOGMBXDYKMZ/WTTO6YZCFLYWP2DLC4UARGP577AYJKZJ"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/XU2JYUKRTXQBLYF4YX7JXCF6FS6IAG4W/NUP5C2HPL4IU44HHC6ZILI2KR4W7H3TP/FDPM4DPQGCD3RLVVHWT4AX3E73KGQNIG"
+  }
+ ],
+ "description": "<div>Crimson Pro a professionally produced redesign of <a href=\"https://github.com/skosch/Crimson\">Crimson</a> by Jacques Le Bailly (@Fonthausen), commissioned by Google.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=crimson-pro@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/crimson-pro",
+ "page_url": "https://www.fontshare.com/fonts/crimson-pro",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/crimson-pro/",
+ "zip_size": 5825479,
+ "formats": {
+  "css": 1,
+  "eot": 18,
+  "md": 1,
+  "otf": 16,
+  "ttf": 20,
+  "txt": 1,
+  "woff": 18,
+  "woff2": 18
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/CrimsonPro-VariableItalic.ttf",
+   "size": 253176,
+   "sha256": "a74dc11dcf2fbb1452064e42395a40a907ca630b49cff86012223785e52b2559"
+  },
+  {
+   "path": "Fonts/TTF/CrimsonPro-Variable.ttf",
+   "size": 246324,
+   "sha256": "16aa9fb7300a93637da51fac03a071b2ff08b6bbf65f99c794c25f040b58af6a"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-BlackItalic.otf",
+   "size": 91240,
+   "sha256": "e6275c575c3a2a7dd8aa8a1c28411100c49e1b5c44628a1bdea77e8525be5abc"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Black.otf",
+   "size": 90632,
+   "sha256": "c66e3973d39c6cf8504b457479ca8b9a190336704a26d5c90da053af06c409f6"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-ExtraBoldItalic.otf",
+   "size": 95728,
+   "sha256": "5ff8e38ca309f4d6da0e4f3e40b619ae501bc91994a8c7b5d72230e710f59cbd"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-ExtraBold.otf",
+   "size": 94128,
+   "sha256": "81b2c5394ee86bc6d8877179fb21d2781005c6c8cd8288327a9bc5434a37039d"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-BoldItalic.otf",
+   "size": 95196,
+   "sha256": "e730a78f7634494d570422df51193b43f1348ffc6a35d1e3b32478a5a5d485b3"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Bold.otf",
+   "size": 93792,
+   "sha256": "7c6baa224c005ccdf3ad6fcd33c9aa550bd11eba7e5243a80f5081d6ac8e0583"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-SemiBoldItalic.otf",
+   "size": 90908,
+   "sha256": "f2d05cff41f06dd01474c1822fd8497f48a6949d723f48611ad3e5a1c4dd9835"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-SemiBold.otf",
+   "size": 90320,
+   "sha256": "52e1a7161862ce75bf807cdf8a8d9595c58e43f9630d2604ec29925bf421a930"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-MediumItalic.otf",
+   "size": 95904,
+   "sha256": "b9637795bd1928a69787711d80d526c174cbba810b2c82348785413be137ab3b"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Medium.otf",
+   "size": 93600,
+   "sha256": "6ccf8fe2570ab36e6a8ef4697ad153d2ca1e6e32ae8b4e047d2d1f7a749dc8a9"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Italic.otf",
+   "size": 91172,
+   "sha256": "57c8534427283ac180636f49e3fa2648a3215f0c69b0aca1ecd4121e5aeda73d"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Regular.otf",
+   "size": 89284,
+   "sha256": "76c071e12d1102104470e0dc95b7cbafac4105fa8a02486ecc8e64deb8771ba5"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-LightItalic.otf",
+   "size": 95856,
+   "sha256": "6a48906281472f4ac391873b088441b925fb5b70ffdb839dad7bd64a47142b05"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-Light.otf",
+   "size": 93664,
+   "sha256": "5424ff5350a47d51acafcdbffc9148ff0bc7c0919dce7d442069382679e6a460"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-ExtraLightItalic.otf",
+   "size": 90868,
+   "sha256": "7f19f3f71bb23cd49c56e04057005f98ad8605668d5801ce431b0f2333a96d74"
+  },
+  {
+   "path": "Fonts/OTF/CrimsonPro-ExtraLight.otf",
+   "size": 89772,
+   "sha256": "bdd2843963e59a51e8c8255647ef551852203e088701708d0904152f20552024"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-VariableItalic.eot",
+   "size": 253372,
+   "sha256": "287f4ce11bef2f92a322908b7901a0851844c744cc8c2fcfcdf81dcabf5da3fc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-VariableItalic.woff2",
+   "size": 90304,
+   "sha256": "83499e71e040b279621d95d36aaeba47b81e55dac1024219589aa6afb72929a0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-VariableItalic.woff",
+   "size": 200988,
+   "sha256": "f4e21a37a6af328e7d1c3441403f87b71efcecb7c0d17d855d9170a84e8a6211"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-VariableItalic.ttf",
+   "size": 253176,
+   "sha256": "a74dc11dcf2fbb1452064e42395a40a907ca630b49cff86012223785e52b2559"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Variable.eot",
+   "size": 246524,
+   "sha256": "d6be51acf37fa8ba08377dc46395bb99ffedd4dd3854d89019f03b1c22d12934"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Variable.woff2",
+   "size": 85944,
+   "sha256": "5db8d839040ce4d7dc6ef8434554f84f60a95c76099f60b8dee804a2837beaf9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Variable.woff",
+   "size": 86460,
+   "sha256": "5a565e2d0826e137e51d3db099a9fca4090cc0ab8f2661f70873bc73202559eb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Variable.ttf",
+   "size": 246324,
+   "sha256": "16aa9fb7300a93637da51fac03a071b2ff08b6bbf65f99c794c25f040b58af6a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BlackItalic.eot",
+   "size": 91460,
+   "sha256": "6d732d211a1183e387c4276f09267827e2962093f885e6033d10e5e36ccb58ca"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BlackItalic.woff2",
+   "size": 44224,
+   "sha256": "ac7ef3256bd08aabfdf7e9c291493a4d39a46459ecee41c495642e929b6ada57"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BlackItalic.woff",
+   "size": 56112,
+   "sha256": "f9dd7e5e20a2f78fa4c58fb97129d3b093f88dccfdf18470693e6f86c329d778"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BlackItalic.ttf",
+   "size": 165016,
+   "sha256": "c3e7b6879fc6a5ebe5089184e6f3b448264d1ae595360c87aac64907470551fe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Black.eot",
+   "size": 90840,
+   "sha256": "0186c4f36963a6d75e909a079e127b2270696f253aa0fc39994d1eb41b48ecb2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Black.woff2",
+   "size": 43524,
+   "sha256": "5b6edcf394dbdf741d9b80d0440358acc038ef2db8e1331de7a0d2c4acd358b7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Black.woff",
+   "size": 55856,
+   "sha256": "f5b2a87119af3d640a62470646706a9d335604db74f2311c1c6af1642e9b21db"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Black.ttf",
+   "size": 161312,
+   "sha256": "0aa8ddf84d0a09e4c4f71ab8eed7c8a8a98882edff016e3a202ac7210131db3d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBoldItalic.eot",
+   "size": 95964,
+   "sha256": "bed5f2790fb5c6a35a5f3f77efa35dfc2fa483ff83acf053cdd056e06798657c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBoldItalic.woff2",
+   "size": 47180,
+   "sha256": "7e02ee8c50f51b6688cf9d62f814d33dc80b48b12126363c853b2dca62ac4b94"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBoldItalic.woff",
+   "size": 59540,
+   "sha256": "ed1b5b4c1c6a05b98da1511d0ab9f10be2ca4e74981d718e0d65abdc26651957"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBoldItalic.ttf",
+   "size": 164864,
+   "sha256": "02449386f0600896216185dd980b5e5f0084184444a70200b6a5e4a049955da5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBold.eot",
+   "size": 94352,
+   "sha256": "df68c21b23358f0eeece9fecb9169e6edde54b3168558bb36396998a0ea020e3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBold.woff2",
+   "size": 45908,
+   "sha256": "b775a4e48ed0aff498f3f1e55709d6855d2a89d8ec62d2217501a279bdcb56b6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBold.woff",
+   "size": 58140,
+   "sha256": "fd56f2d165a100decb90301f787a8ec850a9500bca380de7389c1df128ff6809"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraBold.ttf",
+   "size": 161016,
+   "sha256": "4a6461b83e39c788bb8c557772b93051d5541f9cec2add2c5494cb30b2b4902c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BoldItalic.eot",
+   "size": 95412,
+   "sha256": "ff2095396e32327fd67feae55cad439ea1dc09a56dee51d9d973f04b6170e05b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BoldItalic.woff2",
+   "size": 46504,
+   "sha256": "ccdb780770cb060cddcff7a55842d083a9b3a510c67a260e3d5ace6f832d0c1e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BoldItalic.woff",
+   "size": 58688,
+   "sha256": "2faba983b6478a40a8e18a1310f316232910c62b331dc9f91f4ebc29aaff3971"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-BoldItalic.ttf",
+   "size": 164576,
+   "sha256": "256ca0d2f5b8fdf38c61670e50f9ffb1dc4444ca5ae472460acca3a881127982"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Bold.eot",
+   "size": 93980,
+   "sha256": "5abcd534617bc46c79ab12bb3f90d81c063fc9b8ae504eef63a00eb5ee11dece"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Bold.woff2",
+   "size": 45272,
+   "sha256": "c2b405a61fa00125026059acfc70cb01c95bf46089e17540521bd95984591e9c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Bold.woff",
+   "size": 57624,
+   "sha256": "4fee5cb435125c615f5e418379e83df545a6fc84683c012363b349ffb8c5bfdd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Bold.ttf",
+   "size": 161412,
+   "sha256": "b0fa464a5a0eea00a49813a61d200d5293e9dd1b4cf2722efdc913a66130cecf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBoldItalic.eot",
+   "size": 91140,
+   "sha256": "be0139b9a6fbca48ba9ba8ae381cc0a7e14389a5ed4fe6ee60d1dd13c5dc44d5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBoldItalic.woff2",
+   "size": 43784,
+   "sha256": "b646949f51fa4e313f5740a04717130598a4889d1a783e30098570dcbe6f44a7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBoldItalic.woff",
+   "size": 56016,
+   "sha256": "1742969dadecbc6c32fc34d7dae0dda82fbd15e5b476abfb8c34fab910f1d1c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBoldItalic.ttf",
+   "size": 164404,
+   "sha256": "b36f907c72e67360503cff9ba3c3cb54ad841ce3d998b959cea75c2fafe9227d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBold.eot",
+   "size": 90540,
+   "sha256": "239451230cae33cb0e92b87f8c3509426d5d076b236f4f9501a3fb127df00a43"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBold.woff2",
+   "size": 43080,
+   "sha256": "81c33821c007ae0681bdba450314862c760d159cbfcfe056babb6ba841856fde"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBold.woff",
+   "size": 55540,
+   "sha256": "9e8308abbc075c6c2dc75657c61bf7cf09f49c3b26e247969523a5071eab7f4c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-SemiBold.ttf",
+   "size": 161096,
+   "sha256": "c704b86a82238ff8a391436a9c6c193a1cecb3edfb740474f94f7d5a3aaeb327"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-MediumItalic.eot",
+   "size": 96128,
+   "sha256": "a91146ad0c81751123b2e225ace295c96db45b2a1c676d4d367d7fcbe1111679"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-MediumItalic.woff2",
+   "size": 46744,
+   "sha256": "097a6602db5a232ffb5a9a602dea34c42dd73b793bde2560012a40e1d9d125ba"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-MediumItalic.woff",
+   "size": 59124,
+   "sha256": "066c20094e46c41a6fcb6c946b0e6b863f1663afb302c5521316b2e55724080c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-MediumItalic.ttf",
+   "size": 165200,
+   "sha256": "01c16250a096a5a75f508f8169b1bd88f405f92724be56e74108785ca5a1080a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Medium.eot",
+   "size": 93812,
+   "sha256": "b40dcff5c32e73aea5d6f7a7c078b7631c49f3a82394427cd902a66098fe2d72"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Medium.woff2",
+   "size": 45500,
+   "sha256": "dddade5a0c496001bade055b1c0223868f25ec057090f60a23b4f8c8709913c5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Medium.woff",
+   "size": 58236,
+   "sha256": "372d4ebdf3fe0d9304a5fb4a734b64b68b99bf9df083c369b904eb4ba699bbc2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Medium.ttf",
+   "size": 161528,
+   "sha256": "1a81d159d859805f7c8746138f30fce3b6e2f972bcf514728008ee965c0047cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Italic.eot",
+   "size": 91368,
+   "sha256": "f8e037c0458b49fe53add55816e1e3f70eadc3e13e6898157357676d317b2c27"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Italic.woff2",
+   "size": 43748,
+   "sha256": "49179a559e4fcdb697f8f2746eb0b2fe2c81bd9777b77340e75c54154701fa90"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Italic.woff",
+   "size": 55600,
+   "sha256": "e2e24e5c59a2917a63994a3d3d69121cf03cbfc1adcfea93d3e4ec98d4b6852f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Italic.ttf",
+   "size": 164664,
+   "sha256": "bd989bcb67afa5d2bd165851c0ce99639505cf44992a2d53a06821f0694d3d8f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Regular.eot",
+   "size": 89484,
+   "sha256": "08af2aa46f03c38c725626f3fe0ba70ccc0635a5dc65b1d3c529aa0179aead47"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Regular.woff2",
+   "size": 42460,
+   "sha256": "8a127d7a9795095a73a6fd22118934d02a168d16cbfe215d17e18613dbae4820"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Regular.woff",
+   "size": 54604,
+   "sha256": "f6f8ff70d8ed4a899c0c2ef70cbb7731de3f3c0e81d70b9532a4743fbeb1131b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Regular.ttf",
+   "size": 161136,
+   "sha256": "def1aa092097ea7e27ebd09ace0f597833f25bdc48f1467a7aef66e70af9a336"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-LightItalic.eot",
+   "size": 96076,
+   "sha256": "9791b64a101ce91b93debc593a09f1be8344effd5c9d6dcbf8724c0c0dc99470"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-LightItalic.woff2",
+   "size": 47300,
+   "sha256": "5af3889b33ab300b3ad7b3583b25aa7c03b69bbd3413e7bf8a59be62f0a9033e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-LightItalic.woff",
+   "size": 59420,
+   "sha256": "afdf3023f442d0ef046ce6593f83ccc2b580e7014f10560504941f5e3067f890"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-LightItalic.ttf",
+   "size": 165068,
+   "sha256": "0b9d00b4fea23e3b43b41a98f8f944e92b23cb587ee5e3ec4fed91d97caad0ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Light.eot",
+   "size": 93872,
+   "sha256": "5534f77c3b8935bd0f9df05be64a2fe296ab0381c1879ebb063901e67a8cd975"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Light.woff2",
+   "size": 45728,
+   "sha256": "3fb9818426d3c94441490787473351b91e63aa2eb5e75e7f506477d7e1b2c929"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Light.woff",
+   "size": 58148,
+   "sha256": "af37753bfe2e29336d58931351f725a165c2315359239144ee3aef1aa130eb57"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-Light.ttf",
+   "size": 162540,
+   "sha256": "c1ad59c74dddbbc48f77a812a570c005d22d8f14ae4a13b7269225e384385a71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLightItalic.eot",
+   "size": 91108,
+   "sha256": "f85f6ac685a5ef59250634c78b1a9effaeb240f485d419c760f0fa9ecdbfceb6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLightItalic.woff2",
+   "size": 43816,
+   "sha256": "1688720dd136c9cfb3f42dd3377b9eb777439bd54a9c5cd66184e9007b87a11f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLightItalic.woff",
+   "size": 55644,
+   "sha256": "2bdf725ed17284907739071e9bd1158dd27848ee75023093852cc40161db86fc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLightItalic.ttf",
+   "size": 164764,
+   "sha256": "4cf1001e21214ea241d6ec70e7351331662748a5f7000d058a9bfde7b7d0845e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLight.eot",
+   "size": 90000,
+   "sha256": "8f930cc4f51fab863b7a6956d1f851021f9c14beee8f46e4089074c237b7c6e6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLight.woff2",
+   "size": 42672,
+   "sha256": "77978e45543216a188fbe19c6a00342246485f2262c53f253c1801f989673eb5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLight.woff",
+   "size": 55012,
+   "sha256": "4692d18b455810e9a42d3841f5b9e761deafd4d40fd70642b4f57283c85d6747"
+  },
+  {
+   "path": "Fonts/WEB/fonts/CrimsonPro-ExtraLight.ttf",
+   "size": 162568,
+   "sha256": "761d8f044e1d8bc3cba3de2c25a6d8626d7c21d45ea8076ebed6d5ac9957bb29"
+  },
+  {
+   "path": "Fonts/WEB/css/crimson-pro.css",
+   "size": 6772,
+   "sha256": "2588a50be2d868e03ad9465b9537874cad24662448eace8cfd68da4cf82e1906"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1273,
+   "sha256": "9a6f7ed31bb0e9d5317750a0a35426801679457af7fdce04e299d0edd47a7541"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4211,
+   "sha256": "32194c444bd7f40e84d991877eb3028fcf8a9ce8e5711e77782a9f4a4e8b0e33"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/crimson-pro/"
+}

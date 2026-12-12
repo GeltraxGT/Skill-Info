@@ -1,0 +1,167 @@
+{
+ "slug": "dancing-script",
+ "name": "Dancing Script",
+ "category": "Script",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Impallari Type"
+ ],
+ "publisher": null,
+ "tags": [
+  "Packaging",
+  "Banners",
+  "luxury",
+  "Posters",
+  "Beauty"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 400.0,
+   "range_right": 700.0,
+   "range_default": 640.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TCS4EWPWIDIIROLT6X75X6B5WABGO4U3/4DE3YIY4ON3H34OQTLAY6PKULUBDFM4A/TP3JFRLCQLW4V64SR2X2UTESU3GSRAMA"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BN45BIJG3OSM3U5DQKGTXHJHBQVFPAZF/2Y2ZQSKBLUCBNEF3SD4L3PYHHWSKTGVF/Q7YMGCCX6E4CPFH3XWQ7VIDPFTCQZANM"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/HWIGFNKEJSP6NQOXNXKFUJEA5HKNNVEW/GT5WCKE235OM2ZZG3YZBSI5TK6KO66RG/WADD2RACTBNKXL53WK25GI5NVSUU2XRH"
+  }
+ ],
+ "description": "<div>Dancing Script is a lively casual script where the letters bounce and change size slightly.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=dancing-script@1,400,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/dancing-script",
+ "page_url": "https://www.fontshare.com/fonts/dancing-script",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/dancing-script/",
+ "zip_size": 946923,
+ "formats": {
+  "css": 1,
+  "eot": 3,
+  "md": 1,
+  "otf": 2,
+  "ttf": 4,
+  "txt": 1,
+  "woff": 3,
+  "woff2": 3
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/DancingScript-Variable.ttf",
+   "size": 130480,
+   "sha256": "1c8ae264915b03584b0cff79b49fa4a7b533c9079c6012fa6e3e458ca9525965"
+  },
+  {
+   "path": "Fonts/OTF/DancingScript-Bold.otf",
+   "size": 90584,
+   "sha256": "f81737b60dc7cf8752bc62498f19dcd67462a1dcea3af86521d1717aab257e05"
+  },
+  {
+   "path": "Fonts/OTF/DancingScript-Regular.otf",
+   "size": 90456,
+   "sha256": "07ec8f0aba35e4f8ce307273d417910065c57e85798a7e98950cf804d8d497dc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Variable.eot",
+   "size": 130692,
+   "sha256": "5d12b5355170c3046c6f4a86abf4096a9a21b517b6ad7032ecb7d82e1ba30f3c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Variable.woff2",
+   "size": 59176,
+   "sha256": "8234f1ad65e317b1684846c8f258ce2a63d434d047fcf13c39fd7b1037d80ee1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Variable.woff",
+   "size": 46972,
+   "sha256": "f568699a969421692fb21260ce239dab4fcd79476b1ef3f0aaa9c74516b2925c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Variable.ttf",
+   "size": 130480,
+   "sha256": "1c8ae264915b03584b0cff79b49fa4a7b533c9079c6012fa6e3e458ca9525965"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Bold.eot",
+   "size": 90878,
+   "sha256": "7f568d6c131f48e47a73398e8a5ac3dafeba06cf5a8bd4be28bbf403b4ea43dc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Bold.woff2",
+   "size": 51216,
+   "sha256": "32e6b78691efed0434ed9340a3ecaa3315f4a843742e2c8a0b4e2a0f66e3e3ec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Bold.woff",
+   "size": 61744,
+   "sha256": "bceda7d2b68ad6f8510c3d4219767fdd715255116aa352fb28c8fbd3a5db2d80"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Bold.ttf",
+   "size": 146528,
+   "sha256": "e7dd5ebae47062843569e4828ce8de761f8438b32216e8085deddfda3eaba839"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Regular.eot",
+   "size": 90762,
+   "sha256": "9ffacca464fd3aa0d8606612d52fa911dd7b4fcf72528088e1f2d3c41987ab4f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Regular.woff2",
+   "size": 49692,
+   "sha256": "9cc92916579f4a96c9419810722bdada885bac4534ce67fbbdb44af0f45452ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Regular.woff",
+   "size": 60436,
+   "sha256": "658119cb2f4de4e0e584064cf8368f843987aebeb0fa2b00eb615de7f67609a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/DancingScript-Regular.ttf",
+   "size": 146072,
+   "sha256": "6891732d11e153db9a1dae00a44a714d45abf7a084277119a20836da6c818f57"
+  },
+  {
+   "path": "Fonts/WEB/css/dancing-script.css",
+   "size": 1397,
+   "sha256": "9dc4c525f70cd787a01c69b8d6e7430c3af4ad8d88746e8da976a4a46c2ff8a9"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 755,
+   "sha256": "1d1a9161c7e5b6b168d5cd470885417d926f58f21f395e5663f0c06fcae50ed1"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4210,
+   "sha256": "8e40879af8efda7fd4f001139bd6400ebe77bd46d7611531b2712b8a4826fc28"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/dancing-script/"
+}
