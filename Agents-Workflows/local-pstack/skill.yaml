@@ -1,0 +1,10 @@
+name: local_pstack
+title: Local pstack
+description: poteto's rigorous agent workflows (pstack plugin v0.15.21). Use when the user asks for /poteto-mode, "work like poteto", rigorous engineering work, fearless parallel subagents, or names any pstack playbook (bug fix, feature, perf, hillclimb, refactor, prototype, shipping, babysit, orchestrate, eval) or skill (how, why, architect, arena, swarm, interrogate, tdd, unslop, reflect, correct, figure-it-out, show-me-your-work, create-verification-skill, technical-writing, benchmark-checklist, blast-radius, teach, recall, ketchup, bro, no-comments, automate-me, make-bot-ui).
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
