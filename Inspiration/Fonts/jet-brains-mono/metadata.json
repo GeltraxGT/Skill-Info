@@ -1,0 +1,663 @@
+{
+ "slug": "jet-brains-mono",
+ "name": "JetBrains Mono",
+ "category": "Sans",
+ "version": "2.251",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "JetBrains",
+  "Philipp Nurullin",
+  "Konstantin Bulenkov"
+ ],
+ "publisher": null,
+ "tags": [
+  "Monospaced",
+  "Display",
+  "Code",
+  "Programming"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 800.0,
+   "range_default": 730.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CVM7MDY6ZYH2U4UWSBWOF3OHDWFMHILU/JAQ5DFXJSWD4QQORDN6Z5POI5XUW6FU3/IXCWE72DKGG5LCGQ7UJ7DVZ44KPCBJNO"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/T34MR7NWPTACFYUXHFBHCTEEXVZSCAWB/ZCAERQJB47DVONMNLQSX4TCHB3WZ6XLC/T6VEBT53JO7LRDMGOUIKQV2KI6CG6IFC"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ORDNSXJPDL4IG762FLUAVAQWFTYW7E3S/ML3KCKYNEQHOTSUCZYDUJZNRT4VOKAVR/CO7CNQKPRURJ6YGLWTINK3EZLUYTSQTR"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TAW5K4JW6HQMPZS4WJ34YHE2VIKGB2FQ/UNKJ2AJOALHLJITABCXUEIGRSJMCXFKP/J57MBRNT5K7ZAJA7HSE355BSZRPYFH7S"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YNGAWSVMVJSGGDBW4ENFDXTIDNMIWKGK/AEANAQG27YDYTACZXIN7GRN4W5ODKKOR/GRV3R7FRDWGB2ORJCUYFBOCCWWK5S3UB"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6JTIO75G6Z4WKI6OXKWCW5HFEIABRF33/B4KEI2XANEQB4JEVRM6I55UDRFEX6IHD/P5A36T62G3YG2PAOS4V7EMMXYN4NF6HG"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TZ2PMVPWEVHUPJWOPNSWLOXAF6QPOEMZ/O4OZKA7ZLZGT4JOGT5IEKURK6U3RXYGM/EO5MKE3BUDOZN44BP4HDPXAJAC2BIMCD"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4CLQH4JOZMAJ6BPWKUFRQYNRRCIRLEBP/3KY6UMEKQ554PCGWM3CWW3ONMSYQ3ELX/O32TDYA5Q7PAMBBEUNMO44BILZFPSQXN"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WAVZNL4Z7TESTS4B4IIRZFODLSPP6FXA/E36Y7HT2GFM2VKF4G73CRBOSSERR73SW/33ZCUAC3GU2QVDMGY6EP3BNWHET5IUK4"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RYPPSTLQMV7DLOHH7PHCXPB6RLY42HYV/QCGHF55LMKJRYMLPWIC5T6ELCTX2YYRJ/YKQ7PORZM5DHBJRQMTFVQEHVSJOEFFJ5"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/46G6Z5EVCZ42UYB746MDPUHE5JNFO2H5/B3L443IEKEYZR6IUA5H7G3HXQY6MFJYR/C4X2AZFIU7APBBKUZ2X4AGSKANOLALFP"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XQDETCZ5ZB336JG7LYDHMF6753JAGDUC/4A6WHZXTQHZVW4JBRP5JEIY3KOZ6CPLK/YTNHPW2PXEGJWGXEE5NXN65VG3ME25LF"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BTOY6STFL42WXJYET4IAFJ4R4NWQMPYV/SIRJV64UEOICTYN5EECZFJJ3ML2D6HVV/ATU2C7QZBG7GCVXROP265OYM5E55WHMK"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4UER7KOM5ELODXZSILS67WJ47ZOE75JQ/6CQXJGOZP6EVG2LPOOVWXH2KM6JHNSRY/UTZ3OSIQCH2DNRJBPY7UY3LB6YDOZNJX"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/W2QLP4CHXEAE2UDQ4JZRQSCVGRWTODXQ/IZHRABAMPPUXMZ2PD72AYR3CARBXVTMT/VCHFQIE7HVVHWFPYX3UJFHLWZNFBWMY2"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CYELXKES646LNQMHDBMMNBTFTS5XYQRB/H7NE6NFMXJ4EIQOOQK2QDHNFWQHSJ62F/HIEFT57NYSYQJX2RC4H6NZCOYVHPMBAL"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/NETZQ54ZOKLTIGCF4PEMSPBMZ4WH6PJS/IU37JRVORJNT7W7AFXSHPFH7UV2F5ZWX/ZFWC2YLUJ7YZ5NZDUAYWIG2A6AZGG5QH"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/6UHRE45LBMJE5W7NL5EDRENGON7H7TVG/EJGNL2QLU5LUDUJ5SBG2TJBUUL3QVHP7/5DKEXRZ2BKSWAVNWHDEPP5TJLECIGZLO"
+  }
+ ],
+ "description": "<div>JetBrains Mono is a typeface family designed for developers.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=jet-brains-mono@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/jet-brains-mono",
+ "page_url": "https://www.fontshare.com/fonts/jet-brains-mono",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/jet-brains-mono/",
+ "zip_size": 7149577,
+ "formats": {
+  "css": 1,
+  "eot": 18,
+  "md": 1,
+  "otf": 16,
+  "ttf": 20,
+  "txt": 1,
+  "woff": 18,
+  "woff2": 18
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/JetBrainsMono-VariableItalic.ttf",
+   "size": 257200,
+   "sha256": "3673bf5cd512bab50585cd805f6ce3637fe7ca01fea1720fef9fbe8cf085d53f"
+  },
+  {
+   "path": "Fonts/TTF/JetBrainsMono-Variable.ttf",
+   "size": 250044,
+   "sha256": "06baead9c9e9e22b0fef263b6e4dbaabed0e74b6443985e7e105e21a633ec0e8"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-ExtraBoldItalic.otf",
+   "size": 124932,
+   "sha256": "35884f3348f770d224a544ddc46f9b1c33152320e113d394475ad1ad43d839e3"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-ExtraBold.otf",
+   "size": 119448,
+   "sha256": "6e741f84535db5a39eeb527513c113f971098ae40515cb9ab881f1d497c53dca"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-BoldItalic.otf",
+   "size": 129520,
+   "sha256": "bbe5e9cc00f11203285c364bbce7e22a3bcfbc22b3fdeafddbf9a2b90b86f96c"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Bold.otf",
+   "size": 122696,
+   "sha256": "0208b41dd9f344fa3825176d942c13979e021a75f555471fa7b58c22d64e6618"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-SemiBoldItalic.otf",
+   "size": 128616,
+   "sha256": "cd0894e38a156162f54d61781d49d4bdb51973f0ff76563c3a03362404ad24e1"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-SemiBold.otf",
+   "size": 121292,
+   "sha256": "cf1d525b48abcb42b29e55e3ac8c48c3d45ce4a024c2be1daa59ef48c1fbf9db"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-MediumItalic.otf",
+   "size": 127968,
+   "sha256": "63798370453c71203245a3ca6d31d04cba280032a480963b61119a42d4d90c6c"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Medium.otf",
+   "size": 120956,
+   "sha256": "dbb657ec2540ea8e1d17e368557a2d94cba4e31f134ea5653eda3ce1d5231d4a"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Italic.otf",
+   "size": 124492,
+   "sha256": "90e824c8c2b20e3362e5965344b560f9bf35333d9fec94b084e4e91ea88299a1"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Regular.otf",
+   "size": 118100,
+   "sha256": "a197e9921580843effb1c2d5929348d003e028122e368e0713ba6a54651029b2"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-LightItalic.otf",
+   "size": 128296,
+   "sha256": "c7ab58b8058ac1a9435241143f16bb8dc369c0863ccddfea79f1c88ba3c1db12"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Light.otf",
+   "size": 120432,
+   "sha256": "6a67fe6cd3cf744600b40f0922c40214f714ac9441d10a25671b054b87d69bc2"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-ExtraLightItalic.otf",
+   "size": 127432,
+   "sha256": "be288737af1e4b0c57949f3073762d3486c1849710688c12c1e7411cb05f65c8"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-ExtraLight.otf",
+   "size": 119900,
+   "sha256": "b1e83fa279603bf3e4fc40be35ff8c4093135dc6dba93635142f2e08e5c4c9de"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-ThinItalic.otf",
+   "size": 124624,
+   "sha256": "e19b373d7bf3c3fc186c76a975211c7841bcac4a54d0b6cc0c12f69e5ec3ae21"
+  },
+  {
+   "path": "Fonts/OTF/JetBrainsMono-Thin.otf",
+   "size": 117312,
+   "sha256": "709bbfe5e6bc1ccefc7e7af0102ad67f7d261107feb0acf3715a2d431beb001c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-VariableItalic.eot",
+   "size": 257408,
+   "sha256": "04ad6c4c856a7a91e2f79dc1fa2a8f895c106b1fc2ef08066fd06cd5e7ef9ee1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-VariableItalic.woff2",
+   "size": 99136,
+   "sha256": "615a6d63b3bc6e276ca0d463c30f24312f339f7b548dd85121aa1ea406886cb0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-VariableItalic.woff",
+   "size": 76912,
+   "sha256": "27c3a095263254bb11e20047d0defffcd3399960c31f24a397823ce40256d8a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-VariableItalic.ttf",
+   "size": 257200,
+   "sha256": "3673bf5cd512bab50585cd805f6ce3637fe7ca01fea1720fef9fbe8cf085d53f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Variable.eot",
+   "size": 250256,
+   "sha256": "a484aa4200d512ecd207b769c1a78c71795bc01e1cf34c7a34632d5b74834f55"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Variable.woff2",
+   "size": 91484,
+   "sha256": "03025ea79e854ffd735e15a166c4d86e3d9183fafd6f29927eb12d759d1bee2d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Variable.woff",
+   "size": 72056,
+   "sha256": "8987a42af8e09c23f8a72c4337470df2f557e4297c032ba5cee6902f84462166"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Variable.ttf",
+   "size": 250044,
+   "sha256": "06baead9c9e9e22b0fef263b6e4dbaabed0e74b6443985e7e105e21a633ec0e8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBoldItalic.eot",
+   "size": 125180,
+   "sha256": "b1d74c3c82224d128d55a468e9183fd54e046c142d950f19d65f454c4ea6e067"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBoldItalic.woff2",
+   "size": 61020,
+   "sha256": "49101d799bff79e89d0192a1082b165d5c6d92249e54837dcad39d744186509f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBoldItalic.woff",
+   "size": 73152,
+   "sha256": "00e43df50e44d9341442037db17e8bb926c6e7fc775ae99d99d434a55bfd0c46"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBoldItalic.ttf",
+   "size": 197960,
+   "sha256": "6eb700595fdc96c81f17c3517eed635cf3aad684922deb3bf1fb9955b4f176b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBold.eot",
+   "size": 119684,
+   "sha256": "064fa582a01e7c3a560b9cd9bc2a69a1699c50850fc7640a5339167dcb241ce1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBold.woff2",
+   "size": 56808,
+   "sha256": "636c85356eedf3348cff9a12c48d7d79f91597307ab57ca9a37b62a07655393a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBold.woff",
+   "size": 69232,
+   "sha256": "f6623d832fb092b3cd30da8a1ee747e13c5a74945944ebf438870b1a2ba8a030"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraBold.ttf",
+   "size": 188508,
+   "sha256": "813bfd4a27dff1b27747f5c16c83bc74a26787d971b9e9e7a00aa61256874eba"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-BoldItalic.eot",
+   "size": 129748,
+   "sha256": "1a91ff1addc5c329888ae809e0a4a753063237591269fa113d32e24d9e932e15"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-BoldItalic.woff2",
+   "size": 64472,
+   "sha256": "fed18992f8b35d96f504f3608dafe7c715f80086c9b45a71119fff3d84428c68"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-BoldItalic.woff",
+   "size": 76696,
+   "sha256": "e67e7e8083e69215bfcc5a10d688fd8710bb278a6476885fa00e19f920734dc2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-BoldItalic.ttf",
+   "size": 198640,
+   "sha256": "507c1e61e65af4041d955aa3c73977b189c98fcc6cbab8cb398a015967113a7a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Bold.eot",
+   "size": 122896,
+   "sha256": "d85f25300040a1c9d209c67dfaf3ff3de02d23ba63a8b3227eaf419d8732019c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Bold.woff2",
+   "size": 59592,
+   "sha256": "23018685da41d6a88ddbf13c3e1dac5808951c309801a8624466ffb9aa29c124"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Bold.woff",
+   "size": 72032,
+   "sha256": "a72adfd929dcdc8d5d1d5a7f858f052fb1a6d7fc7e43439a7f2e79ce79fb5fb7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Bold.ttf",
+   "size": 189436,
+   "sha256": "0a9f51bfa8e0e7c442f0e5f79d6769967655a6df502cb35023465a0132f81bd4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBoldItalic.eot",
+   "size": 128860,
+   "sha256": "1a4ea93e17ea4ebdbee10827f70a52f44f7980f3f2fcfcd93061a6bbd8c4abd4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBoldItalic.woff2",
+   "size": 63800,
+   "sha256": "9cec49d9cbeb6ccb634ba2fb06044c3f396b67ca2b3301cfc5d7da78a1330a27"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBoldItalic.woff",
+   "size": 76240,
+   "sha256": "4865a07cdbb3497ca25ab74fedf7746a2d06ca984d6cba2bf9bcdd916f111d8e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBoldItalic.ttf",
+   "size": 199212,
+   "sha256": "870bce30bc78e517e7953691a7c8bf618faf17ccf601038353242a3f2670d69c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBold.eot",
+   "size": 121524,
+   "sha256": "56a53ad7410eeef134507921bb2fdef255a006397f928fb6bd577fb5589fe6aa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBold.woff2",
+   "size": 59084,
+   "sha256": "60ea9225e70169d11d60f049e66d66d0b38276bf9743d41cdda4ebbd3c44f81c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBold.woff",
+   "size": 71708,
+   "sha256": "d1770e733aaeea05f6ae00dcf0b93e9d155f600ee42908397692f058eb0c651a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-SemiBold.ttf",
+   "size": 190356,
+   "sha256": "4d39236d88f1b5aef0079e439f619756789535e0ccbeb9aa55c1020e84440748"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-MediumItalic.eot",
+   "size": 128204,
+   "sha256": "768db07475a61daed9106e9f74e8ca134e9c6d372b0fb8d4857787437decefe8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-MediumItalic.woff2",
+   "size": 63744,
+   "sha256": "e4c696ae1c1630ea23d9f9918dd1141d94c7a26ad4bc759dfcad2ededff9566b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-MediumItalic.woff",
+   "size": 76164,
+   "sha256": "f7798edc11f547417db21f546aa23d57f405b0c19e89ddff7f0b91e456f7d855"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-MediumItalic.ttf",
+   "size": 199916,
+   "sha256": "ee4792e5430d27bb0f0c44d2dac1add89a1c47c8b1a013714d228131998f9dfe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Medium.eot",
+   "size": 121180,
+   "sha256": "f2b4731cde2d009ff6ec5319485b1bb11d2f964441831fa1838870b36944df6f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Medium.woff2",
+   "size": 59036,
+   "sha256": "385a4f0c344b847a62a15ab5f8cf6d8d95c54d37363fba88fd45f48410a10475"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Medium.woff",
+   "size": 71740,
+   "sha256": "6b84f072fdc4ead7bc4e9788dd9f98a134d501cbe29c696e3a81673ac4ca1aa1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Medium.ttf",
+   "size": 191092,
+   "sha256": "2ca3090dacf1b9f2c60a077505c4ee708a5dca27324529b1c99d98182cda0c33"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Italic.eot",
+   "size": 124700,
+   "sha256": "82e63afcb6249b7ae27e0cc73bd8bf44b102f7ca4d2caff712e5ecef812c79e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Italic.woff2",
+   "size": 60928,
+   "sha256": "c1592fd678f0b7031a76a05aa6a5a32f4b11471dda88af2f32b521f03e329d20"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Italic.woff",
+   "size": 72932,
+   "sha256": "b76f2d5c95f3e67eddda4046edcd93796ce35acb57ebc8710207f6ed92224705"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Italic.ttf",
+   "size": 199176,
+   "sha256": "7f55a3986245869df00accad207844426d29f7456f58ccdaea0ecb3f4953e748"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Regular.eot",
+   "size": 118312,
+   "sha256": "0edae5ea559c002f775362fdf58e1ce112610273cdf684ede71bbe5e308a512e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Regular.woff2",
+   "size": 56960,
+   "sha256": "21bccb7e7f383b5360f0f4e2c4893fba602076c382fa95075d34f2b47ebc7f6b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Regular.woff",
+   "size": 69076,
+   "sha256": "915401c27ff6b9e9ad92fd83702e03231649444a99745ab1512150093939a506"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Regular.ttf",
+   "size": 190332,
+   "sha256": "98bb35ab3011682b7fa6c67a8334e89e39a32313cb0605d8e9beea3dc9c0d88c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-LightItalic.eot",
+   "size": 128528,
+   "sha256": "a882c93a8d80d086bc4677a026d23e4ff6722d4feed6667496113e6a5d6648b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-LightItalic.woff2",
+   "size": 63576,
+   "sha256": "55af275abbc9274ba1e46d7117bf11b468a0762dc5b9d6d25b5343fa68de382a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-LightItalic.woff",
+   "size": 76380,
+   "sha256": "f91251f9601fbe8bbf148cf726e13d3245602d8aae1a40f50f4f066605788d5d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-LightItalic.ttf",
+   "size": 200020,
+   "sha256": "0486d9b7cfedd09ec6077a17b6d222a97df26c0125a3ba6d638b4f5a15913920"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Light.eot",
+   "size": 120652,
+   "sha256": "efba962570fc07a62acbe14368b6013efa0a596350d915e9018a7731bf533299"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Light.woff2",
+   "size": 58888,
+   "sha256": "08491b048b83e438815e6e9b683650e0bd59fadbb211141cff8a0132651bda94"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Light.woff",
+   "size": 71424,
+   "sha256": "ae5a3711113745b7dfb119132bc46f0f346ff3257d4c5bc0749c490919fcf26b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Light.ttf",
+   "size": 190780,
+   "sha256": "cee0d7cd22fb8c36a39338c75b2873cfecf0ccee371749f304cec23e7ee5d41d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLightItalic.eot",
+   "size": 127684,
+   "sha256": "20732376e45724e998efec49ca499a0d09d389a0f512e454ef9311594825c387"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLightItalic.woff2",
+   "size": 63308,
+   "sha256": "b7f3fb46e88fb62462321c93ee65642d4f17f46360f4467ccbce7431f2f465a7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLightItalic.woff",
+   "size": 75544,
+   "sha256": "e2de3bc2097f9ff8fba1ff387a2ef7d92419cd9da882a2756de7ad65c42905d1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLightItalic.ttf",
+   "size": 200128,
+   "sha256": "b914ad1c39829997f5764bc69fa98eb720cf4274e6b0b2ade01d42e40133ee87"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLight.eot",
+   "size": 120140,
+   "sha256": "1baafb1f1e1772f40fc51c7f711b8dd8e9afee2461c1bfb3f7bc07c98a15f088"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLight.woff2",
+   "size": 57972,
+   "sha256": "d4a7c898481e2086c20e3e0e13ba2252c46bb3cb0b3b60a136ad50c49ab4c7b7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLight.woff",
+   "size": 70828,
+   "sha256": "7a19f5a800bfde00ffc296741c7bad22fef0836c7bf088415a8a49b6aefc6cf0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ExtraLight.ttf",
+   "size": 191264,
+   "sha256": "4ccf0de253365f624a9a9187230d69c0332e16c44096ef9c6a7d9746d9326895"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ThinItalic.eot",
+   "size": 124852,
+   "sha256": "9a09d7d89b5fd18c3e3fc45459c15629cf70c5d275e7ab47154a2d613abac872"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ThinItalic.woff2",
+   "size": 60856,
+   "sha256": "4ed06ac3b772155c9cb63681ee7286865e1d0c74f2aabe9768477ad6dfa8d3a3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ThinItalic.woff",
+   "size": 72684,
+   "sha256": "a6e3382480f9e8ccd4896e2a7a45c5860883b15bcad71db7adc14c83834f9a71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-ThinItalic.ttf",
+   "size": 200204,
+   "sha256": "bc230654eab757fea48c3cbc0cf9bb7014b45acb35c659e143ee84eae67fbf6c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Thin.eot",
+   "size": 117528,
+   "sha256": "bfd59b80b7ed41c949478c368b82a3c1e8bf26e085248e409b67c0a996fd7c8b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Thin.woff2",
+   "size": 56028,
+   "sha256": "7f8a15d90b368d05318b113252ec28c54d170730161db9013448a1021ea5671c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Thin.woff",
+   "size": 68348,
+   "sha256": "678e8d987cbf0ccfbeace8f98bae1fa99f5bd36dc214fecaf5baa8ccf3e490e1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/JetBrainsMono-Thin.ttf",
+   "size": 191232,
+   "sha256": "84d8e73570c00d62ae569b0d1c4e073b0f82a39d6639c0ca83b381bb0a266c53"
+  },
+  {
+   "path": "Fonts/WEB/css/jet-brains-mono.css",
+   "size": 7070,
+   "sha256": "00bb596b7e999ef270ff99e572efdb531b095236cda5cf0053d6e61afd5edfee"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1345,
+   "sha256": "bb141bc49e487448dd8c425b7499a17db4cb7e2bc1bd432a8022dcdf234148c4"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4240,
+   "sha256": "04c3a2f58d989f454a0472991fa72c290244b2db48e19c4bbc36b3ae43d9fd77"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/jet-brains-mono/"
+}

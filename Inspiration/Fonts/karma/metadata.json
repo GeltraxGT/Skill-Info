@@ -1,0 +1,263 @@
+{
+ "slug": "karma",
+ "name": "Karma",
+ "category": "Serif",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Joana Correia"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Banners",
+  "Editorial"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 380.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UFQ6FI3AVSUUQVEXL7VQMDONKQBYDHJ7/OMTQUXYPTU3SNSF3QBTD66MFHXV77FXH/43VWPARGFWK4IPLUUJSLKPL3SBKKLQX5"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/S3KUPMHB6OIJ4NPOEODTIRWJGEETXRMK/E3PU6KNATC7TG3PST2E6ALVGR54LWSGT/NMFE7IJQ3ZNKDRRCK4LQVKX7NG6S3DOA"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/O2AYQWYFP6HTFQLM65RH5KAYD5TEPP57/2KADTIYHTAEEI6DS3665C2JT7IW4MGL5/NVRDAVXFN5QWKYNLLJH2KM2X7WZGOPPR"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TAS6ZNGUXEXIUDDNHYJITUYRMJUHGI7Z/XJ4O6KLLS5OKA6A5FVAJYLPFLU3WHWMC/OSWV4YQQJS3D4BV7GHR2I4DPLZQMI5TJ"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/N5MHUSRRAAOROFNDERHGS6EE45TKRBNF/VML2MK4YUWVIYCY2T56V6OPURQEACXQL/7MHLA2AUYZVBN6G4NJUBDXWJJCKSUDML"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/HTYOYXO7GFKZCIMFOJWHB2BGVWQP5SQD/DV4WPLCT6UMTQYDRQB6NADRNBN6CRFN3/QGYTTYANTZR3C56DT5JVXRU7NN7SYUI4"
+  }
+ ],
+ "description": "<div>Karma was developed for use in body text on screen.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=karma@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/karma",
+ "page_url": "https://www.fontshare.com/fonts/karma",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/karma/",
+ "zip_size": 707311,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Karma-Variable.ttf",
+   "size": 74076,
+   "sha256": "5da3c23a7af07154e3520c371a0452237f4cbe2a7f1d38f3302ede5dac00919e"
+  },
+  {
+   "path": "Fonts/OTF/Karma-Bold.otf",
+   "size": 23384,
+   "sha256": "8c5451e3258d30dd78ecf6cff7a3557799c04d3912bcbcd3bea95b79fa8ffd00"
+  },
+  {
+   "path": "Fonts/OTF/Karma-SemiBold.otf",
+   "size": 26376,
+   "sha256": "4a6253b59543c330dbe970cc150a0486dca80e395e304835c166116586bcfead"
+  },
+  {
+   "path": "Fonts/OTF/Karma-Medium.otf",
+   "size": 26208,
+   "sha256": "46f6edbb03b3e3e0ebae0c91a7c227dd234c4f3c50841ff9462411229889e2fe"
+  },
+  {
+   "path": "Fonts/OTF/Karma-Regular.otf",
+   "size": 26068,
+   "sha256": "f426c87d8260a6866551b434544e735d16deb4472409bdaf4a3af68e6211c1a2"
+  },
+  {
+   "path": "Fonts/OTF/Karma-Light.otf",
+   "size": 24076,
+   "sha256": "00dcbcaccf0a1567ac47c1d85be666c9f55043c64f4b1ee0ab674c2f6baa62e3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Variable.eot",
+   "size": 74296,
+   "sha256": "e7991fbe62faf66cf97b6ee33cbd302edf8081655855c371b42ed9211e783e2d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Variable.woff2",
+   "size": 29496,
+   "sha256": "bd00714000c5f7a073aa479aa0b5e3d6371cb6ba61e4f4eb1d9d44cdaecdb523"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Variable.woff",
+   "size": 21572,
+   "sha256": "98e0b2c0633d9c2dcb856e1a4d324384a3799faa494ae6aa971abda07383aa80"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Variable.ttf",
+   "size": 74076,
+   "sha256": "5da3c23a7af07154e3520c371a0452237f4cbe2a7f1d38f3302ede5dac00919e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Bold.eot",
+   "size": 23548,
+   "sha256": "380fccfe0156a874bf6e2fbb1a1d31300a04b8322b63897ba981e835b274b3d5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Bold.woff2",
+   "size": 16356,
+   "sha256": "a6a50e798b9cd89d9c0001a51ab9f6eefbc80cfcbff91b13905eff567bf2e16d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Bold.woff",
+   "size": 18612,
+   "sha256": "af17c5d95a8f2d00e887adbc94ffb6b0490047706ad1fe2e904e9a132279189c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Bold.ttf",
+   "size": 47312,
+   "sha256": "7b919b84a7bfd56817437374c1dfa02d4d05adf01f7d3142d6b799b6cce88bed"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-SemiBold.eot",
+   "size": 26572,
+   "sha256": "42391f81acfef75418c21375856f8e28df4828595d24640786579a530b9c96d6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-SemiBold.woff2",
+   "size": 18040,
+   "sha256": "eb4cdabd976e6fe4689a5723528ac9e30e871e30e1f1b1fb82ef35138610e27e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-SemiBold.woff",
+   "size": 20356,
+   "sha256": "4f91b13b4cc62c73960a738d3e590296522305e355173253aae75f17659912c2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-SemiBold.ttf",
+   "size": 47032,
+   "sha256": "c65170bb69c1b1db3eda3720e948b244cc96b1c1b5b922cf6bb546eb358bcecf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Medium.eot",
+   "size": 26396,
+   "sha256": "c735ac837da3ca13b8e2fec72c6b8339bef485f1d0c189eca92b156190779017"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Medium.woff2",
+   "size": 18080,
+   "sha256": "fdea9451d6bbd6195eb2b2744a5201d04489914fb0ef57688b2cc0ddde305534"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Medium.woff",
+   "size": 20372,
+   "sha256": "880a1e9a81333c2dccbd479b73cac0e03b3110959496864a71be87f8da1514a8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Medium.ttf",
+   "size": 46828,
+   "sha256": "c94c1c362bfc4a8e2733e7fbe06056e5821328abac3aee0da5d2203991f2903b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Regular.eot",
+   "size": 26244,
+   "sha256": "6d39a51abdfcafdec86203cfe0b4071488994f982959b6d70ded2459aa97f875"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Regular.woff2",
+   "size": 18172,
+   "sha256": "5cd439b87739b536f0dd02aee8d3efe9b220988845382751feecbe88cf662395"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Regular.woff",
+   "size": 20452,
+   "sha256": "54e8ea56c4b222dff3617944335e6b2fb9326075dafe8dffc56a577a56d85657"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Regular.ttf",
+   "size": 47188,
+   "sha256": "d3cd5474b358691377746ddd988cd32de451e3d9a571e8625e30ee69b4ca7058"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Light.eot",
+   "size": 24260,
+   "sha256": "0ad881d615a70c8a6c0d85f0a3f54fe3e0300f5f725e6d90c720f007c15a36c6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Light.woff2",
+   "size": 16424,
+   "sha256": "32e2afd280c05917acdfe92ca61d46ada822b5d474bf9c2373fc9d60c7aa68b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Light.woff",
+   "size": 18864,
+   "sha256": "b142d471158ad88221bfee77b5cc651566f124dcc1d9f8c20ce65de61f592a56"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Karma-Light.ttf",
+   "size": 47548,
+   "sha256": "b8280f8848e3a17cbd0f6d830e5d5e66b1c0162017cca935336c0d3194dcf39d"
+  },
+  {
+   "path": "Fonts/WEB/css/karma.css",
+   "size": 2166,
+   "sha256": "223a108b0a50f94c27827e8f577a75e81196b1d474defb79eba067a4a28dee43"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 768,
+   "sha256": "12e3c645df778fe325e19173745431e03a6a4de81d55c87ead0f557a84cf6cf8"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4207,
+   "sha256": "0f36e9d832b660d4d7da84807b5e3e393db710cdc59f8c17e76b5ab221216a1c"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/karma/"
+}

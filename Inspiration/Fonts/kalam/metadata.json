@@ -1,0 +1,198 @@
+{
+ "slug": "kalam",
+ "name": "Kalam",
+ "category": "Handwritten",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Indian Type Foundry"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "handwritten",
+  "Comic",
+  "Children"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 660.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WN5BRZGSW54EUFQQGACCT4FC5GO5I5IW/MFIVWA4GYSPHLU7RKD2WT6TO6ED5QEKG/DILDPA636X46E5DM3J4V7HVFS3FV7VC2"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RI3CBETW3AGSRF3PA2UVU2TOKXEYUREO/S4I2HMS4ZPWI2GH4JZSBMFQ6UXVF3RXP/K7WGKZSI3UOEXCXRFQHDRBM5OKCDNTPE"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/L5Z4DJRD7OROEK74MORC4URSE7ILAXYH/6QNQQQT3NGMLLBQ3J7CCWACN46YUMIJB/GNJHSO7TKXAQJXNY3V3S4VE64D4XKQCP"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/V7HOYBMSPODJA2Q22IUS7AEGTEU2R3M4/GJFAPRGFVJGO6R42ZFKYW33WQ5I5E2T2/3VBTUFAVIDY64JMNBV4XQGKWT6IXUV2O"
+  }
+ ],
+ "description": "<div>Kalam is a handwriting-style font family designed for personal communication.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=kalam@1,300,400,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/kalam",
+ "page_url": "https://www.fontshare.com/fonts/kalam",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/kalam/",
+ "zip_size": 693174,
+ "formats": {
+  "css": 1,
+  "eot": 4,
+  "md": 1,
+  "otf": 3,
+  "ttf": 5,
+  "txt": 1,
+  "woff": 4,
+  "woff2": 4
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Kalam-Variable.ttf",
+   "size": 122760,
+   "sha256": "12557832ca1001b1a8d850965e24c2bed0a1645823405de6b3e854dfb4e65080"
+  },
+  {
+   "path": "Fonts/OTF/Kalam-Bold.otf",
+   "size": 27288,
+   "sha256": "bfdbb33be044e29b83887d9378f359f7420652a81b02d774c94a320c6970630f"
+  },
+  {
+   "path": "Fonts/OTF/Kalam-Regular.otf",
+   "size": 31628,
+   "sha256": "1a406a144a6118f97231d0a8ebc6663ab6c3818b96360f03d4bfe6e94fc7c51d"
+  },
+  {
+   "path": "Fonts/OTF/Kalam-Light.otf",
+   "size": 27652,
+   "sha256": "1ebcfbafa3ec0c98bab1c3a458a777020347e9275e38454c24bbb97fc20fcaec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Variable.eot",
+   "size": 122980,
+   "sha256": "bc215e289f60afd1c541d79c87aa7ace9e19d3a60d5bb4ad2b373af850900f1d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Variable.woff2",
+   "size": 48768,
+   "sha256": "4118db29b7172e51624f81ecb93b0b9aafb9c8a5cf08d89e2348ef1c00a59079"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Variable.woff",
+   "size": 31804,
+   "sha256": "eda36029a752103d58be58ea001265fe177fbd4a85c78d257954d2885476682f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Variable.ttf",
+   "size": 122760,
+   "sha256": "12557832ca1001b1a8d850965e24c2bed0a1645823405de6b3e854dfb4e65080"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Bold.eot",
+   "size": 27452,
+   "sha256": "91fb7c4c6ca1a60395b1f56c24dd8ee78afff43102fd1427e24c8003b71f95ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Bold.woff2",
+   "size": 20680,
+   "sha256": "43c06d83e095eda75d1b6e95a2dd0e43910e951935e34f867230fefc6cfe553b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Bold.woff",
+   "size": 23848,
+   "sha256": "6c8e9f2df76a90d1e352ab73e82e5f2e3a8dc950c2a0bb24ad0dc6f664b6bbaa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Bold.ttf",
+   "size": 56212,
+   "sha256": "690ddd779db169edfa463dad41b7fb20960e0bedeb7755f7165cfaf0cbf78bdc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Regular.eot",
+   "size": 31804,
+   "sha256": "e467f0964194a4c910aca82609230de4700086319ad65a78dd4eae18abd4f736"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Regular.woff2",
+   "size": 23360,
+   "sha256": "3dfabc1108b1dc42755d27caf50db628ab4fe10bdec89986a053a8ab207c1e71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Regular.woff",
+   "size": 26552,
+   "sha256": "3e86a53f7768f8d902072e6da97cdec62bfdffb52e3891a7c5590632e226323a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Regular.ttf",
+   "size": 56660,
+   "sha256": "4f945287389105173b1e805592e0f66a0147c2b71f649e66f61c0c06c59c3343"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Light.eot",
+   "size": 27836,
+   "sha256": "27a5665fae06499702e7852f96195c78c59ecd526e498819692b693e915f12b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Light.woff2",
+   "size": 20752,
+   "sha256": "0f542cf21d7555bd70c80c7c07752a3e6a5a9b89a22ee9fc1cf2e77745a18762"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Light.woff",
+   "size": 24084,
+   "sha256": "9795b5b84077253b3f4816cdf6f6082d725b45a8a2f868d1c8136f0f3e7ad4a7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Kalam-Light.ttf",
+   "size": 57652,
+   "sha256": "94136f9de2d277f555b2dfab6975322505b07a6f0a4243e351c4235277f5daf6"
+  },
+  {
+   "path": "Fonts/WEB/css/kalam.css",
+   "size": 1558,
+   "sha256": "d130bb294006271163cbef4d5e619df0a4c9552c648d91f5d5ac03c2bfcc26de"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 712,
+   "sha256": "1206920327ceb5f5a93ef4573693c80339c037c1647120044288ba8e04785df4"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4207,
+   "sha256": "76d59322a843b9481312499c399affc42e90d1e6624ad4ec163ec16490a81683"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/kalam/"
+}

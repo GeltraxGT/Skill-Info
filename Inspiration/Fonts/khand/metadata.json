@@ -1,0 +1,265 @@
+{
+ "slug": "khand",
+ "name": "Khand",
+ "category": "Sans",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Satya Rajpurohit"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Banners",
+  "Broadcast",
+  "Display",
+  "Logotype"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 540.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BGGXXSE4BYII7XH6KZ7E2N37PVM7LXWD/VTVOI3N5QQOZ7RHEZRXE6VYSDJCD75C4/OIRPY3P43JJBMCMS6IM7WXVQRO5MHFGK"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/W3Y5H2YKL6MOQTGCUAMPKATOJABZMV4O/MQBSYWRMA7OJASNSWBYTFP5TA4RBNCIM/YTT75TJYXORFPIPZ6WYD3MQBRBSX3RDB"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5FK3XTCKORIAIF3TRHP7RPKD5CFMD3BZ/ABQBHQX7J2TRVDITDZNVNLP643UEDLXZ/IN7W3D7JY7QKKHURNL7KV4YTJRJSUS5G"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5TRZCNK2BPSAKMBACY3CND2MHFODUYNW/BBETBU74L4PNKN3HYP7STLSAOB5DHMLM/2N2EJ34OAF4YGU5TXNCAGITAFBJO6NBA"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/I63UNG2JM3HA4BANRE7J3NFZEXQAVU7G/RJ5KEZQJUX6YOISCWVZYNPY6BR2Q3M5Q/7KZ375M54MTDWYYKUI4CAJYLCMJLYSKV"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/FLM2YV6MTXO5ZDXRLVM2XTPDJTPZJNZZ/WHKEQQGBTRHGOUQK7672WX4OYOO4KCAS/TTWNHS42NLPYKV3TR6AQ4XE3V2IC7PF6"
+  }
+ ],
+ "description": "<div>Khand is a family of compact mono-linear fonts with very open counter forms.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=khand@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/khand",
+ "page_url": "https://www.fontshare.com/fonts/khand",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/khand/",
+ "zip_size": 550941,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Khand-Variable.ttf",
+   "size": 62876,
+   "sha256": "2e8666db03022d348ae17b1ff99161a1c095dc718b103ecf434a72968ed95e15"
+  },
+  {
+   "path": "Fonts/OTF/Khand-Bold.otf",
+   "size": 19496,
+   "sha256": "92b794688fdb460f813598c0d87ecdbd6efdb44db84474df3e1b7b2a002f0fc0"
+  },
+  {
+   "path": "Fonts/OTF/Khand-SemiBold.otf",
+   "size": 21064,
+   "sha256": "88ed842cd536e2b90180577c0dcdb4708d5a8fc29f784fc9b4887ccd4137917f"
+  },
+  {
+   "path": "Fonts/OTF/Khand-Medium.otf",
+   "size": 20592,
+   "sha256": "c1028f256af75b5df48d572ecb86e13f5b12433f66a5292c269128412901b72f"
+  },
+  {
+   "path": "Fonts/OTF/Khand-Regular.otf",
+   "size": 20864,
+   "sha256": "c3baa41176046b6ec69b4b18a471c9544c65c53bc1d709e3fd93604caa325c8c"
+  },
+  {
+   "path": "Fonts/OTF/Khand-Light.otf",
+   "size": 19656,
+   "sha256": "5a94ac1dfc5a617388c5c8654c727259f91f355fbdd054c1bd7221c15e886eee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Variable.eot",
+   "size": 63096,
+   "sha256": "4001e9d9dfd96880658fab62a30f656891893d4aee70c4ff2f3cb73ebc842d28"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Variable.woff2",
+   "size": 23068,
+   "sha256": "f15697a245e3f039ba778edbbfde52ea223f3c0f685de1d2c84132961f1afe34"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Variable.woff",
+   "size": 17100,
+   "sha256": "06a4132ab7861063d64871249cb727da89e6e69f220f955e658f58f4ad1bd9c9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Variable.ttf",
+   "size": 62876,
+   "sha256": "2e8666db03022d348ae17b1ff99161a1c095dc718b103ecf434a72968ed95e15"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Bold.eot",
+   "size": 19660,
+   "sha256": "e1f36ea94363bc7928c66b2deddba0d6af8697ae2e7a8bb7090d1912b876b8b2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Bold.woff2",
+   "size": 13432,
+   "sha256": "c99f7dba612e810b833e1bdfe73d3d4b61f8bbcdb9b38eccd6bb1e3e5aa96a79"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Bold.woff",
+   "size": 15436,
+   "sha256": "7d61872b16c242b384e27640259a2a4b9a9d5204cda7314a484b8948463e28e1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Bold.ttf",
+   "size": 33112,
+   "sha256": "719313bc615545fe35ed0d871ddcd2681ec6b26244fdb3d4a9eba94c260bce47"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-SemiBold.eot",
+   "size": 21260,
+   "sha256": "960cf883475bef772f6901862b357056a934adefdb03a7f24fcdfd99168fe583"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-SemiBold.woff2",
+   "size": 14664,
+   "sha256": "649e5c4b614be0101288f665c2da25184768f8d1f1a239da7a2b92cb360cbe51"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-SemiBold.woff",
+   "size": 16584,
+   "sha256": "721a41571576a690cd9a71e5305bfd3d9ede9bf7bc4c538a4aa88f421ff1f493"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-SemiBold.ttf",
+   "size": 33264,
+   "sha256": "22224f6c1a70102b4881307e5be4e3ffb626903f692c4b73639f9d8a42803d55"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Medium.eot",
+   "size": 20780,
+   "sha256": "fcacc044d03e6f69b65da0bc6ea1934d7f5763ad62dceb8f812c20859f58502e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Medium.woff2",
+   "size": 14344,
+   "sha256": "d2688e92aca47141a7cfc385707a1693664b7dffaf73f168cf377c123a3c8253"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Medium.woff",
+   "size": 16564,
+   "sha256": "e30a5f9e06a0729458b54931d72e8f10c1b8e29439a34705ce946b6cd2b78ea4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Medium.ttf",
+   "size": 33296,
+   "sha256": "3a83935234d97b2129833fe3a217ea34d0ea101b131fae14209ac4d41f998960"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Regular.eot",
+   "size": 21040,
+   "sha256": "d4a7bf2da75be0a3ceb603dc797efb027ff548b602bd02de3d22851cea4cc56d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Regular.woff2",
+   "size": 14380,
+   "sha256": "7b4bbdb62393066df0f30f95d531e02fbe048ab2eee24eb3c2039218f31b4970"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Regular.woff",
+   "size": 16292,
+   "sha256": "ad0be75271ca12bec15a4095c6a5f69b2c4abccdbc5fc89b41576118b33944af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Regular.ttf",
+   "size": 33088,
+   "sha256": "eb2a184d79d5e910cb73394bbb709d0966848b6f44d5e75d644cd405126aa3f2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Light.eot",
+   "size": 19840,
+   "sha256": "d2e38411da2101b0285d9623bc2900c4b61bd28b2fbad34baf68e7ef63b0c449"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Light.woff2",
+   "size": 13316,
+   "sha256": "2e12312b8036a2afcaf7d9cf4a26c0352a4f5dde964b59ab4dcc810082b1d521"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Light.woff",
+   "size": 15056,
+   "sha256": "750eac1ee286ffab3b323dfcf3f8901da8a757ff9198c54b4fd4d4cc1815175b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Khand-Light.ttf",
+   "size": 32752,
+   "sha256": "9c3132b73736e8b2547c2890aa365c2b781837ab96e370cfd3237018c508c1c7"
+  },
+  {
+   "path": "Fonts/WEB/css/khand.css",
+   "size": 2169,
+   "sha256": "415e905ff43b5b16e8c7c70ddc17e08b29242cf2ad0338efaea8d412ea285b74"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 768,
+   "sha256": "4edb5e466c431d798085c1466af6b021828850d781176751ca761aef1a2234cc"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4207,
+   "sha256": "278b5cdd24aa8e2e9f6cfe12529900ce751ee35097ee02062b780eeb2a076295"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/khand/"
+}
