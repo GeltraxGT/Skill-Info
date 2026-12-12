@@ -1,0 +1,31 @@
+/**
+ * House (sharp-fill) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { House } from "@keyline-icons/react/sharp/fill"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function House({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none"
+      {...props}
+    >
+      <path d="M11.3857 2.2071C11.5613 2.0705 11.7775 1.9963 12 1.9963C12.2224 1.9963 12.4386 2.0705 12.6142 2.2071L23 10.2891L21.7714 11.8673L21 11.2667L21 21.0001C20.9998 21.5523 20.5522 21.9999 20 22.0001L4 22.0001C3.4477 21.9999 3.0001 21.5523 3 21.0001L3 11.2667L2.2285 11.8673L1 10.2891L11.3857 2.2071ZM9 20L15 20L15 18C15 16.3431 13.6569 15 12 15C10.3431 15 9 16.3431 9 18L9 20Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
+    </svg>
+  );
+}
+
+export default House;
