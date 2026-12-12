@@ -1,0 +1,398 @@
+{
+ "slug": "familjen-grotesk",
+ "name": "Familjen Grotesk",
+ "category": "Sans",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Familjen STHLM AB"
+ ],
+ "publisher": null,
+ "tags": [
+  "Headline",
+  "Websites",
+  "Packaging",
+  "General",
+  "Banners"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 400.0,
+   "range_right": 700.0,
+   "range_default": 640.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UVXGSXTMNKAI3KUNSVB6XC5HYWKGEU2J/4TA5XIRXUVBSX766VPY45UDG7NP4D2B4/FQZMTLU7HX6R67VFJWA76E3PI7EHZBYL"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5JFRTGNWRXSPMB5RBUJCJLQPS4INZODV/23JZG4FQ3IF5JQJAAKBH4N7ZN4OT3H7T/IKXAVOBPMOGTW4U57BO664GAWJ2MN4U2"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/J5L6MR5SIECEL7IVPPAB3YI5RHMMTNAS/G3OS44PPX4IR6QD2RDPFLOJH7GMS3GWC/3ARL46TQXN3AW7XZQCNPKZRRIOFEBOPP"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FQY4OUCLYSRRJJU4EUB2SGPJRNNU3OZU/KIPSAZNICEXPMNCWXUEG7FDN5BEOKT4T/BUIVCG6TCVW5GNJFZ6S3OX75X5CE46V6"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MKG5NM3LCOGCKDPN2Y5CF22LNOR36EWP/3UNRP7PPMCK436ZNHSLQEF5H5BRSRG7K/TCTGSFKMKNTNNCKNR4R2E7JO6KTMOGLA"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/VVYEWLO6C6YTPPJDUEETJ3WCLPUZZSUT/DCZO6SSHHJMUCV7O5RDXJPQYU7U5U6DW/DULF234HAGUABDWU7RDOHHBTMB6FSG6T"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/72VS5DOL67VQCRGYDX5BRUEKY4AKKLXU/QKMQ5PSD6ZRHAUCB754VSHYVSQH3ESP6/NMWDK7GAM4H7S3USIJH5HPCBQ3LDUWTA"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7O7G37BJ67GWMYL3TGPPZWYAMQ4KKU7N/OBRTASVXK2WEH32QWOZV6GNVI7GUEX5S/ONGHRPEK2KCD4RUWGHL7HETNLQ3F7RWB"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/NTCF4RFM2UCBDNIZSZJ2FJAYZGML7L7W/VNVZLHJOZUKZG52GQBR64UJY2WQARRH4/EUKAH7AC77WFGLRQRNT3XYBHQRJ6TEPV"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/Y6NJIWB5CQK7XNEWVEGH5GOYQWN3OJ2R/F4QDOHVKOLGVT3AXSM6KAET7PK5CQMYZ/W42KHABBGBFJLBMKEMN44SQAGGNQFJEF"
+  }
+ ],
+ "description": "<div>Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=familjen-grotesk@1,2,400,401,500,501,600,601,700,701&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/familjen-grotesk",
+ "page_url": "https://www.fontshare.com/fonts/familjen-grotesk",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/familjen-grotesk/",
+ "zip_size": 1881597,
+ "formats": {
+  "css": 1,
+  "eot": 10,
+  "md": 1,
+  "otf": 8,
+  "ttf": 12,
+  "txt": 1,
+  "woff": 10,
+  "woff2": 10
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/FamiljenGrotesk-VariableItalic.ttf",
+   "size": 158436,
+   "sha256": "181680c1f1a8df54bfff4a7339daa3a42a2d1d57300ab8a451aefb7432fcef8a"
+  },
+  {
+   "path": "Fonts/TTF/FamiljenGrotesk-Variable.ttf",
+   "size": 146776,
+   "sha256": "f7b41cf9e44a3a536aa595a6ff4291b6a4e2977c41884bf986850a65d136d8e2"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-BoldItalic.otf",
+   "size": 49132,
+   "sha256": "95e895e28d3ca273d0057e460c89d46ac3df7f0e328b896e9c1c1350fac2c9a5"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-Bold.otf",
+   "size": 48096,
+   "sha256": "05a881743e552fd3891b50e39d9077abfec1ea5fb105945e09277c13a3402c71"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-SemiBoldItalic.otf",
+   "size": 51784,
+   "sha256": "e4ac9981e7f216e60903176a8610a9ed7fa27a0d326c6f253dde036b92cfac91"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-SemiBold.otf",
+   "size": 50312,
+   "sha256": "f2a2e8232903261bd79c71a3986336dfe51f83322d63cfa577696848ea79a416"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-MediumItalic.otf",
+   "size": 50352,
+   "sha256": "26480f21fd7b286ea8204afb5bf1f821e18fe1511b038a9ff61964d2388272ad"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-Medium.otf",
+   "size": 49236,
+   "sha256": "940b4d187816cddb98319ffe12b544a0c97860616f70ea3566ee10f7184dbafa"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-Italic.otf",
+   "size": 49812,
+   "sha256": "cc82441bd3946d730a4bc58df5552d58112308861c482a6bbb01d7e960dfaf15"
+  },
+  {
+   "path": "Fonts/OTF/FamiljenGrotesk-Regular.otf",
+   "size": 47980,
+   "sha256": "7812d70bdfa28dcac2dc8a86ef58d339bd87b51e896062ac60a1b6c6b5c76ce7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-VariableItalic.eot",
+   "size": 158688,
+   "sha256": "35a6f3d0df098eab9c68c0277c196bdfec4814655a99a3f49b5605edccf985c4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-VariableItalic.woff2",
+   "size": 42336,
+   "sha256": "bdf3669c58f2d4afed08a892d9915c17cc2a2a1e1edd53c6f3165adde2adf76b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-VariableItalic.woff",
+   "size": 38632,
+   "sha256": "082beb9fe834e1fa2ced30e984b05a14aa3620115dd3b0d8e60999f642d65210"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-VariableItalic.ttf",
+   "size": 158436,
+   "sha256": "181680c1f1a8df54bfff4a7339daa3a42a2d1d57300ab8a451aefb7432fcef8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Variable.eot",
+   "size": 147032,
+   "sha256": "ff3be776fff1f686b928f7bb639cd6b93ad676ed1703efc764a010f78adb2094"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Variable.woff2",
+   "size": 39816,
+   "sha256": "6ccef1a3bb9e1253a667530a1b2450038c12ac7eef18bbad5b303dd7f80053bc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Variable.woff",
+   "size": 36288,
+   "sha256": "99aa8bb07a00241d10ede56c906314043846b84b891e98214c1d1a9456fd4c0b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Variable.ttf",
+   "size": 146776,
+   "sha256": "f7b41cf9e44a3a536aa595a6ff4291b6a4e2977c41884bf986850a65d136d8e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-BoldItalic.eot",
+   "size": 49368,
+   "sha256": "fb1b562d0dfd5bcf87b4a9b12a8766c81780fbf6795e06b6f82e396cbdbf6f46"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-BoldItalic.woff2",
+   "size": 26484,
+   "sha256": "3496b02e2bdf0553eaea495470cbd194152b76aa7bc866c21f91a853d0aa2010"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-BoldItalic.woff",
+   "size": 31648,
+   "sha256": "00fa21d761129b6f453a6f437cc14d14fbd09955881120403a4ee635e9efddb7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-BoldItalic.ttf",
+   "size": 97152,
+   "sha256": "88b8fce09cc7251ee5175293b8cbc0f6a39e2f6c7f2911598751f3b3a1d46e70"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Bold.eot",
+   "size": 48304,
+   "sha256": "6d4f8958b763e41a8da964f6d5f28c7e98c122cb59baf05e6a2fbd0c1ce4aaa6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Bold.woff2",
+   "size": 25620,
+   "sha256": "7ebffdad2f3b9a08c38ba0c8d793de0dff59b565edbd1bc9262519d7a8b58fda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Bold.woff",
+   "size": 30796,
+   "sha256": "da0046e9126d9744e83183ca6c09c6e1e4ea280faf5e57e5fea8efccaa350d7b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Bold.ttf",
+   "size": 88368,
+   "sha256": "f72019fbf7e1d5df6e1920e05a9c477cc7e02385b7c72fa72b16c9f83d8807f9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBoldItalic.eot",
+   "size": 52036,
+   "sha256": "08407c78efcd169cd9299599760134d27940426b2f7137717d2647a67ada0550"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBoldItalic.woff2",
+   "size": 28384,
+   "sha256": "2ce7ce6800727f43d79f98749178f25459d9dc6db164639fa4320a147495a734"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBoldItalic.woff",
+   "size": 33876,
+   "sha256": "c8d0b9d4f210b7a55576016b29e35c6e7cbc6cb4cf0b8def055bb3f7adca79e9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBoldItalic.ttf",
+   "size": 97176,
+   "sha256": "99a7cb9e12008e7d49a6fd38522309d031c052143d90500e614f9f1e643c563b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBold.eot",
+   "size": 50552,
+   "sha256": "eb516f7521279a6290ed173401e12e4733271fec60057b7993d67c7f54d843ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBold.woff2",
+   "size": 27380,
+   "sha256": "dd3f0f112e9f49374f5869ddfd218418d5b427d75a2b09ce60edb78e0cb3f313"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBold.woff",
+   "size": 32932,
+   "sha256": "1dbcff9da1674491a847b370c01f2af276ffb921ef0e611cd65de2d94d4873da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-SemiBold.ttf",
+   "size": 88968,
+   "sha256": "41fb2f6c6c82783383f9943db777f0fa7873af3b01f77712c22bff4aba7c0f26"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-MediumItalic.eot",
+   "size": 50596,
+   "sha256": "6c3fe0cd1489b7920473d9ab4fedb39b520992dc036410b6855fe7509c8e647e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-MediumItalic.woff2",
+   "size": 27616,
+   "sha256": "5a484aabe5be9a19011d0560032762b4b78d4e3ed52e3fb02e9bad44d66901ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-MediumItalic.woff",
+   "size": 32960,
+   "sha256": "86fb5215a243fc19cb5eec07da5abaf939d8615f6897b5b22ebf37558607b3d7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-MediumItalic.ttf",
+   "size": 97260,
+   "sha256": "314a8a65fe9eff8e76a12d6223cd53af2e677e9a04faaa5d1f3445f8500b6e87"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Medium.eot",
+   "size": 49468,
+   "sha256": "a543414dfa0ba82204872ecf5e5e1239b3437134e49b54fa8dda5c917a2ae16b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Medium.woff2",
+   "size": 26296,
+   "sha256": "fb08e08a37959299b3652d680f63c1520eaceb5a99905a90d1f653b10257a881"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Medium.woff",
+   "size": 31712,
+   "sha256": "f8ee517d1a2e49e61b3db655839fba66044dca8b2b33f23f4c19543cb9b979a6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Medium.ttf",
+   "size": 89628,
+   "sha256": "797985293743fcc24fbcd2fa8d5003133466b6301be5c309ad90ca592587c62b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Italic.eot",
+   "size": 50028,
+   "sha256": "348aa6a9bbe37ac8674768a562e26e3e85048e0954a86986f118b9e5f48b8ee1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Italic.woff2",
+   "size": 26792,
+   "sha256": "84b3b7fc7b543a677584dee5a983c35b4901276aeda50745f5e1d893dfe56363"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Italic.woff",
+   "size": 31724,
+   "sha256": "84b7c404b64698076ee732babe8e256b6ac6af1f8db39f834dd1b84a1ae9ab13"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Italic.ttf",
+   "size": 96680,
+   "sha256": "f94bd5693352119644a95c741c9407f4e69cd605202aae1d39d7bd0a415581e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Regular.eot",
+   "size": 48200,
+   "sha256": "84808d91a25da2714e36f0e6f4585e83eebf7eea1029ba7ee48173cf7a9d0193"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Regular.woff2",
+   "size": 25528,
+   "sha256": "06d3b1afd4893514beca2bac6a9569cf52134308279a69311559c15575a9f9a2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Regular.woff",
+   "size": 30640,
+   "sha256": "bfb90ef859427e45abb8ff5822cf9cf9d4dc18752fa0c839c1543c6e28745666"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FamiljenGrotesk-Regular.ttf",
+   "size": 89156,
+   "sha256": "911e84cf45a289affb9f6e22191d645b53e04c0961eb25a10a6126ec9ecb0eb0"
+  },
+  {
+   "path": "Fonts/WEB/css/familjen-grotesk.css",
+   "size": 4238,
+   "sha256": "9d321162e5893893d157a3e18646b30356011155c63dc4e9f93515e387652da0"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1058,
+   "sha256": "67276a22979e0be3df12904c5dd081ade5a79de0141b8d1e253b53e562126e20"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4221,
+   "sha256": "c1d486ca8038c9dd5a548f26e47581c51bcb8988703dce7b073d108ad688222b"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/familjen-grotesk/"
+}
