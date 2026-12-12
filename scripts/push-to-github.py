@@ -122,27 +122,27 @@ def seed_if_empty():
     return head
 
 
+def _tree_blobs(tree_sha, prefix, blobs):
+    """Collect blobs under a tree; split recursively if GitHub truncates."""
+    tree = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{tree_sha}"
+               "?recursive=1")
+    if not tree.get("truncated"):
+        for e in tree["tree"]:
+            if e["type"] == "blob":
+                blobs[prefix + e["path"]] = e["sha"]
+        return
+    top = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{tree_sha}")
+    for entry in top["tree"]:
+        if entry["type"] == "blob":
+            blobs[prefix + entry["path"]] = entry["sha"]
+        else:
+            _tree_blobs(entry["sha"], prefix + entry["path"] + "/", blobs)
+
+
 def remote_blobs(head):
-    tree = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{head}?recursive=1")
-    if tree.get("truncated"):
-        print("WARN remote tree truncated; verifying per top-level dir",
-              flush=True)
-        blobs = {}
-        top = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/{head}")
-        for entry in top["tree"]:
-            if entry["type"] == "blob":
-                blobs[entry["path"]] = entry["sha"]
-            else:
-                sub = api("GET", f"/repos/{OWNER}/{REPO}/git/trees/"
-                          f"{entry['sha']}?recursive=1")
-                if sub.get("truncated"):
-                    raise RuntimeError(
-                        f"tree for {entry['path']} truncated; cannot verify")
-                for e in sub["tree"]:
-                    if e["type"] == "blob":
-                        blobs[f"{entry['path']}/{e['path']}"] = e["sha"]
-        return blobs
-    return {e["path"]: e["sha"] for e in tree["tree"] if e["type"] == "blob"}
+    blobs = {}
+    _tree_blobs(head, "", blobs)
+    return blobs
 
 
 def category_of(path):

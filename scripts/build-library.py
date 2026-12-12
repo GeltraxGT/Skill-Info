@@ -19,10 +19,12 @@ reporting any file with a real-looking secret (values are never printed).
 
 Idempotent: re-running cleans only the generated category directories and
 rebuilds them. docs/, notes/, scripts/ and Components/ are never deleted.
-Components/ holds the Motion Brew component library (pulled by
-scripts/pull-motion-brew.py into docs/components-manifest.json); when that
-manifest exists, know.md and README.md include its Components section and
-counts, so regeneration never drops them.
+Components/<Library>/ holds component/icon libraries (Motion Brew, Velora,
+React Bits, shadcn-ui, coss-ui, Keyline Icons), each pulled by its own
+scripts/pull-*.py into docs/components-<library>.json; Inspiration/ holds
+brand-guideline reference images. When those manifests exist, know.md and
+README.md include their sections and counts, so regeneration never drops
+them. Components/ and Inspiration/ are never deleted by this script.
 
 Usage: python3 scripts/build-library.py [--dry-run]
 """
@@ -747,27 +749,134 @@ def main():
     os.makedirs(os.path.join(OUT, "docs"), exist_ok=True)
     with open(os.path.join(OUT, "docs/manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
-    components = load_components()
-    if components:
-        print(f"components: {components['total']} from "
-              "docs/components-manifest.json")
-    write_know(entries, system, summary, components)
-    write_readme(entries, summary, components)
+    libraries = load_component_libraries()
+    for lib in libraries:
+        print(f"components: {lib['library']} {lib['total']} from "
+              f"docs/{lib['_manifest']}")
+    extras = load_extras()
+    write_know(entries, system, summary, libraries, extras)
+    write_readme(entries, summary, libraries, extras)
+    write_components_index(libraries)
     print("wrote docs/manifest.json, know.md, README.md")
 
 
-def load_components():
-    """Motion Brew components manifest, if the pull script has run."""
-    path = os.path.join(OUT, "docs", "components-manifest.json")
-    if not os.path.exists(path):
-        return None
-    try:
-        data = json.load(open(path))
-    except (OSError, ValueError):
-        return None
-    if not data.get("components"):
-        return None
-    return data
+LIBRARY_INFO = {
+    "Motion Brew": {
+        "folder": "Motion-Brew",
+        "blurb": "Animated React components from "
+                 "[Motion Brew](https://motion-brew.com), pulled through "
+                 "its public MCP server. Each component is one "
+                 "self-contained `.tsx` file (animated icons and the "
+                 "`cn()` helper inside) with a README (props, usage, "
+                 "packages) and `metadata.json` beside it. Needs React 18 "
+                 "or 19 and Tailwind CSS v4, plus the npm packages listed "
+                 "per component. MIT License, \u00a9 Md Eftakher.",
+        "refresh": "python3 scripts/pull-motion-brew.py",
+    },
+    "Velora": {
+        "folder": "Velora",
+        "blurb": "React components and blocks from "
+                 "[Velora UI](https://velora.colorlib.com) by Colorlib, "
+                 "pulled from its shadcn registry as data. Each folder "
+                 "holds the exact registry source file(s), a README with "
+                 "example usage, props and dependencies, and "
+                 "`metadata.json`. React 19, Tailwind CSS v4 and shadcn; "
+                 "about half need the `motion` package. MIT License.",
+        "refresh": "python3 scripts/pull-velora.py",
+    },
+    "React Bits": {
+        "folder": "React-Bits",
+        "blurb": "Index of [React Bits](https://reactbits.dev) components. "
+                 "**Source is not copied here**: React Bits is MIT + "
+                 "Commons Clause, which forbids redistributing the "
+                 "components themselves in a bundle. Each folder holds "
+                 "metadata, variants, dependencies and the install "
+                 "command instead; fetch the code from the registry with "
+                 "the `@react-bits` shadcn registry config shown in "
+                 "`Components/React-Bits/README.md`.",
+        "refresh": "python3 scripts/pull-react-bits.py",
+    },
+    "shadcn-ui": {
+        "folder": "shadcn-ui",
+        "blurb": "UI components from [shadcn/ui](https://ui.shadcn.com) "
+                 "(github.com/shadcn-ui/ui), registry components only, "
+                 "with upstream examples where provided. Copy a component "
+                 "folder into a shadcn project, or install with "
+                 "`npx shadcn@latest add <name>` after "
+                 "`npx shadcn@latest init`. MIT License.",
+        "refresh": "python3 scripts/pull-shadcn-coss.py",
+    },
+    "coss-ui": {
+        "folder": "coss-ui",
+        "blurb": "Components from [coss ui](https://coss.com/ui) "
+                 "(github.com/cosscom/ui), the Cal.com design system, "
+                 "packages/ui only, with examples where provided. "
+                 "MIT License.",
+        "refresh": "python3 scripts/pull-shadcn-coss.py",
+    },
+    "Keyline Icons": {
+        "folder": "Keyline-Icons",
+        "blurb": "Every icon from `@keyline-icons/react`, extracted as "
+                 "individual files by style (stroke, two-tone, duotone, "
+                 "fill; rounded/sharp), 24x24 grid, built for shadcn/ui. "
+                 "Install in a project with "
+                 "`npm i @keyline-icons/react`. MIT License.",
+        "refresh": "python3 scripts/pull-keyline-icons.py",
+    },
+}
+LIBRARY_ORDER = ["Motion Brew", "Velora", "React Bits", "shadcn-ui",
+                 "coss-ui", "Keyline Icons"]
+
+
+def load_component_libraries():
+    """All docs/components-<library>.json manifests, in display order."""
+    docs = os.path.join(OUT, "docs")
+    libs = []
+    if os.path.isdir(docs):
+        for name in sorted(os.listdir(docs)):
+            if not (name.startswith("components-")
+                    and name.endswith(".json")):
+                continue
+            try:
+                data = json.load(open(os.path.join(docs, name)))
+            except (OSError, ValueError):
+                continue
+            if not data.get("components") and not data.get("total"):
+                continue
+            data["_manifest"] = name
+            libs.append(data)
+    libs.sort(key=lambda d: (LIBRARY_ORDER.index(d["library"])
+                             if d.get("library") in LIBRARY_ORDER else 99,
+                             d.get("library", "")))
+    return libs
+
+
+def load_extras():
+    """Inspiration + mattpocock manifests and ShapeFS connector status."""
+    extras = {}
+    for key, fname in (("inspiration", "inspiration-manifest.json"),
+                       ("mattpocock", "mattpocock-skills.json")):
+        path = os.path.join(OUT, "docs", fname)
+        if os.path.exists(path):
+            try:
+                extras[key] = json.load(open(path))
+            except (OSError, ValueError):
+                pass
+    extras["shapefs_connected"] = os.path.exists(os.path.join(
+        WS, "custom-connectors", "custom.shapefs", "CONNECTOR.md"))
+    return extras
+
+
+def comp_deps(comp):
+    deps = comp.get("dependencies") or comp.get("npm_packages") or []
+    if isinstance(deps, dict):
+        deps = list(deps)
+    return ", ".join(deps) or "\u2014"
+
+
+def comp_blurb(comp):
+    text = comp.get("blurb") or comp.get("description", "") or ""
+    return clean_md(text, 300).replace("|", "\\|")
 
 
 def fmt_size(n):
@@ -778,7 +887,9 @@ def fmt_size(n):
     return f"{n} B"
 
 
-def write_know(entries, system, summary, components=None):
+def write_know(entries, system, summary, libraries=None, extras=None):
+    libraries = libraries or []
+    extras = extras or {}
     by_cat = defaultdict(list)
     for e in entries:
         by_cat[e["category"]].append(e)
@@ -833,12 +944,14 @@ def write_know(entries, system, summary, components=None):
         out.append(f"| [{cat}](#{cat.lower().replace('/', '').replace(' ', '-')}) "
                    f"| {summary['categories'][cat]} | {blurb[cat]} |")
     out.append("")
-    if components:
+    if libraries:
+        lib_line = ", ".join(
+            f"{lib['library']} {lib['total']}" for lib in libraries)
         out.append(
-            f"Plus **{components['total']} Motion Brew React components** "
-            "under `Components/` (Cards, Forms, Navigation, Buttons, "
-            "Charts, Text, Galleries, Backgrounds, Feedback), listed in "
-            "the Components section near the end of this file.\n")
+            f"Plus component/icon libraries under `Components/` "
+            f"({lib_line}), each listed in its own section near the end "
+            "of this file, plus brand-guideline reference material in "
+            "`Inspiration/`.\n")
     out.append(
         "Cross-tags under a skill name list other categories it also fits; "
         "the folder shown is its one primary home. *Source* is where the "
@@ -893,47 +1006,118 @@ def write_know(entries, system, summary, components=None):
                         + ", ".join(sorted(set(e["nested"]))[:12]))
             out.append(src + "\n")
 
-    if components:
-        comp_cats = components.get("categories", {})
-        out.append(f"## Components: Motion Brew "
-                   f"({components['total']} components)\n")
+    for lib in libraries:
+        info = LIBRARY_INFO.get(lib.get("library"), {})
+        folder = info.get("folder", lib.get("library", ""))
+        comp_cats = lib.get("categories", {})
+        out.append(f"## Components: {lib['library']} "
+                   f"({lib['total']} items)\n")
+        blurb = info.get("blurb") or clean_md(lib.get("description", ""), 600)
+        fetched = lib.get("fetched", "")
         out.append(
-            "Animated React components from "
-            "[Motion Brew](https://motion-brew.com), pulled "
-            f"{components.get('fetched', '')} through its public MCP server "
-            "and arranged under `Components/` by category. Each component "
-            "is one self-contained `.tsx` file (animated icons and the "
-            "`cn()` helper inside) with a README (props, usage, packages) "
-            "and `metadata.json` beside it. Needs React 18 or 19 and "
-            "Tailwind CSS v4, plus the npm packages listed per component. "
-            "MIT License, © Md Eftakher; see "
-            "`Components/LICENSE-Motion-Brew.md` and the index in "
-            "`Components/README.md`. Refresh with "
-            "`python3 scripts/pull-motion-brew.py`.\n")
-        out.append("| Category | Components |")
+            f"{blurb} Pulled {fetched} as data (no install commands run, "
+            f"no code executed). Index: `Components/{folder}/README.md`. "
+            f"Manifest: `docs/{lib['_manifest']}`. Refresh with "
+            f"`{info.get('refresh', 'the pull script in scripts/')}`.\n")
+        out.append("| Category | Items |")
         out.append("|---|---:|")
         for cat, count in comp_cats.items():
-            out.append(f"| Components/{cat} | {count} |")
+            out.append(f"| Components/{folder}/{cat} | {count} |")
         out.append("")
         by_comp_cat = defaultdict(list)
-        for comp in components["components"]:
-            by_comp_cat[comp["category"]].append(comp)
+        for comp in lib.get("components", []):
+            by_comp_cat[comp.get("category", "")].append(comp)
         for cat in comp_cats:
             items = sorted(by_comp_cat.get(cat, []),
-                           key=lambda c: c["slug"])
-            out.append(f"### Components/{cat} ({len(items)} components)\n")
-            out.append("| Component | Path | Engine | Dependencies | "
-                       "What it does |")
+                           key=lambda c: c.get("slug", ""))
+            if not items:
+                continue
+            out.append(f"### Components/{folder}/{cat} "
+                       f"({len(items)} items)\n")
+            out.append("| Item | Path | Dependencies | What it does | "
+                       "Example |")
             out.append("|---|---|---|---|---|")
             for comp in items:
-                blurb = clean_md(comp.get("blurb") or
-                                 comp.get("description", ""), 300)
-                blurb = blurb.replace("|", "\\|")
-                deps = ", ".join(comp.get("npm_packages", [])) or "—"
+                name = comp.get("name") or comp.get("slug", "")
+                path = comp.get("path", "")
+                example = f"`{path}/README.md`" if path else "\u2014"
                 out.append(
-                    f"| {comp['name']} | `{comp['path']}/` | "
-                    f"{comp.get('engine', '')} | {deps} | {blurb} |")
+                    f"| {name} | `{path}/` | {comp_deps(comp)} | "
+                    f"{comp_blurb(comp)} | {example} |")
             out.append("")
+        icon_names = []
+        for comp in lib.get("components", []):
+            for icon in comp.get("icons", []):
+                name = icon.get("name") if isinstance(icon, dict) else icon
+                if name and name not in icon_names:
+                    icon_names.append(name)
+        if icon_names:
+            out.append(f"**All {len(icon_names)} distinct icon names** "
+                       "(each in every style above; per-style indexes "
+                       "with file links are in each style folder's "
+                       "README):\n")
+            out.append(", ".join(sorted(icon_names)) + "\n")
+
+    insp = extras.get("inspiration")
+    if insp:
+        out.append("## Inspiration: brand guidelines\n")
+        out.append(
+            "Reference boards for brand-guideline work in `Inspiration/` "
+            "(third-party brand work, inspiration only \u2014 do not reuse "
+            "logos or assets commercially). Index: "
+            "`Inspiration/README.md`. Deep extraction and reusable "
+            "playbook: `Inspiration/brand-guideline-maxxing.md`.\n")
+        for img in insp.get("images", []):
+            out.append(f"- **{img.get('title', img.get('file', ''))}** "
+                       f"(`{img.get('file', '')}`) \u2014 "
+                       f"{img.get('shows', '')}")
+        out.append("")
+
+    mp = extras.get("mattpocock")
+    if mp:
+        installed = mp.get("installed", [])
+        out.append("## Skills from mattpocock/skills\n")
+        out.append(
+            f"{len(installed)} skills pulled from "
+            "[mattpocock/skills](https://github.com/mattpocock/skills) "
+            f"({mp.get('license', 'license in repo')}) and installed into "
+            "the owner's custom skills, so they appear in the category "
+            "sections above like every other skill. "
+            + (f"Skipped collisions (already existed, not overwritten): "
+               + ", ".join(c.get("name", "") for c in
+                           mp.get("skipped_collisions", [])) + ". "
+               if mp.get("skipped_collisions") else "")
+            + "Manifest: `docs/mattpocock-skills.json`.\n")
+        for sk in installed:
+            out.append(f"- **{sk.get('name', '')}** \u2014 "
+                       f"{clean_md(sk.get('description', ''), 300)}")
+        out.append("")
+
+    out.append("## ShapeFS (Shape) MCP\n")
+    if extras.get("shapefs_connected"):
+        out.append(
+            "[ShapeFS](https://shapefs.app/mcp) is a file-workspace MCP "
+            "server (files, folders, tags, fields, versions, views). It "
+            "is **connected to Muse** as the `custom.shapefs` connector "
+            "(OAuth, scope `shape:mcp`, resource "
+            "`https://shapefs.app/mcp`) and verified 2026-12-12: "
+            "`list-tools` returned 37 tools and a root `list_folder` "
+            "read succeeded. Only the 15 read-capability tools are "
+            "allowed in the helper (`list_folder`, `view_folder`, "
+            "`search`, `read_file`, `inspect_file`, `find_in_file`, "
+            "`list_tags`, `list_fields`, `list_versions`, "
+            "`list_changes`, `run_view`, `get_link`, `open_link`, "
+            "`prepare_download`, `read_contact_sheet`); write, "
+            "organize, trash and publish tools stay blocked until the "
+            "user approves a task needing them. Connector doc and "
+            "helper live outside this repo in "
+            "`~/workspace/custom-connectors/custom.shapefs/`. Nothing "
+            "is uploaded to Shape without the user's instruction.\n")
+    else:
+        out.append(
+            "[ShapeFS](https://shapefs.app/mcp) is a file-workspace MCP "
+            "server (OAuth, scope `shape:mcp`). Connection pending user "
+            "sign-in; not yet verified.\n")
 
     out.append("## Appendix: Muse system skills (not in this repo)\n")
     out.append(
@@ -949,7 +1133,9 @@ def write_know(entries, system, summary, components=None):
         fh.write("\n".join(out))
 
 
-def write_readme(entries, summary, components=None):
+def write_readme(entries, summary, libraries=None, extras=None):
+    libraries = libraries or []
+    extras = extras or {}
     by_cat = Counter(e["category"] for e in entries)
     lines = []
     lines.append("# Skill-Info\n")
@@ -961,15 +1147,22 @@ def write_readme(entries, summary, components=None):
         "the ECC reference collection, deduped to one canonical copy per "
         "skill. Each skill folder is self-contained: copy it into your "
         "agent's skills directory and it works as-is.\n")
-    if components:
-        comp_cats = components.get("categories", {})
-        cat_line = ", ".join(f"{c} {n}" for c, n in comp_cats.items())
+    if libraries:
+        lib_bits = []
+        for lib in libraries:
+            info = LIBRARY_INFO.get(lib.get("library"), {})
+            folder = info.get("folder", lib.get("library", ""))
+            lib_bits.append(
+                f"[{lib['library']}](Components/{folder}/README.md) "
+                f"{lib['total']}")
         lines.append(
-            f"Plus **{components['total']} animated React components** "
-            "from [Motion Brew](https://motion-brew.com) under "
-            f"`Components/` ({cat_line}), each one self-contained `.tsx` "
-            "file with props, usage and packages in its README. Index: "
-            "[Components/README.md](Components/README.md).\n")
+            "Plus component and icon libraries under `Components/` "
+            f"({'; '.join(lib_bits)}), each item with source (where the "
+            "license allows redistribution), example usage, props and "
+            "dependencies in its README. Index: "
+            "[Components/README.md](Components/README.md). Brand-"
+            "guideline reference boards live in "
+            "[Inspiration/](Inspiration/README.md).\n")
     lines.append("📖 **[know.md](know.md)** describes every skill: what it "
                  "does, how it works, what it contains, and where it came "
                  "from. Machine-readable inventory: "
@@ -1008,16 +1201,27 @@ def write_readme(entries, summary, components=None):
         if lines[i].startswith("└──"):
             lines[i] = "├──" + lines[i][3:]
             break
-    if components:
-        comp_cats = components.get("categories", {})
-        lines.append(f"├── Components/     Motion Brew React components "
-                     f"({components['total']})")
-        comp_items = list(comp_cats.items())
-        for idx, (cat, count) in enumerate(comp_items):
-            branch = "└──" if idx == len(comp_items) - 1 else "├──"
-            lines.append(f"│   {branch} {cat}/  ({count} components)")
+    if libraries:
+        total_items = sum(lib["total"] for lib in libraries)
+        lines.append(f"├── Components/     component + icon libraries "
+                     f"({total_items} items)")
+        for li, lib in enumerate(libraries):
+            info = LIBRARY_INFO.get(lib.get("library"), {})
+            folder = info.get("folder", lib.get("library", ""))
+            last_lib = li == len(libraries) - 1
+            branch = "└──" if last_lib else "├──"
+            lines.append(f"│   {branch} {folder}/  ({lib['total']} items)")
+            comp_items = list(lib.get("categories", {}).items())
+            for idx, (cat, count) in enumerate(comp_items):
+                sub = "└──" if idx == len(comp_items) - 1 else "├──"
+                stem = "    " if last_lib else "│   "
+                lines.append(f"│   {stem}   {sub} {cat}/  ({count})")
+    if extras.get("inspiration"):
+        n = extras["inspiration"].get("total_images", 0)
+        lines.append(f"├── Inspiration/    brand-guideline boards "
+                     f"({n} images) + maxxing playbook")
     lines.append("├── know.md          every skill + component explained")
-    lines.append("├── docs/manifest.json + docs/components-manifest.json")
+    lines.append("├── docs/           manifest.json + components-*.json")
     lines.append("└── scripts/         build + push tooling")
     lines.append("```\n")
     lines.append("## Notes\n")
@@ -1034,14 +1238,58 @@ def write_readme(entries, summary, components=None):
         "- Regenerate the library with `python3 scripts/build-library.py` "
         "(categorization overrides live in "
         "`scripts/category-overrides.json`).\n")
-    if components:
+    for lib in libraries:
+        info = LIBRARY_INFO.get(lib.get("library"), {})
+        folder = info.get("folder", lib.get("library", ""))
         lines.append(
-            "- **Motion Brew components** are MIT licensed "
-            "(© Md Eftakher); see `Components/LICENSE-Motion-Brew.md`. "
-            "They need React 18 or 19 and Tailwind CSS v4. Refresh them "
-            "with `python3 scripts/pull-motion-brew.py`, then re-run "
+            f"- **{lib['library']}** ({lib['total']} items, "
+            f"{lib.get('license', 'see library README')}) under "
+            f"`Components/{folder}/`. Refresh with "
+            f"`{info.get('refresh', 'its pull script')}`, then re-run "
             "`python3 scripts/build-library.py`.\n")
+    if extras.get("shapefs_connected"):
+        lines.append(
+            "- **ShapeFS** file-workspace MCP is connected to Muse as "
+            "`custom.shapefs` (OAuth, read tools only; writes blocked "
+            "until approved) and verified 2026-12-12. Details in "
+            "know.md.\n")
     with open(os.path.join(OUT, "README.md"), "w") as fh:
+        fh.write("\n".join(lines))
+
+
+
+def write_components_index(libraries):
+    """Components/README.md — top index over every library."""
+    if not libraries:
+        return
+    lines = ["# Components\n"]
+    total = sum(lib["total"] for lib in libraries)
+    lines.append(
+        f"**{total} components and icons** across {len(libraries)} "
+        "libraries, arranged `Components/<Library>/<Category>/<item>/`. "
+        "Each item folder holds its source (where the license allows "
+        "redistribution), a README with what it does, example usage, "
+        "props and dependencies, and `metadata.json`. Full descriptions "
+        "for every item are in [../know.md](../know.md).\n")
+    lines.append("| Library | Items | Categories | License | Index |")
+    lines.append("|---|---:|---|---|---|")
+    for lib in libraries:
+        info = LIBRARY_INFO.get(lib.get("library"), {})
+        folder = info.get("folder", lib.get("library", ""))
+        cats = ", ".join(f"{c} {n}"
+                         for c, n in lib.get("categories", {}).items())
+        lines.append(
+            f"| {lib['library']} | {lib['total']} | {cats} | "
+            f"{lib.get('license', '')} | "
+            f"[{folder}/README.md]({folder}/README.md) |")
+    lines.append("")
+    lines.append(
+        "Refresh a library with its `scripts/pull-*.py`, then re-run "
+        "`python3 scripts/build-library.py` to regenerate know.md, "
+        "README.md and this index. Pull scripts fetch as data only: no "
+        "install commands are run and no third-party code is executed.\n")
+    os.makedirs(os.path.join(OUT, "Components"), exist_ok=True)
+    with open(os.path.join(OUT, "Components", "README.md"), "w") as fh:
         fh.write("\n".join(lines))
 
 

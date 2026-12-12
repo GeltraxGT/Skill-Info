@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pull all Motion Brew components into ~/workspace/skillInfor/Components/.
+"""Pull all Motion Brew components into ~/workspace/skillInfor/Components/Motion-Brew/.
 
 Fetches the catalogue from the public Motion Brew MCP server
 (https://motion-brew.com/mcp, no key, read-only) as data:
@@ -12,12 +12,12 @@ a file with a real-looking secret is excluded and reported (values are
 never printed).
 
 Layout written:
-  Components/<Category>/<slug>/<slug>.tsx   exact source as fetched
-  Components/<Category>/<slug>/README.md    description, props, usage
-  Components/<Category>/<slug>/metadata.json
-  Components/README.md                      index + setup
-  Components/LICENSE-Motion-Brew.md         MIT attribution
-  docs/components-manifest.json             machine-readable inventory
+  Components/Motion-Brew/<Category>/<slug>/<slug>.tsx   exact source as fetched
+  Components/Motion-Brew/<Category>/<slug>/README.md    description, props, usage
+  Components/Motion-Brew/<Category>/<slug>/metadata.json
+  Components/Motion-Brew/README.md                      index + setup
+  Components/Motion-Brew/LICENSE-Motion-Brew.md         MIT attribution
+  docs/components-motion-brew.json             machine-readable inventory
 
 Categories: the MCP list carries no category field, so the mapping below
 mirrors the site's own category lists (motion-brew.com bundle, read
@@ -40,7 +40,7 @@ import requests
 
 HOME = os.path.expanduser("~")
 OUT = os.path.join(HOME, "workspace", "skillInfor")
-COMPONENTS = os.path.join(OUT, "Components")
+COMPONENTS = os.path.join(OUT, "Components", "Motion-Brew")
 ENDPOINT = "https://motion-brew.com/mcp"
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -290,7 +290,7 @@ def components_readme(manifest):
         "those checks when editing.\n")
     lines.append("## Use a component\n")
     lines.append(
-        "Copy `Components/<Category>/<slug>/<slug>.tsx` into your project's "
+        "Copy `Components/Motion-Brew/<Category>/<slug>/<slug>.tsx` into your project's "
         "components folder, install the packages its README names, and wire "
         "it up from the usage example in that README. Sample Unsplash "
         "images in the files are demo placeholders; pass your own images "
@@ -392,7 +392,7 @@ def main():
             "slug": slug,
             "name": parsed["name"],
             "category": category,
-            "path": f"Components/{category}/{slug}",
+            "path": f"Components/Motion-Brew/{category}/{slug}",
             "blurb": item.get("blurb", ""),
             "description": parsed["description"],
             "trigger": parsed["trigger"] or item.get("trigger", ""),
@@ -411,6 +411,8 @@ def main():
     counts = {cat: sum(1 for m, _ in entries if m["category"] == cat)
               for cat in CATEGORIES}
     manifest = {
+        "library": "Motion Brew",
+        "license": "MIT",
         "generated": "scripts/pull-motion-brew.py",
         "source": "https://motion-brew.com/mcp",
         "server": mcp.server,
@@ -446,10 +448,10 @@ def main():
     with open(os.path.join(COMPONENTS, "LICENSE-Motion-Brew.md"), "w") as fh:
         fh.write(LICENSE_TEXT)
     os.makedirs(os.path.join(OUT, "docs"), exist_ok=True)
-    with open(os.path.join(OUT, "docs", "components-manifest.json"), "w") as fh:
+    with open(os.path.join(OUT, "docs", "components-motion-brew.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
         fh.write("\n")
-    print("wrote Components/, docs/components-manifest.json")
+    print("wrote Components/Motion-Brew/, docs/components-motion-brew.json")
 
 
 if __name__ == "__main__":
