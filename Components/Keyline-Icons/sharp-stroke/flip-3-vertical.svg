@@ -1,0 +1,4 @@
+<!-- Flip3Vertical (sharp-stroke) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M5 22L5 2M1.7071 18.7071L5 22L8.2929 18.7071M1.7071 5.2929L5 2L8.2929 5.2929M11 14L22 14L22 22ZM11 10L22 10L22 2Z" fill="none"/>
+</svg>
