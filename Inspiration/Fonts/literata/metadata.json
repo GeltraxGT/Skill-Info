@@ -1,0 +1,667 @@
+{
+ "slug": "literata",
+ "name": "Literata",
+ "category": "Serif",
+ "version": "3.021",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "TypeTogether"
+ ],
+ "publisher": null,
+ "tags": [
+  "Legible",
+  "Clean",
+  "Books"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 900.0,
+   "range_default": 270.0
+  },
+  {
+   "name": "Optical Size",
+   "property": "opsz",
+   "range_left": 7.0,
+   "range_right": 72.0,
+   "range_default": 7.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RC55MBXVWODRHHEMOV5KWOBKP6JCXVUG/2AJWQ4U6ZHLYACUWOG7ASG5HF54OJFQ6/VZ62GPD6XZVG3ELNIQNRH5LVCDCEM5YI"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LM73QGG6LOFJ52NUUZ4VHPYXIYEEMOKV/T7UMAIMTUUMG53QQQLNQGT2BYEFG4W26/GAIOLJL4B5TIMF2SYLMCPJCLJVDG2SFC"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/B65QZRGCRDY4UBOLQVTWSUBAU5ITCEVF/BDE5D4ZGL5YKVNZ5ER2WYDCTXDRYXN57/PBIQJW6SMGOXCPCKY64WETGO6PCUF4PW"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/J3AGS2Y2GRKXX5STTIYPCSUR6NUG5BJG/37CT5UGWXCYBFQGZUA67QSQQRICKU5QI/IX5LTG3ACRTWC52XA2C2ON37ZBGAT7X3"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IHLKAM5Y4A2ZS5VXTXDLUZ2LB6O2P4PX/F32SXKG5NHNNJSRTDSICFW37TANPANWQ/FXMZX7QWHFRRDZIX4HZHD46UTQPCLCSB"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TDFYGRKQUA4TSETCYNRKNETFKPBNU3AU/DKG5OWAXNQEQHSZ66TVJFNC6HZCEK6KZ/WM5LTV2SVHV3XC2IYYKCXKAZ25KN4G3B"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IBFCGT344NP5SQUYF42DDEAOKN56C2IG/D2QHZQNIHANTAW34AFSD2NBJHEYX6S2B/XSELBFGCSJHX4A3XZ7I72VVINBLWEVWY"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/V6ONISHHP5T7GLM5H5UXSNJEZSIFK4QC/SHIJNYLXGS2JEN4Q6TRPDHTMS6RDR7UZ/DJNP46EV7BIVEXI4MAKLA6AWAOMRYY7P"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/32KCKTSJFWGOE4WQ5GLW4JMMI35YU2PT/4SIAVD35GGOJI3WORMF6SCUSAF2KD3IT/73SWKBQ3Q3CBPP4OAQMI27UV27LPTUD5"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/63FSUWFVGWPLULF6UAP55KGXLNIQPSE4/LXCBNQOCGPAY4A6XS7R6G3Q4AUXP5PC7/PLOTXGKTFBWXDORATPCI6ANZSE7OAZSF"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WEXV4HCWGZB5DMGXDVOJJ2Y422K67IIF/DPNUP5KLI6F2DL6M5Y4P7IIMJYDB2DKJ/BYTTXLUEXBZFNUJKSRROFBQLFEVZCYND"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FKOGCBJDYVPQIXBVFQ5JQAOGMGO7HFR5/KKL7QDBKHZSGZD3LF5F4E3HGYL234WY2/ENT7CUPEY76XWHGFVYWAOICQIZHXJ6VH"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZAQDNYQEE2CZ72OT5VQMMB4OCJINRYVI/S5KBRU6FDHMNV3RVZVUS52DRGWENDDV4/JGPWUPY6NKPJC5VYR6ILJR4PRQI5SP6B"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LQI4JSMPGY5EWYQGTMJVBAQIBVDA7W2R/6NOIGJKN5TVP7GPZCSFGC6OUY6A7TYPO/VJ5TUNJIGSSUHFVF6EVVH3KUFRRL6SUR"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SFTFUEHDMATK6GHLKZFRVRCGK45PKISJ/ZAZUAIA3JXJD3AH4PI2RHQ5MG2XJOXYF/V2ZD27P6RUQ45O6K7QZWUFK7TP6RW2WE"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LZLITLR5PYUHI4R5RRDNXWFNP3NOALVG/4IN3TS5SGZJVC74XA3ERIEDRA5W25MFV/MN36PO43M7YVDVTW6THGBXDZE4G4O6QE"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/KN664EMG3NVEZG3VBPPRZPN5AQAGCY5X/MSM7FVKIBWW3Q6X65E2YJQPFW5MJY5WY/7EBS3IMYIOXQAIQHH3MHB5O6IEHHGXBJ"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/G5TSYBYOS3B2UHUZXCPMI5R7FGXNUXPL/CWSD2Y6M7FPLW3TO3UXBXG442WT5DJ7N/ZPETCLDQL2VLZBKMQ6BZVA7D3ULIYGJJ"
+  }
+ ],
+ "description": "<div>Literata is designed by <a href=\"http://www.type-together.com/\">TypeTogether</a>.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=literata@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/literata",
+ "page_url": "https://www.fontshare.com/fonts/literata",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/literata/",
+ "zip_size": 14428962,
+ "formats": {
+  "css": 1,
+  "eot": 18,
+  "md": 1,
+  "otf": 16,
+  "ttf": 20,
+  "txt": 1,
+  "woff": 18,
+  "woff2": 18
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Literata-VariableItalic.ttf",
+   "size": 981052,
+   "sha256": "c7822b71b2f25a7cda3a651d2afd457683ed4a3832f4d93f3d6334fd0f192efd"
+  },
+  {
+   "path": "Fonts/TTF/Literata-Variable.ttf",
+   "size": 1022716,
+   "sha256": "f5a87777d30271f9f0fdde050643a6c9a3807f0e901b48262477f20994364268"
+  },
+  {
+   "path": "Fonts/OTF/Literata-BlackItalic.otf",
+   "size": 208540,
+   "sha256": "b290087fe2294126154ce6f2fb64eea342329a3f6a55160d6e8999b2bdfd1a2b"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Black.otf",
+   "size": 211416,
+   "sha256": "e931801c02e9b559576f104535fad5f7bdbaab0e0a944e342933434114620f61"
+  },
+  {
+   "path": "Fonts/OTF/Literata-ExtraBoldItalic.otf",
+   "size": 211168,
+   "sha256": "304bb23b2068f88a9aa3747ca043c5751e87f79a0c0af1f929fa47935145c536"
+  },
+  {
+   "path": "Fonts/OTF/Literata-ExtraBold.otf",
+   "size": 213780,
+   "sha256": "df18b7594bffec80897016c68e6c51a4953a711911c23eb8bac24af49a75f6b6"
+  },
+  {
+   "path": "Fonts/OTF/Literata-BoldItalic.otf",
+   "size": 211884,
+   "sha256": "a374e6720b480147f1eec985f4e0c57cec490e07a7a0ca9f3a15aec6cf90cedf"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Bold.otf",
+   "size": 215076,
+   "sha256": "8679413e5fe74c082dcc488082efcd8d86ed0d0ed2fa9f927bb6bb5bdcfa51c9"
+  },
+  {
+   "path": "Fonts/OTF/Literata-SemiBoldItalic.otf",
+   "size": 211260,
+   "sha256": "11297a7f51e04b6217fe632af21b6539508aedba98e6e62f3bd70ac01f87de8c"
+  },
+  {
+   "path": "Fonts/OTF/Literata-SemiBold.otf",
+   "size": 214868,
+   "sha256": "b268e5f8cc4ce29410423ad478c910790d1dd3fc147a8406424e08bfa0076483"
+  },
+  {
+   "path": "Fonts/OTF/Literata-MediumItalic.otf",
+   "size": 210976,
+   "sha256": "2e6922ecea9caa853695ddec9edcdf0acc402766e24a304052e2216ab1ee0b4c"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Medium.otf",
+   "size": 214572,
+   "sha256": "fc1b6ebf7f4cca988ed7cc151cd18b83a102ca32bc8a792de1bcf5f8c9ea597e"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Italic.otf",
+   "size": 201876,
+   "sha256": "f1597d5f827f85e1a7ad7e39d258f45bf76d2ab6abb0f675c829cdbe63c92761"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Regular.otf",
+   "size": 207396,
+   "sha256": "a11037cc0044bbc058ecc5c962f8d955e49750d5d337db85702d761d142ce332"
+  },
+  {
+   "path": "Fonts/OTF/Literata-LightItalic.otf",
+   "size": 210652,
+   "sha256": "7f8f91372b0854b1adb6cc9d5fa2d97f8654741014041760d29fd854d6d5b0e1"
+  },
+  {
+   "path": "Fonts/OTF/Literata-Light.otf",
+   "size": 215260,
+   "sha256": "266eee34f03a58eabb5558d2a3d74d43b5fea2096e25387b0196a626c37e3c60"
+  },
+  {
+   "path": "Fonts/OTF/Literata-ExtraLightItalic.otf",
+   "size": 208280,
+   "sha256": "a84ea74e238e540f89d7e0c662a35e31556908eebd39d8ab2cb0e6eaf862e691"
+  },
+  {
+   "path": "Fonts/OTF/Literata-ExtraLight.otf",
+   "size": 211092,
+   "sha256": "85e6f7e0d8a7ab1fc62ab2b4d48997f2b836674c97cca48bf97662c0a738088e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-VariableItalic.eot",
+   "size": 981272,
+   "sha256": "3c5c28a45f4da8e87e1774a53cc93fafd8935fde703b0af070229623f07dba95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-VariableItalic.woff2",
+   "size": 404380,
+   "sha256": "ee0e1bcc3236dff439590a301e5a0c80eeaaf865bf88140fdba192804c5e6edb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-VariableItalic.woff",
+   "size": 124504,
+   "sha256": "dfe24e0fd0206b4498bcd3a62f226fe2e8ef2e2580089dbc6151006112e5cd8d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-VariableItalic.ttf",
+   "size": 981052,
+   "sha256": "c7822b71b2f25a7cda3a651d2afd457683ed4a3832f4d93f3d6334fd0f192efd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Variable.eot",
+   "size": 1022948,
+   "sha256": "26fafc3648d6c69bd5eb2509167c28a84a9613d133e1a1ee8dbcfd6857abbce8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Variable.woff2",
+   "size": 404452,
+   "sha256": "b8dfb5a4d3b5bdaf6369da8d6d93b646baa0a4e0e0f663d4249e8fae944889af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Variable.woff",
+   "size": 144736,
+   "sha256": "a376241b10a304f9bf2d1b5bba330bf328dea14f25ee912cb75982427c25c203"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Variable.ttf",
+   "size": 1022716,
+   "sha256": "f5a87777d30271f9f0fdde050643a6c9a3807f0e901b48262477f20994364268"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BlackItalic.eot",
+   "size": 208748,
+   "sha256": "c454dfeb2dad6e2c67e9ef82c0ea68fdfc6405292c6e9057d89fb1c3b73bdd2d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BlackItalic.woff2",
+   "size": 92564,
+   "sha256": "26b146737295cc21dbff66063a35e7c63566fd3f2bfc70a37b58a1a7272c7fad"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BlackItalic.woff",
+   "size": 119768,
+   "sha256": "5fe99454f54c5fc23c78975ddb4f9f1f35f99cd3c5c850b623360a2162c68f87"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BlackItalic.ttf",
+   "size": 380888,
+   "sha256": "9f2967bdf9051e22172387a19fadf09e5d569b802dfa46153625e72f0645f05a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Black.eot",
+   "size": 211612,
+   "sha256": "8b9d59a58f1e2d8784fc696b2a44d9f8f6dc44614b8d4965e9b25472530056aa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Black.woff2",
+   "size": 92704,
+   "sha256": "935717ac3a133392bbbf97deeb04b568d8f6a2ee87703745471b11c1c5390bfc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Black.woff",
+   "size": 121096,
+   "sha256": "4722fea32297f33a9c6718a630e51367fce6ff0bfaa9c7c78970a1c3cca07ebc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Black.ttf",
+   "size": 394776,
+   "sha256": "c5e48e5788163c8ac93eaf5c6cb50da366d061b1074977a18dd51805aaa9a353"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBoldItalic.eot",
+   "size": 211392,
+   "sha256": "e2ed584de255fd824c0c480348ea6d588be7cd20ab2dcab50b2fde70efef9176"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBoldItalic.woff2",
+   "size": 94444,
+   "sha256": "1733348ca7ec7189f7bbb6a9877d8cc6447ff361e07b4f051c03776721eaec23"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBoldItalic.woff",
+   "size": 121920,
+   "sha256": "0f89604ded4059eb1f8c35527c41cf00d13930bea3ac19e8721c4e0e728020f5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBoldItalic.ttf",
+   "size": 379632,
+   "sha256": "7647c8c1891ceaff2c604981e4942f09d24b41202a8725919dfcaefb3c47007b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBold.eot",
+   "size": 213992,
+   "sha256": "6d59a9f2483e707f3cdd0671a3698579566877b01d95b1be0e8c3245c6004fd9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBold.woff2",
+   "size": 94732,
+   "sha256": "e1782f3dc91c9f92a81f4207da0544c5040a5739bfade51491f2e9b99f316f24"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBold.woff",
+   "size": 123480,
+   "sha256": "5bf555d427180028411528ce67b76a949f71e58eec0cb1e988a5241e77900cb1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraBold.ttf",
+   "size": 393992,
+   "sha256": "08718dc4840711e8153608d286e1f997e83524bc69c3933812d25d4485cfcd70"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BoldItalic.eot",
+   "size": 212088,
+   "sha256": "2321d8aaf4b22127aa59d8dd0b6821d990a725c112ef0bf9e8bb6cce5c8a2900"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BoldItalic.woff2",
+   "size": 94372,
+   "sha256": "e1fd2cf800aff4ab3644d717ef8d16fbe5fb81a654cd89e72a5ae0ee339ba6de"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BoldItalic.woff",
+   "size": 121792,
+   "sha256": "bf21dcd7f51ba1c2ef56983db454c9153ac53597240d679c65bc34534a75da16"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-BoldItalic.ttf",
+   "size": 379832,
+   "sha256": "caaab79e6db6c03046a6f762ffdf5fe682e643d28f2eb94cb63a960c7081233b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Bold.eot",
+   "size": 215252,
+   "sha256": "635c42af621cb9b76f0fb9afee57625795bbbdd10ec2b3127fa6227892f9d49e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Bold.woff2",
+   "size": 94916,
+   "sha256": "ed807bd469e96fb6568d7304ac6e07048d8b03f5540d498d82821153e612802c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Bold.woff",
+   "size": 123984,
+   "sha256": "2719301d18a25c205bbfa1689c311b65db6f67d8705f0a2def2ec801d04b5a81"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Bold.ttf",
+   "size": 393132,
+   "sha256": "ae2e531292f681c6b871a908b362c74d2bbb0450287d99c9b2b79ac91e7d6f1e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBoldItalic.eot",
+   "size": 211480,
+   "sha256": "1a08cb7e88d5aa524c413488d388fc5277a1be7e39487ac7a218a77c8f31d974"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBoldItalic.woff2",
+   "size": 94104,
+   "sha256": "cc3a06d92626f062dec4591d89b5596a9a3851dd0965c2d1ea95fe2346217123"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBoldItalic.woff",
+   "size": 122052,
+   "sha256": "2c4397a63044bb4455b420a8b5b440cb0e926f608cf5946dbda9a7a13d0a62cf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBoldItalic.ttf",
+   "size": 379156,
+   "sha256": "fcdda65bdb439d825ca4c2c14071fc7b545168fd75cb3306cc23a93b707c9334"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBold.eot",
+   "size": 215076,
+   "sha256": "7227389080b80d4ab30fc083dc6dd4065b6badb3066f2979145e5b5e95f9a2bb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBold.woff2",
+   "size": 95040,
+   "sha256": "b4be8831b09c6ab2a099eda006029d101c754d4e364331c09eb6a690457c7eda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBold.woff",
+   "size": 124044,
+   "sha256": "a0e3a496203e82827eeaa758b7fc778f2d2abc6a528d578b9e5d5910ff36f8a2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-SemiBold.ttf",
+   "size": 392512,
+   "sha256": "6246abeff58e988aad5c99c1f18855cfad0d1dbbd1e423986487900450ecc9be"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-MediumItalic.eot",
+   "size": 211188,
+   "sha256": "5acd3765c67e2ef6869b3e8ce270cd40e04a8724c2ea71aaf8246fedc17dbe9b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-MediumItalic.woff2",
+   "size": 93680,
+   "sha256": "30d591d57728d258833d2a10898f68521ef7740ed51ae35651dfbd2f67e452f3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-MediumItalic.woff",
+   "size": 121420,
+   "sha256": "b2bdba2e05e864038b17b1bf7aa24bab43ee98de1484a9ef63e7e071ac2fc925"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-MediumItalic.ttf",
+   "size": 379076,
+   "sha256": "8069f0b16b89c780641571f07cff19d14e06d1b773b5f3920cbbc94c089e63e6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Medium.eot",
+   "size": 214772,
+   "sha256": "87ba0012ae80d4a9ed240c18f0d55c72e9740c9593c06b622c31ab930f905262"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Medium.woff2",
+   "size": 95068,
+   "sha256": "e4370320ac71172637cdee10a4196e34016197aa19c5707771f5979f78d5f807"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Medium.woff",
+   "size": 124012,
+   "sha256": "bf9735ca188b073eda3c67d5e684565a760cbc2931ef4a3c349db424640b6cea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Medium.ttf",
+   "size": 391640,
+   "sha256": "ed5a1dd7a014404e2eb44cf27bc4fe4758578b033fefb6b7043f780fd1b86c25"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Italic.eot",
+   "size": 202060,
+   "sha256": "1b6a1a224b2937c8bed88aa9b7cfc05fa96368ce2da42a04be211aacfbdca9de"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Italic.woff2",
+   "size": 88776,
+   "sha256": "aacab9859542d6c24ebee4df212c17a9f6dbc9f33268e99f76dbd3fbd56767f2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Italic.woff",
+   "size": 114628,
+   "sha256": "1ece49a8b7d91b1bef96bf85f5e5271522ef17f7b73499c460488105b2e94304"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Italic.ttf",
+   "size": 373284,
+   "sha256": "02f503a4916ce8dfd8dd41578255f48767ff73efda019ae7a89961db812f22c5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Regular.eot",
+   "size": 207584,
+   "sha256": "026c4849f0bdd7316d0602063529cafe86e57dce2661c22e70e51830ecf50da7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Regular.woff2",
+   "size": 90116,
+   "sha256": "ee7a526c88ca0ce14482709f0867082784ec62bfbb7f5ff07ff1c71a39990755"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Regular.woff",
+   "size": 116680,
+   "sha256": "eadc31e126af30c800c5485f71aafcefd108dc315f5a042d1e500ce98b1f7834"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Regular.ttf",
+   "size": 387436,
+   "sha256": "52de1adbcd522ddcb1c6a56ed8d76636b1c2dd58246b7d827ddd8cb33b4cbfce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-LightItalic.eot",
+   "size": 210860,
+   "sha256": "40a558060dcd689a9f9d3a145df171ae8d1c97f5283fc1763ae90b0693136c15"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-LightItalic.woff2",
+   "size": 92564,
+   "sha256": "768944acb127d987758e5ce04e3c729d600528a0c1dfd1f63f014edfe6e76213"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-LightItalic.woff",
+   "size": 119188,
+   "sha256": "a5384f8ded0e78c2de0335d9250181cc38758201731a5d44d5e51777ca3a58ab"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-LightItalic.ttf",
+   "size": 378196,
+   "sha256": "0a819bbbfda70edfc553de2dc6abd095e482856c70df9cf929f2ee76cf7a35c4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Light.eot",
+   "size": 215456,
+   "sha256": "92ed8386b7bd2b4ae74b7a3ec91bb8cd22efa75b5137e512bcbebc882bde1dd8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Light.woff2",
+   "size": 93820,
+   "sha256": "3951621ce2ae60aedd96a05bab49633ab92c717b2e3249ff5c106f5194ec9330"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Light.woff",
+   "size": 122776,
+   "sha256": "7898b2eb2ae812412f11f27258be43bdd767a3c6f4b5e9b72d834a5249510a63"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-Light.ttf",
+   "size": 393208,
+   "sha256": "c993b7a8c96300634bd518b85b80b31697a233f20a0073b6d89558e31437275d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLightItalic.eot",
+   "size": 208508,
+   "sha256": "119a4ce8b78bbd277e6593cf24aa1997a4182d0b57626a8849a957dd25556a95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLightItalic.woff2",
+   "size": 90496,
+   "sha256": "86117d9df3a478a99e0242c7f66430b5d24fda7cac3b5a207ec0ea90cede6c14"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLightItalic.woff",
+   "size": 117608,
+   "sha256": "ced17e814836ca8102396220a9108663a37b1ae4886d6197e76c78951f2d3157"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLightItalic.ttf",
+   "size": 378044,
+   "sha256": "41cdf7529f75f8c015a0a66cf34aba92c1dfc201dc256fe525c8b3ae720602be"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLight.eot",
+   "size": 211308,
+   "sha256": "a367b096554e03a5d34930bee69df00e5051a91e3edac4d34c274439f63eaac0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLight.woff2",
+   "size": 91876,
+   "sha256": "79c28449a0407791f16ceac1f654f8217ccc572a87211806729cc05b01190f9d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLight.woff",
+   "size": 118756,
+   "sha256": "79efc5b684ef65b0b1583dbf8c090dfe413727ae21fecd5ac882bcbe6bee02bc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Literata-ExtraLight.ttf",
+   "size": 396388,
+   "sha256": "f393496e8a1bb3360429ddb085fe90432f2a952e7878414450bac509614c0071"
+  },
+  {
+   "path": "Fonts/WEB/css/literata.css",
+   "size": 6639,
+   "sha256": "28aba7f8c4037cbfb28809475c7639226ff7682ad521dda3a1603f8a16ead0c8"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1260,
+   "sha256": "57b39863c8d8a2cee872e1b31131c92891135fa44bfc62fd5353ec9d9d9673be"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4205,
+   "sha256": "43ed948707be55f1d35585352ed6cb06b8f99e0a4c6e656ff6ed58b3a33266a6"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/literata/"
+}
