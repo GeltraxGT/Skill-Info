@@ -1,0 +1,32 @@
+/**
+ * LayerMask (duotone) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { LayerMask } from "@keyline-icons/react/duotone"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function LayerMask({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M12 3L19 3C21.2092 3 23 4.7908 23 7L23 17C23 19.2092 21.2092 21 19 21L5 21C2.7908 21 1 19.2092 1 17L1 7C1 4.7908 2.7908 3 5 3Z" fill="currentColor" fillOpacity={0.4} stroke="none" />
+      <path d="M12 8C14.2091 8 16 9.7909 16 12C16 14.2091 14.2091 16 12 16C9.7909 16 8 14.2091 8 12C8 9.7909 9.7909 8 12 8Z" />
+    </svg>
+  );
+}
+
+export default LayerMask;
