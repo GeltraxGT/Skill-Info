@@ -1,0 +1,83 @@
+@theme {
+  --color-machine-bg: oklch(var(--machine-bg));
+  --color-machine-panel: oklch(var(--machine-panel));
+  --color-machine-panel-raised: oklch(var(--machine-panel-raised));
+  --color-machine-fg: oklch(var(--machine-fg));
+  --color-machine-fg-muted: oklch(var(--machine-fg-muted));
+  --color-machine-fg-subtle: oklch(var(--machine-fg-subtle));
+  --color-machine-border: oklch(var(--machine-border));
+  --color-machine-rule: oklch(var(--machine-rule));
+  --color-machine-inverse: oklch(var(--machine-inverse));
+  --color-machine-inverse-fg: oklch(var(--machine-inverse-fg));
+
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out-fluid: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-in-quart: cubic-bezier(0.895, 0.03, 0.685, 0.22);
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 8px, 0);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+}
+
+:root {
+  --machine-bg: 2.8% 0 0;
+  --machine-panel: 4.4% 0 0;
+  --machine-panel-raised: 7.2% 0 0;
+  --machine-fg: 98% 0 0;
+  --machine-fg-muted: 88% 0 0;
+  --machine-fg-subtle: 72% 0 0;
+  --machine-border: 100% 0 0 / 0.22;
+  --machine-rule: 100% 0 0 / 0.3;
+  --machine-inverse: 96% 0 0;
+  --machine-inverse-fg: 8% 0 0;
+
+  --machine-font-size-base: 0.95rem;
+  --machine-line-height-base: 1.7;
+  --machine-heading-weight: 640;
+  --machine-code-size: 0.84rem;
+  --machine-content-max: 76ch;
+  --machine-section-gap: 2.5rem;
+  --machine-block-gap: 1rem;
+  --machine-rail-offset: clamp(0.9rem, 2vw, 1.45rem);
+}
+
+.dark {
+  --machine-bg: 2.8% 0 0;
+  --machine-panel: 4.4% 0 0;
+  --machine-panel-raised: 7.2% 0 0;
+  --machine-fg: 98% 0 0;
+  --machine-fg-muted: 88% 0 0;
+  --machine-fg-subtle: 72% 0 0;
+  --machine-border: 100% 0 0 / 0.22;
+  --machine-rule: 100% 0 0 / 0.3;
+  --machine-inverse: 96% 0 0;
+  --machine-inverse-fg: 8% 0 0;
+
+  --machine-font-size-base: 0.95rem;
+  --machine-line-height-base: 1.7;
+  --machine-heading-weight: 640;
+  --machine-code-size: 0.84rem;
+  --machine-content-max: 76ch;
+  --machine-section-gap: 2.5rem;
+  --machine-block-gap: 1rem;
+  --machine-rail-offset: clamp(0.9rem, 2vw, 1.45rem);
+}
+
+@custom-variant hover-only (@media (hover: hover));
+
+@utility focus-ring {
+  outline: 2px solid var(--color-ring, oklch(55% 0.016 286));
+  outline-offset: 2px;
+}
+
+@utility no-highlight {
+  -webkit-tap-highlight-color: transparent;
+}

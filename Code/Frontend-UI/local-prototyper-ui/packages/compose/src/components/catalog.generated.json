@@ -1,0 +1,1056 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "Prototyper UI compose component catalog",
+  "components": {
+    "Accordion": {
+      "description": "A collapsible accordion with expandable sections",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          title: z.string().describe(\"Header text for the accordion item\"),\n          value: z.string().describe(\"Unique identifier for the item\"),\n        }),\n      )\n      .describe(\"Accordion items\"),\n    type: z\n      .enum([\"single\", \"multiple\"])\n      .optional()\n      .describe(\"Whether one or multiple items can be open at once\"),\n    collapsible: z\n      .boolean()\n      .optional()\n      .describe(\"Whether an open item can be collapsed\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "title": "What is your refund policy?",
+            "value": "refund"
+          },
+          {
+            "title": "How do I contact support?",
+            "value": "support"
+          },
+          {
+            "title": "Can I change my plan?",
+            "value": "plan"
+          }
+        ],
+        "type": "single",
+        "collapsible": true
+      }
+    },
+    "AlertDialog": {
+      "description": "A modal confirmation dialog that requires user acknowledgment. Used for destructive or important actions.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().describe(\"Dialog heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Explanatory text below the title\"),\n    action: z.string().describe(\"Action button text (e.g. 'Delete', 'Confirm')\"),\n    cancel: z\n      .string()\n      .optional()\n      .describe(\"Cancel button text (defaults to 'Cancel')\"),\n    variant: z\n      .enum([\"default\", \"destructive\"])\n      .optional()\n      .describe(\"Visual style of the action button\"),\n    openPath: z\n      .string()\n      .describe(\"State path (JSON Pointer) for the open/close boolean\"),\n  })"
+      },
+      "events": ["confirm", "cancel"],
+      "slots": [],
+      "example": {
+        "title": "Are you sure?",
+        "description": "This action cannot be undone.",
+        "action": "Delete",
+        "cancel": "Cancel",
+        "variant": "destructive",
+        "openPath": "/confirmOpen"
+      }
+    },
+    "Alert": {
+      "description": "An alert banner for displaying important messages with variant-based styling",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().describe(\"Alert heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    variant: z\n      .enum([\"default\", \"destructive\", \"success\", \"warning\", \"info\"])\n      .optional()\n      .describe(\"Visual style variant controlling color and icon\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "title": "Heads up!",
+        "variant": "info"
+      }
+    },
+    "Autocomplete": {
+      "description": "Searchable input with suggestions",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional(),\n    placeholder: z.string().optional(),\n    options: z.array(\n      z.object({\n        label: z.string(),\n        value: z.string(),\n      }),\n    ),\n    value: z.string().optional(),\n    disabled: z.boolean().optional(),\n  })"
+      },
+      "events": [
+        {
+          "name": "change",
+          "description": "Selection changes",
+          "payload": "{ value: string }"
+        },
+        {
+          "name": "focus",
+          "description": "Input focused",
+          "payload": "{}"
+        },
+        {
+          "name": "blur",
+          "description": "Input blurred",
+          "payload": "{}"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "label": "Assignee",
+        "placeholder": "Search teammates…",
+        "options": [
+          {
+            "label": "Ada",
+            "value": "ada"
+          },
+          {
+            "label": "Grace",
+            "value": "grace"
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use for long static lists. Do NOT use when free text is required.",
+      "usageContext": {
+        "whenToUse": "Use for quick search-and-select fields with typeahead suggestions."
+      }
+    },
+    "Avatar": {
+      "description": "A circular avatar displaying a user image or fallback initials",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    src: z.string().optional().describe(\"URL of the avatar image\"),\n    fallback: z\n      .string()\n      .describe(\"Fallback text shown when image is unavailable (typically initials)\"),\n    alt: z.string().optional().describe(\"Alt text for the avatar image\"),\n    size: z\n      .enum([\"sm\", \"default\", \"lg\"])\n      .optional()\n      .describe(\"Avatar size\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "fallback": "JD",
+        "size": "default"
+      }
+    },
+    "Badge": {
+      "description": "A small label for status, categories, or counts",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    text: z.string().describe(\"Badge text content\"),\n    variant: z\n      .enum([\"default\", \"secondary\", \"destructive\", \"outline\"])\n      .optional()\n      .describe(\"Visual style variant\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "text": "New",
+        "variant": "default"
+      }
+    },
+    "Breadcrumb": {
+      "description": "Path trail for nested pages",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z.array(\n      z.object({\n        label: z.string(),\n        href: z.string().optional(),\n      }),\n    ),\n    separator: z.string().optional(),\n  })"
+      },
+      "events": [
+        {
+          "name": "navigate",
+          "description": "Item selected",
+          "payload": "{ href?: string, label: string }"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "Docs",
+            "href": "/docs"
+          },
+          {
+            "label": "Components",
+            "href": "/docs/components"
+          },
+          {
+            "label": "Breadcrumb"
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use as primary navigation. Do NOT show overly deep trails.",
+      "usageContext": {
+        "whenToUse": "Use to show the current path inside nested docs, settings, or app views."
+      }
+    },
+    "Button": {
+      "description": "A clickable button that triggers actions",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().describe(\"Button text content\"),\n    variant: z\n      .enum([\n        \"default\",\n        \"destructive\",\n        \"outline\",\n        \"secondary\",\n        \"ghost\",\n        \"link\",\n        \"primary-soft\",\n        \"destructive-soft\",\n        \"success\",\n        \"warning\",\n      ])\n      .optional()\n      .describe(\"Visual style variant\"),\n    size: z\n      .enum([\"default\", \"xs\", \"sm\", \"lg\", \"icon\"])\n      .optional()\n      .describe(\"Button size\"),\n    disabled: z.boolean().optional().describe(\"Whether the button is disabled\"),\n    isPending: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the button shows a loading spinner\"),\n  })"
+      },
+      "events": ["press"],
+      "slots": [],
+      "example": {
+        "label": "Click me",
+        "variant": "default"
+      }
+    },
+    "Card": {
+      "description": "A container card with optional header and content sections",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().optional().describe(\"Card header title\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Card header description\"),\n    variant: z\n      .enum([\"default\", \"secondary\", \"tertiary\", \"elevated\", \"transparent\"])\n      .optional()\n      .describe(\"Visual style variant controlling background, border, and shadow\"),\n    interactive: z\n      .boolean()\n      .optional()\n      .describe(\"When true, adds hover lift and press effects\"),\n    className: z.string().optional().describe(\"Additional CSS classes\"),\n  })"
+      },
+      "events": [],
+      "slots": ["content"],
+      "example": {
+        "title": "Welcome",
+        "description": "Get started with your dashboard",
+        "variant": "default"
+      }
+    },
+    "CheckboxGroup": {
+      "description": "A group of checkboxes for selecting multiple values",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the checkbox group\"),\n    options: z\n      .array(\n        z.object({\n          label: z.string(),\n          value: z.string(),\n        }),\n      )\n      .describe(\"Checkbox options to display\"),\n    value: z\n      .array(z.string())\n      .optional()\n      .describe(\"Currently selected values\"),\n    orientation: z\n      .enum([\"vertical\", \"horizontal\"])\n      .optional()\n      .describe(\"Layout orientation of the checkboxes\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the checkbox group is disabled\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "label": "Interests",
+        "options": [
+          {
+            "label": "Design",
+            "value": "design"
+          },
+          {
+            "label": "Development",
+            "value": "dev"
+          },
+          {
+            "label": "Marketing",
+            "value": "marketing"
+          }
+        ],
+        "value": ["design"]
+      }
+    },
+    "Checkbox": {
+      "description": "A checkbox toggle for boolean values",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed next to the checkbox\"),\n    checked: z.boolean().optional().describe(\"Whether the checkbox is checked\"),\n    disabled: z.boolean().optional().describe(\"Whether the checkbox is disabled\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "label": "I agree to the terms",
+        "checked": false
+      }
+    },
+    "Collapsible": {
+      "description": "A collapsible section with a trigger button to show/hide content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().describe(\"Text displayed on the trigger button\"),\n    open: z.boolean().optional().describe(\"Whether the content is visible\"),\n  })"
+      },
+      "events": ["toggle"],
+      "slots": [],
+      "example": {
+        "title": "Show details",
+        "open": false
+      }
+    },
+    "ColorPicker": {
+      "description": "Color field with picker controls",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional(),\n    value: z.string().optional(),\n    showAlpha: z.boolean().optional(),\n    showInput: z.boolean().optional(),\n  })"
+      },
+      "events": [
+        {
+          "name": "change",
+          "description": "Color changes",
+          "payload": "{ value: string }"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "label": "Brand color",
+        "value": "#6366f1",
+        "showInput": true
+      },
+      "negativeGuidance": "Do NOT use for simple preset-only choices. Do NOT hide the current color value.",
+      "usageContext": {
+        "whenToUse": "Use when people must pick or fine-tune a color value."
+      }
+    },
+    "ContextMenu": {
+      "description": "A context menu that appears on right-click. Displays a list of actions at the cursor position.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Item display text\"),\n          value: z.string().optional().describe(\"Item value for selection events\"),\n          shortcut: z.string().optional().describe(\"Keyboard shortcut hint\"),\n          variant: z\n            .enum([\"default\", \"destructive\"])\n            .optional()\n            .describe(\"Visual style\"),\n          disabled: z.boolean().optional().describe(\"Whether item is disabled\"),\n          type: z\n            .enum([\"item\", \"separator\", \"label\"])\n            .optional()\n            .describe(\"Item type\"),\n        }),\n      )\n      .describe(\"Menu items to display\"),\n  })"
+      },
+      "events": ["select"],
+      "slots": ["content"],
+      "example": {
+        "items": [
+          {
+            "label": "Copy",
+            "value": "copy"
+          },
+          {
+            "label": "Paste",
+            "value": "paste"
+          },
+          {
+            "type": "separator",
+            "label": ""
+          },
+          {
+            "label": "Delete",
+            "value": "delete",
+            "variant": "destructive"
+          }
+        ]
+      }
+    },
+    "Dialog": {
+      "description": "A modal dialog or side sheet overlay. Open/close is controlled via a state binding path.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().describe(\"Dialog heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    openPath: z\n      .string()\n      .describe(\"State path (JSON Pointer) for the open/close boolean\"),\n    side: z\n      .enum([\"top\", \"bottom\", \"left\", \"right\"])\n      .optional()\n      .describe(\n        \"When set, renders as a sheet/drawer anchored to this edge instead of a centered modal\"\n      ),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "title": "Confirm action",
+        "openPath": "/dialogOpen"
+      }
+    },
+    "Drawer": {
+      "description": "A slide-in panel/sheet with a drag handle indicator. Opens from any edge of the screen.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().optional().describe(\"Drawer heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    side: z\n      .enum([\"top\", \"bottom\", \"left\", \"right\"])\n      .optional()\n      .describe(\"Edge from which the drawer slides in (defaults to 'bottom')\"),\n    openPath: z\n      .string()\n      .describe(\"State path (JSON Pointer) for the open/close boolean\"),\n  })"
+      },
+      "events": ["open", "close"],
+      "slots": ["content"],
+      "example": {
+        "title": "Settings",
+        "openPath": "/drawerOpen",
+        "side": "bottom"
+      }
+    },
+    "Field": {
+      "description": "A universal field wrapper that renders a label, description, and error message around content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the field\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Help text displayed below the label\"),\n    error: z\n      .string()\n      .optional()\n      .describe(\"Error message displayed below the content\"),\n    invalid: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the field is in an invalid state\"),\n  })"
+      },
+      "events": [],
+      "slots": ["content"],
+      "example": null
+    },
+    "Fieldset": {
+      "description": "A fieldset for grouping related form fields with an optional legend",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    legend: z.string().optional().describe(\"Legend text displayed at the top of the fieldset\"),\n    disabled: z.boolean().optional().describe(\"Whether the fieldset and all its children are disabled\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "legend": "Personal Information"
+      }
+    },
+    "Form": {
+      "description": "A form container that handles submission",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({})"
+      },
+      "events": ["submit"],
+      "slots": [],
+      "example": {}
+    },
+    "Heading": {
+      "description": "A heading element for section titles and page structure",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    text: z.string().describe(\"The heading text content\"),\n    level: z\n      .number()\n      .int()\n      .min(1)\n      .max(6)\n      .optional()\n      .describe(\"Heading level from 1 (largest) to 6 (smallest), defaults to 2\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "text": "Section Title",
+        "level": 2
+      }
+    },
+    "InputGroup": {
+      "description": "A text input with optional prefix and suffix text addons",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    value: z.string().optional().describe(\"Controlled input value\"),\n    placeholder: z\n      .string()\n      .optional()\n      .describe(\"Placeholder text\"),\n    prefix: z\n      .string()\n      .optional()\n      .describe(\"Text addon displayed before the input\"),\n    suffix: z\n      .string()\n      .optional()\n      .describe(\"Text addon displayed after the input\"),\n    type: z\n      .enum([\"text\", \"email\", \"password\", \"number\", \"search\", \"tel\", \"url\"])\n      .optional()\n      .describe(\"Input type\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the input is disabled\"),\n    size: z\n      .enum([\"sm\", \"default\", \"lg\"])\n      .optional()\n      .describe(\"Size of the input group\"),\n  })"
+      },
+      "events": ["change", "focus", "blur"],
+      "slots": [],
+      "example": {
+        "placeholder": "Amount",
+        "prefix": "$",
+        "suffix": ".00"
+      }
+    },
+    "Input": {
+      "description": "A text input field for user data entry",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the input\"),\n    name: z.string().optional().describe(\"Field name for form submission\"),\n    placeholder: z.string().optional().describe(\"Placeholder text\"),\n    type: z\n      .enum([\"text\", \"email\", \"password\", \"number\", \"search\", \"tel\", \"url\"])\n      .optional()\n      .describe(\"Input type\"),\n    disabled: z.boolean().optional().describe(\"Whether the input is disabled\"),\n    readOnly: z.boolean().optional().describe(\"Whether the input is read-only\"),\n    value: z.string().optional().describe(\"Controlled input value\"),\n  })"
+      },
+      "events": ["change", "focus", "blur", "submit"],
+      "slots": [],
+      "example": {
+        "label": "Name",
+        "placeholder": "Enter your name…",
+        "type": "text"
+      }
+    },
+    "Label": {
+      "description": "A text label for form fields",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    text: z.string().describe(\"The label text content\"),\n    htmlFor: z.string().optional().describe(\"The id of the form element this label is associated with\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "text": "Email address"
+      }
+    },
+    "Menu": {
+      "description": "A dropdown menu triggered by a button click. Displays a list of actions or options.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    trigger: z.string().describe(\"Text displayed on the trigger button\"),\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Item display text\"),\n          value: z.string().optional().describe(\"Item value for selection events\"),\n          shortcut: z.string().optional().describe(\"Keyboard shortcut hint\"),\n          variant: z\n            .enum([\"default\", \"destructive\"])\n            .optional()\n            .describe(\"Visual style\"),\n          disabled: z.boolean().optional().describe(\"Whether item is disabled\"),\n          type: z\n            .enum([\"item\", \"separator\", \"label\"])\n            .optional()\n            .describe(\"Item type\"),\n        }),\n      )\n      .describe(\"Menu items to display\"),\n  })"
+      },
+      "events": ["select"],
+      "slots": [],
+      "example": {
+        "trigger": "Options",
+        "items": [
+          {
+            "label": "Edit",
+            "value": "edit"
+          },
+          {
+            "label": "Duplicate",
+            "value": "duplicate"
+          },
+          {
+            "type": "separator",
+            "label": ""
+          },
+          {
+            "label": "Delete",
+            "value": "delete",
+            "variant": "destructive"
+          }
+        ]
+      }
+    },
+    "Menubar": {
+      "description": "A horizontal menu bar with dropdown menus",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    menus: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Menu trigger label\"),\n          items: z\n            .array(\n              z.object({\n                label: z.string().describe(\"Menu item text\"),\n                value: z.string().optional().describe(\"Item value\"),\n                shortcut: z\n                  .string()\n                  .optional()\n                  .describe(\"Keyboard shortcut hint\"),\n                type: z\n                  .enum([\"item\", \"separator\", \"label\"])\n                  .optional()\n                  .describe(\"Item type\"),\n                disabled: z\n                  .boolean()\n                  .optional()\n                  .describe(\"Whether the item is disabled\"),\n                variant: z\n                  .enum([\"default\", \"destructive\"])\n                  .optional()\n                  .describe(\"Item color variant\"),\n              }),\n            )\n            .describe(\"Menu items\"),\n        }),\n      )\n      .describe(\"Menu definitions\"),\n  })"
+      },
+      "events": ["select"],
+      "slots": [],
+      "example": {
+        "menus": [
+          {
+            "label": "File",
+            "items": [
+              {
+                "label": "New",
+                "value": "new"
+              },
+              {
+                "label": "Open",
+                "value": "open"
+              },
+              {
+                "type": "separator",
+                "label": ""
+              },
+              {
+                "label": "Save",
+                "value": "save"
+              }
+            ]
+          },
+          {
+            "label": "Edit",
+            "items": [
+              {
+                "label": "Undo",
+                "value": "undo",
+                "shortcut": "⌘Z"
+              },
+              {
+                "label": "Redo",
+                "value": "redo",
+                "shortcut": "⌘⇧Z"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "Meter": {
+      "description": "A meter gauge indicating a value within a known range",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    value: z.number().describe(\"Current meter value\"),\n    min: z.number().optional().describe(\"Minimum value (default 0)\"),\n    max: z.number().optional().describe(\"Maximum value (default 100)\"),\n    label: z.string().optional().describe(\"Label displayed above the meter\"),\n    color: z\n      .enum([\"default\", \"success\", \"warning\", \"destructive\", \"info\"])\n      .optional()\n      .describe(\"Color variant of the meter fill\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "value": 75,
+        "label": "Storage",
+        "color": "warning",
+        "max": 100
+      }
+    },
+    "NavigationMenu": {
+      "description": "A horizontal navigation menu with optional dropdown panels",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Navigation link text\"),\n          href: z.string().optional().describe(\"Link URL\"),\n          active: z\n            .boolean()\n            .optional()\n            .describe(\"Whether this is the active item\"),\n          children: z\n            .array(\n              z.object({\n                label: z.string().describe(\"Sub-item label\"),\n                href: z.string().optional().describe(\"Sub-item URL\"),\n                description: z\n                  .string()\n                  .optional()\n                  .describe(\"Sub-item description\"),\n              }),\n            )\n            .optional()\n            .describe(\"Sub-navigation items shown in dropdown\"),\n        }),\n      )\n      .describe(\"Navigation items\"),\n  })"
+      },
+      "events": ["navigate"],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "Home",
+            "href": "/",
+            "active": true
+          },
+          {
+            "label": "Products",
+            "children": [
+              {
+                "label": "Widget",
+                "href": "/widget",
+                "description": "A useful widget"
+              },
+              {
+                "label": "Gadget",
+                "href": "/gadget",
+                "description": "An amazing gadget"
+              }
+            ]
+          },
+          {
+            "label": "About",
+            "href": "/about"
+          }
+        ]
+      }
+    },
+    "NumberField": {
+      "description": "A numeric input with increment and decrement buttons",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the input\"),\n    value: z.number().optional().describe(\"Controlled numeric value\"),\n    min: z.number().optional().describe(\"Minimum allowed value\"),\n    max: z.number().optional().describe(\"Maximum allowed value\"),\n    step: z.number().optional().describe(\"Step increment for buttons\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the field is disabled\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "label": "Quantity",
+        "value": 1,
+        "min": 0,
+        "max": 99,
+        "step": 1
+      }
+    },
+    "Popover": {
+      "description": "A floating panel that appears when clicking a trigger button",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    trigger: z.string().describe(\"Text displayed on the trigger button\"),\n    side: z\n      .enum([\"top\", \"bottom\", \"left\", \"right\"])\n      .optional()\n      .describe(\"Side of the trigger where the content appears\"),\n    align: z\n      .enum([\"start\", \"center\", \"end\"])\n      .optional()\n      .describe(\"Alignment of the content relative to the trigger\"),\n  })"
+      },
+      "events": ["open", "close"],
+      "slots": [],
+      "example": {
+        "trigger": "Open popover",
+        "side": "bottom",
+        "align": "center"
+      }
+    },
+    "PreviewCard": {
+      "description": "A card that appears on hover to show a preview of linked content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    trigger: z.string().describe(\"Text displayed as the hover trigger\"),\n    side: z\n      .enum([\"top\", \"bottom\"])\n      .optional()\n      .describe(\"Side of the trigger where the card appears\"),\n    align: z\n      .enum([\"start\", \"center\", \"end\"])\n      .optional()\n      .describe(\"Alignment of the card relative to the trigger\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "trigger": "Hover me",
+        "side": "bottom",
+        "align": "center"
+      }
+    },
+    "Progress": {
+      "description": "A progress bar indicating completion status",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    value: z.number().min(0).max(100).describe(\"Progress value from 0 to 100\"),\n    label: z.string().optional().describe(\"Label displayed above the progress bar\"),\n    color: z\n      .enum([\"default\", \"success\", \"warning\", \"destructive\", \"info\"])\n      .optional()\n      .describe(\"Color variant of the progress fill\"),\n    size: z\n      .enum([\"sm\", \"md\", \"lg\", \"xl\"])\n      .optional()\n      .describe(\"Height of the progress bar\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "value": 65,
+        "label": "Upload progress",
+        "color": "default",
+        "size": "md"
+      }
+    },
+    "RadioGroup": {
+      "description": "A group of radio buttons for selecting a single option from a list",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label for the radio group fieldset\"),\n    options: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Display label for the option\"),\n          value: z.string().describe(\"Value of the option\"),\n        }),\n      )\n      .describe(\"Available radio options\"),\n    value: z.string().optional().describe(\"Currently selected value (bindable)\"),\n    orientation: z\n      .enum([\"vertical\", \"horizontal\"])\n      .optional()\n      .describe(\"Layout direction of the radio buttons\"),\n    disabled: z.boolean().optional().describe(\"Whether the radio group is disabled\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "label": "Select a plan",
+        "options": [
+          {
+            "label": "Free",
+            "value": "free"
+          },
+          {
+            "label": "Pro",
+            "value": "pro"
+          },
+          {
+            "label": "Enterprise",
+            "value": "enterprise"
+          }
+        ],
+        "value": "free"
+      }
+    },
+    "ResizablePanel": {
+      "description": "Adjustable split panels",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    direction: z.enum([\"horizontal\", \"vertical\"]).optional(),\n    panels: z.array(\n      z.object({\n        defaultSize: z.number(),\n        minSize: z.number().optional(),\n        maxSize: z.number().optional(),\n      }),\n    ),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "direction": "horizontal",
+        "panels": [
+          {
+            "defaultSize": 35,
+            "minSize": 20
+          },
+          {
+            "defaultSize": 65,
+            "minSize": 30
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use on cramped mobile layouts. Do NOT rely on resizing for critical content.",
+      "usageContext": {
+        "whenToUse": "Use when adjacent panes need adjustable space.",
+        "isContainer": true
+      }
+    },
+    "ScrollArea": {
+      "description": "A scrollable container with styled scrollbars for overflowing content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    orientation: z\n      .enum([\"vertical\", \"horizontal\", \"both\"])\n      .optional()\n      .describe(\"Scroll direction\"),\n    className: z\n      .string()\n      .optional()\n      .describe(\"Additional CSS classes for the container\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "orientation": "vertical"
+      }
+    },
+    "SegmentedControl": {
+      "description": "A row of segments in a pill container for selecting one option from a group",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Display text for the segment\"),\n          value: z.string().describe(\"Value of the segment\"),\n        }),\n      )\n      .describe(\"List of segment options\"),\n    value: z\n      .string()\n      .optional()\n      .describe(\"Currently selected segment value\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "Day",
+            "value": "day"
+          },
+          {
+            "label": "Week",
+            "value": "week"
+          },
+          {
+            "label": "Month",
+            "value": "month"
+          }
+        ],
+        "value": "week"
+      }
+    },
+    "Select": {
+      "description": "A dropdown select field for choosing from a list of options",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the select\"),\n    placeholder: z.string().optional().describe(\"Placeholder text when no value is selected\"),\n    options: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Display text for the option\"),\n          value: z.string().describe(\"Value of the option\"),\n        }),\n      )\n      .describe(\"List of selectable options\"),\n    value: z.string().optional().describe(\"Currently selected value\"),\n    disabled: z.boolean().optional().describe(\"Whether the select is disabled\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+      },
+      "events": ["change", "blur"],
+      "slots": [],
+      "example": {
+        "label": "Country",
+        "placeholder": "Select a country…",
+        "options": [
+          {
+            "label": "United States",
+            "value": "us"
+          },
+          {
+            "label": "Canada",
+            "value": "ca"
+          },
+          {
+            "label": "United Kingdom",
+            "value": "uk"
+          }
+        ]
+      }
+    },
+    "Separator": {
+      "description": "A visual divider between sections of content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    orientation: z\n      .enum([\"horizontal\", \"vertical\"])\n      .optional()\n      .describe(\"Direction of the separator line, defaults to horizontal\"),\n    decorative: z\n      .boolean()\n      .optional()\n      .describe(\"If true, the separator is purely decorative and hidden from assistive technology\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "orientation": "horizontal"
+      }
+    },
+    "Skeleton": {
+      "description": "Loading placeholder block",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    width: z.string().optional(),\n    height: z.string().optional(),\n    rounded: z.boolean().optional(),\n    className: z.string().optional(),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "width": "100%",
+        "height": "1rem"
+      },
+      "negativeGuidance": "Do NOT use once real content is available. Do NOT replace progress feedback for long tasks.",
+      "usageContext": {
+        "whenToUse": "Use to preview layout while content is loading."
+      }
+    },
+    "Slider": {
+      "description": "A range slider input for selecting a numeric value within a range",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the slider\"),\n    min: z.number().optional().describe(\"Minimum value\"),\n    max: z.number().optional().describe(\"Maximum value\"),\n    step: z.number().optional().describe(\"Step increment\"),\n    value: z.number().optional().describe(\"Current slider value (bindable)\"),\n    disabled: z.boolean().optional().describe(\"Whether the slider is disabled\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+      },
+      "events": ["change", "blur"],
+      "slots": [],
+      "example": {
+        "label": "Volume",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 50
+      }
+    },
+    "Switch": {
+      "description": "A toggle switch for on/off states",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed next to the switch\"),\n    checked: z.boolean().optional().describe(\"Whether the switch is on\"),\n    disabled: z.boolean().optional().describe(\"Whether the switch is disabled\"),\n    size: z\n      .enum([\"sm\", \"md\", \"lg\"])\n      .optional()\n      .describe(\"Switch size variant\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "label": "Enable notifications",
+        "checked": false,
+        "size": "md"
+      }
+    },
+    "Tabs": {
+      "description": "A tabbed interface for switching between content panels",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    tabs: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Tab button label\"),\n          value: z.string().describe(\"Tab identifier value\"),\n        }),\n      )\n      .describe(\"Tab definitions\"),\n    value: z.string().optional().describe(\"Active tab value (bindable)\"),\n    variant: z\n      .enum([\"default\", \"line\"])\n      .optional()\n      .describe(\"Visual style variant\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "tabs": [
+          {
+            "label": "Account",
+            "value": "account"
+          },
+          {
+            "label": "Settings",
+            "value": "settings"
+          },
+          {
+            "label": "Billing",
+            "value": "billing"
+          }
+        ],
+        "value": "account"
+      }
+    },
+    "Text": {
+      "description": "A paragraph of text with optional styling variants",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    content: z.string().describe(\"The text content to display\"),\n    variant: z\n      .enum([\"body\", \"lead\", \"muted\", \"small\"])\n      .optional()\n      .describe(\"Text style variant: body (default), lead (larger intro text), muted (subdued), small (smaller text)\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "content": "This is a paragraph of text.",
+        "variant": "body"
+      }
+    },
+    "Textarea": {
+      "description": "A multi-line text area for longer form input",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the textarea\"),\n    placeholder: z.string().optional().describe(\"Placeholder text\"),\n    value: z.string().optional().describe(\"Controlled textarea value\"),\n    rows: z.number().optional().describe(\"Number of visible text rows\"),\n    disabled: z.boolean().optional().describe(\"Whether the textarea is disabled\"),\n  })"
+      },
+      "events": ["change", "blur", "focus"],
+      "slots": [],
+      "example": {
+        "label": "Message",
+        "placeholder": "Type your message…",
+        "rows": 3
+      }
+    },
+    "Toast": {
+      "description": "A self-dismissing notification card. Auto-hides after a configurable duration with a color accent based on variant.",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    title: z.string().describe(\"Toast heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    variant: z\n      .enum([\"default\", \"success\", \"destructive\", \"warning\"])\n      .optional()\n      .describe(\"Visual style variant\"),\n    duration: z\n      .number()\n      .optional()\n      .describe(\"Auto-dismiss duration in milliseconds (defaults to 5000)\"),\n  })"
+      },
+      "events": ["dismiss"],
+      "slots": [],
+      "example": {
+        "title": "Success!",
+        "description": "Your changes have been saved.",
+        "variant": "success"
+      }
+    },
+    "ToggleGroup": {
+      "description": "A group of toggle buttons where one or multiple items can be active",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Button label text\"),\n          value: z.string().describe(\"Unique identifier for the toggle item\"),\n        }),\n      )\n      .describe(\"Toggle items\"),\n    value: z\n      .union([z.string(), z.array(z.string())])\n      .optional()\n      .describe(\"Active value(s) — string for single, array for multiple\"),\n    type: z\n      .enum([\"single\", \"multiple\"])\n      .optional()\n      .describe(\"Selection mode\"),\n  })"
+      },
+      "events": ["change"],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "Bold",
+            "value": "bold"
+          },
+          {
+            "label": "Italic",
+            "value": "italic"
+          },
+          {
+            "label": "Underline",
+            "value": "underline"
+          }
+        ],
+        "type": "multiple",
+        "value": ["bold"]
+      }
+    },
+    "Toggle": {
+      "description": "A toggle button with pressed/unpressed state",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().describe(\"Text label for the toggle button\"),\n    pressed: z.boolean().optional().describe(\"Whether the toggle is pressed\"),\n    variant: z\n      .enum([\"default\", \"outline\"])\n      .optional()\n      .describe(\"Visual variant of the toggle\"),\n    size: z\n      .enum([\"default\", \"sm\", \"lg\"])\n      .optional()\n      .describe(\"Size of the toggle button\"),\n  })"
+      },
+      "events": ["toggle"],
+      "slots": [],
+      "example": {
+        "label": "Bold",
+        "pressed": false,
+        "variant": "default",
+        "size": "default"
+      }
+    },
+    "Toolbar": {
+      "description": "A toolbar of action buttons with optional separators",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Button label or separator\"),\n          value: z.string().optional().describe(\"Action value emitted on click\"),\n          type: z\n            .enum([\"button\", \"separator\"])\n            .optional()\n            .describe(\"Item type\"),\n          variant: z\n            .enum([\"default\", \"outline\", \"ghost\"])\n            .optional()\n            .describe(\"Button visual variant\"),\n          disabled: z.boolean().optional().describe(\"Whether the button is disabled\"),\n        }),\n      )\n      .describe(\"Toolbar items\"),\n    orientation: z\n      .enum([\"horizontal\", \"vertical\"])\n      .optional()\n      .describe(\"Layout direction of the toolbar\"),\n  })"
+      },
+      "events": ["action"],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "Bold",
+            "value": "bold"
+          },
+          {
+            "label": "Italic",
+            "value": "italic"
+          },
+          {
+            "type": "separator",
+            "label": ""
+          },
+          {
+            "label": "Link",
+            "value": "link"
+          }
+        ]
+      }
+    },
+    "Tooltip": {
+      "description": "A tooltip that displays informational text when hovering over its trigger content",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    content: z.string().describe(\"Tooltip text to display on hover\"),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "content": "More information"
+      }
+    },
+    "TreeView": {
+      "description": "Hierarchical list for nested items",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    items: z.array(\n      z.object({\n        label: z.string(),\n        value: z.string(),\n        children: z\n          .array(\n            z.object({\n              label: z.string(),\n              value: z.string(),\n            }),\n          )\n          .optional(),\n      }),\n    ),\n  })"
+      },
+      "events": [
+        {
+          "name": "select",
+          "description": "Node selected",
+          "payload": "{ value: string }"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "items": [
+          {
+            "label": "src",
+            "value": "src",
+            "children": [
+              {
+                "label": "components",
+                "value": "components"
+              }
+            ]
+          },
+          {
+            "label": "package.json",
+            "value": "package-json"
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use for flat lists. Do NOT expand deep trees by default.",
+      "usageContext": {
+        "whenToUse": "Use for files, nested sections, or taxonomy navigation."
+      }
+    },
+    "Combobox": {
+      "description": "Searchable select for larger option sets",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    label: z.string().optional(),\n    placeholder: z.string().optional(),\n    options: z.array(\n      z.object({\n        label: z.string(),\n        value: z.string(),\n      }),\n    ),\n    value: z.string().optional(),\n    multiple: z.boolean().optional(),\n    disabled: z.boolean().optional(),\n  })"
+      },
+      "events": [
+        {
+          "name": "change",
+          "description": "Selection changes",
+          "payload": "{ value: string }"
+        },
+        {
+          "name": "blur",
+          "description": "Field blurred",
+          "payload": "{}"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "label": "Framework",
+        "placeholder": "Choose a framework…",
+        "options": [
+          {
+            "label": "Next.js",
+            "value": "next"
+          },
+          {
+            "label": "Astro",
+            "value": "astro"
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use for a tiny fixed list. Do NOT use when plain buttons are clearer.",
+      "usageContext": {
+        "whenToUse": "Use for searchable selects with medium or large option sets."
+      }
+    },
+    "CommandPalette": {
+      "description": "Keyboard-first command search overlay",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    placeholder: z.string().optional(),\n    groups: z.array(\n      z.object({\n        heading: z.string(),\n        items: z.array(\n          z.object({\n            label: z.string(),\n            value: z.string(),\n            shortcut: z.string().optional(),\n          }),\n        ),\n      }),\n    ),\n  })"
+      },
+      "events": [
+        {
+          "name": "select",
+          "description": "Command selected",
+          "payload": "{ value: string }"
+        }
+      ],
+      "slots": [],
+      "example": {
+        "placeholder": "Search commands…",
+        "groups": [
+          {
+            "heading": "Navigation",
+            "items": [
+              {
+                "label": "Go to dashboard",
+                "value": "dashboard"
+              }
+            ]
+          }
+        ]
+      },
+      "negativeGuidance": "Do NOT use as persistent navigation. Do NOT overload it with every action.",
+      "usageContext": {
+        "whenToUse": "Use for quick keyboard-driven search across actions or destinations."
+      }
+    },
+    "Spinner": {
+      "description": "Compact loading indicator",
+      "props": {
+        "type": "object",
+        "x-zod-source": "z.object({\n    size: z.enum([\"sm\", \"md\", \"lg\"]).optional(),\n    label: z.string().optional(),\n  })"
+      },
+      "events": [],
+      "slots": [],
+      "example": {
+        "size": "md",
+        "label": "Loading"
+      },
+      "negativeGuidance": "Do NOT use for long waits without context. Do NOT stack multiple spinners together.",
+      "usageContext": {
+        "whenToUse": "Use for short pending states or inline loading feedback."
+      }
+    }
+  }
+}
