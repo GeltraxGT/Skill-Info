@@ -1,0 +1,93 @@
+{
+ "slug": "bebas-neue",
+ "name": "Bebas Neue",
+ "category": "Sans",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Ryoichi Tsunekawa",
+  "Dharma Type"
+ ],
+ "publisher": null,
+ "tags": [
+  "Credits",
+  "Websites",
+  "Packaging",
+  "Menus"
+ ],
+ "axes": [],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/AWXLDXTI2CYJ5SHK74YUPGPFS5S5BWLL/M6ZJD4UOFNT4DPUXGTK7T46JZ3W3QW64/2TXZKBJMJVP3NQX7K7MGJDQFMD4ZMJR7"
+  }
+ ],
+ "description": "<div>Bebas Neue is a display font for headlines, captions, and titling designed by <a href=\"https://dharmatype.com/\">Ryoichi Tsunekawa</a> of Dharma Type.&nbsp; <br><br>Bebas Neue is licensed under the SIL Open Font License.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=bebas-neue@400&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/bebas-neue",
+ "page_url": "https://www.fontshare.com/fonts/bebas-neue",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/bebas-neue/",
+ "zip_size": 132228,
+ "formats": {
+  "css": 1,
+  "eot": 1,
+  "md": 1,
+  "otf": 1,
+  "ttf": 1,
+  "txt": 1,
+  "woff": 1,
+  "woff2": 1
+ },
+ "files": [
+  {
+   "path": "Fonts/OTF/BebasNeue-Regular.otf",
+   "size": 41628,
+   "sha256": "001efbc9f62a4c1c3ade8eae4c14f41088bc43e8a84928bd1be843965280dc9f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BebasNeue-Regular.eot",
+   "size": 41898,
+   "sha256": "6d468503571c5402255479af45da58608f35c13f8b26fdf8e103a26b3ff12117"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BebasNeue-Regular.woff2",
+   "size": 21564,
+   "sha256": "9f039b1200b32f8d6b9c465bd7faa85f26bf33cb5356f10cc97ca5302ef64733"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BebasNeue-Regular.woff",
+   "size": 26208,
+   "sha256": "0ef481bc832d66c126091516f6f97374f10a89f82cb29b7c7ef9287a0acf9d59"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BebasNeue-Regular.ttf",
+   "size": 61124,
+   "sha256": "2a9a413b89be31e9114c80db6da78ff17e8bc9b682eb14b9fd059e7b29351d23"
+  },
+  {
+   "path": "Fonts/WEB/css/bebas-neue.css",
+   "size": 506,
+   "sha256": "ffb0dcde408b5836aa5cf2546710d4251f4b895e91efd6e9121574ea4e02e2e1"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 509,
+   "sha256": "1f4d313378dfce274e36eec28bc1bf624cdad3c1f3d971a22244066703b00d2d"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4222,
+   "sha256": "fff65326b44e712df4b8cb0f42faa57cfd25d24af37ca178abe8b699ed783832"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/bebas-neue/"
+}

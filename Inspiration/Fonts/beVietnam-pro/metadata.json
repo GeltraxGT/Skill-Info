@@ -1,0 +1,729 @@
+{
+ "slug": "beVietnam-pro",
+ "name": "Be Vietnam Pro",
+ "category": "Sans",
+ "version": "1.002",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Lam Bao",
+  "Tony Le",
+  "Vietanh Nguyen"
+ ],
+ "publisher": null,
+ "tags": [
+  "Websites",
+  "Apps",
+  "Banners",
+  "Legible"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 820.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KYLDR27COGBDKTPKIWHC4RUMAFNEYQJA/XZSFMOPYLIA52Z7AYBOBGGPM5NLR5J5C/SXNTYIR6SUC2GK2RTHC2BRVDKCNWPN32"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/62JKBLELVAN2RELOI3AAJTUG4CSDR4GW/OAJTBSDAUOWBVOMHPKT7Y4RYB3R5DNCB/AWTRZA55PXWZKOTNOY6RKTITCSJ77BMY"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5UYSJMPQ52Y3KX7LW74DRHE7QQRFFUXZ/QYV5VQ5YANKWU5OVOXCVKUYTKTHMWE45/4WF4ED345NXFR3G3JJTJKUSKARB5FEHC"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QNJ3EMDBHUDCEOCETYXKGESYO3L7TV5N/T2TALPC2CB5KLKAZXMBDYWZKPEDLLDMC/IDBLHPWXTKZXPW6RU5R4NR7MUQIE4RS5"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/V3W76YFX56LHDI4L2YCUHVKHPKZBIKAN/M3TT7YNRG6JDNQ43ORZDMQALV7UWUWJX/LXYZEGIPPSH34NI6VM2IBVPJA64JZILW"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TGX6EU6LPHKK5NKCDB6OTPNCRC2J5664/LV4CGQBCDQDDNMXDVYFYSMBND5MXPI5M/5Z5FO66WIE232CEFUQNNK2KKVSWKU5VC"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QMIUKUCANYOW3DZTE34ZMVXC7KRYZNCO/X3SZZ4Z5SZNM5K75FPPASQ2YRIJMIPUD/G2K4CBVGEH7VFVIC3T6GBHAWO2E2W7YQ"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QHOAY7VCXJYW5ROJFZTESFFPKE4PECFH/A4TFC2ZRICXLRGJI7ECAKBJ7NX7HVNFF/IVQUU3WGE5LT5R7NEHUAZVFIO7Q7WAQA"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/VZXRYUQGJWOEW3WBHI2ZRU7QWD66UURZ/KPLUZ2LM37KI6366QBECNGUXYQRCQT5Y/YDWF2IPIKXPINAVFZDUWBJ7A2JGQE6MX"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GQG5ZOQQTWE7TYCFVUEDLZAXGCFFPWTO/ZS7HLA4YAYUIP2KB6XKQ7T6NUAVOJSS5/3AXN75NPVM526VVKLPKJ2W5XHIDEB6RD"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MPWDEQ5P4DNS7O465A5AXO6KVHWMIF2Z/MNW3HVOPPNJBFIMMG2JLQ6HBXUDB63AO/G6AF2CHLF7U443YAKNG42CSO2I2VD6MV"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WJKF7ZSVN7JYKGBC3HIO62QCENQR7XC4/NQ3OZHSOWM4G3XGD6JNLZKCG2YQULMAG/PNI7JG3UHYTH6JBHJYTD7OCYMALEQKUI"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5VCHQ5ZEGZIPFZ472YOH6F3OCBI3GFKL/UP3D2DUPMRCFFCI7XLZQDJKN3BPI5T2M/FCI4JZSZUOIDDV5CP4SCRBRVODF7IZGU"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/OAVQRFDHXBJBYSOXAWMCV5HR2RPKDS66/WPJYEPUVH6ZW5GODR6BGQ433RN4KCXRJ/VGXUNOHKAXNKEDBORZJPBFCJCWONDREM"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/344HBISQMLVUDJBF6UIZ2HL3XACLYRQ2/IHXYU2VZZXEARK5HJYTOTVCVQ43ER6QH/BTMBOVAO2CBOUHCA3TV37KID7TTE4ZQI"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/G7VHQCT3HGA4AHOMUHN526TYHJDTBFEN/LXPG5F4U73UTD3ZFGMODEM2NQ5JMKFQV/XITPH26EUKBLEJ5FVV5WB7VNSMA4SBB5"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YB3HULSDSBNPAE3OQV2XNHIVVYTDRN6L/TWU2TXVYBJEBCLKLJH6GZBA4BXRSRRLB/E45BEFJW67QAAJX7PZAF7HO2WP6JZJR6"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2V2CJ2NYRZNAGFPIUTGVU7IZI2AIUHCA/HKU2XZEFFWYLEJXZMW7HJOCNNUFER2QG/7HBXQZDUZJ57IZDY6V7WLRM5NHTS5BFN"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/RGOYEBOQST7KH4Z7OCETB5ASH6TBTVEY/Q445IPHLMA4CNDMTGWPUGWAZVIAJQB2B/BRTM62GWHURNPAD26DQXC27Y35KZOGJN"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/RJC466UZORXDZIZSVFDEHMKGFSBSRJHR/E2XT7O4SLB2NIE7IJ3OAYOMXL3Q4YOY4/MX75UTP5TEEQSOYAMEJIH4WGSCHJ2GSX"
+  }
+ ],
+ "description": "<div>A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=beVietnam-pro@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/beVietnam-pro",
+ "page_url": "https://www.fontshare.com/fonts/beVietnam-pro",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/beVietnam-pro/",
+ "zip_size": 3760286,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/BeVietnamPro-VariableItalic.ttf",
+   "size": 214912,
+   "sha256": "d00642eae20a0ea2b357e55fa6af4ff85b5f8f2b5558ad6f40a5c087503f4816"
+  },
+  {
+   "path": "Fonts/TTF/BeVietnamPro-Variable.ttf",
+   "size": 210344,
+   "sha256": "6104216d2163c5ef6bc06f71410a86cf414e8ff4dcc9a77c6d5fd6aeefab4b35"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-BlackItalic.otf",
+   "size": 44324,
+   "sha256": "f005cf6f44aea6ad139a1215e2d0907f1e9d4e36342b4fed1024ec47af995049"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Black.otf",
+   "size": 43548,
+   "sha256": "7d0355ce790e8379bccecd6630af22b210c978f8daaf03fe0181a7c485390c3d"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-ExtraBoldItalic.otf",
+   "size": 48660,
+   "sha256": "643a47769e5f8e6a223de660fefb6f8598e298e28ba42778aecfc2f5cdc04e30"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-ExtraBold.otf",
+   "size": 48604,
+   "sha256": "9df50fd4a3c7ec95a28132b3ea50f739464e71e8b1727678040484a14e5b7d40"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-BoldItalic.otf",
+   "size": 48740,
+   "sha256": "4b2aacd09acd4d7f99acca23ae83b78e7fd269f9c0b8eec04a8e37182668b4a6"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Bold.otf",
+   "size": 48144,
+   "sha256": "00df1dcc049c8dcf692ff2efc2e4e8e62769de748b05ac66a720fe861412a5c7"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-SemiBoldItalic.otf",
+   "size": 48452,
+   "sha256": "fc3fbc997442d6c006a0577618bca2c6f4b608a5e11fee1275cef8fdc63f2df6"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-SemiBold.otf",
+   "size": 48256,
+   "sha256": "1c51baa2e33c7f7a5862b05f92a4bdfcd994d98c183fed263dd7008ad31fd24f"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-MediumItalic.otf",
+   "size": 48728,
+   "sha256": "ee046ae6bc298fd095791508b1f2ee31c15e5d71b9538f0142a94c8596ddb682"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Medium.otf",
+   "size": 48168,
+   "sha256": "b4693f82093d51cb8f103d204c0aa473559e45fe42eb97645de7acc3c4dd560e"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Italic.otf",
+   "size": 44636,
+   "sha256": "eff9f6ce57cab2893ed18af2df839e5f1ea7f71a2de0c3adf043cdfcebbf93a8"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Regular.otf",
+   "size": 44256,
+   "sha256": "e7dc2b44ef1f310b22f3993d69473053f01108f7c808b3883bb54d9b013b1b6f"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-LightItalic.otf",
+   "size": 48452,
+   "sha256": "64b4ad82d7709de3db0c58706ff4a0c4a1cbaca7bd43b8bc5028c700ae324067"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Light.otf",
+   "size": 47420,
+   "sha256": "d65cf1c0e9cd27e6fe8bda713cadad6bd8d6d7c2201a938f88c8a5891d564763"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-ExtraLightItalic.otf",
+   "size": 48508,
+   "sha256": "6c88ca1bebcba1ffb9ec254545185a8c7d29bee1ed0fed16164898d8a5d7d995"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-ExtraLight.otf",
+   "size": 48096,
+   "sha256": "da94a538006cc24c68b95e5de2dada64d38a4c61b7f026c266d5b556714591ec"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-ThinItalic.otf",
+   "size": 44312,
+   "sha256": "28357ee664e8b43f7c8953f9aeb8112abc26d18aa671f94a6c5f93cbbad0d334"
+  },
+  {
+   "path": "Fonts/OTF/BeVietnamPro-Thin.otf",
+   "size": 43880,
+   "sha256": "e2c92c6cbdc37f9c991e53409beb2c955f7ddbfa4fc3333a93e7a354fa4f4c9a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-VariableItalic.eot",
+   "size": 215176,
+   "sha256": "97cb1ac8b5a2059314068fb0fbe556428889800385e2fab14f648919d726915a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-VariableItalic.woff2",
+   "size": 69172,
+   "sha256": "d580ff156ae9b51167ddbbeb6f4bab94a6aad525fa6d926ca3d96d98975f3913"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-VariableItalic.woff",
+   "size": 36800,
+   "sha256": "2f24f35e433b16e04cc3d2fa66662e4d3b745699a710a76309e2f19a4f499a95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-VariableItalic.ttf",
+   "size": 214912,
+   "sha256": "d00642eae20a0ea2b357e55fa6af4ff85b5f8f2b5558ad6f40a5c087503f4816"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Variable.eot",
+   "size": 210596,
+   "sha256": "6da899bf47bbdc5a7d245fcf3fd4b6ff6e43170ee5d0028df1f9ddf419743c3e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Variable.woff2",
+   "size": 65452,
+   "sha256": "e8d1d881d4ca699592b3ddb7bf08d0b4e9972932f95b31c6b0dfc8dbf06cb1fb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Variable.woff",
+   "size": 51508,
+   "sha256": "d9975f83ef00017a78f7cfa5a3801db8d6e9f4b7f07cab8525e1455ec2094dda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Variable.ttf",
+   "size": 210344,
+   "sha256": "6104216d2163c5ef6bc06f71410a86cf414e8ff4dcc9a77c6d5fd6aeefab4b35"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BlackItalic.eot",
+   "size": 44556,
+   "sha256": "c23accd92085a0474654e696e84ab3e16fbe4dacf45bd2c1e939d6717af0b0ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BlackItalic.woff2",
+   "size": 24068,
+   "sha256": "b106a3c6d17596aff0793b97680dd15b71e85921ff6293fa1a2386414d791301"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BlackItalic.woff",
+   "size": 30360,
+   "sha256": "97d96a4b407ff1bc2a4bcc50619d93c5899e453bf65f6dc04008292be9549107"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BlackItalic.ttf",
+   "size": 91768,
+   "sha256": "5df53b809ecd89d8b67a366349bc4996d11bdfc8c8c187e77e13486bd340f4f6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Black.eot",
+   "size": 43768,
+   "sha256": "073f52f567a345182d0f5974035b33b8b3088ccfc36c0fa69d7217b9235467a9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Black.woff2",
+   "size": 23276,
+   "sha256": "807a751331fbaa9aac88e789dcee9802e523355830a8f6ca4ba532047a427dcc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Black.woff",
+   "size": 29604,
+   "sha256": "097837c0efc5a07227f948af463048ed691170ac7a5b6ece02a1301c303dd612"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Black.ttf",
+   "size": 87560,
+   "sha256": "aad3a2f9d85ff8c0708d07171c572ade1974968b6fd994da6f75a4f0f6ed7171"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBoldItalic.eot",
+   "size": 48908,
+   "sha256": "8589e4cdc992fa4ab32e7ce81c9c4823b3b10168956e430d150faac35ca7aa1f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBoldItalic.woff2",
+   "size": 26784,
+   "sha256": "d782acb8d82825ab6fcf82bf7007bf37fcd03b866616c7eb10bbfd4552240a82"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBoldItalic.woff",
+   "size": 33496,
+   "sha256": "2d15a302a67e45fea67048cd95af9f84415ecf71629be0428e085a335219aa97"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBoldItalic.ttf",
+   "size": 92412,
+   "sha256": "de3a567b83ad6e3d90251be2873d26f6a8c5ec731d18a8b119c9c03dd013a1b5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBold.eot",
+   "size": 48840,
+   "sha256": "c211e49ea15fa6ef884af9efdf714ea056f1d0f0093cacf0b90fddef9361d70e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBold.woff2",
+   "size": 26264,
+   "sha256": "66ede048e628dfaeb0d151b418a5914d75c474249b6e3f429306af347af53514"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBold.woff",
+   "size": 32796,
+   "sha256": "7934cac5ebbe8aa5e7afb8c85912d1432bed9dd08eff40c86dff57fcd3ce3cc8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraBold.ttf",
+   "size": 88440,
+   "sha256": "a77dd8ff0b94d957505e0ca1d099a57eb87ff872dd56c138246097384f0e5c32"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BoldItalic.eot",
+   "size": 48968,
+   "sha256": "5c9e4519c1949276186a4eb8d0dd091d39ca9550238ca9a735cfdf5148632dba"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BoldItalic.woff2",
+   "size": 26776,
+   "sha256": "5226c037949a41a273d116c393b4b91913c1cde4096b20534590d28e0953426b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BoldItalic.woff",
+   "size": 33356,
+   "sha256": "aecfc4e634c3ae52f28e4080c68ae028d919ad79c552a26353e3957ef5bcea64"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-BoldItalic.ttf",
+   "size": 91676,
+   "sha256": "1b068c20a2522540b51dfd52ea94774de45eefb61abf028e9ecd79c782248507"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Bold.eot",
+   "size": 48344,
+   "sha256": "6a1caf1ab8a57b9048a0033f2104bee92b83082d4bb91ee9966c247460fe0833"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Bold.woff2",
+   "size": 25960,
+   "sha256": "5adc0e28a192dcbc2c624a0493d57b6afd485519af92f8e3994db67e61fd2166"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Bold.woff",
+   "size": 32616,
+   "sha256": "598be61791d2f70e05f433070296cf1564d2ba501a181b5a43a4b3c1207a0ae3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Bold.ttf",
+   "size": 87484,
+   "sha256": "489b9ec7111590655edaaababc524e61d9e46e92e449cadcbe65493268d6e634"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBoldItalic.eot",
+   "size": 48696,
+   "sha256": "6cba42a9d793d3334056afd22700587e4bf920ae31af8e8a1b7ae1fd9b7aaf60"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBoldItalic.woff2",
+   "size": 26944,
+   "sha256": "014353f8149770e7ea6a5b43fb01ba5c92bf60d1bdf01017721071a5b8746687"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBoldItalic.woff",
+   "size": 33344,
+   "sha256": "4837b22f1e852cdb2d1cf571762d2f253a7f4dbad7fe8d07336fb00bc6ff636f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBoldItalic.ttf",
+   "size": 91900,
+   "sha256": "1c4c9a58b61ef97e5665ff33259b957b92b4f1ec59fab459dcfc3d6d39e61fe5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBold.eot",
+   "size": 48488,
+   "sha256": "b2ad34d0e72021af7517be2a8d2ba6f901d44798521053fd64d3c85e470ae6eb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBold.woff2",
+   "size": 26116,
+   "sha256": "41761e5989883fcbdf5625fec9ba46476255113a9ae6e52384fd391b63ec2e0e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBold.woff",
+   "size": 32540,
+   "sha256": "0de4b91a3e319a69caac88dd1ace4b740f5e47cc159a32f7ba9ff83a7dc498dd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-SemiBold.ttf",
+   "size": 88064,
+   "sha256": "8f71e6e6062f58f47e06ecfb6b2a8a570f914eb79ed794b5b46bb4207a8d2b00"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-MediumItalic.eot",
+   "size": 48964,
+   "sha256": "d4904b4d62f075f6a725df28c976ab75fc1b6afb59fb484f2ab2e376604308fe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-MediumItalic.woff2",
+   "size": 26928,
+   "sha256": "f560dc1768c00aea00b71debce30ee154226f0d72eed379d5e2d38d1ec6a45d9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-MediumItalic.woff",
+   "size": 33352,
+   "sha256": "e6b2c351647416e1a24300c4e22f9d301389cbf8638b9c4db4a825c5cc631a95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-MediumItalic.ttf",
+   "size": 91288,
+   "sha256": "5f39ff3089276db94e59d9950680998c219670b10580578f61edcd7dd98ba131"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Medium.eot",
+   "size": 48392,
+   "sha256": "26881775e5f05b971ea774520fc7c6ba5a966f6b070017308357453b4e3e8c04"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Medium.woff2",
+   "size": 26132,
+   "sha256": "f8a184b133aec41ffb1913aec87f0480bbde64fc7465d8b01ad308a95a54293f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Medium.woff",
+   "size": 32568,
+   "sha256": "d49ef1bf58b68060645e0596480ad5277e6c98d6c6823004576c41cecc3cca14"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Medium.ttf",
+   "size": 87772,
+   "sha256": "56d5b40a0b3e78ed1ca6c7ec24a98979b4ce67c50274d1682f8030d05b07c0e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Italic.eot",
+   "size": 44844,
+   "sha256": "a5d10fb992147133d6d5256f2daf23685f9c631c347f673947c70b5fa1d286d8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Italic.woff2",
+   "size": 24228,
+   "sha256": "ab23027753aa9a7faec40555b110e3eebefef7e312e84ff0c1b34fc4f111a6dc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Italic.woff",
+   "size": 30524,
+   "sha256": "c47f43cf59466ed33f39b3e3766975de8d78fcb8118a64c1fd9f4c476dd4cebc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Italic.ttf",
+   "size": 91120,
+   "sha256": "345d2daa6e4ea95b864c6c7e3404a2d323bf536f77e3c32bcc063cca9a9da001"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Regular.eot",
+   "size": 44468,
+   "sha256": "cc86aad888622d78b8ef392539f185d2edf01627f107483fa459212a01f6db16"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Regular.woff2",
+   "size": 23448,
+   "sha256": "4358790708ca9cc571c24f6df5d084e30168666e01bcb82f1997644b51de1654"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Regular.woff",
+   "size": 29908,
+   "sha256": "6c956e343f0a1502220e2625ae99ea70ba4b0aafde76694ae7a113c69a82df0c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Regular.ttf",
+   "size": 87260,
+   "sha256": "90ef65a3482fdc972e5f178e72d175c28f5c3aeebfb21a1be3a3d1aae3e675c4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-LightItalic.eot",
+   "size": 48684,
+   "sha256": "64f759d9ce53818836009956277fc612c325d05a9c7ea69270d478424cf80c5a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-LightItalic.woff2",
+   "size": 26764,
+   "sha256": "af308e012a646485e69c26cbbf66f642047e0693db9c143aeffe6967192e5bb4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-LightItalic.woff",
+   "size": 33264,
+   "sha256": "f9cd6916c0ac6d9db89197a319024ce2e89d5c2a7a3873e75167df31378b1373"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-LightItalic.ttf",
+   "size": 91868,
+   "sha256": "a8f834a380a5272f34deb1d9e873ae4bb84b11cf76b5d6cc24a63dc775443f3d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Light.eot",
+   "size": 47640,
+   "sha256": "0f2fb1c1d3c279402bc4c4f2785506f13a23a9020b29ac6f71b74a7534c6d0aa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Light.woff2",
+   "size": 26064,
+   "sha256": "aac78c32182cadf01f591b07a7a823403d13bb09d5717048444e20837a9fe972"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Light.woff",
+   "size": 32292,
+   "sha256": "e6f6fbfa0194446dac3a3e844e2820c235d9b3a38d8ffc57bc67132ac4bf091c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Light.ttf",
+   "size": 87896,
+   "sha256": "a199ad370c200e68dd2cfc34a58b19419a51ea28c33cf47d02ab3a2a06c12619"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLightItalic.eot",
+   "size": 48760,
+   "sha256": "c03d9959bb501d7c694a35e59661f244c2904152e6d6711885b6597fa450ed60"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLightItalic.woff2",
+   "size": 26812,
+   "sha256": "d967f330f2018aadbfdbbe0d4dcfbcdbaeb902464df04ff9dd4b3473870c0b43"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLightItalic.woff",
+   "size": 33316,
+   "sha256": "01e7b03b7409642b327f771597229da2b901022f754e1527bf94d8bb6b8af29f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLightItalic.ttf",
+   "size": 92848,
+   "sha256": "7e62bab8b7e4565ef7bf00de589b7ceaa6dc1bfb9763b89d1b8d68433fb894bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLight.eot",
+   "size": 48336,
+   "sha256": "1ea02b5501d7b0a87ca561299cc168097f8d2280e96d15e0c0a29892415de45c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLight.woff2",
+   "size": 25908,
+   "sha256": "2b14ac1f174a105a5ebab4f8352fbcec4b5db55cee2299ac2c8331ca8f189575"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLight.woff",
+   "size": 32188,
+   "sha256": "be8fbeddaf08f01105a334ecc777f84f0a33d167ef41600e55a33372319376f8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ExtraLight.ttf",
+   "size": 87700,
+   "sha256": "c4b2a81cd35fd0dc2ae22b91f1fc16675c90ff8372d652babba1f55a3fa0cecd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ThinItalic.eot",
+   "size": 44540,
+   "sha256": "a298eaff35496c83c8d8bf303b4153aef59fdb1fbce6d93e7897cfdc35836320"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ThinItalic.woff2",
+   "size": 23884,
+   "sha256": "3493d0e9c7a7c28b71305ea696f621feaca257a185ab6f8528762113866add61"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ThinItalic.woff",
+   "size": 29936,
+   "sha256": "91c09846e727e56fcfefb23000a1531ec74688f6fdd89256217ae510443f2e26"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-ThinItalic.ttf",
+   "size": 92192,
+   "sha256": "becaec1e28741f9e05232e797ac14c44b80e0ccee60d376f25ed8220440dcc23"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Thin.eot",
+   "size": 44096,
+   "sha256": "92a68c7f4f8696a9abcc7d9ae15e965fe16bc4d06cc512534d1821d84c5bb303"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Thin.woff2",
+   "size": 23208,
+   "sha256": "8fb4cb43a0ff9a4d2c684bb3e3b0acc59e263d0373e0a93fbbaa25bf9dcad59d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Thin.woff",
+   "size": 29488,
+   "sha256": "015e92677c62fda4e294e15c2766d42ba07827b4db80d9cdef59b0e4d2249a38"
+  },
+  {
+   "path": "Fonts/WEB/fonts/BeVietnamPro-Thin.ttf",
+   "size": 88932,
+   "sha256": "15aea04269a73088363f8c30207a4c7f637c5e10471769486a35bbebd027c875"
+  },
+  {
+   "path": "Fonts/WEB/css/beVietnam-pro.css",
+   "size": 7678,
+   "sha256": "38f4eb7712ce55cd8410323b0f5007108fa4150cef5d09d09247da59f0c7aa90"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1389,
+   "sha256": "f54c9ee48a9dc58df9c1fffda6890b278f556e723870014d9c4dc042755a6523"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4223,
+   "sha256": "a6f98ffbaa98735e1051161d55bc72cefef91fbd53b57f101c163c352a55819e"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/beVietnam-pro/"
+}
