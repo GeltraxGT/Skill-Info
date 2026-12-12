@@ -1,0 +1,30 @@
+{
+ "slug": "magnify",
+ "name": "Magnify",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A type specimen you inspect with a real magnifying glass.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Magnify.tsx",
+  "magnify.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Magnify.tsx",
+   "target": "components/pinui/Magnify.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/magnify.css",
+   "target": "components/pinui/magnify.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/magnify",
+ "registry": "https://www.pinui.xyz/r/magnify.json",
+ "license": "MIT",
+ "example": "composed"
+}

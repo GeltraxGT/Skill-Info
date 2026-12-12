@@ -1,0 +1,30 @@
+{
+ "slug": "selection-list",
+ "name": "Selection List",
+ "category": "Lists & pickers",
+ "type": "component",
+ "description": "A single-choice list whose halves snap together like magnets.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SelectionList.tsx",
+  "selection-list.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/SelectionList.tsx",
+   "target": "components/pinui/SelectionList.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/selection-list.css",
+   "target": "components/pinui/selection-list.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/selection-list",
+ "registry": "https://www.pinui.xyz/r/selection-list.json",
+ "license": "MIT",
+ "example": "composed"
+}

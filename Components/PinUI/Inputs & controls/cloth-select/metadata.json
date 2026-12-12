@@ -1,0 +1,36 @@
+{
+ "slug": "cloth-select",
+ "name": "Cloth Select",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A select whose menu falls out of the trigger like a sheet of cloth, and stretches when you pull it.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ClothSelect.tsx",
+  "cloth-select-engine.ts",
+  "cloth-select.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ClothSelect.tsx",
+   "target": "components/pinui/ClothSelect.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/cloth-select-engine.ts",
+   "target": "components/pinui/cloth-select-engine.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/cloth-select.css",
+   "target": "components/pinui/cloth-select.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/cloth-select",
+ "registry": "https://www.pinui.xyz/r/cloth-select.json",
+ "license": "MIT",
+ "example": "composed"
+}

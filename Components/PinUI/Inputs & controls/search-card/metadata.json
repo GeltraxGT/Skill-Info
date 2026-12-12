@@ -1,0 +1,30 @@
+{
+ "slug": "search-card",
+ "name": "Search Card",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A centred search bar that rises and morphs open into a card of recent searches.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SearchCard.tsx",
+  "search-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/SearchCard.tsx",
+   "target": "components/pinui/SearchCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/search-card.css",
+   "target": "components/pinui/search-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/search-card",
+ "registry": "https://www.pinui.xyz/r/search-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

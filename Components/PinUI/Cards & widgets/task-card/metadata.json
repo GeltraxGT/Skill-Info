@@ -1,0 +1,30 @@
+{
+ "slug": "task-card",
+ "name": "Task Card",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A task with subtasks on a connector tree, progress, priority and status.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "TaskCard.tsx",
+  "task-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/TaskCard.tsx",
+   "target": "components/pinui/TaskCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/task-card.css",
+   "target": "components/pinui/task-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/task-card",
+ "registry": "https://www.pinui.xyz/r/task-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

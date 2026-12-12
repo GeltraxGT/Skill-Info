@@ -1,0 +1,30 @@
+{
+ "slug": "copy-paste-pad",
+ "name": "Copy Paste Pad",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A 3-D aluminium macro pad whose \u2318C and \u2318V copy and paste the theme.",
+ "dependencies": [
+  "three@^0.186.1"
+ ],
+ "files": [
+  "CopyPastePad.tsx",
+  "copy-paste-pad.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/CopyPastePad.tsx",
+   "target": "components/pinui/CopyPastePad.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/copy-paste-pad.css",
+   "target": "components/pinui/copy-paste-pad.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/copy-paste-pad",
+ "registry": "https://www.pinui.xyz/r/copy-paste-pad.json",
+ "license": "MIT",
+ "example": "composed"
+}

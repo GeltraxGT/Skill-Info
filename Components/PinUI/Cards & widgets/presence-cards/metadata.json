@@ -1,0 +1,30 @@
+{
+ "slug": "presence-cards",
+ "name": "Presence Cards",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "Two cards on a shared canvas, worked on live by four people at once.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "PresenceCards.tsx",
+  "presence-cards.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/PresenceCards.tsx",
+   "target": "components/pinui/PresenceCards.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/presence-cards.css",
+   "target": "components/pinui/presence-cards.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/presence-cards",
+ "registry": "https://www.pinui.xyz/r/presence-cards.json",
+ "license": "MIT",
+ "example": "composed"
+}

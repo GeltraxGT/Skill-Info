@@ -1,0 +1,30 @@
+{
+ "slug": "chat-room",
+ "name": "Chat Room",
+ "category": "Lists & pickers",
+ "type": "component",
+ "description": "A stack of faces that morphs into a voice chat card, and back.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ChatRoom.tsx",
+  "chat-room.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ChatRoom.tsx",
+   "target": "components/pinui/ChatRoom.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/chat-room.css",
+   "target": "components/pinui/chat-room.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/chat-room",
+ "registry": "https://www.pinui.xyz/r/chat-room.json",
+ "license": "MIT",
+ "example": "composed"
+}

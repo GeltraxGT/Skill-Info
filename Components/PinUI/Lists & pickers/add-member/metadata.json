@@ -1,0 +1,30 @@
+{
+ "slug": "add-member",
+ "name": "Add Member",
+ "category": "Lists & pickers",
+ "type": "component",
+ "description": "Pick people for a project, and watch their faces fly into the stack.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "AddMember.tsx",
+  "add-member.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/AddMember.tsx",
+   "target": "components/pinui/AddMember.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/add-member.css",
+   "target": "components/pinui/add-member.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/add-member",
+ "registry": "https://www.pinui.xyz/r/add-member.json",
+ "license": "MIT",
+ "example": "composed"
+}

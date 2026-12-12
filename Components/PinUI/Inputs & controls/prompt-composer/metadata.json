@@ -1,0 +1,30 @@
+{
+ "slug": "prompt-composer",
+ "name": "Prompt Composer",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "An assistant's field with its quick actions fanned out behind it.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "PromptComposer.tsx",
+  "prompt-composer.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/PromptComposer.tsx",
+   "target": "components/pinui/PromptComposer.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/prompt-composer.css",
+   "target": "components/pinui/prompt-composer.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/prompt-composer",
+ "registry": "https://www.pinui.xyz/r/prompt-composer.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "otp-input",
+ "name": "Egg OTP",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A one-time-code field made of eggs that crack on a wrong code.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "OtpInput.tsx",
+  "otp-input.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/OtpInput.tsx",
+   "target": "components/pinui/OtpInput.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/otp-input.css",
+   "target": "components/pinui/otp-input.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/otp-input",
+ "registry": "https://www.pinui.xyz/r/otp-input.json",
+ "license": "MIT",
+ "example": "composed"
+}

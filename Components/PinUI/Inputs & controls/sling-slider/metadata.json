@@ -1,0 +1,28 @@
+{
+ "slug": "sling-slider",
+ "name": "Sling Slider",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A slider you can drag, or sling: pull the ball back and let it fly to the value.",
+ "dependencies": [],
+ "files": [
+  "SlingSlider.tsx",
+  "sling-slider.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/SlingSlider.tsx",
+   "target": "components/pinui/SlingSlider.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/sling-slider.css",
+   "target": "components/pinui/sling-slider.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/sling-slider",
+ "registry": "https://www.pinui.xyz/r/sling-slider.json",
+ "license": "MIT",
+ "example": "composed"
+}

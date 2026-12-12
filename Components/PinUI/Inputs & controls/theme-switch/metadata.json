@@ -1,0 +1,34 @@
+{
+ "slug": "theme-switch",
+ "name": "Theme Switch",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A theme toggle that rains, drips or sets off fireworks to change the theme.",
+ "dependencies": [],
+ "files": [
+  "ThemeSwitch.tsx",
+  "theme-switch-engine.ts",
+  "theme-switch.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ThemeSwitch.tsx",
+   "target": "components/pinui/ThemeSwitch.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/theme-switch-engine.ts",
+   "target": "components/pinui/theme-switch-engine.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/theme-switch.css",
+   "target": "components/pinui/theme-switch.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/theme-switch",
+ "registry": "https://www.pinui.xyz/r/theme-switch.json",
+ "license": "MIT",
+ "example": "composed"
+}

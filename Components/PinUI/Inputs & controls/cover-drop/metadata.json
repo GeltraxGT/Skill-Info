@@ -1,0 +1,34 @@
+{
+ "slug": "cover-drop",
+ "name": "Cover Drop",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A cover field you fill by dropping a photo in, and the photo rebuilds itself grain by grain.",
+ "dependencies": [],
+ "files": [
+  "CoverDrop.tsx",
+  "cover-drop-particles.ts",
+  "cover-drop.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/CoverDrop.tsx",
+   "target": "components/pinui/CoverDrop.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/cover-drop-particles.ts",
+   "target": "components/pinui/cover-drop-particles.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/cover-drop.css",
+   "target": "components/pinui/cover-drop.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/cover-drop",
+ "registry": "https://www.pinui.xyz/r/cover-drop.json",
+ "license": "MIT",
+ "example": "composed"
+}

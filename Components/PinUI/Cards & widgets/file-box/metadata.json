@@ -1,0 +1,30 @@
+{
+ "slug": "file-box",
+ "name": "File Box",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A cardboard file box whose folders lift out by their tabs.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "FileBox.tsx",
+  "file-box.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/FileBox.tsx",
+   "target": "components/pinui/FileBox.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/file-box.css",
+   "target": "components/pinui/file-box.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/file-box",
+ "registry": "https://www.pinui.xyz/r/file-box.json",
+ "license": "MIT",
+ "example": "composed"
+}

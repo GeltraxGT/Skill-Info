@@ -1,0 +1,36 @@
+{
+ "slug": "reader-card",
+ "name": "Reader Card",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A story card that scrolls in place and morphs into a liquid-glass reader.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ReaderCard.tsx",
+  "reader-card-glass.ts",
+  "reader-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ReaderCard.tsx",
+   "target": "components/pinui/ReaderCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/reader-card-glass.ts",
+   "target": "components/pinui/reader-card-glass.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/reader-card.css",
+   "target": "components/pinui/reader-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/reader-card",
+ "registry": "https://www.pinui.xyz/r/reader-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

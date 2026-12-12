@@ -1,0 +1,30 @@
+{
+ "slug": "session-list",
+ "name": "Count down",
+ "category": "Lists & pickers",
+ "type": "component",
+ "description": "A session broken into blocks, counting down in real time.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SessionList.tsx",
+  "session-list.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/SessionList.tsx",
+   "target": "components/pinui/SessionList.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/session-list.css",
+   "target": "components/pinui/session-list.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/session-list",
+ "registry": "https://www.pinui.xyz/r/session-list.json",
+ "license": "MIT",
+ "example": "composed"
+}

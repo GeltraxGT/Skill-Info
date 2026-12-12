@@ -1,0 +1,30 @@
+{
+ "slug": "joystick",
+ "name": "Joystick",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A pixel-art arcade stick you can grab, push to the gate and let snap back.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Joystick.tsx",
+  "joystick.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Joystick.tsx",
+   "target": "components/pinui/Joystick.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/joystick.css",
+   "target": "components/pinui/joystick.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/joystick",
+ "registry": "https://www.pinui.xyz/r/joystick.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "chips",
+ "name": "Chips",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A selection list of 3D chips that press into the surface.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Chips.tsx",
+  "chips.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Chips.tsx",
+   "target": "components/pinui/Chips.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/chips.css",
+   "target": "components/pinui/chips.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/chips",
+ "registry": "https://www.pinui.xyz/r/chips.json",
+ "license": "MIT",
+ "example": "composed"
+}

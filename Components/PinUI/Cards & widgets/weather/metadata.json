@@ -1,0 +1,30 @@
+{
+ "slug": "weather",
+ "name": "Weather",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A weather square that opens out into a five-day forecast.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Weather.tsx",
+  "weather.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Weather.tsx",
+   "target": "components/pinui/Weather.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/weather.css",
+   "target": "components/pinui/weather.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/weather",
+ "registry": "https://www.pinui.xyz/r/weather.json",
+ "license": "MIT",
+ "example": "composed"
+}

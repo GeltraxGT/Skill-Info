@@ -1,0 +1,30 @@
+{
+ "slug": "lamp-switch",
+ "name": "Lamp Switch",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A hanging ceramic lamp that swings on a cord and toggles with a liquid switch.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "LampSwitch.tsx",
+  "lamp-switch.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/LampSwitch.tsx",
+   "target": "components/pinui/LampSwitch.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/lamp-switch.css",
+   "target": "components/pinui/lamp-switch.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/lamp-switch",
+ "registry": "https://www.pinui.xyz/r/lamp-switch.json",
+ "license": "MIT",
+ "example": "composed"
+}

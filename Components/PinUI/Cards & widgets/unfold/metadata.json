@@ -1,0 +1,98 @@
+{
+ "slug": "unfold",
+ "name": "Unfold",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A paper pop-up book of Minecraft worlds that folds open, room by room.",
+ "dependencies": [
+  "three",
+  "@react-three/fiber",
+  "@react-three/drei"
+ ],
+ "files": [
+  "Unfold.tsx",
+  "unfold-book.tsx",
+  "unfold-fold.ts",
+  "unfold-worlds.ts",
+  "unfold-blocks.ts",
+  "unfold-pixel.ts",
+  "unfold-voxel.ts",
+  "unfold-sketch.ts",
+  "unfold-paper.ts",
+  "unfold-textures.ts",
+  "unfold-dragon.ts",
+  "unfold-model.ts",
+  "unfold.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Unfold.tsx",
+   "target": "components/pinui/Unfold.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-book.tsx",
+   "target": "components/pinui/unfold-book.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-fold.ts",
+   "target": "components/pinui/unfold-fold.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-worlds.ts",
+   "target": "components/pinui/unfold-worlds.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-blocks.ts",
+   "target": "components/pinui/unfold-blocks.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-pixel.ts",
+   "target": "components/pinui/unfold-pixel.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-voxel.ts",
+   "target": "components/pinui/unfold-voxel.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-sketch.ts",
+   "target": "components/pinui/unfold-sketch.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-paper.ts",
+   "target": "components/pinui/unfold-paper.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-textures.ts",
+   "target": "components/pinui/unfold-textures.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-dragon.ts",
+   "target": "components/pinui/unfold-dragon.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold-model.ts",
+   "target": "components/pinui/unfold-model.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/unfold.css",
+   "target": "components/pinui/unfold.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/unfold",
+ "registry": "https://www.pinui.xyz/r/unfold.json",
+ "license": "MIT",
+ "example": "composed"
+}

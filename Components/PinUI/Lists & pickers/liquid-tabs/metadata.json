@@ -1,0 +1,30 @@
+{
+ "slug": "liquid-tabs",
+ "name": "Liquid Tabs",
+ "category": "Lists & pickers",
+ "type": "component",
+ "description": "A notifications card whose active tab is liquid, flowing from tab to tab.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "LiquidTabs.tsx",
+  "liquid-tabs.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/LiquidTabs.tsx",
+   "target": "components/pinui/LiquidTabs.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/liquid-tabs.css",
+   "target": "components/pinui/liquid-tabs.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/liquid-tabs",
+ "registry": "https://www.pinui.xyz/r/liquid-tabs.json",
+ "license": "MIT",
+ "example": "composed"
+}

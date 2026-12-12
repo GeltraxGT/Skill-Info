@@ -1,0 +1,30 @@
+{
+ "slug": "swap-card",
+ "name": "Swap Card",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A token swap card where every number rolls and the button is liquid.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SwapCard.tsx",
+  "swap-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/SwapCard.tsx",
+   "target": "components/pinui/SwapCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/swap-card.css",
+   "target": "components/pinui/swap-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/swap-card",
+ "registry": "https://www.pinui.xyz/r/swap-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

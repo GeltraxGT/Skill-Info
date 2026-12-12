@@ -1,0 +1,30 @@
+{
+ "slug": "progress-image",
+ "name": "Progress Image",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A rollout card whose photograph is the progress bar.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ProgressImage.tsx",
+  "progress-image.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ProgressImage.tsx",
+   "target": "components/pinui/ProgressImage.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/progress-image.css",
+   "target": "components/pinui/progress-image.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/progress-image",
+ "registry": "https://www.pinui.xyz/r/progress-image.json",
+ "license": "MIT",
+ "example": "composed"
+}

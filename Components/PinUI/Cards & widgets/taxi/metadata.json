@@ -1,0 +1,30 @@
+{
+ "slug": "taxi",
+ "name": "Taxi",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "Hail a cab in one tap, and ride the whole trip on one card.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Taxi.tsx",
+  "taxi.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Taxi.tsx",
+   "target": "components/pinui/Taxi.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/taxi.css",
+   "target": "components/pinui/taxi.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/taxi",
+ "registry": "https://www.pinui.xyz/r/taxi.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "dynamic-drop-zone",
+ "name": "Dynamic Drop Zone",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A file drop zone that turns into a magnetic black hole.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "DynamicDropZone.tsx",
+  "dynamic-drop-zone.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/DynamicDropZone.tsx",
+   "target": "components/pinui/DynamicDropZone.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/dynamic-drop-zone.css",
+   "target": "components/pinui/dynamic-drop-zone.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/dynamic-drop-zone",
+ "registry": "https://www.pinui.xyz/r/dynamic-drop-zone.json",
+ "license": "MIT",
+ "example": "composed"
+}

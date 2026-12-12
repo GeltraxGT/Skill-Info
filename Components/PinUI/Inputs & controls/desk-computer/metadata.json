@@ -1,0 +1,36 @@
+{
+ "slug": "desk-computer",
+ "name": "Desk Computer",
+ "category": "Inputs & controls",
+ "type": "component",
+ "description": "A late-90s desk computer in true isometric that you can actually use.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "DeskComputer.tsx",
+  "desk-computer-engine.ts",
+  "desk-computer.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/DeskComputer.tsx",
+   "target": "components/pinui/DeskComputer.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/desk-computer-engine.ts",
+   "target": "components/pinui/desk-computer-engine.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/desk-computer.css",
+   "target": "components/pinui/desk-computer.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/desk-computer",
+ "registry": "https://www.pinui.xyz/r/desk-computer.json",
+ "license": "MIT",
+ "example": "composed"
+}

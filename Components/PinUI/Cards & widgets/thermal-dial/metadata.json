@@ -1,0 +1,30 @@
+{
+ "slug": "thermal-dial",
+ "name": "Thermal Dial",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A thermal dial that undulates with heat and rolls through the seasons.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ThermalDial.tsx",
+  "thermal-dial.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/ThermalDial.tsx",
+   "target": "components/pinui/ThermalDial.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/thermal-dial.css",
+   "target": "components/pinui/thermal-dial.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/thermal-dial",
+ "registry": "https://www.pinui.xyz/r/thermal-dial.json",
+ "license": "MIT",
+ "example": "composed"
+}
