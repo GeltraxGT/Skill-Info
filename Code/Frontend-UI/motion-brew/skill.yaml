@@ -1,0 +1,5 @@
+name: "local_motion_brew"
+title: "Motion Brew"
+description: "Use Motion Brew animated React components through its public MCP server or the local Components library in skillInfor, when a React project needs an animated card, menu, chart, text effect, carousel, background or feedback component."
+category: "Creation"
+include_in_prompt: true
