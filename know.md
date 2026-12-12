@@ -11247,23 +11247,23 @@ Reference boards for brand-guideline work in `Inspiration/` (third-party brand w
 - **PP Mondwest font poster** (`Inspiration/images/font-pp-mondwest.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: white PP Mondwest pixel serif over foggy suspension bridge in a gorge
 - **Sohne Breit font poster** (`Inspiration/images/font-sohne-breit.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: bold wide Sohne Breit grotesque over lighthouse and crashing waves at dusk
 
-## Inspiration: Fontshare fonts (index only)
+## Inspiration: Fontshare fonts (36 OFL in repo, 64 index-only)
 
-All **100 Fontshare families** (926 styles) indexed in `Inspiration/Fonts/README.md` with category, styles, designer/publisher, CSS `@import` snippet, download URL and licence per family. **No font binaries in this repo**: 64 families are ITF Free Font License, which forbids redistributing the font files (repositories explicitly named); 36 are SIL OFL. Binaries for all 100 live in a private local mirror at `~/workspace/Fonts-Local/Fontshare/` — download your own copy from [fontshare.com](https://www.fontshare.com). Manifest: `docs/fonts-fontshare.json`. Refresh with `python3 scripts/pull-fontshare.py`.
+All **100 Fontshare families** (926 styles) indexed in `Inspiration/Fonts/README.md` with category, styles, designer/publisher, CSS `@import` snippet, download URL and licence per family. **36 SIL OFL families are published in full** under `Inspiration/Fonts/<slug>/` (complete package + `License/OFL.txt`); 64 ITF Free Font License families are index-only — that licence forbids redistributing the font files (repositories explicitly named). Binaries for all 100 live in a private local mirror at `~/workspace/Fonts-Local/Fontshare/` — for ITF families download your own copy from [fontshare.com](https://www.fontshare.com). Manifest: `docs/fonts-fontshare.json`. Refresh with `python3 scripts/pull-fontshare.py`.
 
 | Family | Category | What it is | Index |
 |---|---|---|---|
 | Aktura | Serif,  Blackletter, Display | Aktura is a medieval-style blackletter font. | `Inspiration/Fonts/README.md#aktura` |
 | Alpino | Sans | Alpino is humanist sans with a small x-height optimised for magazine design and other editorial applications. | `Inspiration/Fonts/README.md#alpino` |
 | Amulya | Sans | Joana Correia’s Amulya is a friendly-looking typeface and an outstanding humanistic sans. | `Inspiration/Fonts/README.md#amulya` |
-| Anton | Sans, Display | &lt;div&gt;Anton is a reworking of a traditional advertising sans serif typeface. | `Inspiration/Fonts/README.md#anton` |
-| Archivo | Sans | &lt;div&gt;Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines. | `Inspiration/Fonts/README.md#archivo` |
+| Anton | Sans, Display | &lt;div&gt;Anton is a reworking of a traditional advertising sans serif typeface. | `Inspiration/Fonts/anton/` |
+| Archivo | Sans | &lt;div&gt;Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines. | `Inspiration/Fonts/archivo/` |
 | Array | Display | Array is a small family of electronic display style fonts. | `Inspiration/Fonts/README.md#array` |
-| Asap | Sans | &lt;div&gt;Asap is a contemporary sans-serif family with subtle rounded corners. | `Inspiration/Fonts/README.md#asap` |
+| Asap | Sans | &lt;div&gt;Asap is a contemporary sans-serif family with subtle rounded corners. | `Inspiration/Fonts/asap/` |
 | Author | Sans | Author is a family of humanist sans serif fonts. | `Inspiration/Fonts/README.md#author` |
-| Azeret Mono | Sans | &lt;div&gt;Azeret Mono is a monospaced typeface with a mono-linear character. | `Inspiration/Fonts/README.md#azeret-mono` |
-| Be Vietnam Pro | Sans | &lt;div&gt;A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe. | `Inspiration/Fonts/README.md#beVietnam-pro` |
-| Bebas Neue | Sans | &lt;div&gt;Bebas Neue is a display font for headlines, captions, and titling designed by &lt;a href="https://dharmatype.com/"&gt;Ryoichi Tsunekawa&lt;/a&gt; of Dharma Type.&nbsp; &lt;br&gt;&lt;br&gt;Bebas Neue is licensed under the SIL Open Font License. | `Inspiration/Fonts/README.md#bebas-neue` |
+| Azeret Mono | Sans | &lt;div&gt;Azeret Mono is a monospaced typeface with a mono-linear character. | `Inspiration/Fonts/azeret-mono/` |
+| Be Vietnam Pro | Sans | &lt;div&gt;A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe. | `Inspiration/Fonts/beVietnam-pro/` |
+| Bebas Neue | Sans | &lt;div&gt;Bebas Neue is a display font for headlines, captions, and titling designed by &lt;a href="https://dharmatype.com/"&gt;Ryoichi Tsunekawa&lt;/a&gt; of Dharma Type.&nbsp; &lt;br&gt;&lt;br&gt;Bebas Neue is licensed under the SIL Open Font License. | `Inspiration/Fonts/bebas-neue/` |
 | Bespoke Sans | Sans | Bespoke Sans is family of humanist sans serif fonts. | `Inspiration/Fonts/README.md#bespoke-sans` |
 | Bespoke Serif | Serif | Bespoke Serif is family of serif fonts intended for use in text sizes: this is a typeface designed for reading. | `Inspiration/Fonts/README.md#bespoke-serif` |
 | Bespoke Slab | Slab | Bespoke Slab is family of humanist slab serif fonts. | `Inspiration/Fonts/README.md#bespoke-slab` |
@@ -11279,65 +11279,65 @@ All **100 Fontshare families** (926 styles) indexed in `Inspiration/Fonts/README
 | Clash Display | Sans | Clash Grotesk Display is a family of sans serif fonts for use in large sizes. | `Inspiration/Fonts/README.md#clash-display` |
 | Clash Grotesk | Sans | Clash Grotesk is a family of sans serif fonts, with a twist. | `Inspiration/Fonts/README.md#clash-grotesk` |
 | Comico | Handwritten | Comico is an informal handwriting font. | `Inspiration/Fonts/README.md#comico` |
-| Crimson Pro | Serif | &lt;div&gt;Crimson Pro a professionally produced redesign of &lt;a href="https://github.com/skosch/Crimson"&gt;Crimson&lt;/a&gt; by Jacques Le Bailly (@Fonthausen), commissioned by Google. | `Inspiration/Fonts/README.md#crimson-pro` |
-| Dancing Script | Script | &lt;div&gt;Dancing Script is a lively casual script where the letters bounce and change size slightly. | `Inspiration/Fonts/README.md#dancing-script` |
-| Epilogue | Sans | &lt;div&gt;Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics). | `Inspiration/Fonts/README.md#epilogue` |
+| Crimson Pro | Serif | &lt;div&gt;Crimson Pro a professionally produced redesign of &lt;a href="https://github.com/skosch/Crimson"&gt;Crimson&lt;/a&gt; by Jacques Le Bailly (@Fonthausen), commissioned by Google. | `Inspiration/Fonts/crimson-pro/` |
+| Dancing Script | Script | &lt;div&gt;Dancing Script is a lively casual script where the letters bounce and change size slightly. | `Inspiration/Fonts/dancing-script/` |
+| Epilogue | Sans | &lt;div&gt;Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics). | `Inspiration/Fonts/epilogue/` |
 | Erode | Serif | Named after a city in Tamil Nadu, Erode is a serif typeface for the Latin script. | `Inspiration/Fonts/README.md#erode` |
 | Excon | Sans | Alisa Nowak’s Excon is a versatile six-weight family of sans serif fonts; it is also a tribute to the work of the master French designer Roger Excoffon (1910–1983). | `Inspiration/Fonts/README.md#excon` |
 | Expose | Sans | Expose is a constructed sans typeface for headlines and general editorial work. | `Inspiration/Fonts/README.md#expose` |
-| Familjen Grotesk | Sans | &lt;div&gt;Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display. | `Inspiration/Fonts/README.md#familjen-grotesk` |
-| Fira Sans | Sans | &lt;div&gt;Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;This… | `Inspiration/Fonts/README.md#fira-sans` |
+| Familjen Grotesk | Sans | &lt;div&gt;Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display. | `Inspiration/Fonts/familjen-grotesk/` |
+| Fira Sans | Sans | &lt;div&gt;Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;This… | `Inspiration/Fonts/fira-sans/` |
 | Gambarino | Serif | Gambarino is a condensed, single-weight serif face for headlines. | `Inspiration/Fonts/README.md#gambarino` |
 | Gambetta | Serif | Gambetta is a family of serif fonts designed for use in text. | `Inspiration/Fonts/README.md#gambetta` |
 | General Sans | Sans | &lt;div&gt;General Sans is a rationalist sans serif typeface. | `Inspiration/Fonts/README.md#general-sans` |
-| Hind | Sans | &lt;div&gt;Hind is an open source typeface family developed explicitly for use in User Interface design. | `Inspiration/Fonts/README.md#hind` |
+| Hind | Sans | &lt;div&gt;Hind is an open source typeface family developed explicitly for use in User Interface design. | `Inspiration/Fonts/hind/` |
 | Hoover | Slab | Hoover is a family of five monolinear slab serif fonts. | `Inspiration/Fonts/README.md#hoover` |
-| JetBrains Mono | Sans | &lt;div&gt;JetBrains Mono is a typeface family designed for developers. | `Inspiration/Fonts/README.md#jet-brains-mono` |
-| Kalam | Handwritten | &lt;div&gt;Kalam is a handwriting-style font family designed for personal communication. | `Inspiration/Fonts/README.md#kalam` |
-| Karma | Serif | &lt;div&gt;Karma was developed for use in body text on screen. | `Inspiration/Fonts/README.md#karma` |
-| Khand | Sans | &lt;div&gt;Khand is a family of compact mono-linear fonts with very open counter forms. | `Inspiration/Fonts/README.md#khand` |
+| JetBrains Mono | Sans | &lt;div&gt;JetBrains Mono is a typeface family designed for developers. | `Inspiration/Fonts/jet-brains-mono/` |
+| Kalam | Handwritten | &lt;div&gt;Kalam is a handwriting-style font family designed for personal communication. | `Inspiration/Fonts/kalam/` |
+| Karma | Serif | &lt;div&gt;Karma was developed for use in body text on screen. | `Inspiration/Fonts/karma/` |
+| Khand | Sans | &lt;div&gt;Khand is a family of compact mono-linear fonts with very open counter forms. | `Inspiration/Fonts/khand/` |
 | Kihim | Display | Kihim in a single-weight display typeface. | `Inspiration/Fonts/README.md#kihim` |
 | Kohinoor Zerone | Display | Kohinoor One is the world’s thinnest font ever produced. | `Inspiration/Fonts/README.md#kohinoor-zerone` |
 | Kola | Display | Kola is a technoid stencil-style sans serif font. | `Inspiration/Fonts/README.md#kola` |
-| Literata | Serif | &lt;div&gt;Literata is designed by &lt;a href="http://www.type-together.com/"&gt;TypeTogether&lt;/a&gt;. | `Inspiration/Fonts/README.md#literata` |
-| Lora | Serif | &lt;div&gt;Lora is a well-balanced contemporary serif with roots in calligraphy. | `Inspiration/Fonts/README.md#lora` |
-| Manrope | Sans | &lt;div&gt;Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.&lt;br&gt;&lt;a href="http://manropefont.com/"&gt;http://manropefont.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Manrope is licensed under the SIL Open Font License. | `Inspiration/Fonts/README.md#manrope` |
+| Literata | Serif | &lt;div&gt;Literata is designed by &lt;a href="http://www.type-together.com/"&gt;TypeTogether&lt;/a&gt;. | `Inspiration/Fonts/literata/` |
+| Lora | Serif | &lt;div&gt;Lora is a well-balanced contemporary serif with roots in calligraphy. | `Inspiration/Fonts/lora/` |
+| Manrope | Sans | &lt;div&gt;Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.&lt;br&gt;&lt;a href="http://manropefont.com/"&gt;http://manropefont.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Manrope is licensed under the SIL Open Font License. | `Inspiration/Fonts/manrope/` |
 | Melodrama | Sans, Display | Melodrama is a family of five sans serif fonts whose letterforms feature very high contrast. | `Inspiration/Fonts/README.md#melodrama` |
-| Merriweather Sans | Sans | &lt;div&gt;Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes. | `Inspiration/Fonts/README.md#merriweather-sans` |
-| Montserrat | Sans | &lt;div&gt;Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires. | `Inspiration/Fonts/README.md#montserrat` |
+| Merriweather Sans | Sans | &lt;div&gt;Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes. | `Inspiration/Fonts/merriweather-sans/` |
+| Montserrat | Sans | &lt;div&gt;Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires. | `Inspiration/Fonts/montserrat/` |
 | Neco | Serif | Neco is a family of serif fonts, designed for use in headlines as well as smaller-sized texts of short and medium length. | `Inspiration/Fonts/README.md#neco` |
 | New Title | Sans, Display | New Title is a typeface family for film titles and credits sequences. | `Inspiration/Fonts/README.md#new-title` |
 | Nippo | Display | Nippo is a sans with an instantly-recognisable source of inspiration from the world of athletics. | `Inspiration/Fonts/README.md#nippo` |
-| Nunito | Sans | &lt;div&gt;Nunito is a well balanced Sans Serif with rounded terminals. | `Inspiration/Fonts/README.md#nunito` |
-| Oswald | Sans, Display | &lt;div&gt;Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'. | `Inspiration/Fonts/README.md#oswald` |
-| Outfit | Sans | &lt;div&gt;Outfit is the official typeface for brand automation company &lt;a href="https://outfit.io/"&gt;outfit.io&lt;/a&gt;.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family. | `Inspiration/Fonts/README.md#outfit` |
+| Nunito | Sans | &lt;div&gt;Nunito is a well balanced Sans Serif with rounded terminals. | `Inspiration/Fonts/nunito/` |
+| Oswald | Sans, Display | &lt;div&gt;Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'. | `Inspiration/Fonts/oswald/` |
+| Outfit | Sans | &lt;div&gt;Outfit is the official typeface for brand automation company &lt;a href="https://outfit.io/"&gt;outfit.io&lt;/a&gt;.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family. | `Inspiration/Fonts/outfit/` |
 | Pally | Sans | Pally is a highly-informal sans serif design. | `Inspiration/Fonts/README.md#pally` |
 | Panchang | Sans | Ranging in weight from Light through ExtraBold, the Panchang family has six wide sans serif fonts on offer. | `Inspiration/Fonts/README.md#panchang` |
 | Paquito | Serif, Slab | Paquito is a small family of serif fonts for use in display sizes. | `Inspiration/Fonts/README.md#paquito` |
 | Pencerio | Script | Pencerio is a new take on a formal style of handwriting. | `Inspiration/Fonts/README.md#pencerio` |
 | Pilcrow Rounded | Sans | &lt;div&gt;Pilcrow Rounded's design is simple and utilitarian, similar to forms found on street and highway signs around the world – or in-use on cast-metal lettering for industrial products. | `Inspiration/Fonts/README.md#pilcrow-rounded` |
 | Plein | Sans | Plein is a family of humanist-style sans serif fonts. | `Inspiration/Fonts/README.md#plein` |
-| Plus Jakarta Sans | Sans | &lt;div&gt;Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of… | `Inspiration/Fonts/README.md#plus-jakarta-sans` |
-| Poppins | Sans | &lt;div&gt;Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage. | `Inspiration/Fonts/README.md#poppins` |
+| Plus Jakarta Sans | Sans | &lt;div&gt;Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of… | `Inspiration/Fonts/plus-jakarta-sans/` |
+| Poppins | Sans | &lt;div&gt;Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage. | `Inspiration/Fonts/poppins/` |
 | Pramukh Rounded | Sans | Pramukh Rounded is a very condensed sans serif typeface in which all strokes end in round semicircular curves. | `Inspiration/Fonts/README.md#pramukh-rounded` |
-| Public Sans | Sans | &lt;div&gt;Public Sans is a strong, neutral typeface for interfaces, text, and headings. | `Inspiration/Fonts/README.md#public-sans` |
-| Quicksand | Sans | &lt;div&gt;Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation. | `Inspiration/Fonts/README.md#quicksand` |
+| Public Sans | Sans | &lt;div&gt;Public Sans is a strong, neutral typeface for interfaces, text, and headings. | `Inspiration/Fonts/public-sans/` |
+| Quicksand | Sans | &lt;div&gt;Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation. | `Inspiration/Fonts/quicksand/` |
 | Quilon | Sans | Quilon is a high-contrast sans serif family. | `Inspiration/Fonts/README.md#quilon` |
-| Rajdhani | Sans | &lt;div&gt;Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/README.md#rajdhani` |
+| Rajdhani | Sans | &lt;div&gt;Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/rajdhani/` |
 | Ranade | Sans | Ranade is a family of sans serif fonts designed in the neo-grotesk style. | `Inspiration/Fonts/README.md#ranade` |
 | Recia | Serif | Recia is Carlos De Toro’s debut typeface with ITF. | `Inspiration/Fonts/README.md#recia` |
-| Red Hat Display | Sans | &lt;div&gt;The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic. | `Inspiration/Fonts/README.md#red-hat-display` |
+| Red Hat Display | Sans | &lt;div&gt;The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic. | `Inspiration/Fonts/red-hat-display/` |
 | Rosaline | Script | Rosaline is a casual script face, inspired by brush-lettering. | `Inspiration/Fonts/README.md#rosaline` |
-| Roundo | Sans | &lt;div&gt;Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text. | `Inspiration/Fonts/README.md#roundo` |
+| Roundo | Sans | &lt;div&gt;Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text. | `Inspiration/Fonts/roundo/` |
 | Rowan | Serif | Rowan is a family of serif fonts intended for setting long passages of text for immersive reading. | `Inspiration/Fonts/README.md#rowan` |
 | RX100 | Sans | RX100 is a monospaced sans serif font. | `Inspiration/Fonts/README.md#rx-100` |
 | Satoshi | Sans | &lt;div&gt;Satoshi is a modernist sans serif typeface. | `Inspiration/Fonts/README.md#satoshi` |
 | Segment | Display | Segment is an LCD-style display font from Frode Helland, an Oslo based designer. | `Inspiration/Fonts/README.md#segment` |
 | Sentient | Serif | Sentient is a serif family for texts intended for immersive reading. | `Inspiration/Fonts/README.md#sentient` |
 | Sharpie | Display | Sharpie is an informal family of script fonts. | `Inspiration/Fonts/README.md#sharpie` |
-| Sora | Sans | &lt;div&gt;SORA is a typeface family commissioned for the &lt;a href="https://sora.org/"&gt;SORA&lt;/a&gt; decentralised autonomous economy as a custom solution for branding and interface design. | `Inspiration/Fonts/README.md#sora` |
-| Space Grotesk | Sans | &lt;div&gt;Space Grotesk is a proportional sans-serif typeface variant based on &lt;a href="https://www.colophon-foundry.org/"&gt;Colophon Foundry's&lt;/a&gt; fixed-width &lt;a href="https://github.com/googlefonts/spacemono"&gt;Space Mono&lt;/a&gt; family (2016). | `Inspiration/Fonts/README.md#space-grotesk` |
-| Spline Sans | Sans | &lt;div&gt;Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text. | `Inspiration/Fonts/README.md#spline-sans` |
+| Sora | Sans | &lt;div&gt;SORA is a typeface family commissioned for the &lt;a href="https://sora.org/"&gt;SORA&lt;/a&gt; decentralised autonomous economy as a custom solution for branding and interface design. | `Inspiration/Fonts/sora/` |
+| Space Grotesk | Sans | &lt;div&gt;Space Grotesk is a proportional sans-serif typeface variant based on &lt;a href="https://www.colophon-foundry.org/"&gt;Colophon Foundry's&lt;/a&gt; fixed-width &lt;a href="https://github.com/googlefonts/spacemono"&gt;Space Mono&lt;/a&gt; family (2016). | `Inspiration/Fonts/space-grotesk/` |
+| Spline Sans | Sans | &lt;div&gt;Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text. | `Inspiration/Fonts/spline-sans/` |
 | Stardom | Display | Stardom is a singe weight serif display typeface designed to be used at extreme large sizes. | `Inspiration/Fonts/README.md#stardom` |
 | Striper | Display | Striper is a decorative sans serif font. | `Inspiration/Fonts/README.md#striper` |
 | Styro | Display | Styro is a family of modernist-style stencil fonts. | `Inspiration/Fonts/README.md#styro` |
@@ -11347,10 +11347,10 @@ All **100 Fontshare families** (926 styles) indexed in `Inspiration/Fonts/README
 | Tabular | Sans | Tabular is a family of ten monospace sans serif fonts; there are five weights, each with a companion italic. | `Inspiration/Fonts/README.md#tabular` |
 | Tanker | Sans | Tanker is a single-weight, uppercase-only, condensed sans serif. | `Inspiration/Fonts/README.md#tanker` |
 | Technor | Sans | Technor is a seven-weight family of constructed sans serif fonts. | `Inspiration/Fonts/README.md#technor` |
-| Teko | Sans | &lt;div&gt;Teko is an open source typeface created for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/README.md#teko` |
+| Teko | Sans | &lt;div&gt;Teko is an open source typeface created for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/teko/` |
 | Telma | Script | Telma is a family of informal script fonts. | `Inspiration/Fonts/README.md#telma` |
 | Trench Slab | Slab | Trench Slab is part of the Trench superfamily, which also includes Trench Round, and a special series of fonts designed to print text is very small point sizes – Trench Sans. | `Inspiration/Fonts/README.md#trench-slab` |
-| Work Sans | Sans | &lt;div&gt;Work Sans is a typeface family based loosely on early Grotesques, such as those by &lt;a href="https://www.flickr.com/photos/stewf/14444337254/"&gt;Stephenson Blake&lt;/a&gt;, &lt;a… | `Inspiration/Fonts/README.md#work-sans` |
+| Work Sans | Sans | &lt;div&gt;Work Sans is a typeface family based loosely on early Grotesques, such as those by &lt;a href="https://www.flickr.com/photos/stewf/14444337254/"&gt;Stephenson Blake&lt;/a&gt;, &lt;a… | `Inspiration/Fonts/work-sans/` |
 | Zina | Display | Zina is a stately and elegant inline serif face for display use. | `Inspiration/Fonts/README.md#zina` |
 | Zodiak | Serif | Zodiak is a family of fonts with sturdy serifs. | `Inspiration/Fonts/README.md#zodiak` |
 

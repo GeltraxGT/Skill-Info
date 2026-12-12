@@ -198,7 +198,7 @@ Skill-Info/
 │          ├── Templates/  (5)
 │          ├── Plugins/  (7)
 │          └── Platform/  (4)
-├── Inspiration/    brand-guideline boards (5 images) + maxxing playbook; Fonts/ index of 100 Fontshare families (binaries local-only); Inspo/ index of 832 sites (screenshots local-only)
+├── Inspiration/    brand-guideline boards (5 images) + maxxing playbook; Fonts/ 100 Fontshare families (36 OFL in repo, 64 ITF index-only); Inspo/ index of 832 sites (screenshots local-only)
 ├── know.md          every skill + component explained
 ├── docs/           manifest.json + components-*.json
 └── scripts/         build + push tooling
@@ -242,4 +242,4 @@ Skill-Info/
 
 - **Inspo** design-archive MCP is connected to Muse as `custom.inspo` (public hosted MCP, 15 read-only tools) and verified 2026-12-12; archive index in `Inspiration/Inspo/`, screenshots local-only. Details in know.md.
 
-- **Fontshare fonts** are index-only here (`Inspiration/Fonts/`): ITF Free Font License forbids redistributing font files, so binaries live in a private local mirror; download your own copy from fontshare.com.
+- **Fontshare fonts** (`Inspiration/Fonts/`): the 36 SIL OFL families are published in full with licence; the 64 ITF Free Font License families are index-only (that licence forbids redistributing font files) — download your own copy from fontshare.com.
