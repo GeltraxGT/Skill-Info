@@ -1,0 +1,29 @@
+{
+ "slug": "discord-chat",
+ "name": "Discord Chat",
+ "category": "Socials",
+ "description": "Dark Discord channel with server header, threaded messages, avatars, timestamps, and a send input. Community product mockups in one card.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/icons/brands/discord",
+  "@/lib/cn"
+ ],
+ "exports": [
+  "DiscordChatCard",
+  "DiscordChatCardProps",
+  "DiscordMessage"
+ ],
+ "files": [
+  "discord-chat-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/socials/discord-chat-card.tsx",
+ "source_path": "components/socials/discord-chat-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

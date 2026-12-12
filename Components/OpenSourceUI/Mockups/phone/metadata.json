@@ -1,0 +1,23 @@
+{
+ "slug": "phone",
+ "name": "Apple iPhone",
+ "category": "Mockups",
+ "description": "iPhone 15 Pro frame with Dynamic Island and a full-screen preview slot. Pass variant for purple, orange, white, titanium, or cherry finishes. Use visibleRatio to crop from the top, and showDynamicIsland to toggle the island and camera.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "PhoneMockupCard"
+ ],
+ "files": [
+  "phone-mockup-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/mockups/phone-mockup-card.tsx",
+ "source_path": "components/mockups/phone-mockup-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

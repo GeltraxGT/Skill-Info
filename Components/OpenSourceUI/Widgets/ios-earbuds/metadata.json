@@ -1,0 +1,24 @@
+{
+ "slug": "ios-earbuds",
+ "name": "Ios Earbuds",
+ "category": "Widgets",
+ "description": "AirPods-style widget showing device name and connection status. Small, familiar, and perfect beside other iOS-style controls.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "IosEarbudsWidget",
+  "IosEarbudsWidgetProps"
+ ],
+ "files": [
+  "ios-earbuds-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/ios-earbuds-widget.tsx",
+ "source_path": "components/widgets/ios-earbuds-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

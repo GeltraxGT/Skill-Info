@@ -1,0 +1,26 @@
+{
+ "slug": "toast-notification",
+ "name": "Toast Notification",
+ "category": "Notifications",
+ "description": "Light snackbar with check icon — message, undo action, slides up on dismiss. For save confirmations and quick feedback.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "ToastNotificationBanner",
+  "ToastNotificationBannerProps"
+ ],
+ "files": [
+  "toast-notification-banner.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/notifications/toast-notification-banner.tsx",
+ "source_path": "components/notifications/toast-notification-banner.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

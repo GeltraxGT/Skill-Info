@@ -1,0 +1,25 @@
+{
+ "slug": "analog-clock-minimal",
+ "name": "Analog Clock — Minimal",
+ "category": "Widgets",
+ "description": "Ticks and hands on a quiet face, nothing else. When you want the time to sit in the background without shouting over your UI.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "AnalogClockFaceVariant",
+  "AnalogClockWidget",
+  "AnalogClockWidgetProps"
+ ],
+ "files": [
+  "analog-clock-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/analog-clock-widget.tsx",
+ "source_path": "components/widgets/analog-clock-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

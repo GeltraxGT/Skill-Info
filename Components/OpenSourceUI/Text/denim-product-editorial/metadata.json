@@ -1,0 +1,27 @@
+{
+ "slug": "denim-product-editorial",
+ "name": "Denim Product Editorial",
+ "category": "Text",
+ "description": "Fashion editorial with two square photos, rotated callout labels, and uppercase product description. Lookbook energy for apparel and accessories.",
+ "dependencies": [
+  "next"
+ ],
+ "internal_imports": [
+  "@/icons/annotations/loop-arrow",
+  "@/lib/cn"
+ ],
+ "exports": [
+  "DenimProductEditorialCard",
+  "DenimProductEditorialCardProps"
+ ],
+ "files": [
+  "denim-product-editorial-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/text/denim-product-editorial-card.tsx",
+ "source_path": "components/text/denim-product-editorial-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

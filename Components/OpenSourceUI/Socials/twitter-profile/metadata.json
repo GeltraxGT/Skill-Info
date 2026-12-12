@@ -1,0 +1,27 @@
+{
+ "slug": "twitter-profile",
+ "name": "Twitter Profile",
+ "category": "Socials",
+ "description": "Twitter/X profile with cover, avatar, bio, location, website link, and follower counts. Follow button included.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "TwitterProfileCard",
+  "TwitterProfileCardProps"
+ ],
+ "files": [
+  "twitter-profile-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/socials/twitter-profile-card.tsx",
+ "source_path": "components/socials/twitter-profile-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

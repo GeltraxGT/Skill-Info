@@ -1,0 +1,27 @@
+{
+ "slug": "blob-profile",
+ "name": "Blob Profile",
+ "category": "Widgets",
+ "description": "Profile card with an organic blob-shaped photo frame, name, verified check, and handle. Stands out from every circular-avatar layout on the web.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "BlobProfileCard",
+  "BlobProfileCardProps"
+ ],
+ "files": [
+  "blob-profile.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/blob-profile.tsx",
+ "source_path": "components/widgets/blob-profile.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

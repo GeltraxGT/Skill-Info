@@ -1,0 +1,26 @@
+{
+ "slug": "journal-writing",
+ "name": "Journal Writing",
+ "category": "Text",
+ "description": "Journal card with title, date header, editable textarea, live word count, and saving status. The writing flow, not just a static textarea mockup.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "JournalWritingCard",
+  "JournalWritingCardProps"
+ ],
+ "files": [
+  "journal-writing-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/text/journal-writing-card.tsx",
+ "source_path": "components/text/journal-writing-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

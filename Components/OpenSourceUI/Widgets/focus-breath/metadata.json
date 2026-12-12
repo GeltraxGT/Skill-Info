@@ -1,0 +1,24 @@
+{
+ "slug": "focus-breath",
+ "name": "Focus Breath",
+ "category": "Widgets",
+ "description": "A breathing guide that pulses between inhale and exhale every four seconds. One tap to start — useful in wellness or focus flows.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "FocusBreathWidget",
+  "FocusBreathWidgetProps"
+ ],
+ "files": [
+  "focus-breath-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/focus-breath-widget.tsx",
+ "source_path": "components/widgets/focus-breath-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

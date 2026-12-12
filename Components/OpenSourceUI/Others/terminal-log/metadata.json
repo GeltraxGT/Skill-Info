@@ -1,0 +1,27 @@
+{
+ "slug": "terminal-log",
+ "name": "Terminal Log",
+ "category": "Others",
+ "description": "macOS terminal window with traffic-light dots, colored log lines, blinking cursor, and status footer. Dev tool aesthetic for changelogs or demos.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "TerminalLogCard",
+  "TerminalLogCardProps",
+  "TerminalLogLine"
+ ],
+ "files": [
+  "terminal-log-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/others/terminal-log-card.tsx",
+ "source_path": "components/others/terminal-log-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

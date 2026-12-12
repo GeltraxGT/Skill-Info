@@ -1,0 +1,26 @@
+{
+ "slug": "team-members-table",
+ "name": "Team Members Table",
+ "category": "Table",
+ "description": "Team members with profile photos, email, role, and status. Uses /profile-picture.png and /woman.png avatars.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "TeamMembersTable"
+ ],
+ "files": [
+  "team-members-table.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/table/team-members-table.tsx",
+ "source_path": "components/table/team-members-table.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

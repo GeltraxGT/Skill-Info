@@ -1,0 +1,24 @@
+{
+ "slug": "ipad",
+ "name": "Apple iPad",
+ "category": "Mockups",
+ "description": "iPad Air frame with metallic bezel, top-edge buttons, and a full-screen preview slot. Pass variant for space gray, space black, silver, starlight, blue, purple, pink, or yellow finishes. Use visibleRatio to crop from the top, and showCamera to toggle the front camera dot.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "IpadFrameVariant",
+  "IpadMockupCard"
+ ],
+ "files": [
+  "tablet-mockup-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/mockups/tablet-mockup-card.tsx",
+ "source_path": "components/mockups/tablet-mockup-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

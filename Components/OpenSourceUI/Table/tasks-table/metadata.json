@@ -1,0 +1,26 @@
+{
+ "slug": "tasks-table",
+ "name": "Tasks Table",
+ "category": "Table",
+ "description": "Project tasks with checkboxes, assignee avatars, and due dates. Tap to mark complete.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "TasksTable"
+ ],
+ "files": [
+  "tasks-table.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/table/tasks-table.tsx",
+ "source_path": "components/table/tasks-table.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

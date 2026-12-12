@@ -1,0 +1,26 @@
+{
+ "slug": "battery-face",
+ "name": "Battery Face",
+ "category": "Widgets",
+ "description": "Battery level as a character — arc ring, percentage, hours left, and a face that actually looks sad when you're running low.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "BatteryFaceWidget",
+  "BatteryFaceWidgetProps"
+ ],
+ "files": [
+  "battery-face-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/battery-face-widget.tsx",
+ "source_path": "components/widgets/battery-face-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

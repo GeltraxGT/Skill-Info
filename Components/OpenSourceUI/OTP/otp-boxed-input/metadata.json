@@ -1,0 +1,26 @@
+{
+ "slug": "otp-boxed-input",
+ "name": "Otp Boxed Input",
+ "category": "OTP",
+ "description": "Full email verification card with icon header, destination text, animated square cells, progress dots, shake-on-error, and resend countdown.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "OtpBoxedInput",
+  "OtpBoxedInputProps"
+ ],
+ "files": [
+  "otp-boxed-input.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/otp/otp-boxed-input.tsx",
+ "source_path": "components/otp/otp-boxed-input.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

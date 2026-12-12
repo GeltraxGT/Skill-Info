@@ -1,0 +1,26 @@
+{
+ "slug": "bluetooth-face",
+ "name": "Bluetooth Face",
+ "category": "Widgets",
+ "description": "A teal mascot face that reacts when Bluetooth connects or drops. Toggle on/off with an expression change — playful, but still reads as a real status widget.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "BluetoothFaceWidget",
+  "BluetoothFaceWidgetProps"
+ ],
+ "files": [
+  "bluetooth-face-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/bluetooth-face-widget.tsx",
+ "source_path": "components/widgets/bluetooth-face-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

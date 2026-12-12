@@ -1,0 +1,29 @@
+{
+ "slug": "testimonial",
+ "name": "Testimonial",
+ "category": "Users",
+ "description": "Auto-advancing testimonial carousel with stars, quote, avatar, and dot navigation. Social proof that moves on its own.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn",
+  "@/lib/home/testimonials"
+ ],
+ "exports": [
+  "TestimonialCard",
+  "TestimonialCardProps",
+  "TestimonialItem"
+ ],
+ "files": [
+  "testimonial-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/users/testimonial-card.tsx",
+ "source_path": "components/users/testimonial-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

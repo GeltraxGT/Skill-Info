@@ -1,0 +1,25 @@
+{
+ "slug": "recent-transactions-table",
+ "name": "Recent Transactions Table",
+ "category": "Table",
+ "description": "Stripe-style transaction list with positive and negative amounts and simple pagination.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "RecentTransactionsTable"
+ ],
+ "files": [
+  "recent-transactions-table.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/table/recent-transactions-table.tsx",
+ "source_path": "components/table/recent-transactions-table.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}
