@@ -1,0 +1,4 @@
+<!-- LetterSpacing (fill) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2 4V20M22 4V20M7 18L8.7857 13L11.0583 6.668C11.3743 5.783 12.6257 5.783 12.9417 6.668L15.2143 13L17 18M15.2143 13H8.7857"/>
+</svg>
