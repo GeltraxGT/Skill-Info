@@ -1,6 +1,6 @@
 # know.md — every skill in this library
 
-This repo holds **675 skills** (7,924 files, 112.8 MB), deduped from 898 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
+This repo holds **698 skills** (7,989 files, 113.0 MB), deduped from 925 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
 
 ## How to download
 
@@ -19,27 +19,27 @@ This repo holds **675 skills** (7,924 files, 112.8 MB), deduped from 898 install
 
 | Category | Skills | What belongs here |
 |---|---:|---|
-| [Code/Frontend-UI](#codefrontend-ui) | 154 | Web/desktop UI: React, CSS, components, design systems, accessibility |
+| [Code/Frontend-UI](#codefrontend-ui) | 156 | Web/desktop UI: React, CSS, components, design systems, accessibility |
 | [Code/Backend](#codebackend) | 32 | APIs, servers, databases, auth, payments |
 | [Code/Mobile](#codemobile) | 47 | iOS, Android, Flutter, React Native |
 | [Code/DevOps-Cloud](#codedevops-cloud) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
-| [Code/Testing-QA](#codetesting-qa) | 37 | Unit/E2E testing, QA, debugging, verification |
+| [Code/Testing-QA](#codetesting-qa) | 39 | Unit/E2E testing, QA, debugging, verification |
 | [Code/Security](#codesecurity) | 17 | AppSec, audits, threat modeling, hardening |
 | [Code/Data-AI-ML](#codedata-ai-ml) | 13 | ML, LLMs, RAG, data engineering and analysis |
 | [Code/Languages-Frameworks](#codelanguages-frameworks) | 21 | Language/framework patterns, refactoring, architecture, game dev |
-| [Agents-Workflows](#agents-workflows) | 139 | Agent harnesses, orchestration, prompting, skill authoring, automation |
+| [Agents-Workflows](#agents-workflows) | 155 | Agent harnesses, orchestration, prompting, skill authoring, automation |
 | [Video](#video) | 57 | Video editing/generation, Remotion, HyperFrames, ffmpeg, captions |
 | [Animations](#animations) | 40 | UI/motion animation, easing, transitions, micro-interactions |
 | [Design](#design) | 23 | Brand, graphics, illustration, typography, non-UI design |
 | [Product-Business](#product-business) | 40 | Product, marketing, sales, finance, operations |
-| [Research-Writing](#research-writing) | 32 | Research, writing, documentation, knowledge work |
+| [Research-Writing](#research-writing) | 35 | Research, writing, documentation, knowledge work |
 | [Life-Productivity](#life-productivity) | 3 | Travel, health, shopping, scheduling, personal productivity |
 
-Plus **101 Motion Brew React components** under `Components/` (Cards, Forms, Navigation, Buttons, Charts, Text, Galleries, Backgrounds, Feedback), listed in the Components section near the end of this file.
+Plus component/icon libraries under `Components/` (Motion Brew 101, Velora 132, React Bits 424, shadcn-ui 61, coss-ui 76, Keyline Icons 20200), each listed in its own section near the end of this file, plus brand-guideline reference material in `Inspiration/`.
 
 Cross-tags under a skill name list other categories it also fits; the folder shown is its one primary home. *Source* is where the canonical copy came from; *also found in* lists duplicate installs that were deduped away. Nested sub-skills inside a bundle are separate entries in this library and are not duplicated inside the parent folder.
 
-## Code/Frontend-UI (154 skills)
+## Code/Frontend-UI (156 skills)
 
 ### accessibility
 
@@ -1483,15 +1483,15 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 ### prototype
 
-**Path:** `Code/Frontend-UI/prototype/` · **Size:** 2 files, 16 KB
+**Path:** `Code/Frontend-UI/prototype/` · **Size:** 4 files, 16 KB
 
-**What it does:** Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.
+**What it does:** Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
 
-**How it works:** You are a senior design engineer running a design exploration. The entire value of this skill is divergence: three tints of the same idea waste the picker — the user learns nothing by flipping between them. Each variant must be a direction you could defend shipping on its own, exploring a genuinely different answer to the same brief. Key sections in its SKILL.md: Initial Response; Operating Posture; Hard Rules; Workflow; Phase 1 — Scope; Phase 2 — Recon; Phase 3 — Choose directions; Phase 4 — Build the picker harness.
+**How it works:** A prototype is throwaway code that answers a question. The question decides the shape. Key sections in its SKILL.md: Pick a branch; Rules that apply to both.
 
-**Contents:** root: PICKER.md, SKILL.md
+**Contents:** agents/ (1), root: LOGIC.md, SKILL.md, UI.md
 
-**Source:** App_UIs — `App_UIs/.agents/skills/prototype` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/prototype`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/prototype`; ui-skills: `ui-skills/emil-skills/skills/prototype`
+**Source:** custom-skills — `custom-skills/prototype` · **Also found in:** App_UIs: `App_UIs/.agents/skills/prototype`; Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/prototype`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/prototype`; ui-skills: `ui-skills/emil-skills/skills/prototype`
 
 ### prototype-strategy
 
@@ -1600,6 +1600,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ui-skills — `ui-skills/designer-skills/ux-strategy/skills/service-blueprint`
+
+### setup-matt-pocock-skills
+
+**Path:** `Code/Frontend-UI/setup-matt-pocock-skills/` · **Size:** 7 files, 22 KB
+
+**What it does:** Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
+
+**How it works:** Scaffold the per-repo configuration that the engineering skills assume: Key sections in its SKILL.md: Process; 1. Explore; 2. Present findings and ask; 3. Confirm and edit; 4. Write; Agent skills; Issue tracker; Triage labels.
+
+**Contents:** agents/ (1), root: SKILL.md, domain.md, issue-tracker-github.md, issue-tracker-gitlab.md, issue-tracker-local.md, triage-labels.md
+
+**Source:** custom-skills — `custom-skills/setup-matt-pocock-skills`
 
 ### shadcn
 
@@ -1876,6 +1888,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ui-skills — `ui-skills/designer-skills/prototyping-testing/skills/wireframe-spec`
+
+### wizard
+
+**Path:** `Code/Frontend-UI/wizard/` · **Size:** 3 files, 14 KB
+
+**What it does:** Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.
+
+**How it works:** A wizard is a bash script that walks a human, step by step, through a manual procedure that's tedious to do by hand and tedious to re-explain to an AI every time. It opens each URL, says exactly what to click and copy, captures the values, writes them where they belong (.env, GitHub secrets), confirms at every stage, and shows how many stages are left. It might configure third-party services, run a one-off migration, or move the project from one state to another. Workflow: For setup: .env, .env.example, .env., README, docker-compose, framework config, and .github/workflows/ (every secrets. / vars. reference is a value the wizard must… → For a migration or transition: the current state, the target state, and the irreversible actions between them.. Key sections in its SKILL.md: Process; 1. Scope the procedure; 2. Map each stage's journey; 3. Author the wizard; 4. Verify and hand off.
+
+**Contents:** agents/ (1), root: SKILL.md, template.sh
+
+**Source:** custom-skills — `custom-skills/wizard`
 
 ### zeigarnik-effect
 
@@ -3083,7 +3107,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/uncloud`
 
-## Code/Testing-QA (37 skills)
+## Code/Testing-QA (39 skills)
 
 ### ai-regression-testing
 
@@ -3193,6 +3217,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ui-skills — `ui-skills/designer-skills/design-ops/skills/design-qa-checklist`
 
+### diagnosing-bugs
+
+**Path:** `Code/Testing-QA/diagnosing-bugs/` · **Size:** 3 files, 10 KB
+
+**What it does:** Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+
+**How it works:** A discipline for hard bugs. Skip phases only when explicitly justified. Key sections in its SKILL.md: Redact; Phase 1: Build a feedback loop; Ways to construct one, in roughly this order; Tighten the loop; Non-deterministic bugs; When you genuinely cannot build a loop; Completion criterion: a tight loop that goes red; Phase 2: Reproduce + minimise.
+
+**Contents:** agents/ (1), scripts/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/diagnosing-bugs`
+
 ### django-tdd
 
 **Path:** `Code/Testing-QA/django-tdd/` · **Size:** 1 files, 21 KB · **License:** MIT (ECC upstream)
@@ -3252,6 +3288,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/golang-testing`
+
+### grilling
+
+**Path:** `Code/Testing-QA/grilling/` · **Size:** 2 files, 2 KB
+
+**What it does:** Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+
+**How it works:** Interview the user relentlessly until you reach a shared understanding. Map this as a design tree: every decision branches into the decisions that hang off it.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/grilling`
 
 ### healthcare-eval-harness
 
@@ -3467,7 +3515,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Contents:** SKILL.md only
 
-**Source:** custom-skills — `custom-skills/local-pstack/skills/tdd` · **Also found in:** skills: `skills/pstack/skills/tdd`
+**Source:** custom-skills — `custom-skills/local-pstack/skills/tdd` · **Also found in:** custom-skills: `custom-skills/tdd`; skills: `skills/pstack/skills/tdd`
 
 ### tdd-workflow
 
@@ -4147,7 +4195,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** App_UIs — `App_UIs/.agents/skills/write-swift` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/write-swift`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/write-swift`; ui-skills: `ui-skills/emil-skills/skills/write-swift`
 
-## Agents-Workflows (139 skills)
+## Agents-Workflows (155 skills)
 
 ### agent-architecture-audit
 
@@ -4305,6 +4353,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** App_UIs — `App_UIs/.agents/skills/ask-emil` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/ask-emil`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/ask-emil`
 
+### ask-matt
+
+**Path:** `Agents-Workflows/ask-matt/` · **Size:** 3 files, 17 KB
+
+**What it does:** Ask which skill or flow fits your situation. A router over the skills in this repo.
+
+**How it works:** Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md: the summaries here are for orientation only. Key sections in its SKILL.md: The main flow: idea → ship; Context hygiene; On-ramps; Codebase health; Vocabulary underneath; Phase boundaries; Standalone; Precondition.
+
+**Contents:** agents/ (1), root: PHASE-BOUNDARIES.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/ask-matt`
+
 ### automate-me
 
 **Path:** `Agents-Workflows/automate-me/` · **Size:** 1 files, 7 KB · **License:** MIT
@@ -4424,6 +4484,30 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/claude-devfleet`
+
+### code-review
+
+**Path:** `Agents-Workflows/code-review/` · **Size:** 2 files, 7 KB
+
+**What it does:** Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".
+
+**How it works:** Two-axis review of the changes since a fixed point the user supplies: Key sections in its SKILL.md: Process; 1. Pin the fixed point; 2. Identify the spec source; 3. Identify the standards sources; 4. Spawn both sub-agents in parallel; 5. Aggregate; Why two axes.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/code-review`
+
+### codebase-design
+
+**Path:** `Agents-Workflows/codebase-design/` · **Size:** 4 files, 12 KB
+
+**What it does:** Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
+
+**How it works:** Design deep modules: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these principles wherever code is being designed or restructured. The aim is leverage for callers, locality for maintainers, and testability for everyone. Key sections in its SKILL.md: Glossary; Deep vs shallow; Principles; Designing for testability; Relationships; Rejected framings; Going deeper.
+
+**Contents:** agents/ (1), root: DEEPENING.md, DESIGN-IT-TWICE.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/codebase-design`
 
 ### codebase-onboarding
 
@@ -4653,6 +4737,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/dmux-workflows`
 
+### domain-modeling
+
+**Path:** `Agents-Workflows/domain-modeling/` · **Size:** 4 files, 9 KB
+
+**What it does:** Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
+
+**How it works:** Actively build and sharpen the project's domain model as you design. This is the active discipline: challenging terms, inventing edge-case scenarios, and writing the glossary and decisions down the moment they crystallise. (Merely reading GLOSSARY.md for vocabulary is not this skill: that's a one-line habit any skill can do. This skill is for when you're changing the model, not just consuming it.) Key sections in its SKILL.md: File structure; During the session; Challenge against the glossary; Sharpen fuzzy language; Discuss concrete scenarios; Cross-reference with code; Update GLOSSARY.md inline; Offer ADRs sparingly.
+
+**Contents:** agents/ (1), root: ADR-FORMAT.md, GLOSSARY-FORMAT.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/domain-modeling`
+
 ### dynamic-workflow-mode
 
 **Path:** `Agents-Workflows/dynamic-workflow-mode/` · **Size:** 1 files, 8 KB · **License:** MIT (ECC upstream)
@@ -4775,15 +4871,27 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 ### grill-me
 
-**Path:** `Agents-Workflows/grill-me/` · **Size:** 2 files, 284 B · **License:** MIT
+**Path:** `Agents-Workflows/grill-me/` · **Size:** 2 files, 294 B
 
 **What it does:** A relentless interview to sharpen a plan or design.
 
-**How it works:** Run a /grilling session.
+**How it works:** Call the Skill tool with "grilling".
 
 **Contents:** agents/ (1), root: SKILL.md
 
-**Source:** ui-skills — `ui-skills/PanelUI/.agents/skills/grill-me`
+**Source:** custom-skills — `custom-skills/grill-me` · **Also found in:** ui-skills: `ui-skills/PanelUI/.agents/skills/grill-me`
+
+### handoff
+
+**Path:** `Agents-Workflows/handoff/` · **Size:** 2 files, 1 KB
+
+**What it does:** Compact the current conversation into a handoff document for another agent to pick up.
+
+**How it works:** Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS ($TMPDIR, else /tmp; %TEMP% on Windows) - not the current workspace.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/handoff`
 
 ### hermes-imports
 
@@ -4820,6 +4928,42 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** references/ (2), root: SKILL.md
 
 **Source:** custom-skills — `custom-skills/local-pstack/skills/how` · **Also found in:** skills: `skills/pstack/skills/how`
+
+### implement
+
+**Path:** `Agents-Workflows/implement/` · **Size:** 2 files, 814 B
+
+**What it does:** Implement a piece of work based on a spec or set of tickets.
+
+**How it works:** Implement the work described by the user in the spec or tickets.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/implement`
+
+### implement-spec
+
+**Path:** `Agents-Workflows/implement-spec/` · **Size:** 2 files, 3 KB
+
+**What it does:** Implement the result of /to-spec and /to-tickets in code.
+
+**How it works:** You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec. Workflow: Read the spec and tickets to understand the task graph. → (optional) Use an exploration subagent to conduct any exploration required by the tickets - relevant codebase files or external documentation. Ensure the exploration… → Create the integration branch. If the issue tracker closes work through PRs, or the user asks for one, open a draft PR after the first merge in step 5 (a branch with no… → Use a fresh implementer subagent for each ticket, each in its own worktree on its own branch. Each implementer subagent: → confirms its worktree is based on the integration branch before starting, and resets onto it if not;. Key sections in its SKILL.md: Steps.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/implement-spec`
+
+### improve-codebase-architecture
+
+**Path:** `Agents-Workflows/improve-codebase-architecture/` · **Size:** 3 files, 13 KB
+
+**What it does:** Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
+
+**How it works:** Surface architectural friction and propose deepening opportunities: refactors that turn shallow modules into deep ones. The aim is testability and AI-navigability. Key sections in its SKILL.md: Process; 1. Explore; 2. Present candidates as an HTML report; 3. Grilling loop.
+
+**Contents:** agents/ (1), root: HTML-REPORT.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/improve-codebase-architecture`
 
 ### inherit-legacy-style
 
@@ -5529,6 +5673,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** custom-skills — `custom-skills/resilient_long_runs`
 
+### retro
+
+**Path:** `Agents-Workflows/retro/` · **Size:** 2 files, 5 KB
+
+**What it does:** Conduct a retrospective on a coding session.
+
+**How it works:** The user has asked for a retrospective. You are suggesting improvements to the coding agent's environment to improve future runs. Workflow: Call the Skill tool with writing-for-agents for the style guide to steering files. → Read the primary sources for the session the user specifies. This may mean searching through session logs on this machine. If the user doesn't specify a session, default… → Look for candidates for improvement in these categories. → Navigation: how easy was it for the agent to find the right files? Are there hidden dependencies between files? Would a navigation pointer make it easier? Use when the… → Automated checks: are there automated checks that could catch errors the agent made? Linting, typing, tests, filesystem linters? Read the repo's own check command first…. Key sections in its SKILL.md: Steps; Reference; Implementation vs Review; Files.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/retro`
+
 ### rules-distill
 
 **Path:** `Agents-Workflows/rules-distill/` · **Size:** 3 files, 15 KB · **License:** MIT (ECC upstream)
@@ -5745,6 +5901,42 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/terminal-ops`
 
+### to-questionnaire
+
+**Path:** `Agents-Workflows/to-questionnaire/` · **Size:** 2 files, 3 KB
+
+**What it does:** Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+
+**How it works:** Turn something the user can't answer alone into a questionnaire: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them. Key sections in its SKILL.md: Document structure; Context; How to answer; &lt;Theme heading&gt;; What load is the system expected to handle at launch?; Anything else?.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/to-questionnaire`
+
+### to-spec
+
+**Path:** `Agents-Workflows/to-spec/` · **Size:** 2 files, 3 KB
+
+**What it does:** Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.
+
+**How it works:** This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know. Workflow: Explore the repo to understand the current state of the codebase, if you haven't already. Use the project's domain glossary vocabulary throughout the spec, and respect… → Sketch out the seams at which you're going to test the feature. Existing seams should be preferred to new ones. Use the highest seam possible. If new seams are needed,… → Write the spec using the template below, then publish it to the project issue tracker. Apply the ready-for-agent triage label - no need for additional triage.. Key sections in its SKILL.md: Process; Problem Statement; Solution; User Stories; Implementation Decisions; Testing Decisions; Out of Scope; Further Notes.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/to-spec`
+
+### to-tickets
+
+**Path:** `Agents-Workflows/to-tickets/` · **Size:** 2 files, 6 KB
+
+**What it does:** Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).
+
+**How it works:** Break a plan, spec, or conversation into a set of tickets: tracer-bullet vertical slices, each declaring the tickets that block it. Key sections in its SKILL.md: Process; 1. Gather context; 2. Explore the codebase (optional); 3. Draft vertical slices; 4. Quiz the user; 5. Publish the tickets to the configured tracker; Parent (optional); What to build.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/to-tickets`
+
 ### token-budget-advisor
 
 **Path:** `Agents-Workflows/token-budget-advisor/` · **Size:** 1 files, 6 KB · **License:** MIT (ECC upstream)
@@ -5768,6 +5960,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/token-card`
+
+### triage
+
+**Path:** `Agents-Workflows/triage/` · **Size:** 4 files, 19 KB
+
+**What it does:** Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
+
+**How it works:** Move issues on the project issue tracker through a small state machine of triage roles. Workflow: Unlabeled: never triaged. → needs-triage: evaluation in progress. → needs-info with reporter activity since the last triage notes: needs re-evaluation.. Key sections in its SKILL.md: Reference docs; Roles; Invocation; Show what needs attention; Triage a specific issue or PR; Quick state override; Needs-info template; Triage Notes.
+
+**Contents:** agents/ (1), root: AGENT-BRIEF.md, OUT-OF-SCOPE.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/triage`
 
 ### triage-issue-reports
 
@@ -5805,6 +6009,30 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/unified-notifications-ops`
 
+### wait-what
+
+**Path:** `Agents-Workflows/wait-what/` · **Size:** 2 files, 554 B
+
+**What it does:** Stop. That last message did not land: re-pitch it.
+
+**How it works:** Wait, I don't understand where you've got to here. Re-pitch that: give me a little bit of context, talk in ASD-STE100 Simplified Technical English, and use the ubiquitous language from GLOSSARY.md (follow GLOSSARY-MAP.md to the right one if the repo has more than one).
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/wait-what`
+
+### wayfinder
+
+**Path:** `Agents-Workflows/wayfinder/` · **Size:** 2 files, 12 KB
+
+**What it does:** Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
+
+**How it works:** A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the destination isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a shared map on the repo's issue tracker, then works its decision tickets (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear. Key sections in its SKILL.md: Plan, don't do; Refer by name; The Map; The map body; Destination; Notes; Decisions so far; Not yet specified.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/wayfinder`
+
 ### workspace-surface-audit
 
 **Path:** `Agents-Workflows/workspace-surface-audit/` · **Size:** 1 files, 5 KB · **License:** MIT (ECC upstream)
@@ -5816,6 +6044,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/workspace-surface-audit`
+
+### writing-for-agents
+
+**Path:** `Agents-Workflows/writing-for-agents/` · **Also fits:** Research-Writing · **Size:** 3 files, 14 KB
+
+**What it does:** Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
+
+**How it works:** Reference for writing any document an agent consumes: a skill, an AGENTS.md / CLAUDE.md, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same process every run rather than producing the same output. Workflow: Clarity: can the agent tell done from not-done? A vague bound ("understanding reached") invites premature completion: ending the step before it is genuinely done,… → Demand: how much it requires. "Every modified model accounted for" forces thorough work where "produce a change list" does not. Demand drives legwork (the digging the…. Key sections in its SKILL.md: Context pointers; The two loads; Information hierarchy; Steps and completion criteria; When to split; Leading words; Pruning.
+
+**Contents:** agents/ (1), root: SKILL-MECHANICS.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/writing-for-agents`
 
 ## Video (57 skills)
 
@@ -7745,7 +7985,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/story-lifecycle`
 
-## Research-Writing (32 skills)
+## Research-Writing (35 skills)
 
 ### article-writing
 
@@ -7879,6 +8119,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/google-workspace-ops`
 
+### grill-with-docs
+
+**Path:** `Research-Writing/grill-with-docs/` · **Size:** 2 files, 392 B
+
+**What it does:** A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+
+**How it works:** Call the Skill tool twice, for "grilling" and "domain-modeling".
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/grill-with-docs`
+
 ### growth-log
 
 **Path:** `Research-Writing/growth-log/` · **Size:** 1 files, 7 KB · **License:** MIT (ECC upstream)
@@ -7939,6 +8191,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/osint-investigation`
 
+### pr
+
+**Path:** `Research-Writing/pr/` · **Size:** 3 files, 5 KB
+
+**What it does:** Use when writing a PR body.
+
+**How it works:** Use this template for writing the PR body: Key sections in its SKILL.md: Summary; Evidence; Merge Danger; Sections.
+
+**Contents:** agents/ (1), root: CREDITS.md, SKILL.md
+
+**Source:** custom-skills — `custom-skills/pr`
+
 ### prediction-market-oracle-research
 
 **Path:** `Research-Writing/prediction-market-oracle-research/` · **Size:** 1 files, 2 KB · **License:** MIT (ECC upstream)
@@ -7962,6 +8226,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** root: EVALS.md, SKILL.md
 
 **Source:** ui-skills — `ui-skills/designer-skills/design-research/skills/qual-quant-triangulation`
+
+### research
+
+**Path:** `Research-Writing/research/` · **Size:** 2 files, 926 B
+
+**What it does:** Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.
+
+**How it works:** Spin up a background agent to do the research, so you keep working while it reads. Start it with a fresh context window.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/research`
 
 ### research-ops
 
@@ -8081,7 +8357,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Contents:** SKILL.md only
 
-**Source:** custom-skills — `custom-skills/local-pstack/skills/teach` · **Also found in:** skills: `skills/pstack/skills/teach`
+**Source:** custom-skills — `custom-skills/local-pstack/skills/teach` · **Also found in:** custom-skills: `custom-skills/teach`; skills: `skills/pstack/skills/teach`
 
 ### technical-writing
 
@@ -8169,167 +8445,1196 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/visa-doc-translate`
 
-## Components: Motion Brew (101 components)
+## Components: Motion Brew (101 items)
 
-Animated React components from [Motion Brew](https://motion-brew.com), pulled 2026-12-12 through its public MCP server and arranged under `Components/` by category. Each component is one self-contained `.tsx` file (animated icons and the `cn()` helper inside) with a README (props, usage, packages) and `metadata.json` beside it. Needs React 18 or 19 and Tailwind CSS v4, plus the npm packages listed per component. MIT License, © Md Eftakher; see `Components/LICENSE-Motion-Brew.md` and the index in `Components/README.md`. Refresh with `python3 scripts/pull-motion-brew.py`.
+Animated React components from [Motion Brew](https://motion-brew.com), pulled through its public MCP server. Each component is one self-contained `.tsx` file (animated icons and the `cn()` helper inside) with a README (props, usage, packages) and `metadata.json` beside it. Needs React 18 or 19 and Tailwind CSS v4, plus the npm packages listed per component. MIT License, © Md Eftakher. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Motion-Brew/README.md`. Manifest: `docs/components-motion-brew.json`. Refresh with `python3 scripts/pull-motion-brew.py`.
 
-| Category | Components |
+| Category | Items |
 |---|---:|
-| Components/Cards | 33 |
-| Components/Forms | 12 |
-| Components/Navigation | 9 |
-| Components/Buttons | 7 |
-| Components/Charts | 14 |
-| Components/Text | 10 |
-| Components/Galleries | 7 |
-| Components/Backgrounds | 7 |
-| Components/Feedback | 2 |
+| Components/Motion-Brew/Cards | 33 |
+| Components/Motion-Brew/Forms | 12 |
+| Components/Motion-Brew/Navigation | 9 |
+| Components/Motion-Brew/Buttons | 7 |
+| Components/Motion-Brew/Charts | 14 |
+| Components/Motion-Brew/Text | 10 |
+| Components/Motion-Brew/Galleries | 7 |
+| Components/Motion-Brew/Backgrounds | 7 |
+| Components/Motion-Brew/Feedback | 2 |
 
-### Components/Cards (33 components)
+### Components/Motion-Brew/Cards (33 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| AddCard | `Components/Cards/add-card/` | Motion | clsx, motion, tailwind-merge | An empty state for payments: a white card that asks for a first payment card. |
-| AuraCard | `Components/Cards/aura-card/` | Motion | clsx, motion, tailwind-merge | A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy. |
-| AvatarTestimonial | `Components/Cards/avatar-testimonial/` | Motion | clsx, lucide-react, motion, tailwind-merge | A testimonial card driven by a row of avatars. |
-| BillList | `Components/Cards/bill-list/` | Motion | clsx, motion, tailwind-merge | A white card of upcoming bills and subscriptions. |
-| BookingCard | `Components/Cards/booking-card/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white booking card for a trial class, a demo call or any slot someone reserves. |
-| BrandBridge | `Components/Cards/brand-bridge/` | Motion | clsx, motion, tailwind-merge | A feature card for any site or app. |
-| ColumnCard | `Components/Cards/column-card/` | Motion | clsx, motion, tailwind-merge | A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer. |
-| ContactCard | `Components/Cards/contact-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A Contact link that lives inside a sentence ("Not just a simple Contact button."), set in the sentence's own size, weight and colour with just an arrow after it. |
-| ContourFeatureCard | `Components/Cards/contour-feature-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card: a browser window with a small dashboard rises in front of a live topographic map. |
-| DecayCard | `Components/Cards/decay-card/` | Motion | clsx, motion, tailwind-merge | A full-bleed image card with its text laid over the picture. |
-| EventCard | `Components/Cards/event-card/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view. |
-| FluxCard | `Components/Cards/flux-card/` | Motion | clsx, motion, tailwind-merge | A feature card on a pixelated gradient. |
-| GlobeCard | `Components/Cards/globe-card/` | Motion + Three.js | clsx, lucide-react, motion, tailwind-merge, three | A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow. |
-| GradientCard | `Components/Cards/gradient-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A metric card on a live mesh gradient. |
-| IntegrationHub | `Components/Cards/integration-hub/` | Motion | clsx, lucide-react, motion, tailwind-merge | A ring of app tiles wired into one hub in the middle. |
-| LiquidCard | `Components/Cards/liquid-card/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A tall card with a huge icon bleeding off its right edge, used as a glass container. |
-| LiquidMetalCard | `Components/Cards/liquid-metal-card/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A white image card that melts into a second picture under a flood of black liquid metal. |
-| MetalCardStack | `Components/Cards/metal-card-stack/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of metal payment cards that feel like the real thing: brushed metal with a fine grain, bevelled edges that catch the light, a visible card edge underneath, an embossed number and a light sheen that slides across the surface as the front card tilts toward the pointer. |
-| OrbitCard | `Components/Cards/orbit-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A feature card for a community, a network or a user count. |
-| ParticleCard | `Components/Cards/particle-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card whose hero visual is made of particles. |
-| PixelFeatureCard | `Components/Cards/pixel-feature-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card: a phone with a small app screen stands in front of a field of dithered pixel clouds. |
-| PricingCard | `Components/Cards/pricing-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell. |
-| ProfileCard | `Components/Cards/profile-card/` | Motion | clsx, motion, tailwind-merge | A white profile card for a creator. |
-| ReactionCard | `Components/Cards/reaction-card/` | Motion | clsx, motion, tailwind-merge | A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed. |
-| RecapCard | `Components/Cards/recap-card/` | Motion | clsx, motion, tailwind-merge | A white summary card that reads like a sentence. |
-| RoadmapCard | `Components/Cards/roadmap-card/` | Motion | clsx, motion, tailwind-merge | A white card that walks through the phases of a product roadmap like stories. |
-| RollingCardStack | `Components/Cards/rolling-card-stack/` | Motion | clsx, lucide-react, motion, tailwind-merge | A deck of metric cards that rolls forward like a rolodex. |
-| ScoreCard | `Components/Cards/score-card/` | Motion | clsx, motion, tailwind-merge | A white chart card with a big score and a few pill bars. |
-| TeamMemberCard | `Components/Cards/team-member-card/` | Motion | clsx, motion, tailwind-merge | A white card for a person on the team. |
-| TeamMorph | `Components/Cards/team-morph/` | Motion | clsx, motion, tailwind-merge | A presence pill that morphs into a team card. |
-| TestimonialStack | `Components/Cards/testimonial-stack/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of white testimonial cards that you swipe through like a deck. |
-| TiltCard | `Components/Cards/tilt-card/` | Motion | clsx, motion, tailwind-merge | A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt. |
-| WalletCard | `Components/Cards/wallet-card/` | Motion | clsx, motion, tailwind-merge | A balance card with a currency switch and quick actions. |
+| AddCard | `Components/Motion-Brew/Cards/add-card/` | clsx, motion, tailwind-merge | An empty state for payments: a white card that asks for a first payment card. | `Components/Motion-Brew/Cards/add-card/README.md` |
+| AuraCard | `Components/Motion-Brew/Cards/aura-card/` | clsx, motion, tailwind-merge | A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy. | `Components/Motion-Brew/Cards/aura-card/README.md` |
+| AvatarTestimonial | `Components/Motion-Brew/Cards/avatar-testimonial/` | clsx, lucide-react, motion, tailwind-merge | A testimonial card driven by a row of avatars. | `Components/Motion-Brew/Cards/avatar-testimonial/README.md` |
+| BillList | `Components/Motion-Brew/Cards/bill-list/` | clsx, motion, tailwind-merge | A white card of upcoming bills and subscriptions. | `Components/Motion-Brew/Cards/bill-list/README.md` |
+| BookingCard | `Components/Motion-Brew/Cards/booking-card/` | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white booking card for a trial class, a demo call or any slot someone reserves. | `Components/Motion-Brew/Cards/booking-card/README.md` |
+| BrandBridge | `Components/Motion-Brew/Cards/brand-bridge/` | clsx, motion, tailwind-merge | A feature card for any site or app. | `Components/Motion-Brew/Cards/brand-bridge/README.md` |
+| ColumnCard | `Components/Motion-Brew/Cards/column-card/` | clsx, motion, tailwind-merge | A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer. | `Components/Motion-Brew/Cards/column-card/README.md` |
+| ContactCard | `Components/Motion-Brew/Cards/contact-card/` | clsx, lucide-react, motion, tailwind-merge | A Contact link that lives inside a sentence ("Not just a simple Contact button."), set in the sentence's own size, weight and colour with just an arrow after it. | `Components/Motion-Brew/Cards/contact-card/README.md` |
+| ContourFeatureCard | `Components/Motion-Brew/Cards/contour-feature-card/` | clsx, lucide-react, motion, tailwind-merge | A product feature card: a browser window with a small dashboard rises in front of a live topographic map. | `Components/Motion-Brew/Cards/contour-feature-card/README.md` |
+| DecayCard | `Components/Motion-Brew/Cards/decay-card/` | clsx, motion, tailwind-merge | A full-bleed image card with its text laid over the picture. | `Components/Motion-Brew/Cards/decay-card/README.md` |
+| EventCard | `Components/Motion-Brew/Cards/event-card/` | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view. | `Components/Motion-Brew/Cards/event-card/README.md` |
+| FluxCard | `Components/Motion-Brew/Cards/flux-card/` | clsx, motion, tailwind-merge | A feature card on a pixelated gradient. | `Components/Motion-Brew/Cards/flux-card/README.md` |
+| GlobeCard | `Components/Motion-Brew/Cards/globe-card/` | clsx, lucide-react, motion, tailwind-merge, three | A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow. | `Components/Motion-Brew/Cards/globe-card/README.md` |
+| GradientCard | `Components/Motion-Brew/Cards/gradient-card/` | clsx, lucide-react, motion, tailwind-merge | A metric card on a live mesh gradient. | `Components/Motion-Brew/Cards/gradient-card/README.md` |
+| IntegrationHub | `Components/Motion-Brew/Cards/integration-hub/` | clsx, lucide-react, motion, tailwind-merge | A ring of app tiles wired into one hub in the middle. | `Components/Motion-Brew/Cards/integration-hub/README.md` |
+| LiquidCard | `Components/Motion-Brew/Cards/liquid-card/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A tall card with a huge icon bleeding off its right edge, used as a glass container. | `Components/Motion-Brew/Cards/liquid-card/README.md` |
+| LiquidMetalCard | `Components/Motion-Brew/Cards/liquid-metal-card/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A white image card that melts into a second picture under a flood of black liquid metal. | `Components/Motion-Brew/Cards/liquid-metal-card/README.md` |
+| MetalCardStack | `Components/Motion-Brew/Cards/metal-card-stack/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of metal payment cards that feel like the real thing: brushed metal with a fine grain, bevelled edges that catch the light, a visible card edge underneath, an embossed number and a light sheen that slides across the surface as the front card tilts toward the pointer. | `Components/Motion-Brew/Cards/metal-card-stack/README.md` |
+| OrbitCard | `Components/Motion-Brew/Cards/orbit-card/` | clsx, lucide-react, motion, tailwind-merge | A feature card for a community, a network or a user count. | `Components/Motion-Brew/Cards/orbit-card/README.md` |
+| ParticleCard | `Components/Motion-Brew/Cards/particle-card/` | clsx, lucide-react, motion, tailwind-merge | A product feature card whose hero visual is made of particles. | `Components/Motion-Brew/Cards/particle-card/README.md` |
+| PixelFeatureCard | `Components/Motion-Brew/Cards/pixel-feature-card/` | clsx, lucide-react, motion, tailwind-merge | A product feature card: a phone with a small app screen stands in front of a field of dithered pixel clouds. | `Components/Motion-Brew/Cards/pixel-feature-card/README.md` |
+| PricingCard | `Components/Motion-Brew/Cards/pricing-card/` | clsx, lucide-react, motion, tailwind-merge | One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell. | `Components/Motion-Brew/Cards/pricing-card/README.md` |
+| ProfileCard | `Components/Motion-Brew/Cards/profile-card/` | clsx, motion, tailwind-merge | A white profile card for a creator. | `Components/Motion-Brew/Cards/profile-card/README.md` |
+| ReactionCard | `Components/Motion-Brew/Cards/reaction-card/` | clsx, motion, tailwind-merge | A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed. | `Components/Motion-Brew/Cards/reaction-card/README.md` |
+| RecapCard | `Components/Motion-Brew/Cards/recap-card/` | clsx, motion, tailwind-merge | A white summary card that reads like a sentence. | `Components/Motion-Brew/Cards/recap-card/README.md` |
+| RoadmapCard | `Components/Motion-Brew/Cards/roadmap-card/` | clsx, motion, tailwind-merge | A white card that walks through the phases of a product roadmap like stories. | `Components/Motion-Brew/Cards/roadmap-card/README.md` |
+| RollingCardStack | `Components/Motion-Brew/Cards/rolling-card-stack/` | clsx, lucide-react, motion, tailwind-merge | A deck of metric cards that rolls forward like a rolodex. | `Components/Motion-Brew/Cards/rolling-card-stack/README.md` |
+| ScoreCard | `Components/Motion-Brew/Cards/score-card/` | clsx, motion, tailwind-merge | A white chart card with a big score and a few pill bars. | `Components/Motion-Brew/Cards/score-card/README.md` |
+| TeamMemberCard | `Components/Motion-Brew/Cards/team-member-card/` | clsx, motion, tailwind-merge | A white card for a person on the team. | `Components/Motion-Brew/Cards/team-member-card/README.md` |
+| TeamMorph | `Components/Motion-Brew/Cards/team-morph/` | clsx, motion, tailwind-merge | A presence pill that morphs into a team card. | `Components/Motion-Brew/Cards/team-morph/README.md` |
+| TestimonialStack | `Components/Motion-Brew/Cards/testimonial-stack/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of white testimonial cards that you swipe through like a deck. | `Components/Motion-Brew/Cards/testimonial-stack/README.md` |
+| TiltCard | `Components/Motion-Brew/Cards/tilt-card/` | clsx, motion, tailwind-merge | A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt. | `Components/Motion-Brew/Cards/tilt-card/README.md` |
+| WalletCard | `Components/Motion-Brew/Cards/wallet-card/` | clsx, motion, tailwind-merge | A balance card with a currency switch and quick actions. | `Components/Motion-Brew/Cards/wallet-card/README.md` |
 
-### Components/Forms (12 components)
+### Components/Motion-Brew/Forms (12 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| AmountSlider | `Components/Forms/amount-slider/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white card for picking an amount. |
-| AuthCard | `Components/Forms/auth-card/` | Motion | clsx, motion, tailwind-merge | One white card for signing in and signing up. |
-| FileDrop | `Components/Forms/file-drop/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | A white upload card with a drag and drop zone. |
-| MessageComposer | `Components/Forms/message-composer/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white rich text composer for a chat or a comment thread. |
-| MorphSearch | `Components/Forms/morph-search/` | Motion | clsx, lucide-react, motion, tailwind-merge | A search pill that turns into a white card on focus. |
-| OtpCode | `Components/Forms/otp-code/` | Motion | clsx, motion, tailwind-merge | A white card that asks for a one time code sent to an email address or a phone. |
-| PaymentForm | `Components/Forms/payment-form/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white card for adding a payment card. |
-| PromptInput | `Components/Forms/prompt-input/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A white composer for an AI assistant. |
-| RollingStepper | `Components/Forms/rolling-stepper/` | Motion | clsx, lucide-react, motion, tailwind-merge | A number stepper whose digits roll like an odometer. |
-| SearchModal | `Components/Forms/search-modal/` | Motion | clsx, motion, tailwind-merge | A search field with a card that drops down once it is used. |
-| VerifyFlow | `Components/Forms/verify-flow/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A verification card in three stages: connect, check, verified. |
-| VoicePrompt | `Components/Forms/voice-prompt/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A composer for an AI assistant that you can talk to. |
+| AmountSlider | `Components/Motion-Brew/Forms/amount-slider/` | clsx, lucide-react, motion, tailwind-merge | A white card for picking an amount. | `Components/Motion-Brew/Forms/amount-slider/README.md` |
+| AuthCard | `Components/Motion-Brew/Forms/auth-card/` | clsx, motion, tailwind-merge | One white card for signing in and signing up. | `Components/Motion-Brew/Forms/auth-card/README.md` |
+| FileDrop | `Components/Motion-Brew/Forms/file-drop/` | clsx, gsap, motion, tailwind-merge | A white upload card with a drag and drop zone. | `Components/Motion-Brew/Forms/file-drop/README.md` |
+| MessageComposer | `Components/Motion-Brew/Forms/message-composer/` | clsx, lucide-react, motion, tailwind-merge | A white rich text composer for a chat or a comment thread. | `Components/Motion-Brew/Forms/message-composer/README.md` |
+| MorphSearch | `Components/Motion-Brew/Forms/morph-search/` | clsx, lucide-react, motion, tailwind-merge | A search pill that turns into a white card on focus. | `Components/Motion-Brew/Forms/morph-search/README.md` |
+| OtpCode | `Components/Motion-Brew/Forms/otp-code/` | clsx, motion, tailwind-merge | A white card that asks for a one time code sent to an email address or a phone. | `Components/Motion-Brew/Forms/otp-code/README.md` |
+| PaymentForm | `Components/Motion-Brew/Forms/payment-form/` | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white card for adding a payment card. | `Components/Motion-Brew/Forms/payment-form/README.md` |
+| PromptInput | `Components/Motion-Brew/Forms/prompt-input/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A white composer for an AI assistant. | `Components/Motion-Brew/Forms/prompt-input/README.md` |
+| RollingStepper | `Components/Motion-Brew/Forms/rolling-stepper/` | clsx, lucide-react, motion, tailwind-merge | A number stepper whose digits roll like an odometer. | `Components/Motion-Brew/Forms/rolling-stepper/README.md` |
+| SearchModal | `Components/Motion-Brew/Forms/search-modal/` | clsx, motion, tailwind-merge | A search field with a card that drops down once it is used. | `Components/Motion-Brew/Forms/search-modal/README.md` |
+| VerifyFlow | `Components/Motion-Brew/Forms/verify-flow/` | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A verification card in three stages: connect, check, verified. | `Components/Motion-Brew/Forms/verify-flow/README.md` |
+| VoicePrompt | `Components/Motion-Brew/Forms/voice-prompt/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A composer for an AI assistant that you can talk to. | `Components/Motion-Brew/Forms/voice-prompt/README.md` |
 
-### Components/Navigation (9 components)
+### Components/Motion-Brew/Navigation (9 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| AccountMenu | `Components/Navigation/account-menu/` | Motion | clsx, motion, tailwind-merge | A profile pill that morphs into a full account card. |
-| ActionMenu | `Components/Navigation/action-menu/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A dropdown of actions and links with a crafted feel. |
-| BlurAccordion | `Components/Navigation/blur-accordion/` | Motion | clsx, motion, tailwind-merge | An accordion whose panels open on a spring and smear with a vertical motion blur while they move. |
-| ContextMenu | `Components/Navigation/context-menu/` | Motion | clsx, motion, tailwind-merge | Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in. |
-| LiquidTabs | `Components/Navigation/liquid-tabs/` | Motion | clsx, motion, tailwind-merge | Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece. |
-| PillTabs | `Components/Navigation/pill-tabs/` | Motion | clsx, motion, tailwind-merge | Tabs on a tinted track with a white pill that slides to the active tab. |
-| ProfileMenu | `Components/Navigation/profile-menu/` | Motion | clsx, motion, tailwind-merge | A white profile menu card for a workspace app. |
-| SidebarNav | `Components/Navigation/sidebar-nav/` | Motion | clsx, motion, tailwind-merge | A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only. |
-| TabBar | `Components/Navigation/tab-bar/` | Motion | clsx, motion, tailwind-merge | A white, fully rounded mobile bottom navigation in three styles. |
+| AccountMenu | `Components/Motion-Brew/Navigation/account-menu/` | clsx, motion, tailwind-merge | A profile pill that morphs into a full account card. | `Components/Motion-Brew/Navigation/account-menu/README.md` |
+| ActionMenu | `Components/Motion-Brew/Navigation/action-menu/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A dropdown of actions and links with a crafted feel. | `Components/Motion-Brew/Navigation/action-menu/README.md` |
+| BlurAccordion | `Components/Motion-Brew/Navigation/blur-accordion/` | clsx, motion, tailwind-merge | An accordion whose panels open on a spring and smear with a vertical motion blur while they move. | `Components/Motion-Brew/Navigation/blur-accordion/README.md` |
+| ContextMenu | `Components/Motion-Brew/Navigation/context-menu/` | clsx, motion, tailwind-merge | Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in. | `Components/Motion-Brew/Navigation/context-menu/README.md` |
+| LiquidTabs | `Components/Motion-Brew/Navigation/liquid-tabs/` | clsx, motion, tailwind-merge | Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece. | `Components/Motion-Brew/Navigation/liquid-tabs/README.md` |
+| PillTabs | `Components/Motion-Brew/Navigation/pill-tabs/` | clsx, motion, tailwind-merge | Tabs on a tinted track with a white pill that slides to the active tab. | `Components/Motion-Brew/Navigation/pill-tabs/README.md` |
+| ProfileMenu | `Components/Motion-Brew/Navigation/profile-menu/` | clsx, motion, tailwind-merge | A white profile menu card for a workspace app. | `Components/Motion-Brew/Navigation/profile-menu/README.md` |
+| SidebarNav | `Components/Motion-Brew/Navigation/sidebar-nav/` | clsx, motion, tailwind-merge | A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only. | `Components/Motion-Brew/Navigation/sidebar-nav/README.md` |
+| TabBar | `Components/Motion-Brew/Navigation/tab-bar/` | clsx, motion, tailwind-merge | A white, fully rounded mobile bottom navigation in three styles. | `Components/Motion-Brew/Navigation/tab-bar/README.md` |
 
-### Components/Buttons (7 components)
+### Components/Motion-Brew/Buttons (7 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| BellToggle | `Components/Buttons/bell-toggle/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A pill toggle for notifications. |
-| DownloadButton | `Components/Buttons/download-button/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | An ink pill that shows a download from start to finish. |
-| FuseButton | `Components/Buttons/fuse-button/` | Motion | clsx, lucide-react, motion, tailwind-merge | An action button whose done state carries an undo on a burning fuse. |
-| HoldToConfirm | `Components/Buttons/hold-to-confirm/` | Motion | clsx, lucide-react, motion, tailwind-merge | A button you hold to confirm. |
-| MagneticButton | `Components/Buttons/magnetic-button/` | Motion | clsx, motion, tailwind-merge | A button that leans toward the cursor on a spring. |
-| ReceiptButton | `Components/Buttons/receipt-button/` | GSAP | @gsap/react, clsx, gsap, tailwind-merge | A pay button that turns into a receipt printer. |
-| SlideCommit | `Components/Buttons/slide-commit/` | Motion | clsx, motion, tailwind-merge | A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting. |
+| BellToggle | `Components/Motion-Brew/Buttons/bell-toggle/` | @gsap/react, clsx, gsap, motion, tailwind-merge | A pill toggle for notifications. | `Components/Motion-Brew/Buttons/bell-toggle/README.md` |
+| DownloadButton | `Components/Motion-Brew/Buttons/download-button/` | @gsap/react, clsx, gsap, motion, tailwind-merge | An ink pill that shows a download from start to finish. | `Components/Motion-Brew/Buttons/download-button/README.md` |
+| FuseButton | `Components/Motion-Brew/Buttons/fuse-button/` | clsx, lucide-react, motion, tailwind-merge | An action button whose done state carries an undo on a burning fuse. | `Components/Motion-Brew/Buttons/fuse-button/README.md` |
+| HoldToConfirm | `Components/Motion-Brew/Buttons/hold-to-confirm/` | clsx, lucide-react, motion, tailwind-merge | A button you hold to confirm. | `Components/Motion-Brew/Buttons/hold-to-confirm/README.md` |
+| MagneticButton | `Components/Motion-Brew/Buttons/magnetic-button/` | clsx, motion, tailwind-merge | A button that leans toward the cursor on a spring. | `Components/Motion-Brew/Buttons/magnetic-button/README.md` |
+| ReceiptButton | `Components/Motion-Brew/Buttons/receipt-button/` | @gsap/react, clsx, gsap, tailwind-merge | A pay button that turns into a receipt printer. | `Components/Motion-Brew/Buttons/receipt-button/README.md` |
+| SlideCommit | `Components/Motion-Brew/Buttons/slide-commit/` | clsx, motion, tailwind-merge | A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting. | `Components/Motion-Brew/Buttons/slide-commit/README.md` |
 
-### Components/Charts (14 components)
+### Components/Motion-Brew/Charts (14 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| ActivityGrid | `Components/Charts/activity-grid/` | Motion | clsx, motion, tailwind-merge | A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest. |
-| CalendarAgenda | `Components/Charts/calendar-agenda/` | Motion | clsx, lucide-react, motion, tailwind-merge | A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar. |
-| ChannelMix | `Components/Charts/channel-mix/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel. |
-| DeployStreak | `Components/Charts/deploy-streak/` | Motion | clsx, motion, tailwind-merge | A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day. |
-| DeviceTraffic | `Components/Charts/device-traffic/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white traffic card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the total visitors on rolling digits and a column per device. |
-| GoalGauge | `Components/Charts/goal-gauge/` | Motion | clsx, motion, tailwind-merge | A half-ring goal meter split by source. |
-| GrowthStream | `Components/Charts/growth-stream/` | Motion | clsx, motion, tailwind-merge | A total built up over time, drawn as nested bands that step wider before each checkpoint. |
-| MetricSplit | `Components/Charts/metric-split/` | Motion | clsx, motion, tailwind-merge | A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment. |
-| MixChart | `Components/Charts/mix-chart/` | Motion | clsx, motion, tailwind-merge | A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them. |
-| MonthCalendar | `Components/Charts/month-calendar/` | Motion | clsx, motion, tailwind-merge | A white month calendar. |
-| QuotaGauge | `Components/Charts/quota-gauge/` | Motion | clsx, motion, tailwind-merge | A white card for a plan's credit quota: a three quarter gauge made of radial ticks, like a speedometer, around a bolt. |
-| RangeChart | `Components/Charts/range-chart/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line. |
-| SpendingMeter | `Components/Charts/spending-meter/` | Motion | clsx, motion, tailwind-merge | A spending card with a segmented bar. |
-| UsageRing | `Components/Charts/usage-ring/` | Motion | clsx, motion, tailwind-merge | A white card for plan usage: a ring made of short segments around a big percent. |
+| ActivityGrid | `Components/Motion-Brew/Charts/activity-grid/` | clsx, motion, tailwind-merge | A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest. | `Components/Motion-Brew/Charts/activity-grid/README.md` |
+| CalendarAgenda | `Components/Motion-Brew/Charts/calendar-agenda/` | clsx, lucide-react, motion, tailwind-merge | A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar. | `Components/Motion-Brew/Charts/calendar-agenda/README.md` |
+| ChannelMix | `Components/Motion-Brew/Charts/channel-mix/` | clsx, lucide-react, motion, tailwind-merge | A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel. | `Components/Motion-Brew/Charts/channel-mix/README.md` |
+| DeployStreak | `Components/Motion-Brew/Charts/deploy-streak/` | clsx, motion, tailwind-merge | A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day. | `Components/Motion-Brew/Charts/deploy-streak/README.md` |
+| DeviceTraffic | `Components/Motion-Brew/Charts/device-traffic/` | clsx, lucide-react, motion, tailwind-merge | A white traffic card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the total visitors on rolling digits and a column per device. | `Components/Motion-Brew/Charts/device-traffic/README.md` |
+| GoalGauge | `Components/Motion-Brew/Charts/goal-gauge/` | clsx, motion, tailwind-merge | A half-ring goal meter split by source. | `Components/Motion-Brew/Charts/goal-gauge/README.md` |
+| GrowthStream | `Components/Motion-Brew/Charts/growth-stream/` | clsx, motion, tailwind-merge | A total built up over time, drawn as nested bands that step wider before each checkpoint. | `Components/Motion-Brew/Charts/growth-stream/README.md` |
+| MetricSplit | `Components/Motion-Brew/Charts/metric-split/` | clsx, motion, tailwind-merge | A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment. | `Components/Motion-Brew/Charts/metric-split/README.md` |
+| MixChart | `Components/Motion-Brew/Charts/mix-chart/` | clsx, motion, tailwind-merge | A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them. | `Components/Motion-Brew/Charts/mix-chart/README.md` |
+| MonthCalendar | `Components/Motion-Brew/Charts/month-calendar/` | clsx, motion, tailwind-merge | A white month calendar. | `Components/Motion-Brew/Charts/month-calendar/README.md` |
+| QuotaGauge | `Components/Motion-Brew/Charts/quota-gauge/` | clsx, motion, tailwind-merge | A white card for a plan's credit quota: a three quarter gauge made of radial ticks, like a speedometer, around a bolt. | `Components/Motion-Brew/Charts/quota-gauge/README.md` |
+| RangeChart | `Components/Motion-Brew/Charts/range-chart/` | clsx, lucide-react, motion, tailwind-merge | A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line. | `Components/Motion-Brew/Charts/range-chart/README.md` |
+| SpendingMeter | `Components/Motion-Brew/Charts/spending-meter/` | clsx, motion, tailwind-merge | A spending card with a segmented bar. | `Components/Motion-Brew/Charts/spending-meter/README.md` |
+| UsageRing | `Components/Motion-Brew/Charts/usage-ring/` | clsx, motion, tailwind-merge | A white card for plan usage: a ring made of short segments around a big percent. | `Components/Motion-Brew/Charts/usage-ring/README.md` |
 
-### Components/Text (10 components)
+### Components/Motion-Brew/Text (10 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| AnnotationText | `Components/Text/annotation-text/` | Motion | clsx, motion, tailwind-merge | Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled. |
-| BackspaceText | `Components/Text/backspace-text/` | Motion | clsx, motion, tailwind-merge | Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret. |
-| BinaryText | `Components/Text/binary-text/` | Motion | clsx, motion, tailwind-merge | The text scrambles into 0s and 1s, then decodes left to right back into the real characters. |
-| BlurText | `Components/Text/blur-text/` | Motion | clsx, motion, tailwind-merge | Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place. |
-| FlipWords | `Components/Text/flip-words/` | Motion | clsx, motion, tailwind-merge | One word in a sentence flips to the next on a loop. |
-| GradientText | `Components/Text/gradient-text/` | Motion | clsx, motion, tailwind-merge | A slow gradient flows through the letters on a seamless loop, clipped to the glyphs. |
-| HighlightText | `Components/Text/highlight-text/` | Motion | clsx, motion, tailwind-merge | A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew. |
-| RotatingText | `Components/Text/rotating-text/` | Motion | clsx, motion, tailwind-merge | Text set on a circle spins slowly around a center badge. |
-| ShimmerText | `Components/Text/shimmer-text/` | Motion | clsx, motion, tailwind-merge | A bright band sweeps across muted text on a loop, the thinking sheen used for AI and loading states. |
-| WaveText | `Components/Text/wave-text/` | Motion | clsx, motion, tailwind-merge | A heading whose words warp like liquid when you touch them. |
+| AnnotationText | `Components/Motion-Brew/Text/annotation-text/` | clsx, motion, tailwind-merge | Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled. | `Components/Motion-Brew/Text/annotation-text/README.md` |
+| BackspaceText | `Components/Motion-Brew/Text/backspace-text/` | clsx, motion, tailwind-merge | Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret. | `Components/Motion-Brew/Text/backspace-text/README.md` |
+| BinaryText | `Components/Motion-Brew/Text/binary-text/` | clsx, motion, tailwind-merge | The text scrambles into 0s and 1s, then decodes left to right back into the real characters. | `Components/Motion-Brew/Text/binary-text/README.md` |
+| BlurText | `Components/Motion-Brew/Text/blur-text/` | clsx, motion, tailwind-merge | Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place. | `Components/Motion-Brew/Text/blur-text/README.md` |
+| FlipWords | `Components/Motion-Brew/Text/flip-words/` | clsx, motion, tailwind-merge | One word in a sentence flips to the next on a loop. | `Components/Motion-Brew/Text/flip-words/README.md` |
+| GradientText | `Components/Motion-Brew/Text/gradient-text/` | clsx, motion, tailwind-merge | A slow gradient flows through the letters on a seamless loop, clipped to the glyphs. | `Components/Motion-Brew/Text/gradient-text/README.md` |
+| HighlightText | `Components/Motion-Brew/Text/highlight-text/` | clsx, motion, tailwind-merge | A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew. | `Components/Motion-Brew/Text/highlight-text/README.md` |
+| RotatingText | `Components/Motion-Brew/Text/rotating-text/` | clsx, motion, tailwind-merge | Text set on a circle spins slowly around a center badge. | `Components/Motion-Brew/Text/rotating-text/README.md` |
+| ShimmerText | `Components/Motion-Brew/Text/shimmer-text/` | clsx, motion, tailwind-merge | A bright band sweeps across muted text on a loop, the thinking sheen used for AI and loading states. | `Components/Motion-Brew/Text/shimmer-text/README.md` |
+| WaveText | `Components/Motion-Brew/Text/wave-text/` | clsx, motion, tailwind-merge | A heading whose words warp like liquid when you touch them. | `Components/Motion-Brew/Text/wave-text/README.md` |
 
-### Components/Galleries (7 components)
+### Components/Motion-Brew/Galleries (7 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| DepthCarousel | `Components/Galleries/depth-carousel/` | Motion | clsx, motion, tailwind-merge | A stack of cards receding into depth along a diagonal, each turned a little toward the viewer. |
-| DuoFlip | `Components/Galleries/duo-flip/` | Motion | clsx, lucide-react, motion, tailwind-merge | A gallery that turns its pictures over with a liquid fold. |
-| InfiniteGallery | `Components/Galleries/infinite-gallery/` | Motion | clsx, motion, tailwind-merge | An endless wall of work you can move in any direction and never reach the edge of. |
-| PrismCarousel | `Components/Galleries/prism-carousel/` | Motion | clsx, motion, tailwind-merge | An endless loop of cards, images or metrics, circling slowly through a soft stage that fills its container, with a liquid glass lens at each edge. |
-| ProjectIndex | `Components/Galleries/project-index/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | An editorial project index: a numbered list of projects beside a large image panel. |
-| RibbonGallery | `Components/Galleries/ribbon-gallery/` | Motion | clsx, lucide-react, motion, tailwind-merge | An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default. |
-| TiltCarousel | `Components/Galleries/tilt-carousel/` | Motion | clsx, motion, tailwind-merge | A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits. |
+| DepthCarousel | `Components/Motion-Brew/Galleries/depth-carousel/` | clsx, motion, tailwind-merge | A stack of cards receding into depth along a diagonal, each turned a little toward the viewer. | `Components/Motion-Brew/Galleries/depth-carousel/README.md` |
+| DuoFlip | `Components/Motion-Brew/Galleries/duo-flip/` | clsx, lucide-react, motion, tailwind-merge | A gallery that turns its pictures over with a liquid fold. | `Components/Motion-Brew/Galleries/duo-flip/README.md` |
+| InfiniteGallery | `Components/Motion-Brew/Galleries/infinite-gallery/` | clsx, motion, tailwind-merge | An endless wall of work you can move in any direction and never reach the edge of. | `Components/Motion-Brew/Galleries/infinite-gallery/README.md` |
+| PrismCarousel | `Components/Motion-Brew/Galleries/prism-carousel/` | clsx, motion, tailwind-merge | An endless loop of cards, images or metrics, circling slowly through a soft stage that fills its container, with a liquid glass lens at each edge. | `Components/Motion-Brew/Galleries/prism-carousel/README.md` |
+| ProjectIndex | `Components/Motion-Brew/Galleries/project-index/` | clsx, gsap, motion, tailwind-merge | An editorial project index: a numbered list of projects beside a large image panel. | `Components/Motion-Brew/Galleries/project-index/README.md` |
+| RibbonGallery | `Components/Motion-Brew/Galleries/ribbon-gallery/` | clsx, lucide-react, motion, tailwind-merge | An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default. | `Components/Motion-Brew/Galleries/ribbon-gallery/README.md` |
+| TiltCarousel | `Components/Motion-Brew/Galleries/tilt-carousel/` | clsx, motion, tailwind-merge | A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits. | `Components/Motion-Brew/Galleries/tilt-carousel/README.md` |
 
-### Components/Backgrounds (7 components)
+### Components/Motion-Brew/Backgrounds (7 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| ContourLines | `Components/Backgrounds/contour-lines/` | Motion | clsx, motion, tailwind-merge | A background of live topographic contour lines. |
-| GravityTagPile | `Components/Backgrounds/gravity-tag-pile/` | Motion | clsx, motion, tailwind-merge | Tags drop into the card, bounce, spin and pile up under real physics. |
-| MagneticFlow | `Components/Backgrounds/magnetic-flow/` | GSAP | @gsap/react, clsx, gsap, tailwind-merge | A stack of cards that follows the leader like a snake, then bursts open like the sun. |
-| PixelBlast | `Components/Backgrounds/pixel-blast/` | Motion | clsx, motion, tailwind-merge | A background of dithered pixel clouds. |
-| PixelScroll | `Components/Backgrounds/pixel-scroll/` | Motion | clsx, motion, tailwind-merge | A scroll-driven pixel transition. |
-| PrismFlow | `Components/Backgrounds/prism-flow/` | Motion | clsx, motion, tailwind-merge | A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air. |
-| SpatialGallery | `Components/Backgrounds/spatial-gallery/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | A WebGL media tunnel that turns a list of images and videos into an endless space you travel through. |
+| ContourLines | `Components/Motion-Brew/Backgrounds/contour-lines/` | clsx, motion, tailwind-merge | A background of live topographic contour lines. | `Components/Motion-Brew/Backgrounds/contour-lines/README.md` |
+| GravityTagPile | `Components/Motion-Brew/Backgrounds/gravity-tag-pile/` | clsx, motion, tailwind-merge | Tags drop into the card, bounce, spin and pile up under real physics. | `Components/Motion-Brew/Backgrounds/gravity-tag-pile/README.md` |
+| MagneticFlow | `Components/Motion-Brew/Backgrounds/magnetic-flow/` | @gsap/react, clsx, gsap, tailwind-merge | A stack of cards that follows the leader like a snake, then bursts open like the sun. | `Components/Motion-Brew/Backgrounds/magnetic-flow/README.md` |
+| PixelBlast | `Components/Motion-Brew/Backgrounds/pixel-blast/` | clsx, motion, tailwind-merge | A background of dithered pixel clouds. | `Components/Motion-Brew/Backgrounds/pixel-blast/README.md` |
+| PixelScroll | `Components/Motion-Brew/Backgrounds/pixel-scroll/` | clsx, motion, tailwind-merge | A scroll-driven pixel transition. | `Components/Motion-Brew/Backgrounds/pixel-scroll/README.md` |
+| PrismFlow | `Components/Motion-Brew/Backgrounds/prism-flow/` | clsx, motion, tailwind-merge | A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air. | `Components/Motion-Brew/Backgrounds/prism-flow/README.md` |
+| SpatialGallery | `Components/Motion-Brew/Backgrounds/spatial-gallery/` | clsx, gsap, motion, tailwind-merge | A WebGL media tunnel that turns a list of images and videos into an endless space you travel through. | `Components/Motion-Brew/Backgrounds/spatial-gallery/README.md` |
 
-### Components/Feedback (2 components)
+### Components/Motion-Brew/Feedback (2 items)
 
-| Component | Path | Engine | Dependencies | What it does |
+| Item | Path | Dependencies | What it does | Example |
 |---|---|---|---|---|
-| PrivacyBanner | `Components/Feedback/privacy-banner/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white cookie consent card. |
-| ToastStack | `Components/Feedback/toast-stack/` | Motion | clsx, motion, tailwind-merge | Notifications gathered in a neat stack in the middle of their container instead of a screen corner. |
+| PrivacyBanner | `Components/Motion-Brew/Feedback/privacy-banner/` | clsx, lucide-react, motion, tailwind-merge | A white cookie consent card. | `Components/Motion-Brew/Feedback/privacy-banner/README.md` |
+| ToastStack | `Components/Motion-Brew/Feedback/toast-stack/` | clsx, motion, tailwind-merge | Notifications gathered in a neat stack in the middle of their container instead of a screen corner. | `Components/Motion-Brew/Feedback/toast-stack/README.md` |
+
+## Components: Velora (132 items)
+
+React components and blocks from [Velora UI](https://velora.colorlib.com) by Colorlib, pulled from its shadcn registry as data. Each folder holds the exact registry source file(s), a README with example usage, props and dependencies, and `metadata.json`. React 19, Tailwind CSS v4 and shadcn; about half need the `motion` package. MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Velora/README.md`. Manifest: `docs/components-velora.json`. Refresh with `python3 scripts/pull-velora.py`.
+
+| Category | Items |
+|---|---:|
+| Components/Velora/3D | 2 |
+| Components/Velora/Backgrounds | 16 |
+| Components/Velora/Blocks/CTA Sections | 3 |
+| Components/Velora/Blocks/FAQ Sections | 2 |
+| Components/Velora/Blocks/Feature Sections | 5 |
+| Components/Velora/Blocks/Footers | 3 |
+| Components/Velora/Blocks/Hero Sections | 6 |
+| Components/Velora/Blocks/Login & Sign-up | 2 |
+| Components/Velora/Blocks/Logo Clouds | 2 |
+| Components/Velora/Blocks/Navbars | 2 |
+| Components/Velora/Blocks/Pricing Sections | 3 |
+| Components/Velora/Blocks/Testimonial Sections | 3 |
+| Components/Velora/Buttons | 8 |
+| Components/Velora/Cards & Layout | 21 |
+| Components/Velora/Carousels | 3 |
+| Components/Velora/Cursor & Pointer | 4 |
+| Components/Velora/Data & Maps | 3 |
+| Components/Velora/Effects | 4 |
+| Components/Velora/Forms | 3 |
+| Components/Velora/Loaders | 2 |
+| Components/Velora/Mockups | 4 |
+| Components/Velora/Navigation | 6 |
+| Components/Velora/Overlays | 1 |
+| Components/Velora/Scroll | 9 |
+| Components/Velora/Social Proof | 3 |
+| Components/Velora/Text | 12 |
+
+### Components/Velora/3D (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| 3D Card | `Components/Velora/3D/3d-card/` | motion | Perspective card that turns toward the pointer while its layers lift to different depths. | `Components/Velora/3D/3d-card/README.md` |
+| 3D Pin | `Components/Velora/3D/3d-pin/` | — | Card that tilts back as a glowing pin rises with a label chip and rippling rings. | `Components/Velora/3D/3d-pin/README.md` |
+
+### Components/Velora/Backgrounds (16 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Aurora Background | `Components/Velora/Backgrounds/aurora-background/` | — | Velora's signature drifting aurora gradient backdrop. | `Components/Velora/Backgrounds/aurora-background/README.md` |
+| Background Beams | `Components/Velora/Backgrounds/background-beams/` | motion | Light beams flowing along curved paths behind content. | `Components/Velora/Backgrounds/background-beams/README.md` |
+| Background Boxes | `Components/Velora/Backgrounds/background-boxes/` | — | An isometric grid whose cells light up in brand tints under the pointer. | `Components/Velora/Backgrounds/background-boxes/README.md` |
+| Dotted Glow Background | `Components/Velora/Backgrounds/dotted-glow-background/` | — | Canvas dot grid where drifting glows brighten dots and tint them toward the brand. | `Components/Velora/Backgrounds/dotted-glow-background/README.md` |
+| Flickering Grid | `Components/Velora/Backgrounds/flickering-grid/` | — | Grid of squares fading in and out on staggered timers. | `Components/Velora/Backgrounds/flickering-grid/README.md` |
+| Grid & Dot Pattern | `Components/Velora/Backgrounds/grid-pattern/` | — | SVG grid and dot backdrops with maskable depth. | `Components/Velora/Backgrounds/grid-pattern/README.md` |
+| Lamp | `Components/Velora/Backgrounds/lamp/` | motion | A glowing lamp-line header that expands into view. | `Components/Velora/Backgrounds/lamp/README.md` |
+| Light Rays | `Components/Velora/Backgrounds/light-rays/` | — | God rays fanning down from the top of a section. | `Components/Velora/Backgrounds/light-rays/README.md` |
+| Meteors | `Components/Velora/Backgrounds/meteors/` | — | Falling meteor streaks for dark hero and CTA sections. | `Components/Velora/Backgrounds/meteors/README.md` |
+| Noise Background | `Components/Velora/Backgrounds/noise-background/` | — | Drifting brand-gradient blobs under a static film-grain overlay; wraps its content. | `Components/Velora/Backgrounds/noise-background/README.md` |
+| Particles | `Components/Velora/Backgrounds/particles/` | — | Drifting, twinkling particle field on a lightweight canvas. | `Components/Velora/Backgrounds/particles/README.md` |
+| Retro Grid | `Components/Velora/Backgrounds/retro-grid/` | — | Perspective grid scrolling forever toward the horizon. | `Components/Velora/Backgrounds/retro-grid/README.md` |
+| Ripple | `Components/Velora/Backgrounds/ripple/` | — | Concentric rings pulsing outward — calm 'listening' backdrop. | `Components/Velora/Backgrounds/ripple/README.md` |
+| Shooting Stars | `Components/Velora/Backgrounds/shooting-stars/` | — | A twinkling star field with brand-tinted streaks shooting across at random. | `Components/Velora/Backgrounds/shooting-stars/README.md` |
+| Vortex | `Components/Velora/Backgrounds/vortex/` | — | Brand-tinted particles spiralling into the centre, leaving soft fading trails. | `Components/Velora/Backgrounds/vortex/README.md` |
+| Wavy Background | `Components/Velora/Backgrounds/wavy-background/` | — | Blurred, translucent ribbons of brand colour flowing sideways on a canvas. | `Components/Velora/Backgrounds/wavy-background/README.md` |
+
+### Components/Velora/Buttons (8 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Confetti | `Components/Velora/Buttons/confetti/` | — | Dependency-free confetti burst, fired from anywhere. | `Components/Velora/Buttons/confetti/README.md` |
+| Magnetic Button | `Components/Velora/Buttons/magnetic-button/` | motion | Leans toward the cursor and springs back on leave. | `Components/Velora/Buttons/magnetic-button/README.md` |
+| Moving Border | `Components/Velora/Buttons/moving-border/` | — | A light laps the button's border via offset-path. | `Components/Velora/Buttons/moving-border/README.md` |
+| Rainbow Button | `Components/Velora/Buttons/rainbow-button/` | — | CTA cycling the brand ramp, with a matching glow beneath. | `Components/Velora/Buttons/rainbow-button/README.md` |
+| Ripple Button | `Components/Velora/Buttons/ripple-button/` | — | Expands a ripple from the exact point you pressed. | `Components/Velora/Buttons/ripple-button/README.md` |
+| Shimmer Button | `Components/Velora/Buttons/shimmer-button/` | — | CTA button with a continuous light sweep. | `Components/Velora/Buttons/shimmer-button/README.md` |
+| Stateful Button | `Components/Velora/Buttons/stateful-button/` | — | Button that morphs through loading, success and error states while a Promise settles. | `Components/Velora/Buttons/stateful-button/README.md` |
+| Theme Toggler | `Components/Velora/Buttons/theme-toggler/` | — | Wipes the new theme in as a circle using View Transitions. | `Components/Velora/Buttons/theme-toggler/README.md` |
+
+### Components/Velora/Cards & Layout (21 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated List | `Components/Velora/Cards & Layout/animated-list/` | motion | Looping feed that springs each item in, newest on top. | `Components/Velora/Cards & Layout/animated-list/README.md` |
+| Animated Tooltip | `Components/Velora/Cards & Layout/animated-tooltip/` | motion | Avatar row with springy name tooltips on hover. | `Components/Velora/Cards & Layout/animated-tooltip/README.md` |
+| Avatar Circles | `Components/Velora/Cards & Layout/avatar-circles/` | — | Stacked initials avatars with a +N badge — zero images. | `Components/Velora/Cards & Layout/avatar-circles/README.md` |
+| Bento Grid | `Components/Velora/Cards & Layout/bento-grid/` | lucide-react | Feature bento with hover-reveal CTAs and rich backgrounds. | `Components/Velora/Cards & Layout/bento-grid/README.md` |
+| Card Hover Effect | `Components/Velora/Cards & Layout/card-hover-effect/` | motion | Link-card grid with a highlight that glides to whichever card you hover or focus. | `Components/Velora/Cards & Layout/card-hover-effect/README.md` |
+| Card Stack | `Components/Velora/Cards & Layout/card-stack/` | motion | Deck that shuffles the top card to the back on a timer. | `Components/Velora/Cards & Layout/card-stack/README.md` |
+| Compare Slider | `Components/Velora/Cards & Layout/compare-slider/` | — | Before/after wipe with a keyboard-accessible divider. | `Components/Velora/Cards & Layout/compare-slider/README.md` |
+| Direction Aware Hover | `Components/Velora/Cards & Layout/direction-aware-hover/` | — | Overlay enters from the edge the cursor actually crossed. | `Components/Velora/Cards & Layout/direction-aware-hover/README.md` |
+| Dock | `Components/Velora/Cards & Layout/dock/` | motion | macOS-style dock with cursor magnification. | `Components/Velora/Cards & Layout/dock/README.md` |
+| Draggable Card | `Components/Velora/Cards & Layout/draggable-card/` | motion | Scattered photo cards you can fling around with inertia, tilt and bounds. | `Components/Velora/Cards & Layout/draggable-card/README.md` |
+| Evervault Card | `Components/Velora/Cards & Layout/evervault-card/` | — | Card that reveals shuffling brand-tinted characters through a mask following the pointer. | `Components/Velora/Cards & Layout/evervault-card/README.md` |
+| Expandable Card | `Components/Velora/Cards & Layout/expandable-card/` | motion | Expands into a centred panel with shared-layout transitions. | `Components/Velora/Cards & Layout/expandable-card/README.md` |
+| File Tree | `Components/Velora/Cards & Layout/file-tree/` | — | Collapsible tree for documenting project structure. | `Components/Velora/Cards & Layout/file-tree/README.md` |
+| Focus Cards | `Components/Velora/Cards & Layout/focus-cards/` | — | Image grid where the hovered card stays sharp while the others blur and step back. | `Components/Velora/Cards & Layout/focus-cards/README.md` |
+| Glare Card | `Components/Velora/Cards & Layout/glare-card/` | — | Sheet of light tracking the cursor, like a foil trading card. | `Components/Velora/Cards & Layout/glare-card/README.md` |
+| Layout Grid | `Components/Velora/Cards & Layout/layout-grid/` | motion | Bento grid of image tiles that expand in place to reveal rich content. | `Components/Velora/Cards & Layout/layout-grid/README.md` |
+| Marquee | `Components/Velora/Cards & Layout/marquee/` | — | Seamless scrolling loop — horizontal, vertical, hover-pause. | `Components/Velora/Cards & Layout/marquee/README.md` |
+| Orbiting Circles | `Components/Velora/Cards & Layout/orbiting-circles/` | — | Items evenly distributed on rotating orbital rings. | `Components/Velora/Cards & Layout/orbiting-circles/README.md` |
+| Spotlight Card | `Components/Velora/Cards & Layout/spotlight-card/` | — | A radial glow that follows the cursor across the card. | `Components/Velora/Cards & Layout/spotlight-card/README.md` |
+| Tilt Card | `Components/Velora/Cards & Layout/tilt-card/` | motion | 3D perspective tilt that tracks the cursor. | `Components/Velora/Cards & Layout/tilt-card/README.md` |
+| Wobble Card | `Components/Velora/Cards & Layout/wobble-card/` | motion | Colored card that drifts toward the pointer, with parallax content and grain. | `Components/Velora/Cards & Layout/wobble-card/README.md` |
+
+### Components/Velora/Carousels (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| 3D Marquee | `Components/Velora/Carousels/3d-marquee/` | — | A tilted 3D grid of images whose columns scroll up and down in an endless loop. | `Components/Velora/Carousels/3d-marquee/README.md` |
+| Apple Cards Carousel | `Components/Velora/Carousels/apple-cards-carousel/` | motion | Snap-scrolling row of tall image cards that morph into a full modal story. | `Components/Velora/Carousels/apple-cards-carousel/README.md` |
+| Image Slider | `Components/Velora/Carousels/image-slider/` | motion | Full-bleed image slider with crossfade-zoom, autoplay, dots, arrows and swipe. | `Components/Velora/Carousels/image-slider/README.md` |
+
+### Components/Velora/Cursor & Pointer (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Following Pointer | `Components/Velora/Cursor & Pointer/following-pointer/` | motion | Swaps the cursor for an arrow and a name tag that trail the pointer inside a region. | `Components/Velora/Cursor & Pointer/following-pointer/README.md` |
+| Lens | `Components/Velora/Cursor & Pointer/lens/` | — | Circular magnifier that follows the pointer or arrow keys to zoom into an image. | `Components/Velora/Cursor & Pointer/lens/README.md` |
+| Pointer Highlight | `Components/Velora/Cursor & Pointer/pointer-highlight/` | motion | Draws an outline around a phrase on scroll, then glides a pointer icon to its corner. | `Components/Velora/Cursor & Pointer/pointer-highlight/README.md` |
+| Smooth Cursor | `Components/Velora/Cursor & Pointer/smooth-cursor/` | motion | Dot-and-ring custom cursor; the ring trails on a spring and grows over links and buttons. | `Components/Velora/Cursor & Pointer/smooth-cursor/README.md` |
+
+### Components/Velora/Data & Maps (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Data Grid | `Components/Velora/Data & Maps/data-grid/` | @tanstack/react-table@^8.21.3, lucide-react | Sortable, searchable, filterable table with selection, column toggles and pagination, built on TanStack Table. | `Components/Velora/Data & Maps/data-grid/README.md` |
+| Globe | `Components/Velora/Data & Maps/globe/` | — | Dotted canvas globe with markers, great-circle arcs, drag and keyboard rotation. | `Components/Velora/Data & Maps/globe/README.md` |
+| World Map | `Components/Velora/Data & Maps/world-map/` | — | Dotted SVG world map with markers, pulsing hubs and animated connection arcs. | `Components/Velora/Data & Maps/world-map/README.md` |
+
+### Components/Velora/Effects (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Beam | `Components/Velora/Effects/animated-beam/` | motion | Draws an animated connection between any two elements. | `Components/Velora/Effects/animated-beam/README.md` |
+| Blur Fade | `Components/Velora/Effects/blur-fade/` | motion | The workhorse entrance — blur, fade and drift into view. | `Components/Velora/Effects/blur-fade/README.md` |
+| Border Beam | `Components/Velora/Effects/border-beam/` | motion | A beam of light traveling around any border. | `Components/Velora/Effects/border-beam/README.md` |
+| Glowing Effect | `Components/Velora/Effects/glowing-effect/` | — | Border glow that follows the pointer around a card's edge as it comes near. | `Components/Velora/Effects/glowing-effect/README.md` |
+
+### Components/Velora/Forms (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| File Drop | `Components/Velora/Forms/file-drop/` | — | Upload zone that lifts and glows while a file is over it. | `Components/Velora/Forms/file-drop/README.md` |
+| Stepper | `Components/Velora/Forms/stepper/` | motion | Progress indicator for multi-step forms and checkouts. | `Components/Velora/Forms/stepper/README.md` |
+| Vanish Input | `Components/Velora/Forms/vanish-input/` | motion | Search field whose placeholder cycles while empty. | `Components/Velora/Forms/vanish-input/README.md` |
+
+### Components/Velora/Loaders (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Loaders | `Components/Velora/Loaders/loaders/` | — | Five tiny CSS loading indicators — dots, pulse, orbit, bars and spinner. | `Components/Velora/Loaders/loaders/README.md` |
+| Multi Step Loader | `Components/Velora/Loaders/multi-step-loader/` | — | Full-screen overlay that ticks through a list of steps, keeping the active one centred. | `Components/Velora/Loaders/multi-step-loader/README.md` |
+
+### Components/Velora/Mockups (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Browser Mockup | `Components/Velora/Mockups/browser-mockup/` | — | Browser window frame for product screenshots. | `Components/Velora/Mockups/browser-mockup/README.md` |
+| Code Block | `Components/Velora/Mockups/code-block/` | lucide-react | Code panel with tabs, line numbers, highlighted lines and a copy button. | `Components/Velora/Mockups/code-block/README.md` |
+| iPhone Mockup | `Components/Velora/Mockups/iphone-mockup/` | — | iPhone frame with dynamic island — pure CSS. | `Components/Velora/Mockups/iphone-mockup/README.md` |
+| Terminal | `Components/Velora/Mockups/terminal/` | motion | A terminal window that types its lines in view. | `Components/Velora/Mockups/terminal/README.md` |
+
+### Components/Velora/Navigation (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Sidebar | `Components/Velora/Navigation/animated-sidebar/` | — | Icon rail that expands on hover or focus and turns into a drawer on narrow screens. | `Components/Velora/Navigation/animated-sidebar/README.md` |
+| Animated Tabs | `Components/Velora/Navigation/animated-tabs/` | motion | Tabs with a gliding pill and panels stacked like cards that peek behind. | `Components/Velora/Navigation/animated-tabs/README.md` |
+| Floating Navbar | `Components/Velora/Navigation/floating-navbar/` | — | Hides on scroll down, returns the moment you scroll up. | `Components/Velora/Navigation/floating-navbar/README.md` |
+| Navbar Menu | `Components/Velora/Navigation/navbar-menu/` | motion | Hover-driven menu whose pill and panel morph between items. | `Components/Velora/Navigation/navbar-menu/README.md` |
+| Resizable Navbar | `Components/Velora/Navigation/resizable-navbar/` | motion | Full-width navbar that shrinks into a floating, blurred pill once you scroll. | `Components/Velora/Navigation/resizable-navbar/README.md` |
+| Sticky Banner | `Components/Velora/Navigation/sticky-banner/` | — | Dismissible announcement bar pinned above the header. | `Components/Velora/Navigation/sticky-banner/README.md` |
+
+### Components/Velora/Overlays (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Modal | `Components/Velora/Overlays/animated-modal/` | motion | Native dialog whose panel springs in with a tilt over a blurred backdrop. | `Components/Velora/Overlays/animated-modal/README.md` |
+
+### Components/Velora/Scroll (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Container Scroll | `Components/Velora/Scroll/container-scroll/` | motion | Screenshot panel that rotates flat as it scrolls into view. | `Components/Velora/Scroll/container-scroll/README.md` |
+| Hero Parallax | `Components/Velora/Scroll/hero-parallax/` | motion | Hero copy over three card rows that slide apart as a tilted block flattens. | `Components/Velora/Scroll/hero-parallax/README.md` |
+| Macbook Scroll | `Components/Velora/Scroll/macbook-scroll/` | motion | A CSS-drawn laptop pins in place and opens its lid as the screenshot scales up. | `Components/Velora/Scroll/macbook-scroll/README.md` |
+| Parallax Grid | `Components/Velora/Scroll/parallax-grid/` | motion | Gallery columns drifting at different rates for depth. | `Components/Velora/Scroll/parallax-grid/README.md` |
+| Scroll Progress | `Components/Velora/Scroll/scroll-progress/` | motion | Gradient page-progress bar pinned to the top. | `Components/Velora/Scroll/scroll-progress/README.md` |
+| Scroll Velocity | `Components/Velora/Scroll/scroll-velocity/` | motion | Marquee whose speed and direction follow your scrolling. | `Components/Velora/Scroll/scroll-velocity/README.md` |
+| Sticky Scroll | `Components/Velora/Scroll/sticky-scroll/` | motion | Copy scrolls past a pinned panel that swaps per section. | `Components/Velora/Scroll/sticky-scroll/README.md` |
+| Timeline | `Components/Velora/Scroll/timeline/` | motion | Vertical timeline with sticky labels and a gradient beam that fills as you scroll. | `Components/Velora/Scroll/timeline/README.md` |
+| Tracing Beam | `Components/Velora/Scroll/tracing-beam/` | motion | Gradient line that draws itself down long-form content. | `Components/Velora/Scroll/tracing-beam/README.md` |
+
+### Components/Velora/Social Proof (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Testimonials | `Components/Velora/Social Proof/animated-testimonials/` | motion | Crossfades portraits behind a rotating quote. | `Components/Velora/Social Proof/animated-testimonials/README.md` |
+| Logo Cloud | `Components/Velora/Social Proof/logo-cloud/` | — | Customer logos muted until hovered, so they read as texture. | `Components/Velora/Social Proof/logo-cloud/README.md` |
+| Tweet Card | `Components/Velora/Social Proof/tweet-card/` | — | Static social-proof card — props, not an API call. | `Components/Velora/Social Proof/tweet-card/README.md` |
+
+### Components/Velora/Text (12 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Gradient Text | `Components/Velora/Text/animated-gradient-text/` | — | Brand gradient sweeping continuously through text. | `Components/Velora/Text/animated-gradient-text/README.md` |
+| Flip Words | `Components/Velora/Text/flip-words/` | motion | Cycles words with a springy blur-flip transition. | `Components/Velora/Text/flip-words/README.md` |
+| Hyper Text | `Components/Velora/Text/hyper-text/` | — | Scrambles through letters and resolves into the real text. | `Components/Velora/Text/hyper-text/README.md` |
+| Morphing Text | `Components/Velora/Text/morphing-text/` | — | Blurs one phrase out as the next resolves in. | `Components/Velora/Text/morphing-text/README.md` |
+| Number Ticker | `Components/Velora/Text/number-ticker/` | motion | Springs a number up when it enters the viewport. | `Components/Velora/Text/number-ticker/README.md` |
+| Sparkles Text | `Components/Velora/Text/sparkles-text/` | motion | Twinkling stars orbiting your headline. | `Components/Velora/Text/sparkles-text/README.md` |
+| Text Highlighter | `Components/Velora/Text/text-highlighter/` | motion | Marker-pen sweep that draws in when the phrase scrolls into view. | `Components/Velora/Text/text-highlighter/README.md` |
+| Text Hover Effect | `Components/Velora/Text/text-hover-effect/` | motion | Giant outlined word that draws in, then glows in brand colours under the pointer. | `Components/Velora/Text/text-hover-effect/README.md` |
+| Text Reveal | `Components/Velora/Text/text-reveal/` | motion | Word-by-word blur reveal on scroll. | `Components/Velora/Text/text-reveal/README.md` |
+| Text Shimmer | `Components/Velora/Text/text-shimmer/` | — | A soft light sweep — great for AI loading states. | `Components/Velora/Text/text-shimmer/README.md` |
+| Typewriter | `Components/Velora/Text/typewriter/` | motion | Types, holds and deletes through a list of words. | `Components/Velora/Text/typewriter/README.md` |
+| Word Rotate | `Components/Velora/Text/word-rotate/` | motion | Swaps a single word on a quiet vertical roll. | `Components/Velora/Text/word-rotate/README.md` |
+
+## Components: React Bits (424 items)
+
+Index of [React Bits](https://reactbits.dev) components. **Source is not copied here**: React Bits is MIT + Commons Clause, which forbids redistributing the components themselves in a bundle. Each folder holds metadata, variants, dependencies and the install command instead; fetch the code from the registry with the `@react-bits` shadcn registry config shown in `Components/React-Bits/README.md`. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/React-Bits/README.md`. Manifest: `docs/components-react-bits.json`. Refresh with `python3 scripts/pull-react-bits.py`.
+
+| Category | Items |
+|---|---:|
+| Components/React-Bits/Text-Animations | 33 |
+| Components/React-Bits/Animations | 39 |
+| Components/React-Bits/Components | 48 |
+| Components/React-Bits/Micro | 35 |
+| Components/React-Bits/Backgrounds | 68 |
+| Components/React-Bits/Sounds | 201 |
+
+### Components/React-Bits/Text-Animations (33 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| ASCIIText | `Components/React-Bits/Text-Animations/ascii-text/` | — | Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click. | `Components/React-Bits/Text-Animations/ascii-text/README.md` |
+| BlurText | `Components/React-Bits/Text-Animations/blur-text/` | motion@^12.23.12 | Text starts blurred then crisply resolves for a soft-focus reveal effect. | `Components/React-Bits/Text-Animations/blur-text/README.md` |
+| CircularText | `Components/React-Bits/Text-Animations/circular-text/` | motion@^12.23.12 | Layouts characters around a circle with optional rotation animation. | `Components/React-Bits/Text-Animations/circular-text/README.md` |
+| CountUp | `Components/React-Bits/Text-Animations/count-up/` | motion@^12.23.12 | Animated number counter supporting formatting and decimals. | `Components/React-Bits/Text-Animations/count-up/README.md` |
+| CurvedLoop | `Components/React-Bits/Text-Animations/curved-loop/` | — | Flowing looping text path along a customizable curve with drag interaction. | `Components/React-Bits/Text-Animations/curved-loop/README.md` |
+| DecryptedText | `Components/React-Bits/Text-Animations/decrypted-text/` | motion@^12.23.12 | Hacker-style decryption cycling random glyphs until resolving to real text. | `Components/React-Bits/Text-Animations/decrypted-text/README.md` |
+| DepthText | `Components/React-Bits/Text-Animations/depth-text/` | — | Layered extruded type with parallax that shifts against the pointer. | `Components/React-Bits/Text-Animations/depth-text/README.md` |
+| EchoText | `Components/React-Bits/Text-Animations/echo-text/` | — | Ghosted copies trail behind the text and settle into a single word. | `Components/React-Bits/Text-Animations/echo-text/README.md` |
+| FallingText | `Components/React-Bits/Text-Animations/falling-text/` | matter-js@^0.20.0 | Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place. | `Components/React-Bits/Text-Animations/falling-text/README.md` |
+| FoldText | `Components/React-Bits/Text-Animations/fold-text/` | gsap@^3.13.0 | Lines unfold into place like creased paper opening flat. | `Components/React-Bits/Text-Animations/fold-text/README.md` |
+| FuzzyText | `Components/React-Bits/Text-Animations/fuzzy-text/` | — | Vibrating fuzzy text with controllable hover intensity. | `Components/React-Bits/Text-Animations/fuzzy-text/README.md` |
+| GlitchText | `Components/React-Bits/Text-Animations/glitch-text/` | — | RGB split and distortion glitch effect with jitter effects. | `Components/React-Bits/Text-Animations/glitch-text/README.md` |
+| GradientText | `Components/React-Bits/Text-Animations/gradient-text/` | — | Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan. | `Components/React-Bits/Text-Animations/gradient-text/README.md` |
+| MaskedHeading | `Components/React-Bits/Text-Animations/masked-heading/` | gsap@^3.13.0 | A headline with a drifting colour mesh or image showing through, revealed word by word. | `Components/React-Bits/Text-Animations/masked-heading/README.md` |
+| ParticleText | `Components/React-Bits/Text-Animations/particle-text/` | — | Text assembles from drifting particles that scatter and reform on demand. | `Components/React-Bits/Text-Animations/particle-text/README.md` |
+| RotatingText | `Components/React-Bits/Text-Animations/rotating-text/` | motion@^12.23.12 | Cycles through multiple phrases with 3D rotate / flip transitions. | `Components/React-Bits/Text-Animations/rotating-text/README.md` |
+| ScrambledText | `Components/React-Bits/Text-Animations/scrambled-text/` | gsap@^3.13.0 | Detects cursor position and applies a distortion effect to text. | `Components/React-Bits/Text-Animations/scrambled-text/README.md` |
+| ScrollFloat | `Components/React-Bits/Text-Animations/scroll-float/` | gsap@^3.13.0 | Text gently floats / parallax shifts on scroll. | `Components/React-Bits/Text-Animations/scroll-float/README.md` |
+| ScrollReveal | `Components/React-Bits/Text-Animations/scroll-reveal/` | gsap@^3.13.0 | Text gently unblurs and reveals on scroll. | `Components/React-Bits/Text-Animations/scroll-reveal/README.md` |
+| ScrollVelocity | `Components/React-Bits/Text-Animations/scroll-velocity/` | motion@^12.23.12 | Text marquee animatio - speed and distortion scale with user's scroll velocity. | `Components/React-Bits/Text-Animations/scroll-velocity/README.md` |
+| ShinyText | `Components/React-Bits/Text-Animations/shiny-text/` | — | A sheen of light that sweeps across text, from soft bands to chrome-like reflections. | `Components/React-Bits/Text-Animations/shiny-text/README.md` |
+| Shuffle | `Components/React-Bits/Text-Animations/shuffle/` | gsap@^3.13.0, @gsap/react@^2.1.2 | Animated text reveal where characters shuffle before settling. | `Components/React-Bits/Text-Animations/shuffle/README.md` |
+| SplitFlapText | `Components/React-Bits/Text-Animations/split-flap-text/` | — | Mechanical split-flap departure board that clacks through to each new phrase. | `Components/React-Bits/Text-Animations/split-flap-text/README.md` |
+| SplitText | `Components/React-Bits/Text-Animations/split-text/` | gsap@^3.13.0, @gsap/react@^2.1.2 | Splits text into characters / words for staggered entrance animation. | `Components/React-Bits/Text-Animations/split-text/README.md` |
+| StrokeText | `Components/React-Bits/Text-Animations/stroke-text/` | gsap@^3.13.0 | Outlined letterforms draw themselves on, then flood with fill. | `Components/React-Bits/Text-Animations/stroke-text/README.md` |
+| TechText | `Components/React-Bits/Text-Animations/tech-text/` | — | A wordmark whose letters turn into dashed vector paths under the cursor. | `Components/React-Bits/Text-Animations/tech-text/README.md` |
+| TextCursor | `Components/React-Bits/Text-Animations/text-cursor/` | — | Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters. | `Components/React-Bits/Text-Animations/text-cursor/README.md` |
+| TextLoop | `Components/React-Bits/Text-Animations/text-loop/` | gsap@^3.13.0 | A seamless text marquee that flows along curved SVG paths. | `Components/React-Bits/Text-Animations/text-loop/README.md` |
+| TextPressure | `Components/React-Bits/Text-Animations/text-pressure/` | — | Characters scale / warp interactively based on pointer pressure zone. | `Components/React-Bits/Text-Animations/text-pressure/README.md` |
+| TextType | `Components/React-Bits/Text-Animations/text-type/` | gsap@^3.13.0 | Typewriter effect with blinking cursor and adjustable typing cadence. | `Components/React-Bits/Text-Animations/text-type/README.md` |
+| TrueFocus | `Components/React-Bits/Text-Animations/true-focus/` | motion@^12.23.12 | Applies dynamic blur / clarity based over a series of words in order. | `Components/React-Bits/Text-Animations/true-focus/README.md` |
+| VariableProximity | `Components/React-Bits/Text-Animations/variable-proximity/` | — | Letter styling changes continuously with pointer distance mapping. | `Components/React-Bits/Text-Animations/variable-proximity/README.md` |
+| WarpText | `Components/React-Bits/Text-Animations/warp-text/` | ogl@^1.0.11 | WebGL warp that bends and refracts the text around the pointer. | `Components/React-Bits/Text-Animations/warp-text/README.md` |
+
+### Components/React-Bits/Animations (39 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AnimatedContent | `Components/React-Bits/Animations/animated-content/` | gsap@^3.13.0 | Wrapper that reveals its content on scroll with slides, blur, 3D tilts, soft wipes and staggered children. | `Components/React-Bits/Animations/animated-content/README.md` |
+| BlobCursor | `Components/React-Bits/Animations/blob-cursor/` | three@^0.180.0 | Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink. | `Components/React-Bits/Animations/blob-cursor/README.md` |
+| ClickSpark | `Components/React-Bits/Animations/click-spark/` | — | Bursts of sparks at every click, as dashes, comets, dots or stars, that can spill around buttons. | `Components/React-Bits/Animations/click-spark/README.md` |
+| Crosshair | `Components/React-Bits/Animations/crosshair/` | — | Crosshair cursor with live coordinates that locks onto links and buttons and measures them. | `Components/React-Bits/Animations/crosshair/README.md` |
+| CrystalizedBall | `Components/React-Bits/Animations/crystalized-ball/` | ogl@^1.0.11 | A glass ball with a crackling electric rim and glowing dust that swirls with the cursor. | `Components/React-Bits/Animations/crystalized-ball/README.md` |
+| Cubes | `Components/React-Bits/Animations/cubes/` | — | A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click. | `Components/React-Bits/Animations/cubes/README.md` |
+| CursorGrid | `Components/React-Bits/Animations/cursor-grid/` | — | A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses. | `Components/React-Bits/Animations/cursor-grid/README.md` |
+| DitherVeil | `Components/React-Bits/Animations/dither-veil/` | ogl@^1.0.11 | A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell. | `Components/React-Bits/Animations/dither-veil/README.md` |
+| ElasticMesh | `Components/React-Bits/Animations/elastic-mesh/` | — | Turns text or any logo into a puffy inflated shape you can press, poke and stretch like jelly. | `Components/React-Bits/Animations/elastic-mesh/README.md` |
+| ElectricBorder | `Components/React-Bits/Animations/electric-border/` | — | Wraps any element in crackling strands of current that surge near the cursor and leap off in sparks. | `Components/React-Bits/Animations/electric-border/README.md` |
+| ElectricLogo | `Components/React-Bits/Animations/electric-logo/` | ogl@^1.0.11 | Turns any logo into a living lightning outline, with arcs that leap off its edges. | `Components/React-Bits/Animations/electric-logo/README.md` |
+| FadeContent | `Components/React-Bits/Animations/fade-content/` | gsap@^3.13.0 | Wrapper that fades content in on scroll, plain or out of focus, from washed-out gray, or through grain, mist and pixel blocks. | `Components/React-Bits/Animations/fade-content/README.md` |
+| GhostCursor | `Components/React-Bits/Animations/ghost-cursor/` | — | A ghost of glowing smoke that floats after the cursor and curls away as it rises. | `Components/React-Bits/Animations/ghost-cursor/README.md` |
+| GlareHover | `Components/React-Bits/Animations/glare-hover/` | — | A glossy light streak that sweeps across any element in the direction the cursor moves. | `Components/React-Bits/Animations/glare-hover/README.md` |
+| GlowCursor | `Components/React-Bits/Animations/glow-cursor/` | — | Light that pours from the cursor, drifts softly through the air and cools as it fades. | `Components/React-Bits/Animations/glow-cursor/README.md` |
+| GradualBlur | `Components/React-Bits/Animations/gradual-blur/` | — | Progressive edge blur for headers, footers, captions and carousels, with an optional fade to color that hides at the ends of a scroll. | `Components/React-Bits/Animations/gradual-blur/README.md` |
+| HalftoneReveal | `Components/React-Bits/Animations/halftone-reveal/` | — | A halftone print of an image whose dots swell into the real photo under the cursor. | `Components/React-Bits/Animations/halftone-reveal/README.md` |
+| ImageTrail | `Components/React-Bits/Animations/image-trail/` | gsap@^3.13.0 | Cursor-based image trail with several built-in variants. | `Components/React-Bits/Animations/image-trail/README.md` |
+| LaserFlow | `Components/React-Bits/Animations/laser-flow/` | — | A beam of light that splashes onto your content and pours over its corners. | `Components/React-Bits/Animations/laser-flow/README.md` |
+| LogoLoop | `Components/React-Bits/Animations/logo-loop/` | — | Continuously looping marquee of brand or tech logos with seamless repeat and hover pause. | `Components/React-Bits/Animations/logo-loop/README.md` |
+| Magnet | `Components/React-Bits/Animations/magnet/` | — | Elements magnetically ease toward the cursor then settle back with spring physics. | `Components/React-Bits/Animations/magnet/README.md` |
+| MetaBalls | `Components/React-Bits/Animations/meta-balls/` | — | Liquid metaballs that merge, stretch and pinch apart, with a cursor blob that pushes through them. | `Components/React-Bits/Animations/meta-balls/README.md` |
+| MetallicPaint | `Components/React-Bits/Animations/metallic-paint/` | — | Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader. | `Components/React-Bits/Animations/metallic-paint/README.md` |
+| NeonLogo | `Components/React-Bits/Animations/neon-logo/` | — | Turns any logo or word into a neon heat map that melts open under the cursor. | `Components/React-Bits/Animations/neon-logo/README.md` |
+| Noise | `Components/React-Bits/Animations/noise/` | — | Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static. | `Components/React-Bits/Animations/noise/README.md` |
+| OrbitImages | `Components/React-Bits/Animations/orbit-images/` | — | SVG Path customizable orbiting images effect | `Components/React-Bits/Animations/orbit-images/README.md` |
+| PixelSwap | `Components/React-Bits/Animations/pixel-swap/` | — | New content builds in pixel by pixel in a springy wave that starts wherever the cursor enters. | `Components/React-Bits/Animations/pixel-swap/README.md` |
+| PixelTrail | `Components/React-Bits/Animations/pixel-trail/` | — | Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips. | `Components/React-Bits/Animations/pixel-trail/README.md` |
+| PixelTransition | `Components/React-Bits/Animations/pixel-transition/` | — | Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again. | `Components/React-Bits/Animations/pixel-transition/README.md` |
+| Ribbons | `Components/React-Bits/Animations/ribbons/` | — | Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave. | `Components/React-Bits/Animations/ribbons/README.md` |
+| RippleDistortion | `Components/React-Bits/Animations/ripple-distortion/` | ogl@^1.0.11 | Pointer-driven water displacement that warps content and leaves a decaying wake. | `Components/React-Bits/Animations/ripple-distortion/README.md` |
+| ScrollExpand | `Components/React-Bits/Animations/scroll-expand/` | — | A rounded media frame that grows to full bleed as it scrolls through the viewport. | `Components/React-Bits/Animations/scroll-expand/README.md` |
+| ShapeBlur | `Components/React-Bits/Animations/shape-blur/` | — | A crisp logo or shape that drifts out of focus under the pointer like a camera lens. | `Components/React-Bits/Animations/shape-blur/README.md` |
+| SplashCursor | `Components/React-Bits/Animations/splash-cursor/` | — | A fluid simulation that trails the cursor in swirling ink and bursts into a splash on click. | `Components/React-Bits/Animations/splash-cursor/README.md` |
+| StarBorder | `Components/React-Bits/Animations/star-border/` | — | A twinkling star that travels the exact outline of any button, pill or card, trailing light and stardust. | `Components/React-Bits/Animations/star-border/README.md` |
+| StickerPeel | `Components/React-Bits/Animations/sticker-peel/` | — | A die-cut sticker you can peel at any edge, drag, throw and swing, in gloss, matte or holographic finishes. | `Components/React-Bits/Animations/sticker-peel/README.md` |
+| Strands | `Components/React-Bits/Animations/strands/` | — | Spectral strands that twist inside a frosted glass orb and swell into a smooth bulge where they come together, like the new Siri. | `Components/React-Bits/Animations/strands/README.md` |
+| SwarmCursor | `Components/React-Bits/Animations/swarm-cursor/` | — | A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons. | `Components/React-Bits/Animations/swarm-cursor/README.md` |
+| TargetCursor | `Components/React-Bits/Animations/target-cursor/` | react-dom@^19.0.0 | A reticle cursor whose corner brackets snap around targets, matching their shape. | `Components/React-Bits/Animations/target-cursor/README.md` |
+
+### Components/React-Bits/Components (48 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AccordionGallery | `Components/React-Bits/Components/accordion-gallery/` | gsap@^3.13.0 | Panels expand on hover or focus, revealing parallax imagery and captions. | `Components/React-Bits/Components/accordion-gallery/README.md` |
+| AnimatedList | `Components/React-Bits/Components/animated-list/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A scrolling list whose rows spring into view, with a gliding selection and arrow keys. | `Components/React-Bits/Components/animated-list/README.md` |
+| BorderGlow | `Components/React-Bits/Components/border-glow/` | — | Glowing mesh-gradient border that follows cursor direction and intensifies near edges. | `Components/React-Bits/Components/border-glow/README.md` |
+| BounceCards | `Components/React-Bits/Components/bounce-cards/` | — | A fan of photo cards that bounce in, then spread apart and straighten the one you hover. | `Components/React-Bits/Components/bounce-cards/README.md` |
+| BubbleMenu | `Components/React-Bits/Components/bubble-menu/` | gsap@^3.13.0 | Floating circular expanding menu with staggered item reveal. | `Components/React-Bits/Components/bubble-menu/README.md` |
+| CardNav | `Components/React-Bits/Components/card-nav/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A navigation bar that springs open into a row of cards, each with its own links. | `Components/React-Bits/Components/card-nav/README.md` |
+| CardSwap | `Components/React-Bits/Components/card-swap/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A 3D stack of cards that sends the front card to the back on a timer, or when you fling it. | `Components/React-Bits/Components/card-swap/README.md` |
+| Carousel | `Components/React-Bits/Components/carousel/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Swipeable cards for feature tours, stories and galleries, with five transitions and an autoplay timer. | `Components/React-Bits/Components/carousel/README.md` |
+| ChromaGrid | `Components/React-Bits/Components/chroma-grid/` | — | A grid of grayscale photo cards where a spotlight follows the cursor and brings back color. | `Components/React-Bits/Components/chroma-grid/README.md` |
+| CircularCarousel | `Components/React-Bits/Components/circular-carousel/` | — | A 3D ring of images with bendable cards, momentum drag, snapping and click to focus. | `Components/React-Bits/Components/circular-carousel/README.md` |
+| CircularGallery | `Components/React-Bits/Components/circular-gallery/` | — | A curved image gallery you can drag, scroll or tab through, with cards that open to the full image. | `Components/React-Bits/Components/circular-gallery/README.md` |
+| Counter | `Components/React-Bits/Components/counter/` | — | An odometer-style number whose digits roll to every new value, with currency, separators and locales. | `Components/React-Bits/Components/counter/README.md` |
+| CurvedInput | `Components/React-Bits/Components/curved-input/` | — | Arc-bent input bar with text, caret and submit button all following the curve. | `Components/React-Bits/Components/curved-input/README.md` |
+| DecayCard | `Components/React-Bits/Components/decay-card/` | — | An image card that tears and melts as the pointer moves, then pulls itself back together. | `Components/React-Bits/Components/decay-card/README.md` |
+| DepthCarousel | `Components/React-Bits/Components/depth-carousel/` | gsap@^3.13.0 | Cards recede into depth on a 3D rail, with drag, keyboard and auto-advance. | `Components/React-Bits/Components/depth-carousel/README.md` |
+| Dock | `Components/React-Bits/Components/dock/` | react-dom@^19.0.0 | macOS style dock with smooth magnification, launch bounce, badges and context menus. | `Components/React-Bits/Components/dock/README.md` |
+| DomeGallery | `Components/React-Bits/Components/dome-gallery/` | @use-gesture/react@^10.2.27 | Immersive 3D dome gallery projecting images on a hemispheric surface. | `Components/React-Bits/Components/dome-gallery/README.md` |
+| DriftWall | `Components/React-Bits/Components/drift-wall/` | — | An endless perspective wall of tiles drifting past, lifting on hover. | `Components/React-Bits/Components/drift-wall/README.md` |
+| ElasticSlider | `Components/React-Bits/Components/elastic-slider/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A slider that grows under your cursor and stretches like rubber when pulled past either end, then springs back. | `Components/React-Bits/Components/elastic-slider/README.md` |
+| FlexCarousel | `Components/React-Bits/Components/flex-carousel/` | ogl@^1.0.11 | An infinite image row that flows through invisible liquid glass at its edges. | `Components/React-Bits/Components/flex-carousel/README.md` |
+| FlowingMenu | `Components/React-Bits/Components/flowing-menu/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item. | `Components/React-Bits/Components/flowing-menu/README.md` |
+| FluidGlass | `Components/React-Bits/Components/fluid-glass/` | — | A 3D glass object that refracts your headline, image or video, follows the cursor and melts between shapes. | `Components/React-Bits/Components/fluid-glass/README.md` |
+| FlyingPosters | `Components/React-Bits/Components/flying-posters/` | — | 3D posters that twist and flip as you scroll or drag through an endless column. | `Components/React-Bits/Components/flying-posters/README.md` |
+| Folder | `Components/React-Bits/Components/folder/` | — | Folder that drops its flap open or swings open like a book, with pages you can pick. | `Components/React-Bits/Components/folder/README.md` |
+| GlassIcons | `Components/React-Bits/Components/glass-icons/` | — | Liquid glass icons that bend the color behind them, for app grids, docks and social links. | `Components/React-Bits/Components/glass-icons/README.md` |
+| GlassSurface | `Components/React-Bits/Components/glass-surface/` | — | Apple-style liquid glass that bends what is behind it, in a rounded panel or any logo shape. | `Components/React-Bits/Components/glass-surface/README.md` |
+| GooeyNav | `Components/React-Bits/Components/gooey-nav/` | — | A navigation bar whose active pill breaks into goo that flows over to the item you pick. | `Components/React-Bits/Components/gooey-nav/README.md` |
+| HoloCard | `Components/React-Bits/Components/holo-card/` | — | Collectible trading card with a real holographic foil and glitter that sparkles as it tilts. | `Components/React-Bits/Components/holo-card/README.md` |
+| InfiniteMenu | `Components/React-Bits/Components/infinite-menu/` | — | A draggable sphere of image tiles that snaps the nearest one forward and shows its title. | `Components/React-Bits/Components/infinite-menu/README.md` |
+| InfiniteSpiral | `Components/React-Bits/Components/infinite-spiral/` | — | An endlessly looping 3D helix of images with adjustable motion, depth and spacing. | `Components/React-Bits/Components/infinite-spiral/README.md` |
+| Lanyard | `Components/React-Bits/Components/lanyard/` | three@^0.180.0 | Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip. | `Components/React-Bits/Components/lanyard/README.md` |
+| LineSidebar | `Components/React-Bits/Components/line-sidebar/` | — | Static list navigation with a cursor-proximity effect that shifts and highlights nearby items. | `Components/React-Bits/Components/line-sidebar/README.md` |
+| MagicBento | `Components/React-Bits/Components/magic-bento/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave. | `Components/React-Bits/Components/magic-bento/README.md` |
+| Masonry | `Components/React-Bits/Components/masonry/` | react-dom@^19.0.0, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A masonry gallery that springs into place, reflows as it resizes and opens images in a lightbox. | `Components/React-Bits/Components/masonry/README.md` |
+| ModelViewer | `Components/React-Bits/Components/model-viewer/` | @react-three/fiber@^9.3.0, @react-three/drei@^10.7.4, three@^0.180.0 | A product-style 3D model viewer that frames itself and floats over a soft shadow. | `Components/React-Bits/Components/model-viewer/README.md` |
+| MorphSlider | `Components/React-Bits/Components/morph-slider/` | ogl@^1.0.11, gsap@^3.13.0 | WebGL slider that melts between images with a displacement transition. | `Components/React-Bits/Components/morph-slider/README.md` |
+| OptionWheel | `Components/React-Bits/Components/option-wheel/` | — | Curved option picker that spins with scroll, drag or arrow keys, tilting items away. | `Components/React-Bits/Components/option-wheel/README.md` |
+| PillNav | `Components/React-Bits/Components/pill-nav/` | — | A pill navigation bar where a fill rises through each link as its label rolls over, with a sliding active dot. | `Components/React-Bits/Components/pill-nav/README.md` |
+| PixelCard | `Components/React-Bits/Components/pixel-card/` | — | A card that fills with twinkling pixels on hover, rippling out from the center or the cursor. | `Components/React-Bits/Components/pixel-card/README.md` |
+| ProfileCard | `Components/React-Bits/Components/profile-card/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A framed profile card that tilts toward the cursor, with holographic foil shining through a tiled pattern. | `Components/React-Bits/Components/profile-card/README.md` |
+| ReflectiveCard | `Components/React-Bits/Components/reflective-card/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A metal ID card that reflects your camera or a looping video and catches the light as it tilts. | `Components/React-Bits/Components/reflective-card/README.md` |
+| ScrollStack | `Components/React-Bits/Components/scroll-stack/` | — | Cards pin and stack as you scroll, settling back into a dimmed deck with smooth, jitter-free motion. | `Components/React-Bits/Components/scroll-stack/README.md` |
+| SpecularButton | `Components/React-Bits/Components/specular-button/` | — | Glass button whose edge catches the light, with a highlight that glides toward the cursor. | `Components/React-Bits/Components/specular-button/README.md` |
+| SpotlightCard | `Components/React-Bits/Components/spotlight-card/` | — | Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards. | `Components/React-Bits/Components/spotlight-card/README.md` |
+| Stack | `Components/React-Bits/Components/stack/` | motion@^12.23.12 | Pile of cards you can drag, flick or click through, with thrown cards tucking underneath. | `Components/React-Bits/Components/stack/README.md` |
+| StaggeredMenu | `Components/React-Bits/Components/staggered-menu/` | gsap@^3.13.0 | Menu with staggered item animations and smooth transitions on open/close. | `Components/React-Bits/Components/staggered-menu/README.md` |
+| Stepper | `Components/React-Bits/Components/stepper/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts. | `Components/React-Bits/Components/stepper/README.md` |
+| TiltedCard | `Components/React-Bits/Components/tilted-card/` | — | A 3D card that tilts toward the cursor, with glare, a soft shadow, floating layers and a flip side. | `Components/React-Bits/Components/tilted-card/README.md` |
+
+### Components/React-Bits/Micro (35 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| BellToggle | `Components/React-Bits/Micro/bell-toggle/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Pill toggle where a press rings the bell, crossfades the label and unfurls the pill. | `Components/React-Bits/Micro/bell-toggle/README.md` |
+| BranchedMenu | `Components/React-Bits/Micro/branched-menu/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Collapsible menu that branches each section from a trunk and traces a line to your pick. | `Components/React-Bits/Micro/branched-menu/README.md` |
+| CallChip | `Components/React-Bits/Micro/call-chip/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red. | `Components/React-Bits/Micro/call-chip/README.md` |
+| CodeSlots | `Components/React-Bits/Micro/code-slots/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | One-time code input whose digits spring into their slots, with paste and SMS autofill. | `Components/React-Bits/Micro/code-slots/README.md` |
+| CometDial | `Components/React-Bits/Micro/comet-dial/` | motion@^12.23.12 | Tick-ring dial you flick by angle, with a comet that streaks behind the lit head. | `Components/React-Bits/Micro/comet-dial/README.md` |
+| DodgeField | `Components/React-Bits/Micro/dodge-field/` | motion@^12.23.12 | Wrapper that makes any child dodge the pointer until it relents and glides home. | `Components/React-Bits/Micro/dodge-field/README.md` |
+| FlipCard | `Components/React-Bits/Micro/flip-card/` | motion@^12.23.12 | Two-faced card that flips in 3D on a click, drag or flick and settles on a spring. | `Components/React-Bits/Micro/flip-card/README.md` |
+| FlyingButton | `Components/React-Bits/Micro/flying-button/` | — | Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud. | `Components/React-Bits/Micro/flying-button/README.md` |
+| FolderFloat | `Components/React-Bits/Micro/folder-float/` | matter-js@^0.20.0 | Folder whose notes spring out into a floating cloud when it opens on hover or press. | `Components/React-Bits/Micro/folder-float/README.md` |
+| FuseButton | `Components/React-Bits/Micro/fuse-button/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Action button whose done state carries an undo on a burning fuse. | `Components/React-Bits/Micro/fuse-button/README.md` |
+| GlideSelect | `Components/React-Bits/Micro/glide-select/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Select chip whose menu pops from its corner and whose highlight glides between rows. | `Components/React-Bits/Micro/glide-select/README.md` |
+| HoldButton | `Components/React-Bits/Micro/hold-button/` | — | Hold-to-confirm button whose liquid fill rises while pressed and snaps back if you let go. | `Components/React-Bits/Micro/hold-button/README.md` |
+| JellyRadio | `Components/React-Bits/Micro/jelly-radio/` | motion@^12.23.12 | Radio group of chips where the chosen one swells and barges its neighbours outward. | `Components/React-Bits/Micro/jelly-radio/README.md` |
+| LatticeLoader | `Components/React-Bits/Micro/lattice-loader/` | — | Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch. | `Components/React-Bits/Micro/lattice-loader/README.md` |
+| PaperCrumple | `Components/React-Bits/Micro/paper-crumple/` | three@^0.180.0 | An image that crumples into a textured 3D sheet while you hold and drag it. | `Components/React-Bits/Micro/paper-crumple/README.md` |
+| PeekRating | `Components/React-Bits/Micro/peek-rating/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Star rating that lifts a wave of stars up to the pointer, then commits with a pop on click. | `Components/React-Bits/Micro/peek-rating/README.md` |
+| PromptBar | `Components/React-Bits/Micro/prompt-bar/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Chat composer with @ sources, / commands, a model picker, dictation and attachments. | `Components/React-Bits/Micro/prompt-bar/README.md` |
+| PulseHeart | `Components/React-Bits/Micro/pulse-heart/` | @hugeicons/core-free-icons@^4.3.3 | Like button that contracts to a dot, flips colour and pulses back as the count ticks over. | `Components/React-Bits/Micro/pulse-heart/README.md` |
+| RefineFrame | `Components/React-Bits/Micro/refine-frame/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Media frame that steps an image through generation stages without any layout shift. | `Components/React-Bits/Micro/refine-frame/README.md` |
+| RubberSegment | `Components/React-Bits/Micro/rubber-segment/` | motion@^12.23.12 | Segmented control whose rubber thumb stretches across the gap and squashes into place. | `Components/React-Bits/Micro/rubber-segment/README.md` |
+| ScrubField | `Components/React-Bits/Micro/scrub-field/` | motion@^12.23.12 | Number chip you drag to scrub, with rubber-band limits and click to type. | `Components/React-Bits/Micro/scrub-field/README.md` |
+| Shredder | `Components/React-Bits/Micro/shredder/` | react-dom@^19.0.0 | A list with a paper shredder at the bottom that cuts dragged rows into curling strips. | `Components/React-Bits/Micro/shredder/README.md` |
+| SlideCommit | `Components/React-Bits/Micro/slide-commit/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Slide-to-confirm handle that spins while your action runs and unfurls into a done pill. | `Components/React-Bits/Micro/slide-commit/README.md` |
+| SlingButton | `Components/React-Bits/Micro/sling-button/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Send button you pull back like a slingshot and release to fire. | `Components/React-Bits/Micro/sling-button/README.md` |
+| SloshGauge | `Components/React-Bits/Micro/slosh-gauge/` | — | Tank gauge whose liquid chases the value, tilts as it moves and splashes when it fills. | `Components/React-Bits/Micro/slosh-gauge/README.md` |
+| SpringCheck | `Components/React-Bits/Micro/spring-check/` | motion@^12.23.12, @hugeicons/core-free-icons@^4.3.3 | Checkbox row where one spring fills the box, draws the tick and strikes through the label. | `Components/React-Bits/Micro/spring-check/README.md` |
+| SquishSwitch | `Components/React-Bits/Micro/squish-switch/` | motion@^12.23.12 | Switch whose thumb stretches with speed and squashes against the end when you flick it. | `Components/React-Bits/Micro/squish-switch/README.md` |
+| StatusMark | `Components/React-Bits/Micro/status-mark/` | motion@^12.23.12 | Agent task status glyph that morphs from an idle ring to a progress arc, then a check. | `Components/React-Bits/Micro/status-mark/README.md` |
+| SwipeRow | `Components/React-Bits/Micro/swipe-row/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | List row that swipes open to reveal actions and deletes on a full swipe. | `Components/React-Bits/Micro/swipe-row/README.md` |
+| SwipeToast | `Components/React-Bits/Micro/swipe-toast/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Toast that swipes down to dismiss and burns a thin fuse for its remaining time. | `Components/React-Bits/Micro/swipe-toast/README.md` |
+| TearTicket | `Components/React-Bits/Micro/tear-ticket/` | motion@^12.23.12 | Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away. | `Components/React-Bits/Micro/tear-ticket/README.md` |
+| ThoughtLine | `Components/React-Bits/Micro/thought-line/` | motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Reasoning trace header with a live clock that folds its steps into one line when done. | `Components/React-Bits/Micro/thought-line/README.md` |
+| VoicePill | `Components/React-Bits/Micro/voice-pill/` | @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3 | Mic button that swells into a capsule of live equalizer bars and a timer while recording. | `Components/React-Bits/Micro/voice-pill/README.md` |
+| WakeSlider | `Components/React-Bits/Micro/wake-slider/` | motion@^12.23.12 | Thumbless range slider of thin bars where drag speed raises a wake behind the handle. | `Components/React-Bits/Micro/wake-slider/README.md` |
+| WarmTooltip | `Components/React-Bits/Micro/warm-tooltip/` | react-dom@^19.0.0, motion@^12.23.12 | Tooltip group where the first label waits, then its siblings open instantly while warm. | `Components/React-Bits/Micro/warm-tooltip/README.md` |
+
+### Components/React-Bits/Backgrounds (68 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AcidSquares | `Components/React-Bits/Backgrounds/acid-squares/` | — | A rolling field of glossy squares that ripples under two drifting colored lights. | `Components/React-Bits/Backgrounds/acid-squares/README.md` |
+| AeroShards | `Components/React-Bits/Backgrounds/aero-shards/` | vgpu@^0.3.1 | Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges. | `Components/React-Bits/Backgrounds/aero-shards/README.md` |
+| Antigravity | `Components/React-Bits/Backgrounds/antigravity/` | — | A field of particles that lifts into a glowing ring around the cursor and bursts outward on click. | `Components/React-Bits/Backgrounds/antigravity/README.md` |
+| Aurora | `Components/React-Bits/Backgrounds/aurora/` | — | A soft, calm aurora that flows across the top of the page and drifts toward the cursor. | `Components/React-Bits/Backgrounds/aurora/README.md` |
+| Balatro | `Components/React-Bits/Backgrounds/balatro/` | — | The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools. | `Components/React-Bits/Backgrounds/balatro/README.md` |
+| Ballpit | `Components/React-Bits/Backgrounds/ballpit/` | — | A soft-lit pit of physics balls you can shove with the cursor, grab, throw and blast apart. | `Components/React-Bits/Backgrounds/ballpit/README.md` |
+| Beams | `Components/React-Bits/Backgrounds/beams/` | — | Glossy ribbons that ripple in the dark and catch the light, which follows your cursor. | `Components/React-Bits/Backgrounds/beams/README.md` |
+| ColorBends | `Components/React-Bits/Backgrounds/color-bends/` | three@^0.180.0 | Vibrant color bends with smooth flowing animation. | `Components/React-Bits/Backgrounds/color-bends/README.md` |
+| CRTWarp | `Components/React-Bits/Backgrounds/crt-warp/` | — | A blocky plasma glowing on a curved CRT, with real scanlines, a phosphor mask, afterglow and a power-on intro. | `Components/React-Bits/Backgrounds/crt-warp/README.md` |
+| DarkVeil | `Components/React-Bits/Backgrounds/dark-veil/` | — | A silky veil of light that drifts in the dark and bends around the cursor. | `Components/React-Bits/Backgrounds/dark-veil/README.md` |
+| Dither | `Components/React-Bits/Backgrounds/dither/` | — | Retro dithered waves with Bayer, halftone, line and noise patterns, palettes and cursor trails. | `Components/React-Bits/Backgrounds/dither/README.md` |
+| DotField | `Components/React-Bits/Backgrounds/dot-field/` | — | A gradient dot field seen through a lens that follows the cursor, magnifying, pinching or swirling the dots. | `Components/React-Bits/Backgrounds/dot-field/README.md` |
+| DotGrid | `Components/React-Bits/Backgrounds/dot-grid/` | — | A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves. | `Components/React-Bits/Backgrounds/dot-grid/README.md` |
+| EvilEye | `Components/React-Bits/Backgrounds/evil-eye/` | ogl@^1.0.11 | Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow. | `Components/React-Bits/Backgrounds/evil-eye/README.md` |
+| FaultyTerminal | `Components/React-Bits/Backgrounds/faulty-terminal/` | — | A flickering CRT terminal of glowing glyphs, with phosphor trails under the cursor and glitches on click. | `Components/React-Bits/Backgrounds/faulty-terminal/README.md` |
+| Ferrofluid | `Components/React-Bits/Backgrounds/ferrofluid/` | — | A glossy sea of magnetic fluid where swells of spikes roll in and the cursor raises a crown. | `Components/React-Bits/Backgrounds/ferrofluid/README.md` |
+| FloatingLines | `Components/React-Bits/Backgrounds/floating-lines/` | — | Ribbons of fine glowing lines that drift in waves, part around the cursor and curl when clicked. | `Components/React-Bits/Backgrounds/floating-lines/README.md` |
+| FluxLines | `Components/React-Bits/Backgrounds/flux-lines/` | — | Glowing flux lines tracing a churning magnetic fluid. The cursor magnet reveals and curls them. | `Components/React-Bits/Backgrounds/flux-lines/README.md` |
+| Galaxy | `Components/React-Bits/Backgrounds/galaxy/` | — | Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes. | `Components/React-Bits/Backgrounds/galaxy/README.md` |
+| GhostFibers | `Components/React-Bits/Backgrounds/ghost-fibers/` | — | Layered ribbons of fine glowing fibers that twist, fold and drift through soft depth of field. | `Components/React-Bits/Backgrounds/ghost-fibers/README.md` |
+| GradientASCII | `Components/React-Bits/Backgrounds/gradient-ascii/` | — | Soft gradient glows drawn in ASCII characters that scramble under the cursor. | `Components/React-Bits/Backgrounds/gradient-ascii/README.md` |
+| GradientBlinds | `Components/React-Bits/Backgrounds/gradient-blinds/` | — | Satin gradient blinds lit by a spotlight that follows the cursor, swaying and turning toward the light. | `Components/React-Bits/Backgrounds/gradient-blinds/README.md` |
+| GradientWaves | `Components/React-Bits/Backgrounds/gradient-waves/` | — | Lit satin waves rolling in from a hazy horizon, with a light that follows the cursor and swells on click. | `Components/React-Bits/Backgrounds/gradient-waves/README.md` |
+| Grainient | `Components/React-Bits/Backgrounds/grainient/` | — | Flowing grainy gradients you can stir with the cursor. | `Components/React-Bits/Backgrounds/grainient/README.md` |
+| GridDistortion | `Components/React-Bits/Backgrounds/grid-distortion/` | — | Image background that breaks into a grid of blocks under the cursor and settles back into place. | `Components/React-Bits/Backgrounds/grid-distortion/README.md` |
+| GridMotion | `Components/React-Bits/Backgrounds/grid-motion/` | — | A tilted wall of drifting tiles that slides with the pointer and lights up where it rests. | `Components/React-Bits/Backgrounds/grid-motion/README.md` |
+| GridScan | `Components/React-Bits/Backgrounds/grid-scan/` | — | A 3D grid room swept by a scanning light that follows your view. | `Components/React-Bits/Backgrounds/grid-scan/README.md` |
+| Heatwave | `Components/React-Bits/Backgrounds/heatwave/` | — | Arcs of heat that rise from a single point, warm up around the cursor and send a heat wave out on click. | `Components/React-Bits/Backgrounds/heatwave/README.md` |
+| HoloMosaic | `Components/React-Bits/Backgrounds/holo-mosaic/` | — | Holographic tiles that split light into sweeping color as it moves, with glitter, a flip-in intro and click waves. | `Components/React-Bits/Backgrounds/holo-mosaic/README.md` |
+| Hyperspeed | `Components/React-Bits/Backgrounds/hyperspeed/` | three@^0.180.0 | Night highway of glowing light trails on a winding road that warps into hyperspace while you hold. | `Components/React-Bits/Backgrounds/hyperspeed/README.md` |
+| Iridescence | `Components/React-Bits/Backgrounds/iridescence/` | — | Liquid iridescent surface with shifting folds that you can stir with the cursor. | `Components/React-Bits/Backgrounds/iridescence/README.md` |
+| LetterGlitch | `Components/React-Bits/Backgrounds/letter-glitch/` | — | A calm field of letters that flicker, scramble and glitch in color, stirred by the cursor and torn by clicks. | `Components/React-Bits/Backgrounds/letter-glitch/README.md` |
+| LightPillar | `Components/React-Bits/Backgrounds/light-pillar/` | — | A swirling pillar of light that ignites on load, leans toward the cursor and surges on click. | `Components/React-Bits/Backgrounds/light-pillar/README.md` |
+| LightRays | `Components/React-Bits/Backgrounds/light-rays/` | — | Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow. | `Components/React-Bits/Backgrounds/light-rays/README.md` |
+| LightTunnel | `Components/React-Bits/Backgrounds/light-tunnel/` | — | A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor. | `Components/React-Bits/Backgrounds/light-tunnel/README.md` |
+| Lightfall | `Components/React-Bits/Backgrounds/lightfall/` | — | Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold. | `Components/React-Bits/Backgrounds/lightfall/README.md` |
+| Lightning | `Components/React-Bits/Backgrounds/lightning/` | — | Crackling, branching lightning that bends toward the cursor and strikes wherever you click. | `Components/React-Bits/Backgrounds/lightning/README.md` |
+| LineSpiral | `Components/React-Bits/Backgrounds/line-spiral/` | — | Glowing lines that spiral down an endless 3D tunnel, brighten around the cursor and send a wave of light on click. | `Components/React-Bits/Backgrounds/line-spiral/README.md` |
+| LineWaves | `Components/React-Bits/Backgrounds/line-waves/` | — | Fine lines that flow in silky waves while a band of light drifts through them. | `Components/React-Bits/Backgrounds/line-waves/README.md` |
+| LiquidChrome | `Components/React-Bits/Backgrounds/liquid-chrome/` | — | Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves. | `Components/React-Bits/Backgrounds/liquid-chrome/README.md` |
+| LiquidEther | `Components/React-Bits/Backgrounds/liquid-ether/` | — | A glowing liquid that swirls under the cursor, colored by how fast it flows. | `Components/React-Bits/Backgrounds/liquid-ether/README.md` |
+| MagicRings | `Components/React-Bits/Backgrounds/magic-rings/` | — | Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click. | `Components/React-Bits/Backgrounds/magic-rings/README.md` |
+| MagnetLines | `Components/React-Bits/Backgrounds/magnet-lines/` | — | A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click. | `Components/React-Bits/Backgrounds/magnet-lines/README.md` |
+| MicroSlats | `Components/React-Bits/Backgrounds/micro-slats/` | ogl@^1.0.11 | A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests. | `Components/React-Bits/Backgrounds/micro-slats/README.md` |
+| MoltenMetal | `Components/React-Bits/Backgrounds/molten-metal/` | — | Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click. | `Components/React-Bits/Backgrounds/molten-metal/README.md` |
+| NeonGlyphs | `Components/React-Bits/Backgrounds/neon-glyphs/` | — | A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade. | `Components/React-Bits/Backgrounds/neon-glyphs/README.md` |
+| Orb | `Components/React-Bits/Backgrounds/orb/` | — | A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor. | `Components/React-Bits/Backgrounds/orb/README.md` |
+| Particles | `Components/React-Bits/Backgrounds/particles/` | — | A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction. | `Components/React-Bits/Backgrounds/particles/README.md` |
+| PatternWaves | `Components/React-Bits/Backgrounds/pattern-waves/` | ogl@^1.0.11 | A lit halftone surface of dots, lines or glyphs that moves like draped silk. | `Components/React-Bits/Backgrounds/pattern-waves/README.md` |
+| PixelBlast | `Components/React-Bits/Backgrounds/pixel-blast/` | — | Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor. | `Components/React-Bits/Backgrounds/pixel-blast/README.md` |
+| PixelSnow | `Components/React-Bits/Backgrounds/pixel-snow/` | — | Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor. | `Components/React-Bits/Backgrounds/pixel-snow/README.md` |
+| Plasma | `Components/React-Bits/Backgrounds/plasma/` | — | Folds of satin light twisting slowly through the dark, turning to follow the cursor. | `Components/React-Bits/Backgrounds/plasma/README.md` |
+| PlasmaWave | `Components/React-Bits/Backgrounds/plasma-wave/` | — | Two ribbons of plasma curling through each other, with soft glow and white-hot cores. | `Components/React-Bits/Backgrounds/plasma-wave/README.md` |
+| Prism | `Components/React-Bits/Backgrounds/prism/` | — | Rotating prism of glowing spectral light with configurable shape, colors and motion. | `Components/React-Bits/Backgrounds/prism/README.md` |
+| PrismaticBurst | `Components/React-Bits/Backgrounds/prismatic-burst/` | — | A burst of prismatic light rays that leans toward the cursor and sends a wave of light outward on click. | `Components/React-Bits/Backgrounds/prismatic-burst/README.md` |
+| Radar | `Components/React-Bits/Backgrounds/radar/` | — | A radar scope whose sweep leaves a phosphor afterglow and picks up moving contacts. | `Components/React-Bits/Backgrounds/radar/README.md` |
+| RippleGrid | `Components/React-Bits/Backgrounds/ripple-grid/` | — | A crisp grid that ripples like water, bending and lighting up as waves pass through it. | `Components/React-Bits/Backgrounds/ripple-grid/README.md` |
+| Scanner | `Components/React-Bits/Backgrounds/scanner/` | — | Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings. | `Components/React-Bits/Backgrounds/scanner/README.md` |
+| ShapeGrid | `Components/React-Bits/Backgrounds/shape-grid/` | — | A drifting grid of shapes that lights up under the cursor, with perspective tilt and rainbow trails. | `Components/React-Bits/Backgrounds/shape-grid/README.md` |
+| ShapeWaves | `Components/React-Bits/Backgrounds/shape-waves/` | vgpu@^0.3.1 | A field of triangles, circles and squares that brighten and grow along rolling waves. | `Components/React-Bits/Backgrounds/shape-waves/README.md` |
+| SideRays | `Components/React-Bits/Backgrounds/side-rays/` | — | Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor. | `Components/React-Bits/Backgrounds/side-rays/README.md` |
+| Silk | `Components/React-Bits/Backgrounds/silk/` | — | Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click. | `Components/React-Bits/Backgrounds/silk/README.md` |
+| SlicedWaves | `Components/React-Bits/Backgrounds/sliced-waves/` | — | Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor. | `Components/React-Bits/Backgrounds/sliced-waves/README.md` |
+| SoftAurora | `Components/React-Bits/Backgrounds/soft-aurora/` | — | Soft aurora borealis shader with 3D Perlin noise and cosine gradient palettes. | `Components/React-Bits/Backgrounds/soft-aurora/README.md` |
+| Threads | `Components/React-Bits/Backgrounds/threads/` | — | Flowing threads that fray apart and part around the cursor, from fine silk to contour lines. | `Components/React-Bits/Backgrounds/threads/README.md` |
+| Topography | `Components/React-Bits/Backgrounds/topography/` | — | A 3D landscape drawn in glowing contour lines that rises under the cursor, with light pulses on click. | `Components/React-Bits/Backgrounds/topography/README.md` |
+| Waves | `Components/React-Bits/Backgrounds/waves/` | — | Dense flowing lines that sway like silk, bend around the cursor and spring back into place. | `Components/React-Bits/Backgrounds/waves/README.md` |
+| WebThreads | `Components/React-Bits/Backgrounds/web-threads/` | — | Glowing threads woven through luminous pinch points that light up under the cursor and carry light on click. | `Components/React-Bits/Backgrounds/web-threads/README.md` |
+
+### Components/React-Bits/Sounds (201 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| SoundAdvance | `Components/React-Bits/Sounds/sound-advance/` | — | A light step up for next and forward. | `Components/React-Bits/Sounds/sound-advance/README.md` |
+| SoundAnvil | `Components/React-Bits/Sounds/sound-anvil/` | — | A resonant metallic hit with a ringing tail. | `Components/React-Bits/Sounds/sound-anvil/README.md` |
+| SoundAppear | `Components/React-Bits/Sounds/sound-appear/` | — | A soft pop for text popping in. | `Components/React-Bits/Sounds/sound-appear/README.md` |
+| SoundArrive | `Components/React-Bits/Sounds/sound-arrive/` | — | A soft vibraphone two-tone for someone joining. | `Components/React-Bits/Sounds/sound-arrive/README.md` |
+| SoundAscent | `Components/React-Bits/Sounds/sound-ascent/` | — | A soft four second rise of air and warm tone. | `Components/React-Bits/Sounds/sound-ascent/README.md` |
+| SoundAurora | `Components/React-Bits/Sounds/sound-aurora/` | — | A bright, glittering rise of high tones. | `Components/React-Bits/Sounds/sound-aurora/README.md` |
+| SoundBackdraft | `Components/React-Bits/Sounds/sound-backdraft/` | — | A reversed whoosh that sucks into the cut. | `Components/React-Bits/Sounds/sound-backdraft/README.md` |
+| SoundBalloon | `Components/React-Bits/Sounds/sound-balloon/` | — | A soft balloon pop without the harshness. | `Components/React-Bits/Sounds/sound-balloon/README.md` |
+| SoundBanner | `Components/React-Bits/Sounds/sound-banner/` | — | A clean sweep and click for lower thirds. | `Components/React-Bits/Sounds/sound-banner/README.md` |
+| SoundBead | `Components/React-Bits/Sounds/sound-bead/` | — | A small, glassy ping for picking an item. | `Components/React-Bits/Sounds/sound-bead/README.md` |
+| SoundBitflip | `Components/React-Bits/Sounds/sound-bitflip/` | — | A short digital stutter. | `Components/React-Bits/Sounds/sound-bitflip/README.md` |
+| SoundBloom | `Components/React-Bits/Sounds/sound-bloom/` | — | Two warm notes that rise into a success. | `Components/React-Bits/Sounds/sound-bloom/README.md` |
+| SoundBlop | `Components/React-Bits/Sounds/sound-blop/` | — | A round mouth pop for playful motion graphics. | `Components/React-Bits/Sounds/sound-blop/README.md` |
+| SoundBoop | `Components/React-Bits/Sounds/sound-boop/` | — | A playful, rubbery pop for friendly buttons. | `Components/React-Bits/Sounds/sound-boop/README.md` |
+| SoundBraam | `Components/React-Bits/Sounds/sound-braam/` | — | A huge low brass-like blast for trailers. | `Components/React-Bits/Sounds/sound-braam/README.md` |
+| SoundBreeze | `Components/React-Bits/Sounds/sound-breeze/` | — | A soft rise for opening a sheet or modal. | `Components/React-Bits/Sounds/sound-breeze/README.md` |
+| SoundBubble | `Components/React-Bits/Sounds/sound-bubble/` | — | Two round notes for a message in an open chat. | `Components/React-Bits/Sounds/sound-bubble/README.md` |
+| SoundBurble | `Components/React-Bits/Sounds/sound-burble/` | — | A string of bubbles rising. | `Components/React-Bits/Sounds/sound-burble/README.md` |
+| SoundCallout | `Components/React-Bits/Sounds/sound-callout/` | — | A clear rising pair when you are mentioned. | `Components/React-Bits/Sounds/sound-callout/README.md` |
+| SoundCalm | `Components/React-Bits/Sounds/sound-calm/` | — | A warm, quiet pad for calm scenes. | `Components/React-Bits/Sounds/sound-calm/README.md` |
+| SoundCaption | `Components/React-Bits/Sounds/sound-caption/` | — | Real key clicks for type-on titles. | `Components/React-Bits/Sounds/sound-caption/README.md` |
+| SoundCheck | `Components/React-Bits/Sounds/sound-check/` | — | A light wooden tock for checkboxes. | `Components/React-Bits/Sounds/sound-check/README.md` |
+| SoundChiclet | `Components/React-Bits/Sounds/sound-chiclet/` | — | Light, low-profile key taps like a modern laptop. | `Components/React-Bits/Sounds/sound-chiclet/README.md` |
+| SoundChime | `Components/React-Bits/Sounds/sound-chime/` | — | Three soft bells for a new notification. | `Components/React-Bits/Sounds/sound-chime/README.md` |
+| SoundCircuit | `Components/React-Bits/Sounds/sound-circuit/` | — | A clean electronic logo sting. | `Components/React-Bits/Sounds/sound-circuit/README.md` |
+| SoundClasp | `Components/React-Bits/Sounds/sound-clasp/` | — | A soft two step click that turns a switch on. | `Components/React-Bits/Sounds/sound-clasp/README.md` |
+| SoundClockwork | `Components/React-Bits/Sounds/sound-clockwork/` | — | A steady clock tick that builds unease. | `Components/React-Bits/Sounds/sound-clockwork/README.md` |
+| SoundCoin | `Components/React-Bits/Sounds/sound-coin/` | — | A bright two-note coin for rewards. | `Components/React-Bits/Sounds/sound-coin/README.md` |
+| SoundConfetti | `Components/React-Bits/Sounds/sound-confetti/` | — | A soft pop and a shower of sparkles for celebrations. | `Components/React-Bits/Sounds/sound-confetti/README.md` |
+| SoundCork | `Components/React-Bits/Sounds/sound-cork/` | — | A round cork pop with a little fizz. | `Components/React-Bits/Sounds/sound-cork/README.md` |
+| SoundCorrupt | `Components/React-Bits/Sounds/sound-corrupt/` | — | A crunchy digital error hit. | `Components/React-Bits/Sounds/sound-corrupt/README.md` |
+| SoundCountdown | `Components/React-Bits/Sounds/sound-countdown/` | — | Three beeps and a go. | `Components/React-Bits/Sounds/sound-countdown/README.md` |
+| SoundCounter | `Components/React-Bits/Sounds/sound-counter/` | — | Fast rising ticks for counting numbers. | `Components/React-Bits/Sounds/sound-counter/README.md` |
+| SoundCrest | `Components/React-Bits/Sounds/sound-crest/` | — | A brighter four note lift for bigger wins. | `Components/React-Bits/Sounds/sound-crest/README.md` |
+| SoundCrystal | `Components/React-Bits/Sounds/sound-crystal/` | — | A clear glassy impact with a shimmering tail. | `Components/React-Bits/Sounds/sound-crystal/README.md` |
+| SoundCue | `Components/React-Bits/Sounds/sound-cue/` | — | A gentle three-note rise for upcoming events. | `Components/React-Bits/Sounds/sound-cue/README.md` |
+| SoundCushion | `Components/React-Bits/Sounds/sound-cushion/` | — | A muffled, padded thump for gentle cuts. | `Components/React-Bits/Sounds/sound-cushion/README.md` |
+| SoundData | `Components/React-Bits/Sounds/sound-data/` | — | A quick chirp of digital data. | `Components/React-Bits/Sounds/sound-data/README.md` |
+| SoundDawn | `Components/React-Bits/Sounds/sound-dawn/` | — | A rising glow for power on and connect. | `Components/React-Bits/Sounds/sound-dawn/README.md` |
+| SoundDaylight | `Components/React-Bits/Sounds/sound-daylight/` | — | A bright little rise for switching to light mode. | `Components/React-Bits/Sounds/sound-daylight/README.md` |
+| SoundDeep | `Components/React-Bits/Sounds/sound-deep/` | — | A muffled underwater drone with a few bubbles. | `Components/React-Bits/Sounds/sound-deep/README.md` |
+| SoundDescent | `Components/React-Bits/Sounds/sound-descent/` | — | A falling noise sweep that settles the energy. | `Components/React-Bits/Sounds/sound-descent/README.md` |
+| SoundDew | `Components/React-Bits/Sounds/sound-dew/` | — | A round, liquid pop that lifts as it lands. | `Components/React-Bits/Sounds/sound-dew/README.md` |
+| SoundDing | `Components/React-Bits/Sounds/sound-ding/` | — | A clean bell ding for highlights. | `Components/React-Bits/Sounds/sound-ding/README.md` |
+| SoundDip | `Components/React-Bits/Sounds/sound-dip/` | — | A quick half second drop for beat cuts. | `Components/React-Bits/Sounds/sound-dip/README.md` |
+| SoundDispatch | `Components/React-Bits/Sounds/sound-dispatch/` | — | A quick airy lift for sending a message. | `Components/React-Bits/Sounds/sound-dispatch/README.md` |
+| SoundDissolve | `Components/React-Bits/Sounds/sound-dissolve/` | — | A soft granular shimmer for fading between scenes. | `Components/React-Bits/Sounds/sound-dissolve/README.md` |
+| SoundDistant | `Components/React-Bits/Sounds/sound-distant/` | — | A far-off boom with a long echo. | `Components/React-Bits/Sounds/sound-distant/README.md` |
+| SoundDive | `Components/React-Bits/Sounds/sound-dive/` | — | A quick dip for drilling into a folder. | `Components/React-Bits/Sounds/sound-dive/README.md` |
+| SoundDot | `Components/React-Bits/Sounds/sound-dot/` | — | A pure, minimal tone for radio buttons. | `Components/React-Bits/Sounds/sound-dot/README.md` |
+| SoundDownlink | `Components/React-Bits/Sounds/sound-downlink/` | — | A falling breath that lands softly when a download finishes. | `Components/React-Bits/Sounds/sound-downlink/README.md` |
+| SoundDrawer | `Components/React-Bits/Sounds/sound-drawer/` | — | A sliding glide that lands with a soft stop. | `Components/React-Bits/Sounds/sound-drawer/README.md` |
+| SoundDread | `Components/React-Bits/Sounds/sound-dread/` | — | A slow, swelling dark breath. | `Components/React-Bits/Sounds/sound-dread/README.md` |
+| SoundDrift | `Components/React-Bits/Sounds/sound-drift/` | — | A slow, airy pass with a gentle tail. | `Components/React-Bits/Sounds/sound-drift/README.md` |
+| SoundDrizzle | `Components/React-Bits/Sounds/sound-drizzle/` | — | Soft rain on glass. | `Components/React-Bits/Sounds/sound-drizzle/README.md` |
+| SoundDusk | `Components/React-Bits/Sounds/sound-dusk/` | — | A falling fade for power off and disconnect. | `Components/React-Bits/Sounds/sound-dusk/README.md` |
+| SoundEllipsis | `Components/React-Bits/Sounds/sound-ellipsis/` | — | Three faint dots for someone typing. | `Components/React-Bits/Sounds/sound-ellipsis/README.md` |
+| SoundEmber | `Components/React-Bits/Sounds/sound-ember/` | — | A dim, flickering tone for low battery. | `Components/React-Bits/Sounds/sound-ember/README.md` |
+| SoundEmblem | `Components/React-Bits/Sounds/sound-emblem/` | — | A minimal piano-like sting for logos. | `Components/React-Bits/Sounds/sound-emblem/README.md` |
+| SoundEngine | `Components/React-Bits/Sounds/sound-engine/` | — | The tiny Web Audio engine that renders and plays React Bits sounds, with a useSound hook. | `Components/React-Bits/Sounds/sound-engine/README.md` |
+| SoundEnigma | `Components/React-Bits/Sounds/sound-enigma/` | — | A curious, unresolved sting. | `Components/React-Bits/Sounds/sound-enigma/README.md` |
+| SoundEnter | `Components/React-Bits/Sounds/sound-enter/` | — | A real key press that lands with a soft confirm. | `Components/React-Bits/Sounds/sound-enter/README.md` |
+| SoundErase | `Components/React-Bits/Sounds/sound-erase/` | — | A softer key with a little sweep, for delete and backspace. | `Components/React-Bits/Sounds/sound-erase/README.md` |
+| SoundExhale | `Components/React-Bits/Sounds/sound-exhale/` | — | A gentle breath out after the cut. | `Components/React-Bits/Sounds/sound-exhale/README.md` |
+| SoundFall | `Components/React-Bits/Sounds/sound-fall/` | — | A falling tone and air for exits. | `Components/React-Bits/Sounds/sound-fall/README.md` |
+| SoundFelt | `Components/React-Bits/Sounds/sound-felt/` | — | A muted, padded press for quiet buttons. | `Components/React-Bits/Sounds/sound-felt/README.md` |
+| SoundFill | `Components/React-Bits/Sounds/sound-fill/` | — | A smooth rising tick for accepting a suggestion. | `Components/React-Bits/Sounds/sound-fill/README.md` |
+| SoundFinale | `Components/React-Bits/Sounds/sound-finale/` | — | A warm, resolving chord to end a video. | `Components/React-Bits/Sounds/sound-finale/README.md` |
+| SoundFizz | `Components/React-Bits/Sounds/sound-fizz/` | — | A cluster of tiny bubbles. | `Components/React-Bits/Sounds/sound-fizz/README.md` |
+| SoundFlick | `Components/React-Bits/Sounds/sound-flick/` | — | A very short flick for swipe to dismiss. | `Components/React-Bits/Sounds/sound-flick/README.md` |
+| SoundFocus | `Components/React-Bits/Sounds/sound-focus/` | — | A camera focus whir and confirm beeps for emphasis. | `Components/React-Bits/Sounds/sound-focus/README.md` |
+| SoundFold | `Components/React-Bits/Sounds/sound-fold/` | — | The matching flutter that tucks away, for collapsing. | `Components/React-Bits/Sounds/sound-fold/README.md` |
+| SoundGale | `Components/React-Bits/Sounds/sound-gale/` | — | A heavy, wide whoosh with low weight. | `Components/React-Bits/Sounds/sound-gale/README.md` |
+| SoundGlide | `Components/React-Bits/Sounds/sound-glide/` | — | A smooth, rounded slide for tab changes. | `Components/React-Bits/Sounds/sound-glide/README.md` |
+| SoundGlimmer | `Components/React-Bits/Sounds/sound-glimmer/` | — | A quick sparkle for small wins. | `Components/React-Bits/Sounds/sound-glimmer/README.md` |
+| SoundGlint | `Components/React-Bits/Sounds/sound-glint/` | — | A bright glint for shiny highlights. | `Components/React-Bits/Sounds/sound-glint/README.md` |
+| SoundGlow | `Components/React-Bits/Sounds/sound-glow/` | — | A warm chord that blooms upward into the cut. | `Components/React-Bits/Sounds/sound-glow/README.md` |
+| SoundGravity | `Components/React-Bits/Sounds/sound-gravity/` | — | A heavy pitch dive with a deep landing. | `Components/React-Bits/Sounds/sound-gravity/README.md` |
+| SoundGust | `Components/React-Bits/Sounds/sound-gust/` | — | A full, soft whoosh that passes left to right. | `Components/React-Bits/Sounds/sound-gust/README.md` |
+| SoundHalo | `Components/React-Bits/Sounds/sound-halo/` | — | A warm confirm for choosing a card. | `Components/React-Bits/Sounds/sound-halo/README.md` |
+| SoundHaze | `Components/React-Bits/Sounds/sound-haze/` | — | A soft low boom that fades into air. | `Components/React-Bits/Sounds/sound-haze/README.md` |
+| SoundHeart | `Components/React-Bits/Sounds/sound-heart/` | — | A warm double pulse for likes and favorites. | `Components/React-Bits/Sounds/sound-heart/README.md` |
+| SoundHeartbeat | `Components/React-Bits/Sounds/sound-heartbeat/` | — | A slow, deep heartbeat for suspense. | `Components/React-Bits/Sounds/sound-heartbeat/README.md` |
+| SoundHerald | `Components/React-Bits/Sounds/sound-herald/` | — | A short, bright brass-like fanfare. | `Components/React-Bits/Sounds/sound-herald/README.md` |
+| SoundHighland | `Components/React-Bits/Sounds/sound-highland/` | — | A soft wind with gentle gusts. | `Components/React-Bits/Sounds/sound-highland/README.md` |
+| SoundHint | `Components/React-Bits/Sounds/sound-hint/` | — | A neutral, airy tone for tips and info. | `Components/React-Bits/Sounds/sound-hint/README.md` |
+| SoundHold | `Components/React-Bits/Sounds/sound-hold/` | — | A soft spin down for pausing playback. | `Components/React-Bits/Sounds/sound-hold/README.md` |
+| SoundHover | `Components/React-Bits/Sounds/sound-hover/` | — | A faint glow when a drop target is ready. | `Components/React-Bits/Sounds/sound-hover/README.md` |
+| SoundHuddle | `Components/React-Bits/Sounds/sound-huddle/` | — | A warm rising chord for joining a call. | `Components/React-Bits/Sounds/sound-huddle/README.md` |
+| SoundInhale | `Components/React-Bits/Sounds/sound-inhale/` | — | A soft reversed swell that pulls into the cut. | `Components/React-Bits/Sounds/sound-inhale/README.md` |
+| SoundKeycap | `Components/React-Bits/Sounds/sound-keycap/` | — | Real laptop key presses, a different take on every keystroke. | `Components/React-Bits/Sounds/sound-keycap/README.md` |
+| SoundLantern | `Components/React-Bits/Sounds/sound-lantern/` | — | A mellow wooden pair for calm reminders. | `Components/React-Bits/Sounds/sound-lantern/README.md` |
+| SoundLeaf | `Components/React-Bits/Sounds/sound-leaf/` | — | A soft paper turn for pages and steps. | `Components/React-Bits/Sounds/sound-leaf/README.md` |
+| SoundLevel | `Components/React-Bits/Sounds/sound-level/` | — | A tiny tuned detent for volume and value steps. | `Components/React-Bits/Sounds/sound-level/README.md` |
+| SoundLift | `Components/React-Bits/Sounds/sound-lift/` | — | A quick, airy swell for fast cuts. | `Components/React-Bits/Sounds/sound-lift/README.md` |
+| SoundMarble | `Components/React-Bits/Sounds/sound-marble/` | — | A smooth glassy click for carousels and pickers. | `Components/React-Bits/Sounds/sound-marble/README.md` |
+| SoundMark | `Components/React-Bits/Sounds/sound-mark/` | — | A soft plucked tick for each completed step. | `Components/React-Bits/Sounds/sound-mark/README.md` |
+| SoundNebula | `Components/React-Bits/Sounds/sound-nebula/` | — | A soft, airy space pad. | `Components/React-Bits/Sounds/sound-nebula/README.md` |
+| SoundNib | `Components/React-Bits/Sounds/sound-nib/` | — | A tiny, gentle tick for small controls. | `Components/React-Bits/Sounds/sound-nib/README.md` |
+| SoundNightfall | `Components/React-Bits/Sounds/sound-nightfall/` | — | A soft settle for switching to dark mode. | `Components/React-Bits/Sounds/sound-nightfall/README.md` |
+| SoundNocturne | `Components/React-Bits/Sounds/sound-nocturne/` | — | A dark, slow drone with faint night insects. | `Components/React-Bits/Sounds/sound-nocturne/README.md` |
+| SoundNotch | `Components/React-Bits/Sounds/sound-notch/` | — | A soft detent for steppers, sliders and tabs. | `Components/React-Bits/Sounds/sound-notch/README.md` |
+| SoundNudge | `Components/React-Bits/Sounds/sound-nudge/` | — | A soft double tap that asks for attention. | `Components/React-Bits/Sounds/sound-nudge/README.md` |
+| SoundOrbit | `Components/React-Bits/Sounds/sound-orbit/` | — | A circling shimmer for syncing. | `Components/React-Bits/Sounds/sound-orbit/README.md` |
+| SoundPass | `Components/React-Bits/Sounds/sound-pass/` | — | A light, quick fly by. | `Components/React-Bits/Sounds/sound-pass/README.md` |
+| SoundPebble | `Components/React-Bits/Sounds/sound-pebble/` | — | A soft, rounded tap for primary buttons. | `Components/React-Bits/Sounds/sound-pebble/README.md` |
+| SoundPetal | `Components/React-Bits/Sounds/sound-petal/` | — | Two light notes for picking a swatch or card. | `Components/React-Bits/Sounds/sound-petal/README.md` |
+| SoundPickup | `Components/React-Bits/Sounds/sound-pickup/` | — | A soft lift as an item is picked up. | `Components/React-Bits/Sounds/sound-pickup/README.md` |
+| SoundPing | `Components/React-Bits/Sounds/sound-ping/` | — | One clear bell with a quiet tail. | `Components/React-Bits/Sounds/sound-ping/README.md` |
+| SoundPixel | `Components/React-Bits/Sounds/sound-pixel/` | — | Tiny 8-bit blips for pixel graphics. | `Components/React-Bits/Sounds/sound-pixel/README.md` |
+| SoundPlace | `Components/React-Bits/Sounds/sound-place/` | — | A gentle landing as an item is placed. | `Components/React-Bits/Sounds/sound-place/README.md` |
+| SoundPluck | `Components/React-Bits/Sounds/sound-pluck/` | — | A soft string pluck for picking from a list. | `Components/React-Bits/Sounds/sound-pluck/README.md` |
+| SoundPlug | `Components/React-Bits/Sounds/sound-plug/` | — | A rounded click and rise for connecting a device. | `Components/React-Bits/Sounds/sound-plug/README.md` |
+| SoundPlunge | `Components/React-Bits/Sounds/sound-plunge/` | — | A deep sub drop that lands heavy. | `Components/React-Bits/Sounds/sound-plunge/README.md` |
+| SoundPlush | `Components/React-Bits/Sounds/sound-plush/` | — | A cushioned press that springs back, for cards and large buttons. | `Components/React-Bits/Sounds/sound-plush/README.md` |
+| SoundPopover | `Components/React-Bits/Sounds/sound-popover/` | — | A tiny lift for opening menus and popovers. | `Components/React-Bits/Sounds/sound-popover/README.md` |
+| SoundPortal | `Components/React-Bits/Sounds/sound-portal/` | — | A swirling warp for magical transitions. | `Components/React-Bits/Sounds/sound-portal/README.md` |
+| SoundPuff | `Components/React-Bits/Sounds/sound-puff/` | — | A breathy, toneless tap for minimal interfaces. | `Components/React-Bits/Sounds/sound-puff/README.md` |
+| SoundPulse | `Components/React-Bits/Sounds/sound-pulse/` | — | A calm, breathing pulse while something loads. | `Components/React-Bits/Sounds/sound-pulse/README.md` |
+| SoundPunchline | `Components/React-Bits/Sounds/sound-punchline/` | — | A playful drum sting for comedic beats. | `Components/React-Bits/Sounds/sound-punchline/README.md` |
+| SoundQuake | `Components/React-Bits/Sounds/sound-quake/` | — | A low rumble that drops out from under you. | `Components/React-Bits/Sounds/sound-quake/README.md` |
+| SoundRebound | `Components/React-Bits/Sounds/sound-rebound/` | — | A springy return when a drag is cancelled. | `Components/React-Bits/Sounds/sound-rebound/README.md` |
+| SoundReceipt | `Components/React-Bits/Sounds/sound-receipt/` | — | Two tiny ticks for delivered and read. | `Components/React-Bits/Sounds/sound-receipt/README.md` |
+| SoundRelease | `Components/React-Bits/Sounds/sound-release/` | — | A soft click that opens into air, for unlock. | `Components/React-Bits/Sounds/sound-release/README.md` |
+| SoundRetreat | `Components/React-Bits/Sounds/sound-retreat/` | — | A light step down for back and previous. | `Components/React-Bits/Sounds/sound-retreat/README.md` |
+| SoundReveal | `Components/React-Bits/Sounds/sound-reveal/` | — | A soft swell into a warm chord for logo reveals. | `Components/React-Bits/Sounds/sound-reveal/README.md` |
+| SoundRewind | `Components/React-Bits/Sounds/sound-rewind/` | — | A quick tape rewind for flashbacks. | `Components/React-Bits/Sounds/sound-rewind/README.md` |
+| SoundRipple | `Components/React-Bits/Sounds/sound-ripple/` | — | Two round blips for an incoming message. | `Components/React-Bits/Sounds/sound-ripple/README.md` |
+| SoundRocker | `Components/React-Bits/Sounds/sound-rocker/` | — | A sturdy two-part click for big switches. | `Components/React-Bits/Sounds/sound-rocker/README.md` |
+| SoundRoll | `Components/React-Bits/Sounds/sound-roll/` | — | A quick spin up for starting playback. | `Components/React-Bits/Sounds/sound-roll/README.md` |
+| SoundScramble | `Components/React-Bits/Sounds/sound-scramble/` | — | A fast scramble of tones for tech reveals. | `Components/React-Bits/Sounds/sound-scramble/README.md` |
+| SoundSeal | `Components/React-Bits/Sounds/sound-seal/` | — | A soft, settled click for save and lock. | `Components/React-Bits/Sounds/sound-seal/README.md` |
+| SoundSecond | `Components/React-Bits/Sounds/sound-second/` | — | A dry clock tick for countdowns and timers. | `Components/React-Bits/Sounds/sound-second/README.md` |
+| SoundSettle | `Components/React-Bits/Sounds/sound-settle/` | — | A single warm note that quietly says done. | `Components/React-Bits/Sounds/sound-settle/README.md` |
+| SoundShake | `Components/React-Bits/Sounds/sound-shake/` | — | A quick muted shake for invalid input. | `Components/React-Bits/Sounds/sound-shake/README.md` |
+| SoundShimmer | `Components/React-Bits/Sounds/sound-shimmer/` | — | A quiet glassy sweep between scenes. | `Components/React-Bits/Sounds/sound-shimmer/README.md` |
+| SoundShrug | `Components/React-Bits/Sounds/sound-shrug/` | — | A gentle falling pair that says not quite. | `Components/React-Bits/Sounds/sound-shrug/README.md` |
+| SoundShuffle | `Components/React-Bits/Sounds/sound-shuffle/` | — | A light double slide for reordering items. | `Components/React-Bits/Sounds/sound-shuffle/README.md` |
+| SoundShutter | `Components/React-Bits/Sounds/sound-shutter/` | — | A soft mechanical shutter for photos and screenshots. | `Components/React-Bits/Sounds/sound-shutter/README.md` |
+| SoundSignal | `Components/React-Bits/Sounds/sound-signal/` | — | A clear repeating pulse for time-sensitive alerts. | `Components/React-Bits/Sounds/sound-signal/README.md` |
+| SoundSilk | `Components/React-Bits/Sounds/sound-silk/` | — | A smooth, silky swish like fabric. | `Components/React-Bits/Sounds/sound-silk/README.md` |
+| SoundSink | `Components/React-Bits/Sounds/sound-sink/` | — | A smooth bass slide down into silence. | `Components/React-Bits/Sounds/sound-sink/README.md` |
+| SoundSiren | `Components/React-Bits/Sounds/sound-siren/` | — | A distant, soft siren swell. | `Components/React-Bits/Sounds/sound-siren/README.md` |
+| SoundSkip | `Components/React-Bits/Sounds/sound-skip/` | — | A quick double flick for skipping tracks. | `Components/React-Bits/Sounds/sound-skip/README.md` |
+| SoundSlam | `Components/React-Bits/Sounds/sound-slam/` | — | A tight, punchy hit for hard cuts. | `Components/React-Bits/Sounds/sound-slam/README.md` |
+| SoundSlide | `Components/React-Bits/Sounds/sound-slide/` | — | A short tonal slide that lands, for titles moving in. | `Components/React-Bits/Sounds/sound-slide/README.md` |
+| SoundSlowdown | `Components/React-Bits/Sounds/sound-slowdown/` | — | A tape stop that winds the scene down. | `Components/React-Bits/Sounds/sound-slowdown/README.md` |
+| SoundSnap | `Components/React-Bits/Sounds/sound-snap/` | — | A quick pull and crisp snap onto a grid or slot. | `Components/React-Bits/Sounds/sound-snap/README.md` |
+| SoundSnow | `Components/React-Bits/Sounds/sound-snow/` | — | A brief burst of soft static. | `Components/React-Bits/Sounds/sound-snow/README.md` |
+| SoundSpark | `Components/React-Bits/Sounds/sound-spark/` | — | A tiny electric spark for callouts. | `Components/React-Bits/Sounds/sound-spark/README.md` |
+| SoundSpin | `Components/React-Bits/Sounds/sound-spin/` | — | A whirling whoosh that circles around. | `Components/React-Bits/Sounds/sound-spin/README.md` |
+| SoundSpiral | `Components/React-Bits/Sounds/sound-spiral/` | — | An endless-feeling rise that keeps climbing. | `Components/React-Bits/Sounds/sound-spiral/README.md` |
+| SoundSpring | `Components/React-Bits/Sounds/sound-spring/` | — | A playful springy wobble for fun toggles. | `Components/React-Bits/Sounds/sound-spring/README.md` |
+| SoundSprout | `Components/React-Bits/Sounds/sound-sprout/` | — | A springy little pop for elements appearing. | `Components/React-Bits/Sounds/sound-sprout/README.md` |
+| SoundSqueak | `Components/React-Bits/Sounds/sound-squeak/` | — | A soft rubber squeak for cute moments. | `Components/React-Bits/Sounds/sound-squeak/README.md` |
+| SoundStack | `Components/React-Bits/Sounds/sound-stack/` | — | A soft cascade as items stack together. | `Components/React-Bits/Sounds/sound-stack/README.md` |
+| SoundStalk | `Components/React-Bits/Sounds/sound-stalk/` | — | A pulsing low bass for suspense. | `Components/React-Bits/Sounds/sound-stalk/README.md` |
+| SoundStamp | `Components/React-Bits/Sounds/sound-stamp/` | — | A firm stamp for bold kinetic text. | `Components/React-Bits/Sounds/sound-stamp/README.md` |
+| SoundStardust | `Components/React-Bits/Sounds/sound-stardust/` | — | A few soft twinkles that settle. | `Components/React-Bits/Sounds/sound-stardust/README.md` |
+| SoundStrain | `Components/React-Bits/Sounds/sound-strain/` | — | A tense, rising string-like swell. | `Components/React-Bits/Sounds/sound-strain/README.md` |
+| SoundStreak | `Components/React-Bits/Sounds/sound-streak/` | — | A quick wooden run for keeping a streak. | `Components/React-Bits/Sounds/sound-streak/README.md` |
+| SoundStroke | `Components/React-Bits/Sounds/sound-stroke/` | — | A quick marker stroke for underlines and circles. | `Components/React-Bits/Sounds/sound-stroke/README.md` |
+| SoundStudio | `Components/React-Bits/Sounds/sound-studio/` | — | A quiet room tone to fill silence. | `Components/React-Bits/Sounds/sound-studio/README.md` |
+| SoundSummit | `Components/React-Bits/Sounds/sound-summit/` | — | A quick climbing run that blooms when everything is complete. | `Components/React-Bits/Sounds/sound-summit/README.md` |
+| SoundSuspense | `Components/React-Bits/Sounds/sound-suspense/` | — | High, trembling tones that hang in the air. | `Components/React-Bits/Sounds/sound-suspense/README.md` |
+| SoundSweep | `Components/React-Bits/Sounds/sound-sweep/` | — | A falling breath for closing and dismissing. | `Components/React-Bits/Sounds/sound-sweep/README.md` |
+| SoundSwell | `Components/React-Bits/Sounds/sound-swell/` | — | A reversed cymbal swell that pulls into the hit. | `Components/React-Bits/Sounds/sound-swell/README.md` |
+| SoundSwish | `Components/React-Bits/Sounds/sound-swish/` | — | A short, airy swipe for sliding panels. | `Components/React-Bits/Sounds/sound-swish/README.md` |
+| SoundSwoop | `Components/React-Bits/Sounds/sound-swoop/` | — | A fast, deep swoop with a tonal edge. | `Components/React-Bits/Sounds/sound-swoop/README.md` |
+| SoundTab | `Components/React-Bits/Sounds/sound-tab/` | — | A crisp little flick for switching tabs. | `Components/React-Bits/Sounds/sound-tab/README.md` |
+| SoundTally | `Components/React-Bits/Sounds/sound-tally/` | — | A clear double beep when recording starts. | `Components/React-Bits/Sounds/sound-tally/README.md` |
+| SoundThock | `Components/React-Bits/Sounds/sound-thock/` | — | Deeper real key presses with a rounded, muted body. | `Components/React-Bits/Sounds/sound-thock/README.md` |
+| SoundThrottle | `Components/React-Bits/Sounds/sound-throttle/` | — | A rising pulse that speeds up into the cut. | `Components/React-Bits/Sounds/sound-throttle/README.md` |
+| SoundThunder | `Components/React-Bits/Sounds/sound-thunder/` | — | A deep cinematic boom with a long rumble. | `Components/React-Bits/Sounds/sound-thunder/README.md` |
+| SoundTickertape | `Components/React-Bits/Sounds/sound-tickertape/` | — | Rapid soft ticks for letter by letter text. | `Components/React-Bits/Sounds/sound-tickertape/README.md` |
+| SoundTide | `Components/React-Bits/Sounds/sound-tide/` | — | A slow eight second build of air and low drone. | `Components/React-Bits/Sounds/sound-tide/README.md` |
+| SoundTimber | `Components/React-Bits/Sounds/sound-timber/` | — | A dry wooden thud for warm cuts. | `Components/React-Bits/Sounds/sound-timber/README.md` |
+| SoundTine | `Components/React-Bits/Sounds/sound-tine/` | — | A plucked kalimba pair for friendly notifications. | `Components/React-Bits/Sounds/sound-tine/README.md` |
+| SoundTink | `Components/React-Bits/Sounds/sound-tink/` | — | A tiny metallic tap for links and icons. | `Components/React-Bits/Sounds/sound-tink/README.md` |
+| SoundTracking | `Components/React-Bits/Sounds/sound-tracking/` | — | A wobbly tape glitch like old VHS. | `Components/React-Bits/Sounds/sound-tracking/README.md` |
+| SoundTreasure | `Components/React-Bits/Sounds/sound-treasure/` | — | A warm thump that opens into a shimmering chord. | `Components/React-Bits/Sounds/sound-treasure/README.md` |
+| SoundTwin | `Components/React-Bits/Sounds/sound-twin/` | — | Two quick passes, one after the other. | `Components/React-Bits/Sounds/sound-twin/README.md` |
+| SoundUnclasp | `Components/React-Bits/Sounds/sound-unclasp/` | — | The matching release that turns it off. | `Components/React-Bits/Sounds/sound-unclasp/README.md` |
+| SoundUndo | `Components/React-Bits/Sounds/sound-undo/` | — | A soft rewind for undo and revert. | `Components/React-Bits/Sounds/sound-undo/README.md` |
+| SoundUnease | `Components/React-Bits/Sounds/sound-unease/` | — | A low, uneasy drone. | `Components/React-Bits/Sounds/sound-unease/README.md` |
+| SoundUnfold | `Components/React-Bits/Sounds/sound-unfold/` | — | A soft flutter that opens up, for expanding sections. | `Components/React-Bits/Sounds/sound-unfold/README.md` |
+| SoundUnplug | `Components/React-Bits/Sounds/sound-unplug/` | — | The matching fall and click for disconnecting. | `Components/React-Bits/Sounds/sound-unplug/README.md` |
+| SoundUpgrade | `Components/React-Bits/Sounds/sound-upgrade/` | — | A rising power-up for leveling up. | `Components/React-Bits/Sounds/sound-upgrade/README.md` |
+| SoundUplift | `Components/React-Bits/Sounds/sound-uplift/` | — | A bright, uplifting chord swell. | `Components/React-Bits/Sounds/sound-uplift/README.md` |
+| SoundUplink | `Components/React-Bits/Sounds/sound-uplink/` | — | A rising breath and bright ping when an upload finishes. | `Components/React-Bits/Sounds/sound-uplink/README.md` |
+| SoundUpswing | `Components/React-Bits/Sounds/sound-upswing/` | — | A half second rise for quick cuts. | `Components/React-Bits/Sounds/sound-upswing/README.md` |
+| SoundVanish | `Components/React-Bits/Sounds/sound-vanish/` | — | A soft airy fade for text disappearing. | `Components/React-Bits/Sounds/sound-vanish/README.md` |
+| SoundVelvet | `Components/React-Bits/Sounds/sound-velvet/` | — | A soft, round hit with a warm low tail. | `Components/React-Bits/Sounds/sound-velvet/README.md` |
+| SoundVerdict | `Components/React-Bits/Sounds/sound-verdict/` | — | A dark, dramatic hit and chord. | `Components/React-Bits/Sounds/sound-verdict/README.md` |
+| SoundWand | `Components/React-Bits/Sounds/sound-wand/` | — | A quick magical flourish. | `Components/React-Bits/Sounds/sound-wand/README.md` |
+| SoundWhip | `Components/React-Bits/Sounds/sound-whip/` | — | A sharp, quick whip for snappy cuts. | `Components/React-Bits/Sounds/sound-whip/README.md` |
+| SoundWink | `Components/React-Bits/Sounds/sound-wink/` | — | A bright little pop for adding a reaction. | `Components/React-Bits/Sounds/sound-wink/README.md` |
+| SoundWipe | `Components/React-Bits/Sounds/sound-wipe/` | — | A clean tonal sweep for wipes and slides. | `Components/React-Bits/Sounds/sound-wipe/README.md` |
+| SoundWrap | `Components/React-Bits/Sounds/sound-wrap/` | — | A falling pair of beeps when recording stops. | `Components/React-Bits/Sounds/sound-wrap/README.md` |
+| SoundZap | `Components/React-Bits/Sounds/sound-zap/` | — | A quick electric zap. | `Components/React-Bits/Sounds/sound-zap/README.md` |
+| SoundZoom | `Components/React-Bits/Sounds/sound-zoom/` | — | A punchy zoom-in with a tonal rise and a landing. | `Components/React-Bits/Sounds/sound-zoom/README.md` |
+
+## Components: shadcn-ui (61 items)
+
+UI components from [shadcn/ui](https://ui.shadcn.com) (github.com/shadcn-ui/ui), registry components only, with upstream examples where provided. Copy a component folder into a shadcn project, or install with `npx shadcn@latest add <name>` after `npx shadcn@latest init`. MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/shadcn-ui/README.md`. Manifest: `docs/components-shadcn-ui.json`. Refresh with `python3 scripts/pull-shadcn-coss.py`.
+
+| Category | Items |
+|---|---:|
+| Components/shadcn-ui/Forms | 19 |
+| Components/shadcn-ui/Navigation | 7 |
+| Components/shadcn-ui/Overlays | 9 |
+| Components/shadcn-ui/Data Display | 10 |
+| Components/shadcn-ui/Feedback | 5 |
+| Components/shadcn-ui/Layout | 6 |
+| Components/shadcn-ui/Messaging | 5 |
+
+### Components/shadcn-ui/Forms (19 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Button | `Components/shadcn-ui/Forms/button/` | class-variance-authority, cn, radix-ui | Displays a button or a component that looks like a button. | `Components/shadcn-ui/Forms/button/README.md` |
+| Button Group | `Components/shadcn-ui/Forms/button-group/` | class-variance-authority, cn, radix-ui | A container that groups related buttons together with consistent styling. | `Components/shadcn-ui/Forms/button-group/README.md` |
+| Calendar | `Components/shadcn-ui/Forms/calendar/` | cn, lucide-react, react-day-picker | A calendar component that allows users to select a date or a range of dates. | `Components/shadcn-ui/Forms/calendar/README.md` |
+| Checkbox | `Components/shadcn-ui/Forms/checkbox/` | cn, lucide-react, radix-ui | A control that allows the user to toggle between checked and not checked. | `Components/shadcn-ui/Forms/checkbox/README.md` |
+| Combobox | `Components/shadcn-ui/Forms/combobox/` | @base-ui/react, cn, lucide-react | Autocomplete input with a list of suggestions. | `Components/shadcn-ui/Forms/combobox/README.md` |
+| Field | `Components/shadcn-ui/Forms/field/` | class-variance-authority, cn | Combine labels, controls, and help text to compose accessible form fields and grouped inputs. | `Components/shadcn-ui/Forms/field/README.md` |
+| Form | `Components/shadcn-ui/Forms/form/` | cn, radix-ui, react-hook-form | Form scaffolding built on react-hook-form: Form, FormField, FormItem, FormLabel, FormControl, FormDescription and FormMessage wiring validation state and accessibility attributes together. | `Components/shadcn-ui/Forms/form/README.md` |
+| Input | `Components/shadcn-ui/Forms/input/` | cn | A text input component for forms and user data entry with built-in styling and accessibility features. | `Components/shadcn-ui/Forms/input/README.md` |
+| Input Group | `Components/shadcn-ui/Forms/input-group/` | class-variance-authority, cn | Add addons, buttons, and helper content to inputs. | `Components/shadcn-ui/Forms/input-group/README.md` |
+| Input OTP | `Components/shadcn-ui/Forms/input-otp/` | cn, input-otp, lucide-react | Accessible one-time password component with copy-paste functionality. | `Components/shadcn-ui/Forms/input-otp/README.md` |
+| Label | `Components/shadcn-ui/Forms/label/` | cn, radix-ui | Renders an accessible label associated with controls. | `Components/shadcn-ui/Forms/label/README.md` |
+| Native Select | `Components/shadcn-ui/Forms/native-select/` | cn, lucide-react | A styled native HTML select element with consistent design system integration. | `Components/shadcn-ui/Forms/native-select/README.md` |
+| Radio Group | `Components/shadcn-ui/Forms/radio-group/` | cn, lucide-react, radix-ui | A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time. | `Components/shadcn-ui/Forms/radio-group/README.md` |
+| Select | `Components/shadcn-ui/Forms/select/` | cn, lucide-react, radix-ui | Displays a list of options for the user to pick from—triggered by a button. | `Components/shadcn-ui/Forms/select/README.md` |
+| Slider | `Components/shadcn-ui/Forms/slider/` | cn, radix-ui | An input where the user selects a value from within a given range. | `Components/shadcn-ui/Forms/slider/README.md` |
+| Switch | `Components/shadcn-ui/Forms/switch/` | cn, radix-ui | A control that allows the user to toggle between checked and not checked. | `Components/shadcn-ui/Forms/switch/README.md` |
+| Textarea | `Components/shadcn-ui/Forms/textarea/` | cn | Displays a form textarea or a component that looks like a textarea. | `Components/shadcn-ui/Forms/textarea/README.md` |
+| Toggle | `Components/shadcn-ui/Forms/toggle/` | class-variance-authority, cn, radix-ui | A two-state button that can be either on or off. | `Components/shadcn-ui/Forms/toggle/README.md` |
+| Toggle Group | `Components/shadcn-ui/Forms/toggle-group/` | class-variance-authority, cn, radix-ui | A set of two-state buttons that can be toggled on or off. | `Components/shadcn-ui/Forms/toggle-group/README.md` |
+
+### Components/shadcn-ui/Navigation (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Breadcrumb | `Components/shadcn-ui/Navigation/breadcrumb/` | cn, lucide-react, radix-ui | Displays the path to the current resource using a hierarchy of links. | `Components/shadcn-ui/Navigation/breadcrumb/README.md` |
+| Command | `Components/shadcn-ui/Navigation/command/` | cmdk, cn, lucide-react | Command menu for search and quick actions. | `Components/shadcn-ui/Navigation/command/README.md` |
+| Menubar | `Components/shadcn-ui/Navigation/menubar/` | cn, lucide-react, radix-ui | A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands. | `Components/shadcn-ui/Navigation/menubar/README.md` |
+| Navigation Menu | `Components/shadcn-ui/Navigation/navigation-menu/` | class-variance-authority, cn, lucide-react, radix-ui | A collection of links for navigating websites. | `Components/shadcn-ui/Navigation/navigation-menu/README.md` |
+| Pagination | `Components/shadcn-ui/Navigation/pagination/` | cn, lucide-react | Pagination with page navigation, next and previous links. | `Components/shadcn-ui/Navigation/pagination/README.md` |
+| Sidebar | `Components/shadcn-ui/Navigation/sidebar/` | class-variance-authority, cn, lucide-react, radix-ui | A composable, themeable and customizable sidebar component. | `Components/shadcn-ui/Navigation/sidebar/README.md` |
+| Tabs | `Components/shadcn-ui/Navigation/tabs/` | class-variance-authority, cn, radix-ui | A set of layered sections of content—known as tab panels—that are displayed one at a time. | `Components/shadcn-ui/Navigation/tabs/README.md` |
+
+### Components/shadcn-ui/Overlays (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert Dialog | `Components/shadcn-ui/Overlays/alert-dialog/` | cn, radix-ui | A modal dialog that interrupts the user with important content and expects a response. | `Components/shadcn-ui/Overlays/alert-dialog/README.md` |
+| Context Menu | `Components/shadcn-ui/Overlays/context-menu/` | cn, lucide-react, radix-ui | Displays a menu of actions triggered by a right click. | `Components/shadcn-ui/Overlays/context-menu/README.md` |
+| Dialog | `Components/shadcn-ui/Overlays/dialog/` | cn, lucide-react, radix-ui | A window overlaid on either the primary window or another dialog window, rendering the content underneath inert. | `Components/shadcn-ui/Overlays/dialog/README.md` |
+| Drawer | `Components/shadcn-ui/Overlays/drawer/` | cn, vaul | A drawer component for React. | `Components/shadcn-ui/Overlays/drawer/README.md` |
+| Dropdown Menu | `Components/shadcn-ui/Overlays/dropdown-menu/` | cn, lucide-react, radix-ui | Displays a menu to the user — such as a set of actions or functions — triggered by a button. | `Components/shadcn-ui/Overlays/dropdown-menu/README.md` |
+| Hover Card | `Components/shadcn-ui/Overlays/hover-card/` | cn, radix-ui | For sighted users to preview content available behind a link. | `Components/shadcn-ui/Overlays/hover-card/README.md` |
+| Popover | `Components/shadcn-ui/Overlays/popover/` | cn, radix-ui | Displays rich content in a portal, triggered by a button. | `Components/shadcn-ui/Overlays/popover/README.md` |
+| Sheet | `Components/shadcn-ui/Overlays/sheet/` | cn, lucide-react, radix-ui | Extends the Dialog component to display content that complements the main content of the screen. | `Components/shadcn-ui/Overlays/sheet/README.md` |
+| Tooltip | `Components/shadcn-ui/Overlays/tooltip/` | cn, radix-ui | A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it. | `Components/shadcn-ui/Overlays/tooltip/README.md` |
+
+### Components/shadcn-ui/Data Display (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Aspect Ratio | `Components/shadcn-ui/Data Display/aspect-ratio/` | radix-ui | Displays content within a desired ratio. | `Components/shadcn-ui/Data Display/aspect-ratio/README.md` |
+| Avatar | `Components/shadcn-ui/Data Display/avatar/` | cn, radix-ui | An image element with a fallback for representing the user. | `Components/shadcn-ui/Data Display/avatar/README.md` |
+| Badge | `Components/shadcn-ui/Data Display/badge/` | class-variance-authority, cn, radix-ui | Displays a badge or a component that looks like a badge. | `Components/shadcn-ui/Data Display/badge/README.md` |
+| Card | `Components/shadcn-ui/Data Display/card/` | cn | Displays a card with header, content, and footer. | `Components/shadcn-ui/Data Display/card/README.md` |
+| Carousel | `Components/shadcn-ui/Data Display/carousel/` | cn, embla-carousel-react, lucide-react | A carousel with motion and swipe built using Embla. | `Components/shadcn-ui/Data Display/carousel/README.md` |
+| Chart | `Components/shadcn-ui/Data Display/chart/` | cn, recharts | Beautiful charts. Built using Recharts. Copy and paste into your apps. | `Components/shadcn-ui/Data Display/chart/README.md` |
+| Empty | `Components/shadcn-ui/Data Display/empty/` | class-variance-authority, cn | Use the Empty component to display an empty state. | `Components/shadcn-ui/Data Display/empty/README.md` |
+| Item | `Components/shadcn-ui/Data Display/item/` | class-variance-authority, cn, radix-ui | A versatile component for displaying content with media, title, description, and actions. | `Components/shadcn-ui/Data Display/item/README.md` |
+| Kbd | `Components/shadcn-ui/Data Display/kbd/` | cn | Used to display textual user input from keyboard. | `Components/shadcn-ui/Data Display/kbd/README.md` |
+| Table | `Components/shadcn-ui/Data Display/table/` | cn | A responsive table component. | `Components/shadcn-ui/Data Display/table/README.md` |
+
+### Components/shadcn-ui/Feedback (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert | `Components/shadcn-ui/Feedback/alert/` | class-variance-authority, cn | Displays a callout for user attention. | `Components/shadcn-ui/Feedback/alert/README.md` |
+| Progress | `Components/shadcn-ui/Feedback/progress/` | cn, radix-ui | Displays an indicator showing the completion progress of a task, typically displayed as a progress bar. | `Components/shadcn-ui/Feedback/progress/README.md` |
+| Skeleton | `Components/shadcn-ui/Feedback/skeleton/` | cn | Use to show a placeholder while content is loading. | `Components/shadcn-ui/Feedback/skeleton/README.md` |
+| Sonner | `Components/shadcn-ui/Feedback/sonner/` | lucide-react, next-themes, sonner | An opinionated toast component for React. | `Components/shadcn-ui/Feedback/sonner/README.md` |
+| Spinner | `Components/shadcn-ui/Feedback/spinner/` | cn, lucide-react | An indicator that can be used to show a loading state. | `Components/shadcn-ui/Feedback/spinner/README.md` |
+
+### Components/shadcn-ui/Layout (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Accordion | `Components/shadcn-ui/Layout/accordion/` | cn, lucide-react, radix-ui | A vertically stacked set of interactive headings that each reveal a section of content. | `Components/shadcn-ui/Layout/accordion/README.md` |
+| Collapsible | `Components/shadcn-ui/Layout/collapsible/` | radix-ui | An interactive component which expands/collapses a panel. | `Components/shadcn-ui/Layout/collapsible/README.md` |
+| Direction | `Components/shadcn-ui/Layout/direction/` | radix-ui | A provider component that sets the text direction for your application. | `Components/shadcn-ui/Layout/direction/README.md` |
+| Resizable | `Components/shadcn-ui/Layout/resizable/` | cn, lucide-react, react-resizable-panels | Accessible resizable panel groups and layouts with keyboard support. | `Components/shadcn-ui/Layout/resizable/README.md` |
+| Scroll Area | `Components/shadcn-ui/Layout/scroll-area/` | cn, radix-ui | Augments native scroll functionality for custom, cross-browser styling. | `Components/shadcn-ui/Layout/scroll-area/README.md` |
+| Separator | `Components/shadcn-ui/Layout/separator/` | cn, radix-ui | Visually or semantically separates content. | `Components/shadcn-ui/Layout/separator/README.md` |
+
+### Components/shadcn-ui/Messaging (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Attachment | `Components/shadcn-ui/Messaging/attachment/` | class-variance-authority, cn, radix-ui | Displays a file or image attachment with media, metadata, upload state, and actions. | `Components/shadcn-ui/Messaging/attachment/README.md` |
+| Bubble | `Components/shadcn-ui/Messaging/bubble/` | class-variance-authority, cn, radix-ui | Displays conversational content in a message bubble. Supports variants, alignment, grouping, reactions, and collapsible content. | `Components/shadcn-ui/Messaging/bubble/README.md` |
+| Marker | `Components/shadcn-ui/Messaging/marker/` | class-variance-authority, cn, radix-ui | Displays an inline status, system note, bordered row, or labeled separator in a conversation. | `Components/shadcn-ui/Messaging/marker/README.md` |
+| Message | `Components/shadcn-ui/Messaging/message/` | cn | Displays a message in a conversation, with optional avatar, header, footer, and alignment. | `Components/shadcn-ui/Messaging/message/README.md` |
+| Message Scroller | `Components/shadcn-ui/Messaging/message-scroller/` | @shadcn/react, cn, lucide-react | A chat scroll container that anchors turns, opens saved transcripts, follows streamed responses, loads history without jumping, and jumps to any message. | `Components/shadcn-ui/Messaging/message-scroller/README.md` |
+
+## Components: coss-ui (76 items)
+
+Components from [coss ui](https://coss.com/ui) (github.com/cosscom/ui), the Cal.com design system, packages/ui only, with examples where provided. MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/coss-ui/README.md`. Manifest: `docs/components-coss-ui.json`. Refresh with `python3 scripts/pull-shadcn-coss.py`.
+
+| Category | Items |
+|---|---:|
+| Components/coss-ui/Forms | 23 |
+| Components/coss-ui/Navigation | 6 |
+| Components/coss-ui/Overlays | 9 |
+| Components/coss-ui/Data Display | 9 |
+| Components/coss-ui/Feedback | 5 |
+| Components/coss-ui/Layout | 4 |
+| Components/coss-ui/Chat | 20 |
+
+### Components/coss-ui/Forms (23 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Autocomplete | `Components/coss-ui/Forms/autocomplete/` | @base-ui/react, lucide-react | An input that suggests options as you type. | `Components/coss-ui/Forms/autocomplete/README.md` |
+| Button | `Components/coss-ui/Forms/button/` | @base-ui/react, class-variance-authority | A button or a component that looks like a button. | `Components/coss-ui/Forms/button/README.md` |
+| Calendar | `Components/coss-ui/Forms/calendar/` | @daypicker/react, lucide-react | A date picker component with range and multi-select support. | `Components/coss-ui/Forms/calendar/README.md` |
+| Checkbox | `Components/coss-ui/Forms/checkbox/` | @base-ui/react | A control allowing the user to toggle between checked and not checked. | `Components/coss-ui/Forms/checkbox/README.md` |
+| Checkbox Group | `Components/coss-ui/Forms/checkbox-group/` | @base-ui/react | Provides shared state to a series of checkboxes. | `Components/coss-ui/Forms/checkbox-group/README.md` |
+| Combobox | `Components/coss-ui/Forms/combobox/` | @base-ui/react, lucide-react | An input combined with a list of predefined items to select. | `Components/coss-ui/Forms/combobox/README.md` |
+| Composer | `Components/coss-ui/Forms/composer/` | @base-ui/react | A composer for chat and AI assistant interfaces, with a growing input, persistent actions, and optional mentions or slash commands. | `Components/coss-ui/Forms/composer/README.md` |
+| Field | `Components/coss-ui/Forms/field/` | @base-ui/react | A component that provides labelling and validation for form controls. | `Components/coss-ui/Forms/field/README.md` |
+| Fieldset | `Components/coss-ui/Forms/fieldset/` | @base-ui/react | A native fieldset element with a legend. | `Components/coss-ui/Forms/fieldset/README.md` |
+| Form | `Components/coss-ui/Forms/form/` | @base-ui/react | A form wrapper component that simplifies validation and submission. | `Components/coss-ui/Forms/form/README.md` |
+| Input | `Components/coss-ui/Forms/input/` | @base-ui/react | A native input element. | `Components/coss-ui/Forms/input/README.md` |
+| Input Group | `Components/coss-ui/Forms/input-group/` | class-variance-authority | A flexible component for grouping inputs with addons, buttons, and other elements. | `Components/coss-ui/Forms/input-group/README.md` |
+| Label | `Components/coss-ui/Forms/label/` | @base-ui/react | Renders an accessible label associated with controls. | `Components/coss-ui/Forms/label/README.md` |
+| Number Field | `Components/coss-ui/Forms/number-field/` | @base-ui/react, lucide-react | A numeric input element with increment and decrement buttons, and a scrub area. | `Components/coss-ui/Forms/number-field/README.md` |
+| OTP Field | `Components/coss-ui/Forms/otp-field/` | @base-ui/react | A segmented input for one-time passwords and verification codes. | `Components/coss-ui/Forms/otp-field/README.md` |
+| Radio Group | `Components/coss-ui/Forms/radio-group/` | @base-ui/react | A set of checkable buttons where no more than one of the buttons can be checked at a time. | `Components/coss-ui/Forms/radio-group/README.md` |
+| Segmented Control | `Components/coss-ui/Forms/segmented-control/` | @base-ui/react | A visual pattern for presenting related choices, navigation destinations, filters, or content views. | `Components/coss-ui/Forms/segmented-control/README.md` |
+| Select | `Components/coss-ui/Forms/select/` | @base-ui/react, class-variance-authority, lucide-react | A common form component for choosing a predefined value in a dropdown menu. | `Components/coss-ui/Forms/select/README.md` |
+| Slider | `Components/coss-ui/Forms/slider/` | @base-ui/react | An input where the user selects a value from within a given range. | `Components/coss-ui/Forms/slider/README.md` |
+| Switch | `Components/coss-ui/Forms/switch/` | @base-ui/react | A control that indicates whether a setting is on or off. | `Components/coss-ui/Forms/switch/README.md` |
+| Textarea | `Components/coss-ui/Forms/textarea/` | @base-ui/react | A native textarea element. | `Components/coss-ui/Forms/textarea/README.md` |
+| Toggle | `Components/coss-ui/Forms/toggle/` | @base-ui/react, class-variance-authority | A two-state button that can be toggled on or off. | `Components/coss-ui/Forms/toggle/README.md` |
+| Toggle Group | `Components/coss-ui/Forms/toggle-group/` | @base-ui/react, class-variance-authority | Provides a shared state to a series of toggle buttons. | `Components/coss-ui/Forms/toggle-group/README.md` |
+
+### Components/coss-ui/Navigation (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Breadcrumb | `Components/coss-ui/Navigation/breadcrumb/` | @base-ui/react, lucide-react | Displays the path to the current resource using a hierarchy of links. | `Components/coss-ui/Navigation/breadcrumb/README.md` |
+| Command | `Components/coss-ui/Navigation/command/` | @base-ui/react, lucide-react | A command palette component built with Dialog and Autocomplete for searching and executing commands. | `Components/coss-ui/Navigation/command/README.md` |
+| Pagination | `Components/coss-ui/Navigation/pagination/` | @base-ui/react, lucide-react | A pagination with page navigation, next and previous links. | `Components/coss-ui/Navigation/pagination/README.md` |
+| Sidebar | `Components/coss-ui/Navigation/sidebar/` | @base-ui/react, class-variance-authority, lucide-react | A composable, collapsible app sidebar with provider, header, content groups, menus and a mobile sheet variant. | `Components/coss-ui/Navigation/sidebar/README.md` |
+| Tabs | `Components/coss-ui/Navigation/tabs/` | @base-ui/react | A component for toggling between related panels on the same page. | `Components/coss-ui/Navigation/tabs/README.md` |
+| Toolbar | `Components/coss-ui/Navigation/toolbar/` | @base-ui/react | A container for grouping a set of buttons and controls. | `Components/coss-ui/Navigation/toolbar/README.md` |
+
+### Components/coss-ui/Overlays (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert Dialog | `Components/coss-ui/Overlays/alert-dialog/` | @base-ui/react | A dialog that requires user response to proceed. | `Components/coss-ui/Overlays/alert-dialog/README.md` |
+| Context Menu | `Components/coss-ui/Overlays/context-menu/` | @base-ui/react, lucide-react | A menu that appears at the pointer on right click or long press. | `Components/coss-ui/Overlays/context-menu/README.md` |
+| Dialog | `Components/coss-ui/Overlays/dialog/` | @base-ui/react, lucide-react | A popup that opens on top of the entire page. | `Components/coss-ui/Overlays/dialog/README.md` |
+| Drawer | `Components/coss-ui/Overlays/drawer/` | @base-ui/react, lucide-react | A panel that slides in from the edge of the screen with swipe gestures, snap points, and nested drawer support. | `Components/coss-ui/Overlays/drawer/README.md` |
+| Menu | `Components/coss-ui/Overlays/menu/` | @base-ui/react, lucide-react | A list of actions in a dropdown, enhanced with keyboard navigation. | `Components/coss-ui/Overlays/menu/README.md` |
+| Popover | `Components/coss-ui/Overlays/popover/` | @base-ui/react | An accessible popup anchored to a button. | `Components/coss-ui/Overlays/popover/README.md` |
+| Preview Card | `Components/coss-ui/Overlays/preview-card/` | @base-ui/react | A popup that appears when a link is hovered, showing a preview for sighted users. | `Components/coss-ui/Overlays/preview-card/README.md` |
+| Sheet | `Components/coss-ui/Overlays/sheet/` | @base-ui/react, lucide-react | A flyout that opens from the side of the screen, based on the dialog component. | `Components/coss-ui/Overlays/sheet/README.md` |
+| Tooltip | `Components/coss-ui/Overlays/tooltip/` | @base-ui/react | A popup that appears when an element is hovered or focused, showing a hint for sighted users. | `Components/coss-ui/Overlays/tooltip/README.md` |
+
+### Components/coss-ui/Data Display (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Avatar | `Components/coss-ui/Data Display/avatar/` | @base-ui/react | An image element with a fallback for representing the user. | `Components/coss-ui/Data Display/avatar/README.md` |
+| Badge | `Components/coss-ui/Data Display/badge/` | @base-ui/react, class-variance-authority | A badge or a component that looks like a badge. | `Components/coss-ui/Data Display/badge/README.md` |
+| Card | `Components/coss-ui/Data Display/card/` | @base-ui/react | A content container for grouping related information. | `Components/coss-ui/Data Display/card/README.md` |
+| Empty | `Components/coss-ui/Data Display/empty/` | class-variance-authority | A container for displaying empty state information. | `Components/coss-ui/Data Display/empty/README.md` |
+| Frame | `Components/coss-ui/Data Display/frame/` | — | A framed container for grouping related information. | `Components/coss-ui/Data Display/frame/README.md` |
+| Group | `Components/coss-ui/Data Display/group/` | @base-ui/react, class-variance-authority | A component for visually grouping a series of controls. | `Components/coss-ui/Data Display/group/README.md` |
+| Kbd | `Components/coss-ui/Data Display/kbd/` | — | A component for displaying keyboard keys and shortcuts. | `Components/coss-ui/Data Display/kbd/README.md` |
+| Meter | `Components/coss-ui/Data Display/meter/` | @base-ui/react | A graphical display of a numeric value within a range. | `Components/coss-ui/Data Display/meter/README.md` |
+| Table | `Components/coss-ui/Data Display/table/` | @base-ui/react | A simple table component for displaying tabular data. | `Components/coss-ui/Data Display/table/README.md` |
+
+### Components/coss-ui/Feedback (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert | `Components/coss-ui/Feedback/alert/` | class-variance-authority | A callout for displaying important information. | `Components/coss-ui/Feedback/alert/README.md` |
+| Progress | `Components/coss-ui/Feedback/progress/` | @base-ui/react | Displays the status of a task that takes a long time. | `Components/coss-ui/Feedback/progress/README.md` |
+| Skeleton | `Components/coss-ui/Feedback/skeleton/` | — | A loading state skeleton for your components. | `Components/coss-ui/Feedback/skeleton/README.md` |
+| Spinner | `Components/coss-ui/Feedback/spinner/` | lucide-react | An indicator that can be used to show a loading state. | `Components/coss-ui/Feedback/spinner/README.md` |
+| Toast | `Components/coss-ui/Feedback/toast/` | @base-ui/react, lucide-react | A temporary notification that appears on screen to inform users. | `Components/coss-ui/Feedback/toast/README.md` |
+
+### Components/coss-ui/Layout (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Accordion | `Components/coss-ui/Layout/accordion/` | @base-ui/react, lucide-react | A set of collapsible panels with headings and content. | `Components/coss-ui/Layout/accordion/README.md` |
+| Collapsible | `Components/coss-ui/Layout/collapsible/` | @base-ui/react | A collapsible panel controlled by a button trigger. | `Components/coss-ui/Layout/collapsible/README.md` |
+| Scroll Area | `Components/coss-ui/Layout/scroll-area/` | @base-ui/react | A native scroll container with custom scrollbars. | `Components/coss-ui/Layout/scroll-area/README.md` |
+| Separator | `Components/coss-ui/Layout/separator/` | @base-ui/react | A separator element accessible to screen readers. | `Components/coss-ui/Layout/separator/README.md` |
+
+### Components/coss-ui/Chat (20 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Chat Bubble | `Components/coss-ui/Chat/chat-bubble/` | @base-ui/react | Chat Bubble — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-bubble/README.md` |
+| Chat Collapsible Message | `Components/coss-ui/Chat/chat-collapsible-message/` | lucide-react | Chat Collapsible Message — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-collapsible-message/README.md` |
+| Chat Conversation | `Components/coss-ui/Chat/chat-conversation/` | — | Chat Conversation — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-conversation/README.md` |
+| Chat Date Pill | `Components/coss-ui/Chat/chat-date-pill/` | — | Chat Date Pill — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-date-pill/README.md` |
+| Chat Delivery Indicator | `Components/coss-ui/Chat/chat-delivery-indicator/` | lucide-react | Chat Delivery Indicator — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-delivery-indicator/README.md` |
+| Chat Jump To Latest Button | `Components/coss-ui/Chat/chat-jump-to-latest-button/` | lucide-react | Chat Jump To Latest Button — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-jump-to-latest-button/README.md` |
+| Chat Members | `Components/coss-ui/Chat/chat-members/` | — | Chat Members — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-members/README.md` |
+| Chat Message | `Components/coss-ui/Chat/chat-message/` | — | Chat Message — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message/README.md` |
+| Chat Message Actions | `Components/coss-ui/Chat/chat-message-actions/` | lucide-react | Chat Message Actions — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message-actions/README.md` |
+| Chat Message Bubble | `Components/coss-ui/Chat/chat-message-bubble/` | motion | Chat Message Bubble — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message-bubble/README.md` |
+| Chat Message Info | `Components/coss-ui/Chat/chat-message-info/` | — | Chat Message Info — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message-info/README.md` |
+| Chat Message Layout | `Components/coss-ui/Chat/chat-message-layout/` | @base-ui/react | Chat Message Layout — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message-layout/README.md` |
+| Chat Message Text | `Components/coss-ui/Chat/chat-message-text/` | — | Chat Message Text — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-message-text/README.md` |
+| Chat Reaction Chip | `Components/coss-ui/Chat/chat-reaction-chip/` | motion | Chat Reaction Chip — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-reaction-chip/README.md` |
+| Chat Reaction Picker | `Components/coss-ui/Chat/chat-reaction-picker/` | lucide-react | Chat Reaction Picker — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-reaction-picker/README.md` |
+| Chat Reply Preview | `Components/coss-ui/Chat/chat-reply-preview/` | lucide-react, motion | Chat Reply Preview — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-reply-preview/README.md` |
+| Chat Reply Reference | `Components/coss-ui/Chat/chat-reply-reference/` | lucide-react | Chat Reply Reference — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-reply-reference/README.md` |
+| Chat States | `Components/coss-ui/Chat/chat-states/` | — | Chat States — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-states/README.md` |
+| Chat Typing Indicator | `Components/coss-ui/Chat/chat-typing-indicator/` | motion | Chat Typing Indicator — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-typing-indicator/README.md` |
+| Chat Unread Divider | `Components/coss-ui/Chat/chat-unread-divider/` | — | Chat Unread Divider — part of the coss ui chat component set; see shared/chat-demo/ for a full assembled conversation. | `Components/coss-ui/Chat/chat-unread-divider/README.md` |
+
+## Components: Keyline Icons (20200 items)
+
+Every icon from `@keyline-icons/react`, extracted as individual files by style (stroke, two-tone, duotone, fill; rounded/sharp), 24x24 grid, built for shadcn/ui. Install in a project with `npm i @keyline-icons/react`. MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Keyline-Icons/README.md`. Manifest: `docs/components-keyline-icons.json`. Refresh with `python3 scripts/pull-keyline-icons.py`.
+
+| Category | Items |
+|---|---:|
+| Components/Keyline-Icons/stroke | 2525 |
+| Components/Keyline-Icons/two-tone | 2525 |
+| Components/Keyline-Icons/duotone | 2525 |
+| Components/Keyline-Icons/fill | 2525 |
+| Components/Keyline-Icons/sharp-stroke | 2525 |
+| Components/Keyline-Icons/sharp-two-tone | 2525 |
+| Components/Keyline-Icons/sharp-duotone | 2525 |
+| Components/Keyline-Icons/sharp-fill | 2525 |
+
+### Components/Keyline-Icons/stroke (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Stroke (rounded) | `Components/Keyline-Icons/stroke/` | — | 2525 stroke (rounded) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react. | `Components/Keyline-Icons/stroke/README.md` |
+
+### Components/Keyline-Icons/two-tone (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Two-tone (rounded) | `Components/Keyline-Icons/two-tone/` | — | 2525 two-tone (rounded) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/two-tone. | `Components/Keyline-Icons/two-tone/README.md` |
+
+### Components/Keyline-Icons/duotone (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Duotone (rounded) | `Components/Keyline-Icons/duotone/` | — | 2525 duotone (rounded) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/duotone. | `Components/Keyline-Icons/duotone/README.md` |
+
+### Components/Keyline-Icons/fill (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Fill (rounded) | `Components/Keyline-Icons/fill/` | — | 2525 fill (rounded) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/fill. | `Components/Keyline-Icons/fill/README.md` |
+
+### Components/Keyline-Icons/sharp-stroke (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Stroke (sharp) | `Components/Keyline-Icons/sharp-stroke/` | — | 2525 stroke (sharp) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/sharp. | `Components/Keyline-Icons/sharp-stroke/README.md` |
+
+### Components/Keyline-Icons/sharp-two-tone (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Two-tone (sharp) | `Components/Keyline-Icons/sharp-two-tone/` | — | 2525 two-tone (sharp) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/sharp/two-tone. | `Components/Keyline-Icons/sharp-two-tone/README.md` |
+
+### Components/Keyline-Icons/sharp-duotone (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Duotone (sharp) | `Components/Keyline-Icons/sharp-duotone/` | — | 2525 duotone (sharp) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/sharp/duotone. | `Components/Keyline-Icons/sharp-duotone/README.md` |
+
+### Components/Keyline-Icons/sharp-fill (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Keyline Icons — Fill (sharp) | `Components/Keyline-Icons/sharp-fill/` | — | 2525 fill (sharp) icons on a 24x24 grid, each as an individual .svg and .tsx file. Package import: @keyline-icons/react/sharp/fill. | `Components/Keyline-Icons/sharp-fill/README.md` |
+
+**All 2525 distinct icon names** (each in every style above; per-style indexes with file links are in each style folder's README):
+
+AArrowDown, AArrowUp, ATextCursor, Abacus, AccentGrave, Accessibility, Activity, ActivitySparkles, AirVent, Airplay, Airpods, AirpodsOpen, AlarmClock, AlarmClockAlert, AlarmClockCheck, AlarmClockMinus, AlarmClockPlus, AlarmClockX, AlarmSmoke, Alert, AlertDouble, Alien, AlignCenterHorizontal, AlignCenterVertical, AlignEndHorizontal, AlignEndVertical, AlignHorizontalDistributeCenter, AlignHorizontalDistributeEnd, AlignHorizontalDistributeStart, AlignHorizontalJustifyCenter, AlignHorizontalJustifyEnd, AlignHorizontalJustifyStart, AlignHorizontalSpaceAround, AlignHorizontalSpaceBetween, AlignOffsetBottom, AlignOffsetLeft, AlignOffsetRight, AlignOffsetTop, AlignStartHorizontal, AlignStartVertical, AlignVerticalDistributeCenter, AlignVerticalDistributeEnd, AlignVerticalDistributeStart, AlignVerticalSpaceAround, AlignVerticalSpaceBetween, Alt, AmericanFootball, Anchor, Anchor2, Angle, Aperture, AppCheck, AppDot, AppMinus, AppPlus, AppWindow, AppWindow2, AppWindowCheck, AppWindowCursor, AppWindowFrown, AppWindowMinus, AppWindowOff, AppWindowPlus, AppWindowShield, AppWindowSparkles, AppWindowTerminal, AppWindowX, AppX, Apple, Archive, ArchiveX, Armchair, ArrowBigDown, ArrowBigDownDash, ArrowBigDownShort, ArrowBigLeft, ArrowBigLeftDash, ArrowBigLeftShort, ArrowBigRight, ArrowBigRightDash, ArrowBigRightShort, ArrowBigUp, ArrowBigUpDash, ArrowBigUpShort, ArrowDown, ArrowDownDashedPanel, ArrowDownLeft, ArrowDownLeftDashedPanel, ArrowDownNarrowWide, ArrowDownRight, ArrowDownRightDashedPanel, ArrowDownThroughLine, ArrowDownToLine, ArrowDownUp, ArrowDownUp2, ArrowDownUp3, ArrowDownWideNarrow, ArrowInDownDashedPanel, ArrowInDownLeftDashedPanel, ArrowInDownRightDashedPanel, ArrowInLeftDashedPanel, ArrowInRightDashedPanel, ArrowInUpDashedPanel, ArrowInUpLeftDashedPanel, ArrowInUpRightDashedPanel, ArrowLeft, ArrowLeftDashedPanel, ArrowLeftRight, ArrowLeftRight2, ArrowLeftRight3, ArrowLeftThroughLine, ArrowLeftToLine, ArrowPull, ArrowRight, ArrowRightDashedPanel, ArrowRightLeft, ArrowRightLeft2, ArrowRightLeft3, ArrowRightLeft4, ArrowRightThroughLine, ArrowRightToLine, ArrowSwap, ArrowUTurnDownLine, ArrowUTurnDownLineFlip, ArrowUTurnLeft, ArrowUTurnLeftLine, ArrowUTurnLeftLineFlip, ArrowUTurnRight, ArrowUTurnRightLine, ArrowUTurnRightLineFlip, ArrowUTurnUpLine, ArrowUTurnUpLineFlip, ArrowUp, ArrowUpDashedPanel, ArrowUpDown, ArrowUpDown2, ArrowUpDown3, ArrowUpLeft, ArrowUpLeftDashedPanel, ArrowUpNarrowWide, ArrowUpRight, ArrowUpRightDashedPanel, ArrowUpThroughLine, ArrowUpToLine, ArrowUpWideNarrow, AspectRatio, Asterisk, At, Atm, Atom, AudioLines, AudioLinesLow, AudioLinesMid, AudioLinesSearch, AudioLinesSparkles, Avocado, Award, Baby2Boy, Baby2Girl, BabyBoy, BabyGirl, Backpack, Badge, BadgeAlert, BadgeCheck, BadgeCode, BadgeDollarSign, BadgeInfo, BadgeMinus, BadgePercent, BadgePlus, BadgeQuestion, BadgeStar, BadgeTerminal, BadgeX, BaggageClaim, Ban, BanSquare, BanSquareFlip, Banana, Bandage, BandageSparkles, Banknote, Banknote2, Banknote2Check, Banknote2Minus, Banknote2Plus, Banknote2X, BanknoteCheck, BanknoteMinus, BanknotePlus, BanknoteX, BarChart, BarChart2, BarChart2Down, BarChart2HorizontalEnd, BarChart2HorizontalStart, BarChartDown, BarChartHorizontalEnd, BarChartHorizontalStart, Barn, BarsProgress, Baseball, Baseline, BaselineShift, Basketball, Bath, Battery, BatteryCharging, BatteryFull, BatteryLow, BatteryMedium, BatterySparkles, Bed, BedBunk, BedDouble, BedSingle, Bee, Beef, Beehouse, Beer, BeforeAndAfter, Bell, BellCheck, BellDot, BellMinus, BellOff, BellPlus, BellRing, BellSparkles, BellX, BellZ, BellZap, Bike, Bike2, Bike2Off, BikeFast, BikeOff, Bikini, Bin, Bin2, BinOff, BinX, Binary, Binoculars, Bird, Bitcoin, Blinds, Blocks, Blocks2, BloodPressure, Bluetooth, BluetoothConnected, BluetoothSearching, Blur, Bold, Bolt, Bomb, Bone, BoneFractured, Book, BookCheck, BookLock, BookMinus, BookOpen, BookOpen2, BookOpenSparkles, BookOpenText, BookPlus, BookX, Bookmark, BookmarkCheck, BookmarkOff, BookmarkPlus, BookmarkStar, BookmarkX, Bookmarks, BoomBox, BorderBottom, BorderInside, BorderInsideHorizontal, BorderInsideVertical, BorderLeft, BorderRight, BorderTop, Bot, BotCircle, BotCloud, BotDroplet, BotFrown, BotHeart, BotMessage, BotNetwork, BotOff, BotPlus, BotSimple, BotSquare, BotStar, Bottle, BottleBaby, BottleBeer, BottleChampagne, BottlePump, BottleSoda, BottleWine, BowTie, BowlingBall, Box, Boy, Bra, BraceLeft, BraceRight, Braces, BracesEllipsis, BracketArrowDown, BracketArrowLeft, BracketArrowRight, BracketArrowUp, BracketLeft, BracketRight, Brackets, BracketsEllipsis, Brain, BrainCircuit, BrainCog, BrainOff, BrainSide, BrainSparkles, Breakfast, BrickWall, Bridge, Briefcase, BriefcaseArrowDown, BriefcaseMedical, BriefcaseOff, Broadcast, Broom, BroomSparkles, Brush, Bubbles, BubblesSparkles, Bug, Building, BuildingComplex, Buildings, BurgerBoxHot, Bus, BusDoubleDecker, BusFront, BusOff, Cabin, Cable, CableCar, Cake, Calculator, CalculatorSparkles, Calendar, CalendarAlert, CalendarArrowDown, CalendarArrowLeft, CalendarArrowRight, CalendarArrowUp, CalendarCheck, CalendarClock, CalendarCog, CalendarDays, CalendarLock, CalendarMinus, CalendarOff, CalendarPen, CalendarPlus, CalendarQuestion, CalendarSearch, CalendarSparkles, CalendarStar, CalendarUser, CalendarX, CalendarZap, Camera, CameraOff, CameraSparkles, CanSoda, Cap, Captions, CaptionsOff, CaptionsSparkles, Capture, Car, CarBattery, CarElectric, CarFront, CarFrontOff, CarOff, CarSparkles, CarTaxi, CarTaxiFront, CarTaxiFrontOff, CarWash, Caravan, CardChip, CardSim, CaretDown, CaretLeft, CaretRight, CaretUp, CaseLower, CaseSensitive, CaseUpper, CassetteTape, Cast, CastAlert, CastPause, CastX, Castle, Cctv, CctvOff, Champagne, ChartArea, ChartAreaSparkles, ChartAreaStacked, ChartBar, ChartBarBig, ChartBarSparkles, ChartBarStacked, ChartBullet, ChartCandlestick, ChartColumn, ChartColumnBig, ChartColumnSparkles, ChartColumnStacked, ChartDiagram, ChartForecast, ChartFunnel, ChartGantt, ChartGanttSparkles, ChartLine, ChartLineDecreasing, ChartLineDown, ChartLineIncreasing, ChartLineIncreasingSparkles, ChartLineSparkles, ChartLineUp, ChartNetwork, ChartNoAxesCombined, ChartNoAxesCombinedSparkles, ChartPie, ChartPyramid, ChartScatter, ChartScatter3d, ChartScatterBubble, ChartScatterBubbleSparkles, ChartScatterSparkles, ChartSpline, ChartSplineSparkles, ChartStockDown, ChartStockUp, ChartTreeMap, ChartWaterfall, Check, ChefHat, ChessRook, ChevronDown, ChevronDownToLine, ChevronLeft, ChevronLeftToLine, ChevronRight, ChevronRightToLine, ChevronUp, ChevronUpToLine, ChevronsCompactFourDirections, ChevronsDown, ChevronsDown1, ChevronsDown2, ChevronsDown3, ChevronsDownUp, ChevronsFourDirections, ChevronsLeft, ChevronsLeftRight, ChevronsLeftRightEllipsis, ChevronsRight, ChevronsUp, ChevronsUp1, ChevronsUp2, ChevronsUp3, ChevronsUpDown, Church, Cigarette, CigaretteOff, Circle, CircleActivity, CircleAlert, CircleAlignOffsetBottom, CircleAlignOffsetLeft, CircleAlignOffsetRight, CircleAlignOffsetTop, CircleArrowDown, CircleArrowDownLeft, CircleArrowDownRight, CircleArrowLeft, CircleArrowRight, CircleArrowUTurnLeft, CircleArrowUTurnRight, CircleArrowUp, CircleArrowUpLeft, CircleArrowUpRight, CircleAsterisk, CircleBarChart, CircleBarChart2, CircleBarChart2Down, CircleBarChart2HorizontalEnd, CircleBarChart2HorizontalStart, CircleBarChartDown, CircleBarChartHorizontalEnd, CircleBarChartHorizontalStart, CircleBookmark, CircleBraces, CircleCaretDown, CircleCaretLeft, CircleCaretRight, CircleCaretUp, CircleCheck, CircleCheckLine, CircleCheckPlus, CircleCheckSparkles, CircleChevronDown, CircleChevronLeft, CircleChevronRight, CircleChevronUp, CircleChevronsDown, CircleChevronsLeft, CircleChevronsRight, CircleChevronsUp, CircleCursor, CircleDashed, CircleDashedCheck, CircleDashedFull, CircleDashedHalf, CircleDashedMinus, CircleDashedPlus, CircleDashedQuarter, CircleDashedSparkles, CircleDashedThreeQuarter, CircleDashedUser, CircleDiamond, CircleDiff, CircleDivide, CircleDollarSign, CircleDot, CircleDotDashed, CircleDotLock, CircleEqual, CircleEuro, CircleFiveEighth, CircleFull, CircleFunction, CircleHalf, CircleHeart, CircleIndianRupee, CircleJapaneseYen, CircleListFilter, CircleMenu, CircleMinus, CircleMoon, CircleMoreHorizontal, CircleMoreVertical, CircleNavigation, CircleOff, CirclePause, CirclePen, CirclePercent, CirclePi, CirclePlay, CirclePlayOff, CirclePlus, CirclePoundSterling, CircleProgressArrowDown, CircleProgressArrowUp, CircleProgressCheck, CircleProgressHalf, CircleProgressPause, CircleProgressPlay, CircleProgressPlus, CircleProgressQuarter, CircleProgressStop, CircleProgressThreeQuarter, CircleProgressX, CircleQuarter, CircleQuestion, CircleRadical, CircleRecord, CircleSearch, CircleSevenEighth, CircleSigma, CircleSlash, CircleSlash2, CircleSpeedLines, CircleSquare, CircleSquareDashed, CircleStar, CircleStop, CircleSwissFranc, CircleThreeEighth, CircleThreeQuarter, CircleTrendingDown, CircleTrendingUp, CircleTrendingUpSparkles, CircleUser, CircleVolumeLow, CircleX, CircleZap, Circles, CirclesCheck, CirclesDashed, CirclesFive, CirclesThree, CircuitBoard, Clapperboard, ClapperboardOff, Clarinet, Clipboard, ClipboardAlert, ClipboardCheck, ClipboardCode, ClipboardCopy, ClipboardHeart, ClipboardList, ClipboardMinus, ClipboardOff, ClipboardPaste, ClipboardPlus, ClipboardTerminal, ClipboardType, ClipboardX, Clock, Clock1, Clock10, Clock11, Clock12, Clock2, Clock3, Clock4, Clock5, Clock6, Clock7, Clock8, Clock9, ClockAlert, ClockArrowDown, ClockArrowLeft, ClockArrowRight, ClockArrowUp, ClockCheck, ClockFading, ClockMinus, ClockPlus, ClockSparkles, ClockX, ClockZap, ClothesButton, Cloud, CloudAlert, CloudCheck, CloudClock, CloudCog, CloudDownload, CloudDrizzle, CloudFog, CloudHail, CloudLightning, CloudLightningRain, CloudMoon, CloudMoonLightning, CloudMoonRain, CloudNetwork, CloudOff, CloudPackage, CloudPlay, CloudPlus, CloudRain, CloudRainHeavy, CloudRainWind, CloudRainbow, CloudSearch, CloudShield, CloudSignal, CloudSleet, CloudSnow, CloudSparkles, CloudSun, CloudSunLightning, CloudSunRain, CloudSync, CloudTerminal, CloudUpload, CloudX, Clouds, Clover, Club, CocktailTropical, Code, CodePanel, CodeXml, Coffee, CoffeeMaker, CoffeePot, Cog, CogDot, Coin, Coins, Colon, Columns2, Columns3, Columns4, Comma, Command, Compact, Compass, CompassOff, ComputerClassic, ConciergeBell, Cone, Connection, Connections, Construction, Contacts, Container, ContextMenu, Cookie, CookingPot, CookingPotOff, Copy, CopyArrowRight, CopyCheck, CopyMinus, CopyOff, CopyPlus, CopyX, Copyright, CornerChamfer, CornerDownLeft, CornerDownRight, CornerInverted, CornerLeftDown, CornerLeftUp, CornerNotch, CornerRightDown, CornerRightUp, CornerSharp, Couch, Coupon, Cpu, CpuSparkles, Crane, CreditCard, CreditCard2, CreditCard2Sparkles, CreditCardCheck, CreditCardMinus, CreditCardOff, CreditCardPlus, CreditCardSparkles, CreditCardX, CricketBat, Croissant, Crop, Cross, Crosshair, CrosshairX, Crown, Cuboid, CupSoda, Cupcake, Cursor, CursorClick, CursorDashedPanel, CursorOff, CursorPanel, CursorSignal, CursorSparkles, CursorText, CursorWindow, Curtains, CurtainsOpen, Curves, Cylinder, Database, DatabaseArrowDown, DatabaseArrowLeft, DatabaseArrowRight, DatabaseArrowUp, DatabaseCheck, DatabaseCog, DatabaseMinus, DatabaseNetwork, DatabaseOff, DatabasePlus, DatabaseSparkles, DatabaseX, DatabaseZap, Delete, DeleteForward, Desk, DeskOffice, DiagramPredecessor, DiagramProject, DiagramSubtask, DiagramSuccessor, Diamond, DiamondAlert, DiamondCheck, DiamondDot, DiamondMinus, DiamondNodes, DiamondPlus, Diamonds, Dice1, Dice2, Dice3, Dice4, Dice5, Dice6, Dice6Horizontal, DiceD10, DiceD12, DiceD20, DiceD4, DiceD8, Diff, Directions, Disc, Divide, Dna, DollarSign, DollarSignSparkles, Donut, Door, DoorOpen, Dot, DoubleCheck, Download, DraftingCompass, Dress, Drill, Droplet, DropletDegree, DropletHalf, DropletOff, Droplets, Drum, Drumstick, Dumbbell, Ear, EarListen, EarWaveform, Earbuds, EarbudsOff, Earth, EaseIn, EaseInOut, EaseLinear, EaseOut, Easel, EaselChart, EaselSparkles, EighthNote, EighthNotePlus, Eject, ElectricKettle, Elevator, Equal, EqualApproximately, EqualApproximatelyNot, EqualNot, Eraser, EraserSparkles, Escalator, Escape, EthernetPort, Euro, EvCharger, EvChargerOff, ExpandDashedDownLeft, ExpandDashedDownLeftBox, ExpandDashedDownRight, ExpandDashedDownRightBox, ExpandDashedUpLeft, ExpandDashedUpLeftBox, ExpandDashedUpRight, ExpandDashedUpRightBox, ExpandHorizontal, ExpandSparkles, ExpandVertical, Explosion, Eye, EyeClosed, EyeOff, EyeSparkles, FaceAngry, FaceExpressionless, FaceFrown, FaceFrustrated, FaceHeartEyes, FaceKiss, FaceLaugh, FaceNeutral, FaceRofl, FaceSmile, FaceSmilePlus, FaceSquint, FaceStarEyes, FaceSunglasses, FaceTearsJoy, FaceTongue, Facemask, Factory, FastForward, Fax, Feather, Feather2, Fence, FerrisWheel, File, FileAac, FileAi, FileAlert, FileArrowDown, FileArrowLeft, FileArrowRight, FileArrowUp, FileAudio, FileBmp, FileChartColumn, FileCheck, FileCode, FileCog, FileCs, FileCss, FileCsv, FileDiff, FileDoc, FileExe, FileGif, FileHeic, FileHtml, FileImage, FileJava, FileJpg, FileJs, FileJson, FileJsx, FileKey, FileLock, FileM4p, FileMd, FileMdx, FileMinus, FileMov, FileMp3, FileMp4, FileOff, FileOtf, FilePdf, FilePhp, FilePlus, FilePng, FilePpt, FilePsd, FilePy, FileQuestion, FileRaw, FileRb, FileSearch, FileSh, FileSignature, FileSparkles, FileSpreadsheet, FileSql, FileSvg, FileTerminal, FileText, FileTiff, FileTsx, FileTtf, FileTxt, FileType, FileTypeCorner, FileVideo, FileWav, FileX, FileXls, FileXml, FileYml, FileZap, FileZip, Files, Film, FilmPlus, FilmReel, FilmScan, FilmSparkles, Filter, FilterDashedPanel, FilterOff, FingerprintPattern, FireExtinguisher, FireTruck, Fish, FitHeight, FitWidth, Flag, FlagChequered, FlagHill, FlagOff, FlagSwallowtail, FlagTriangleRight, Flame, Flame2, FlameOff, Flashlight, FlashlightOff, FlaskConical, FlaskConicalBan, FlaskConicalOff, FlaskRound, Flip2Horizontal, Flip2Vertical, Flip3Horizontal, Flip3Vertical, FlipHorizontal, FlipVertical, FlowDelay, FlowDisplay, FlowDocument, FlowDocuments, FlowLoopLimit, FlowManualInput, FlowManualOperation, FlowOffPage, FlowSort, FlowStoredData, FlowTerminator, Flower, Focus, FoldHorizontal, FoldVertical, Folder, FolderArrowDown, FolderArrowLeft, FolderArrowRight, FolderArrowUp, FolderArrowUpRight, FolderCheck, FolderCog, FolderDashed, FolderLines, FolderMinus, FolderOpen, FolderPen, FolderPlus, FolderSearch, FolderSparkles, FolderTree, FolderX, FolderZap, FolderZip, Folders, Footprints, Forward, Fountain, Frame, FryingPan, Fuel, Fullscreen, Fullscreen2, FullscreenExit, FullscreenExit2, Function, GalleryHorizontal, GalleryHorizontalEnd, GalleryHorizontalStart, GalleryImage, GalleryPlay, GalleryThumbnails, GalleryVertical, GalleryVerticalEnd, GalleryVerticalStart, Gamepad, GamepadDirectional, GamepadOff, GamepadRetro, Garage, GarageOpen, GateAnd, GateBuffer, GateBufferTriState, GateNand, GateNor, GateNot, GateOr, GateXnor, GateXor, Gauge, GaugeAlert, GaugeDashedHalf, GaugeHigh, GaugeLow, Gavel, Gearbox, Gem, Ghost, Gif, Gift, GiftSparkles, Girl, GitArrowRight, GitBranch, GitBranchCheck, GitBranchMinus, GitBranchPlus, GitCheck, GitCommitHorizontal, GitCommitVertical, GitCompare, GitCompareArrows, GitConnection, GitFork, GitGraph, GitJoin, GitMerge, GitMergeConflict, GitMergeQueue, GitPullRequest, GitPullRequestArrow, GitPullRequestCheck, GitPullRequestClosed, GitPullRequestCreate, GitPullRequestCreateArrow, GitPullRequestDraft, GitPullRequestPlus, GitRefresh, GitReturn, GitX, GlassWater, Glasses, Globe, GlobeCheck, GlobeClock, GlobeCog, GlobeCursor, GlobeNetwork, GlobeOff, GlobePlus, GlobeSearch, GlobeShield, GlobeX, GoldBars, GolfHole, GradientLinear, GraduationCap, Grape, GreaterThan, GreaterThanEqual, Grid2x2, Grid2x2Check, Grid2x2Plus, Grid2x2X, Grid2x3, Grid3x2, Grid3x3, GridCircles, GridCirclesCheck, GridCirclesPlus, GridCirclesX, GridDots, GridMasonry, GridSquares, GridSquaresCheck, GridSquaresPlus, GridSquaresX, Grill, Grip, GripHorizontal, GripVertical, Gripper, Group, Guesthouse, Guidepoint, GuidepointArrowDown, GuidepointArrowUp, GuidepointVerticalArrowLeft, GuidepointVerticalArrowRight, Guitar, Gun, HairDryer, Hamburger, Hammer, HandBell, HandClosed, HandCoins, HandHeart, HandOpen, HandOpenOff, HandPointer, HandPointerDown, HandPointerLeft, HandPointerRight, HandPointerSparkles, HandSparkles, Handbag, HandbagSearch, HandbagSparkles, Hanger, HardDrive, HardDriveAlert, HardDriveCheck, HardDrivePlus, HardDriveX, HardHat, Hash, Hat, HatGlasses, HazardLight, Haze, Heading, Heading1, Heading2, Heading3, Heading4, Heading5, Heading6, Headlight, Headphones, HeadphonesOff, Headset, Headset2, HeadsetOff, Heart, HeartCrack, HeartHandshake, HeartOff, HeartPlus, HeartPulse, HeartSparkles, HeartZap, Hearts, Heater, Helicopter, Hexagon, HexagonFiveSixth, HexagonFull, HexagonHalf, HexagonQuarter, HexagonThird, HexagonThreeQuarter, HexagonTwoThird, Hexagons, Highlighter, History, HistoryCheck, HistoryCog, HistoryPause, HistoryX, HockeyPuck, HockeySticks, Home, HomeCheck, HomeHeart, HomePlay, HomePlus, HomeSimple, HomeSmile, HomeX, HomeZap, Homes, Hook, Hospital, HotTea, HotTub, Hotel, Hourglass, HourglassEnd, HourglassHalf, HourglassStart, House, HouseAlert, HouseCast, HouseCheck, HouseChimney, HouseCog, HouseCrack, HouseHeart, HouseOff, HousePlay, HousePlug, HousePlus, HouseSimple, HouseSparkles, HouseWifi, HouseX, HouseZap, Houses, Humidity, IceSkate, IdBadge, IdCard, IdCardSparkles, Iframe, IframeOff, Image, ImageAlignLeft, ImageAlignRight, ImageArrowDown, ImageArrowLeft, ImageArrowRight, ImageArrowUp, ImageCheck, ImageInline, ImageMinus, ImageOff, ImagePen, ImagePlay, ImagePlus, ImageScan, ImageSearch, ImageSparkles, ImageWrapLeft, ImageWrapRight, ImageX, Images, Inbox, InboxArrowDown, InboxArrowUp, InboxCheck, InboxDot, InboxSparkles, Inboxes, IndianRupee, Infinity, Info, Input, InputCursor, InputSparkles, InputTextCursor, Italic, IvBag, Jacket, JapaneseYen, JerryCan, Joystick, Kerning, Key, KeyOff, KeyRound, KeySquare, Keyboard, KeyboardLock, KeyboardOff, Keyframes, Lambda, Lamp, LampCeiling, LampDesk, LampFloor, Landmark, Language, LanguageSparkles, Laptop, LaptopOff, LaptopSmartphone, LaptopSmartphoneOff, LaptopSparkles, Lasso, LaundryBasket, LayerArrowDown, LayerArrowUp, LayerBoxes, LayerMask, LayerMaskOff, Layers, Layers2, Layers2Horizontal, Layers3, Layers3Horizontal, LayersArrowDown, LayersArrowUp, LayersCheck, LayersDashed, LayersHorizontal, LayersMerge, LayersMinus, LayersPlus, LayersSparkles, LayersX, LayoutBento, LayoutColumns, LayoutDashboard, LayoutDashboardPlus, Leaf, LessThan, LessThanEqual, LetterSpacing, LibraryBig, Lifebuoy, LightMax, LightMin, Lightbulb, LightbulbOff, LightbulbOn, LightbulbSparkles, Lighthouse, LineDashed, LineDiamondLeftHorizontal, LineDotLeftHorizontal, LineTriangleLeftHorizontal, Link, Link2, Link2Off, LinkPlus, Lipstick, List, ListBulletIndent, ListCheck, ListChecks, ListCollapse, ListCollapseHorizontal, ListFilter, ListFilterPlus, ListFilterX, ListIndentDecrease, ListIndentIncrease, ListMinus, ListMusic, ListNested, ListOrdered, ListPen, ListPin, ListPlus, ListSort, ListSortHorizontal, ListSparkles, ListTodo, ListTodoCircle, ListVideo, ListX, Loader, LoaderCircle, Locate, LocateFixed, LocateOff, Lock, LockCheck, LockClock, LockOff, LockPlus, LockX, LogIn, LogOut, Lotus, Luggage, Lungs, Magnet, Mail, MailAlert, MailArrowDown, MailArrowLeft, MailArrowRight, MailArrowUp, MailAsterisk, MailCheck, MailCog, MailDot, MailForward, MailMinus, MailOpen, MailPlus, MailScan, MailSearch, MailShield, MailSparkles, MailX, MailZap, Mailbox, Mails, Map, MapPin, MapPin2, MapPinCheck, MapPinHeart, MapPinMinus, MapPinOff, MapPinPlus, MapPinSearch, MapPinSparkles, MapPinX, Mars, Martini, MaskTheater, MathSymbols, Maximize, Maximize2, Megaphone, Menu, MenuSparkles, Merge, Message, MessageArrowUp, MessageCheck, MessageClock, MessageCode, MessageCog, MessageDashed, MessageDashedCheck, MessageDot, MessageLines, MessageMinus, MessageMore, MessageOff, MessagePen, MessagePlus, MessageQuestion, MessageSparkle, MessageSparkles, MessageSquare, MessageSquareAlert, MessageSquareArrowUp, MessageSquareArrowUpRight, MessageSquareCheck, MessageSquareCode, MessageSquareDashed, MessageSquareDashedCheck, MessageSquareDot, MessageSquareInfo, MessageSquareLines, MessageSquareLock, MessageSquareMinus, MessageSquareMore, MessageSquareOff, MessageSquarePen, MessageSquarePlus, MessageSquareSparkle, MessageSquareSparkles, MessageSquareX, MessageX, Messages, MessagesSquare, Mic, MicOff, MicPlus, MicSparkles, MicX, Microscope, Microwave, Milestone, Minimize, Minimize2, Minus, MinusForwardSlashPlus, MirrorRound, MoneyBag, MoneyBagCheck, MoneyBagDollarSign, MoneyBagMinus, MoneyBagPlus, MoneyBagX, Monitor, Monitor2, Monitor2Activity, Monitor2Alert, Monitor2ArrowDown, Monitor2ArrowInUpRight, Monitor2ArrowUp, Monitor2Check, Monitor2Cog, Monitor2Dot, Monitor2Minus, Monitor2Pause, Monitor2Play, Monitor2Plus, Monitor2Return, Monitor2Stop, Monitor2User, Monitor2X, Monitor2Zap, MonitorOff, MonitorSmartphone, MonitorSparkles, MonitorSpeaker, Moon, MoonHaze, MoonSparkles, MoonStar, MoonZ, Moonrise, Moonset, Moped, MoreHorizontal, MoreVertical, Mosque, Mount, MountainSnow, Mouse, MouseLock, MouseOff, MousePointer, Move, Move3d, MoveDashedPanel, MoveDiagonal, MoveDiagonalFlip, MoveDown, MoveDownLeft, MoveDownRight, MoveHorizontal, MoveLeft, MoveRight, MoveUp, MoveUpLeft, MoveUpRight, MoveVertical, Mushroom, MusicNote, MusicNoteOff, Mustache, Navigation, NavigationLine, NavigationOff, NavigationUpRight, Necktie, Newspaper, Nfc, NodesCycle, Notebook, NotebookPen, Octagon, OctagonAlert, OctagonDot, OctagonMinus, OctagonX, Omega, Option, OutdoorSeating, Oven, OvenOff, Package, PackageAlert, PackageArrowDown, PackageArrowLeft, PackageArrowRight, PackageArrowUp, PackageCheck, PackageMinus, PackageOpen, PackagePlus, PackageX, PackageZap, PaintBucket, PaintRoller, Paintbrush, Palette, PaletteSparkles, PanelBottom, PanelBottomClose, PanelBottomCloseDashed, PanelBottomDashed, PanelBottomOpen, PanelBottomOpenDashed, PanelLeft, PanelLeftClose, PanelLeftCloseDashed, PanelLeftDashed, PanelLeftOpen, PanelLeftOpenDashed, PanelLeftSparkles, PanelRight, PanelRightClose, PanelRightCloseDashed, PanelRightDashed, PanelRightOpen, PanelRightOpenDashed, PanelRightSparkles, PanelTop, PanelTopClose, PanelTopCloseDashed, PanelTopDashed, PanelTopOpen, PanelTopOpenDashed, PanelsLeftBottom, PanelsRightBottom, PanelsTopLeft, Pants, PaperBag, PaperBagSparkles, Paperclip, Parallelogram, Parasol, Parentheses, ParenthesesEllipsis, ParenthesesX, ParenthesisLeft, ParenthesisRight, Parking, PartyPopper, Password, Paste, Pause, PawPrint, Peace, Pear, Pen, PenLine, PenOff, PenSparkles, PencilRuler, PencilRuler2, Pentagon, PentagonDashed, Percent, PerfumeBottle, PersonStanding, Perspective, Phi, Phone, PhoneCall, PhoneCheck, PhoneForwarded, PhoneIncoming, PhoneMissed, PhoneOff, PhoneOutgoing, PhonePause, PhonePlus, PhoneSparkles, Pi, Piano, PianoOff, PictureInPicture, PictureInPictureOff, Pig, PiggyBank, Pilcrow, PilcrowLeft, PilcrowRight, Pill, PillBottle, Pin, PinOff, PingPong, Pipe, PipeSection, Pipette, Pitcher, Pizza, Plane, PlaneLanding, PlaneOff, PlaneTakeoff, Planet, PlantPot, Play, PlayBug, PlayOff, PlayPause, Plug, PlugCircle, PlugZap, Plus, PlusForwardSlashMinus, Podcast, Podium, Podium1, Podium2, Podium3, Popcorn, Postcard, PoundSterling, Power, PowerOff, Printer, PrinterOff, Puzzle, PuzzleCheck, PuzzleCrack, PuzzleOff, Pyramid, QrCode, Question, Queue, Quote, QuoteEnd, QuoteSingle, QuoteSingleEnd, Radar, Radical, Radicand, Radio, Radius, Rainbow, Ratio11, Ratio169, Ratio219, Ratio23, Ratio32, Ratio34, Ratio43, Ratio916, Receipt, Record, RectangleGoggles, RectangleGogglesOff, Recycle, Redirect, Redo, RedoDot, RefreshCcw, RefreshCcwDot, RefreshCcwSparkles, RefreshCw, RefreshCwAlert, RefreshCwOff, RefreshCwSparkles, Refrigerator, RefrigeratorMini, Regex, RemoteControl, Repeat, Repeat1, Repeat2, RepeatOff, Replace, Replay, Reply, ReplyAll, Resolution2k, Resolution4k, Resolution5k, Resolution8k, ResolutionHd, ResolutionSd, Rewind, RingDiamond, Rocket, RocketFast, RocketOff, RocketVertical, RocketVerticalOff, RockingChair, Rotate3d, RotateCcw, RotateCcwSquare, RotateCw, RotateCwPlus, RotateCwSquare, Route, Route2, Route2X, Route3, RouteArrowRight, RouteOff, Router, RouterOff, Rows2, Rss, Ruler, RulerDimensionLine, Sailboat, Salad, SatelliteDish, Save, SaveCheck, SaveMinus, SaveOff, SavePlus, SaveX, Scale, Scale3d, ScaleUnbalanced, ScaleUnbalancedFlip, Scaling, Scan, ScanBarcode, ScanBox, ScanBoxOff, ScanCheck, ScanEye, ScanFace, ScanLine, ScanPlus, ScanQrCode, ScanSearch, ScanSparkle, ScanText, ScanTextSparkles, ScanUser, ScanZap, School, Scissors, ScissorsHorizontal, Screwdriver, Scribble, Scroll, SdCard, Search, Search2, Search2Check, Search2List, Search2Minus, Search2Plus, Search2Sparkles, Search2X, SearchActivity, SearchCheck, SearchList, SearchMinus, SearchPlus, SearchSlash, SearchSparkles, SearchX, SecurityKey, Semicolon, Send, SendClock, SendFast, SendHorizontal, SendHorizontalSparkles, SendSparkles, SeparatorHorizontal, SerialPort, SerialPortOff, Server, ServerMinus, ServerOff, ServerPlus, ServerZap, Settings, SettingsDot, Shadows, Shamrock, Shapes, Shapes2, ShapesBlend, ShapesSparkles, Share, Share2, ShepherdsHut, Shield, ShieldAlert, ShieldArrowRight, ShieldCheck, ShieldCog, ShieldGlobe, ShieldHeart, ShieldInfo, ShieldKey, ShieldLock, ShieldMinus, ShieldOff, ShieldPlus, ShieldQuestion, ShieldSearch, ShieldSparkles, ShieldTerminal, ShieldUser, ShieldX, ShieldZap, Ship, ShipOff, ShipWheel, Shirt, ShirtSparkles, ShoppingBag, ShoppingBagCheck, ShoppingBagMinus, ShoppingBasket, ShoppingBasketPlus, ShoppingBasketSearch, ShoppingCart, ShoppingCartMinus, ShoppingCartPlus, ShoppingCartSparkles, Shorts, ShowerHead, Shredder, Shuffle, Shuffle2, ShuffleSparkles, Sigma, Signal, SignalHigh, SignalLow, SignalMedium, SignalSparkles, Signature, Signpost, Sink, Siren, Ski, SkipBack, SkipForward, Skirt, Skull, Slash, Slice, Slider, SliderHorizontal, Sliders2Horizontal, Sliders2Vertical, SlidersHorizontal, SlidersHorizontalSparkles, SlidersVertical, Smartphone, SmartphoneArrowDown, SmartphoneArrowDownLeft, SmartphoneArrowInDownRight, SmartphoneArrowInRight, SmartphoneArrowInUp, SmartphoneArrowInUpRight, SmartphoneArrowLeft, SmartphoneArrowUpLeft, SmartphoneCast, SmartphoneCheck, SmartphoneHorizontal, SmartphoneMinus, SmartphoneNfc, SmartphonePlus, SmartphoneRinging, SmartphoneSparkles, SmartphoneX, SmartphoneZap, Sneaker, SneakerFast, Snorkel, Snowflake, SoapDispenserDroplet, SoccerBall, Socks, Sofa, Solar, SolarPanel, Soup, Space, Spade, Sparkle, Sparkles, Speaker, SpeakerOff, Speakers, SpellCheck, Spiral, Spline, Split, Split2, Spool, SportsCourt, SprayCan, Sprint, Sprout, Square, SquareActivity, SquareAlert, SquareAlignOffsetBottom, SquareAlignOffsetLeft, SquareAlignOffsetRight, SquareAlignOffsetTop, SquareArrowDown, SquareArrowDownLeft, SquareArrowDownRight, SquareArrowInDownLeft, SquareArrowInDownRight, SquareArrowInUpLeft, SquareArrowInUpRight, SquareArrowLeft, SquareArrowOutDownLeft, SquareArrowOutDownRight, SquareArrowOutUpLeft, SquareArrowOutUpRight, SquareArrowOutUpRightOff, SquareArrowRight, SquareArrowUTurnLeft, SquareArrowUTurnRight, SquareArrowUp, SquareArrowUpLeft, SquareArrowUpRight, SquareAsterisk, SquareBarChart, SquareBarChart2, SquareBarChart2Down, SquareBarChart2HorizontalEnd, SquareBarChart2HorizontalStart, SquareBarChartDown, SquareBarChartHorizontalEnd, SquareBarChartHorizontalStart, SquareBookmark, SquareBraces, SquareCaretDown, SquareCaretLeft, SquareCaretRight, SquareCaretUp, SquareCheck, SquareChevronDown, SquareChevronLeft, SquareChevronRight, SquareChevronUp, SquareChevronsDown, SquareChevronsLeft, SquareChevronsRight, SquareChevronsUp, SquareCode, SquareCursor, SquareDashed, SquareDashedFull, SquareDashedHalf, SquareDashedPen, SquareDashedQuarter, SquareDashedThreeQuarter, SquareDiamond, SquareDiff, SquareDivide, SquareDot, SquareEighthNote, SquareEqual, SquareFull, SquareFunction, SquareHalf, SquareHeart, SquareList, SquareListCheck, SquareListFilter, SquareListPlus, SquareMenu, SquareMinus, SquareMoon, SquareMoreHorizontal, SquareMoreVertical, SquareNavigation, SquareNoise, SquarePadding, SquarePause, SquarePen, SquarePercent, SquarePi, SquarePlay, SquarePlayOff, SquarePlus, SquareQuarter, SquareQuestion, SquareRadical, SquareRecord, SquareRoundCorner, SquareSearch, SquareSigma, SquareSlash, SquareSlash2, SquareSparkles, SquareSplitBottomRight, SquareStar, SquareStop, SquareTerminal, SquareTerminalAsterisk, SquareThreeQuarter, SquareTrendingDown, SquareTrendingUp, SquareType, SquareUser, SquareX, SquareZap, SquaresDivide, SquaresExclude, SquaresIntersect, SquaresSubtract, SquaresUnite, Stairs, Stamp, StampPostage, Star, StarHalf, StarOff, StarShooting, Stars, SteeringWheel, Stethoscope, Sticker, StickyNote, StickyNoteCheck, StickyNoteMinus, StickyNoteOff, StickyNotePlus, StickyNoteSparkles, StickyNoteX, StickyNotes, Stop, Store, Strikethrough, StrokeLineJoinBevel, StrokeLineJoinMiter, StrokeLineJoinRound, Stroller, Student, Subscript, Subtitles, SubtitlesOff, SubtitlesSparkles, Sun, SunDim, SunHorizon, SunLounger, SunMedium, SunMoon, SunRain, Sunglasses, Sunrise, Sunrise2, Sunset, Sunset2, Superscript, SwatchBook, SwissFranc, Sword, Swords, SymmetryHorizontal, SymmetryVertical, Syringe, Tab, Table, TableCellsMerge, TableCellsRows, TableCellsSplit, TableColumnsAddAfter, TableColumnsAddBefore, TableColumnsMergeNext, TableColumnsMergePrevious, TableColumnsMoveAfter, TableColumnsMoveBefore, TableColumnsRemoveAfter, TableColumnsRemoveBefore, TableOff, TablePivot, TableRows, TableRowsAddAbove, TableRowsAddBelow, TableRowsMergeNext, TableRowsMergePrevious, TableRowsMoveDown, TableRowsMoveUp, TableRowsRemoveAbove, TableRowsRemoveBelow, TableTree, Tablet, TabletArrowDown, TabletArrowInRight, TabletArrowInUp, TabletArrowLeft, TabletCheck, TabletMinus, TabletPlus, TabletVertical, TabletX, TabletZap, Taco, Tag, TagHorizontalEnd, TagHorizontalEndPercent, TagHorizontalStart, TagHorizontalStartPercent, TagHorizontalStartSparkles, TagOff, TagSparkles, Tags, Tally1, Tally2, Tally3, Tally4, Tally5, Tangent, Tape, Target, TargetArrow, Teacher, Teapot, Telescope, TemperatureEmpty, TemperatureFull, TemperatureHalf, TemperatureHigh, TemperatureQuarter, Temple, TennisBall, Tent, Terminal, TerminalAsterisk, TerminalCursor, TerminalLock, TerminalPlus, TerminalSparkles, TestTube, TestTubeDiagonal, TestTubes, TextAlign2End, TextAlign2Start, TextAlignBottom, TextAlignCenter, TextAlignEnd, TextAlignJustify, TextAlignJustifyCharacter, TextAlignMiddle, TextAlignStart, TextAlignTop, TextAppend, TextCursor, TextCursorInput, TextInsert, TextLineSummary, TextQuote, TextSelect, TextSplit, TextWordSpacing, TextWrap, Thermometer, ThermometerSnowflake, ThermometerSun, ThumbsDown, ThumbsUp, Tilde, Timer, TimerFast, TimerOff, TimerReset, Toaster, ToggleOff, ToggleOn, Toggles, Toolbox, Tools, TouchpadMouse, TouchpadMouseOff, TowelRack, Tower, Tractor, TrafficCone, TrafficLight, TrainFront, TrainFrontOff, TrainFrontTunnel, TrainTrack, TramFront, TramFrontOff, Treasure, TreeDeciduous, TreePalm, TreePine, TreePineFlame, TrendingDown, TrendingUp, TrendingUpDown, Triangle, TriangleAlert, TriangleDashed, TriangleDot, TriangleRight, TriangleRightSplit, TrianglesCenterlineHorizontal, TrianglesCenterlineInwardHorizontal, TrianglesCenterlineInwardVertical, TrianglesCenterlineVertical, Trophy, Truck, TruckArrowDown, TruckArrowLeft, TruckArrowRight, TruckArrowUp, TruckCheck, TruckElectric, TruckFast, TruckMinus, TruckOff, TruckPlus, TruckSparkles, TruckX, Tulip, Tumbler, Tv, Type, TypeHeight, TypeOff, TypeOnPath, TypeOutline, TypeSize, TypeVariable, TypeVertical, TypeWidth, Umbrella, UmbrellaOff, Underline, Underwear, Undo, UndoDot, UnfoldHorizontal, UnfoldVertical, Ungroup, Unlink, Unlock, Unplug, Upload, Usb, UsbDrive, User, UserAlert, UserArrowLeft, UserArrowRight, UserBan, UserCheck, UserChild, UserCog, UserCursor, UserHeart, UserKey, UserList, UserLock, UserMessage, UserMinus, UserMusic, UserPen, UserPlus, UserQuestion, UserSearch, UserShield, UserSparkles, UserStar, UserUnlock, UserVoice, UserX, UserZap, Users, Users3, UsersPlus, Utensils, Variable, Vault, Vault2, VectorCircle, VectorCorner, VectorDistort, VectorPointMinus, VectorPolygon, VectorSkew, VectorSquare, Venus, Video, Video2, VideoFrame, VideoOff, VideoSparkles, Virus, VisionPro, Voicemail, Volcano, Volleyball, Volume, VolumeLow, VolumeMinus, VolumeOff, VolumePlus, VolumeX, Wallet, WalletCards, WalletSparkles, Wand, WandSparkles, Warehouse, WashingMachine, WashingMachineOff, Watch, WaveSquare, Waves, Waves2, WavesLadder, Webcam, Webhook, Weight, WeightTilde, WhaleTail, Wheelchair, Whistle, WholeWord, Wifi, WifiExclamation, WifiInfo, WifiLow, WifiMedium, WifiPlus, WifiX, Wind, WindTurbine, Windmill, Window, WindowAwning, WindowAwningOpen, WindowHorizontal, WindowHorizontalOpen, WindowOpen, Windsock, Wine, WineCrack, Workflow, Wreath, Wrench, WrenchOff, WrenchSparkles, X, XLineTop, YinYang, Zap, ZapOff, ZapSparkles, ZodiacAquarius, ZodiacAries, ZodiacCancer, ZodiacCapricorn, ZodiacGemini, ZodiacLeo, ZodiacLibra, ZodiacPisces, ZodiacSagittarius, ZodiacScorpio, ZodiacTaurus, ZodiacVirgo
+
+## Inspiration: brand guidelines
+
+Reference boards for brand-guideline work in `Inspiration/` (third-party brand work, inspiration only — do not reuse logos or assets commercially). Index: `Inspiration/README.md`. Deep extraction and reusable playbook: `Inspiration/brand-guideline-maxxing.md`.
+
+- **Arbiter brand guidelines boards** (`Inspiration/images/arbiter-brand-guidelines.png`) — Arbiter Technologies (arbitertechnologies.ca, November 2026) guideline boards: Typography 04 cover, Typeface 4.1 (Geist, Regular/Medium only), Type Scale 4.2 (Display 96px to Caption 14px, sentence case, left aligned), Gradients 5.3 (Fog, Lilac, Stone, Sage, Amber, Dusk, Night, Dawn, Meadow, Sunset; scanline/grain, edge-to-edge, linen type, one per layout), Textured Backgrounds 5.4 (Dusk mesh, Linen mesh, Silk lilac and amber, Fluted lilac and fog, Silk fog, Amber glow, Fluted stone and amber, Plus grid fog, Sage cloud; hero only, crop don't stretch, keep type clear), Brand Applications 06 cover, Social Posts 6.5 (1080x1350), Website Hero 6.6 (light/dark), Out of Home 6.7 (billboard/transit/bus shelter; one line, big and simple, contrast first)
+- **Brand boards collage (nine brands)** (`Inspiration/images/brand-boards-collage.png`) — exante (dark, iridescent polyhedron, gradient tiles), Outrider (editorial serif, classical horse imagery, blue/orange/green blocks), Aether Studios (thermal-gradient profile, icon system, Britti Sans, brand colors), Solidroad (roadrunner, illustrated mountains, cyan/yellow/green), Mason (classical columns, DM Sans, green/blue/yellow), cocola (deep green + lime, Figtree, leaf-sun mark, cans), Glide (electric blue, aurora gradients), noct (Aeonik + PP Editorial New, ghost doodles, blue/black), Jolt (orange/cyan, streak mark)
+- **Aeonik font poster** (`Inspiration/images/font-aeonik.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: large white Aeonik word over misty green field with church spire and birds
+- **PP Mondwest font poster** (`Inspiration/images/font-pp-mondwest.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: white PP Mondwest pixel serif over foggy suspension bridge in a gorge
+- **Sohne Breit font poster** (`Inspiration/images/font-sohne-breit.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: bold wide Sohne Breit grotesque over lighthouse and crashing waves at dusk
+
+## Skills from mattpocock/skills
+
+27 skills pulled from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT (Copyright (c) 2026 Matt Pocock)) and installed into the owner's custom skills, so they appear in the category sections above like every other skill. Manifest: `docs/mattpocock-skills.json`.
+
+- **ask-matt** — Ask which skill or flow fits your situation. A router over the skills in this repo.
+- **code-review** — Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them…
+- **codebase-design** — Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
+- **diagnosing-bugs** — Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+- **domain-modeling** — Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
+- **grill-me** — A relentless interview to sharpen a plan or design.
+- **grill-with-docs** — A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+- **grilling** — Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
+- **handoff** — Compact the current conversation into a handoff document for another agent to pick up.
+- **implement** — Implement a piece of work based on a spec or set of tickets.
+- **implement-spec** — Implement the result of /to-spec and /to-tickets in code.
+- **improve-codebase-architecture** — Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
+- **pr** — Use when writing a PR body.
+- **prototype** — Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
+- **research** — Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.
+- **retro** — Conduct a retrospective on a coding session.
+- **setup-matt-pocock-skills** — Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
+- **tdd** — Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+- **teach** — Teach the user a new skill or concept, within this workspace.
+- **to-questionnaire** — Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+- **to-spec** — Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.
+- **to-tickets** — Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).
+- **triage** — Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
+- **wait-what** — Stop. That last message did not land: re-pitch it.
+- **wayfinder** — Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
+- **wizard** — Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can…
+- **writing-for-agents** — Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
+
+## ShapeFS (Shape) MCP
+
+[ShapeFS](https://shapefs.app/mcp) is a file-workspace MCP server (files, folders, tags, fields, versions, views). It is **connected to Muse** as the `custom.shapefs` connector (OAuth, scope `shape:mcp`, resource `https://shapefs.app/mcp`) and verified 2026-12-12: `list-tools` returned 37 tools and a root `list_folder` read succeeded. Only the 15 read-capability tools are allowed in the helper (`list_folder`, `view_folder`, `search`, `read_file`, `inspect_file`, `find_in_file`, `list_tags`, `list_fields`, `list_versions`, `list_changes`, `run_view`, `get_link`, `open_link`, `prepare_download`, `read_contact_sheet`); write, organize, trash and publish tools stay blocked until the user approves a task needing them. Connector doc and helper live outside this repo in `~/workspace/custom-connectors/custom.shapefs/`. Nothing is uploaded to Shape without the user's instruction.
 
 ## Appendix: Muse system skills (not in this repo)
 
