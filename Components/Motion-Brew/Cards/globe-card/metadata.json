@@ -1,0 +1,22 @@
+{
+ "slug": "globe-card",
+ "name": "GlobeCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/globe-card",
+ "blurb": "A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow.",
+ "description": "A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow. People sit in cities around the world; arcs draw between them with a small glowing comet at the head, and each landing pops that person's avatar with a ripple. The globe turns slowly, leans toward the cursor on hover and spins and tips under a drag with momentum. When the card scrolls into view, the title and body rise out of a soft blur, followed by a gray ghost button whose arrow slides through on hover.",
+ "trigger": "drag (plus hover and in view). Rendering pauses while the card is off screen, and everything is disposed on unmount. The globe is decorative; the text stays real content. Reduced motion shows a still globe with its arcs already drawn.",
+ "engine": "Motion + Three.js",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge",
+  "three"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge three",
+ "source_url": "https://motion-brew.com/components/globe-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 37622,
+ "license": "MIT (Md Eftakher)"
+}

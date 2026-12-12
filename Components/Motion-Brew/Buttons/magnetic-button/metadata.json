@@ -1,0 +1,20 @@
+{
+ "slug": "magnetic-button",
+ "name": "MagneticButton",
+ "category": "Buttons",
+ "path": "Components/Motion-Brew/Buttons/magnetic-button",
+ "blurb": "A button that leans toward the cursor on a spring.",
+ "description": "A button that leans toward the cursor on a spring. The label leans a little further for a parallax pull, a soft spotlight follows the cursor, and a press squashes it to 0.96.",
+ "trigger": "magnetic cursor (mouse only). Touch and `prefers-reduced-motion` get a still button with press feedback.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/magnetic-button",
+ "fetched": "2026-12-12",
+ "source_bytes": 6445,
+ "license": "MIT (Md Eftakher)"
+}

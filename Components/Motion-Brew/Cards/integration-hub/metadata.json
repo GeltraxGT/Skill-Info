@@ -1,0 +1,21 @@
+{
+ "slug": "integration-hub",
+ "name": "IntegrationHub",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/integration-hub",
+ "blurb": "A ring of app tiles wired into one hub in the middle.",
+ "description": "A ring of app tiles wired into one hub in the middle. When it scrolls into view the hub pops in, the curved wires grow out from it one by one, clockwise, and each tile springs in from the hub's side just as its wire reaches it. Then small dots (or packets with a fading trail) flow along every wire into the hub, which gives off a soft pulse as they land. Hover a tile or its wire (or focus a tile) and it lifts, its wire turns solid ink, its packets speed up and grow, the other wires dim, and the app's name shows in a pill under the hub.",
+ "trigger": "hover (plus in view). Tiles are buttons with their app names, so Tab moves around the ring like a hover. The loop pauses when the card is off screen, and reduced motion skips the entrance and keeps the packets still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/integration-hub",
+ "fetched": "2026-12-12",
+ "source_bytes": 19498,
+ "license": "MIT (Md Eftakher)"
+}

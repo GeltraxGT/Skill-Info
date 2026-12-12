@@ -1,0 +1,21 @@
+{
+ "slug": "contour-feature-card",
+ "name": "ContourFeatureCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/contour-feature-card",
+ "blurb": "A product feature card: a browser window with a small dashboard rises in front of a live topographic map.",
+ "description": "A product feature card: a browser window with a small dashboard rises in front of a live topographic map. The map is drifting noise traced into contour lines, with every fourth line a little heavier like the index lines on a real map. The pointer raises a soft hill, so the lines bend and crowd around it and light up near it; a press sends a wave out through the terrain, and while the pointer is away one rises on its own now and then. On the way in the card rises, the lines spread out from the centre and the window slides up, then tilts toward the pointer while its dashboard builds itself: the figures count, the chart draws its line and the tiles rise in.",
+ "trigger": "hover and press (plus in view). The map is decorative and hidden from screen readers; the loop pauses when the card is off screen, and reduced motion draws one still frame and keeps the window flat.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/contour-feature-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 25239,
+ "license": "MIT (Md Eftakher)"
+}

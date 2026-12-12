@@ -1,0 +1,21 @@
+{
+ "slug": "spatial-gallery",
+ "name": "SpatialGallery",
+ "category": "Backgrounds",
+ "path": "Components/Motion-Brew/Backgrounds/spatial-gallery",
+ "blurb": "A WebGL media tunnel that turns a list of images and videos into an endless space you travel through.",
+ "description": "A WebGL media tunnel that turns a list of images and videos into an endless space you travel through. Small planes line the wall of a true circular tunnel, with a hollow core that keeps the middle an open circle, and they recycle in both directions, so the journey never ends. In Funnel facing they lean into the wall so you see each image at an angle, each with its own roll; Front turns them all toward you. The canvas is transparent, so it sits on any page. Spiral mode bends the ring into a corkscrew that turns as it travels, so scrolling makes the whole tunnel twist past you. Auto move drifts on its own and stacks on top of the wheel, the page's own scrolling, dragging and the arrow keys. A hovered plane grows and names itself, and a hovered video loads and plays only then, so many video planes cost one decoder. Built for portfolios, showreels and studio landing pages.",
+ "trigger": "scroll, drag and hover (plus a timeline). Drags have a threshold so they never fire a link. Rounded corners, cropping and the fade are drawn in the shader. It pauses off screen and in a hidden tab, survives a lost WebGL context, and under reduced motion it stays put until you move it. A visually hidden list carries every item's alt text and link for search engines and screen readers.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/spatial-gallery",
+ "fetched": "2026-12-12",
+ "source_bytes": 34940,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "brand-bridge",
+ "name": "BrandBridge",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/brand-bridge",
+ "blurb": "A feature card for any site or app.",
+ "description": "A feature card for any site or app. On top, brand tiles (Google, Facebook, Slack, GitHub, Stripe and Spotify by default) stand in two columns either side of a hub, and only the connected ones are wired in. Each wire is a gradient in its brand's own colours fading into ink at the hub, and a glowing comet runs along it now and then; when it lands the hub's rotating colour ring pulses and a few sparks fly off. Press a tile to connect it: the wire draws itself in, brand coloured particles stream to the hub and the logo turns from gray to colour. Press again to disconnect. On its own it wires the brands in one at a time in a random order and then stays connected; a reload plays it again. Pressing a tile takes over. The wires are magnetic: bring the pointer near one and it bends toward it, lights up, and springs back with a wobble when you move away. Behind the graphic a sparse field of particles drifts, circles the hub and scatters from the pointer. A centred heading and line sit underneath.",
+ "trigger": "press and hover (plus in view). Tiles are toggle buttons with `aria-pressed`, and changes are announced politely. Everything pauses off screen. Reduced motion keeps the wires and particles still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/brand-bridge",
+ "fetched": "2026-12-12",
+ "source_bytes": 38264,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "hold-to-confirm",
+ "name": "HoldToConfirm",
+ "category": "Buttons",
+ "path": "Components/Motion-Brew/Buttons/hold-to-confirm",
+ "blurb": "A button you hold to confirm.",
+ "description": "A button you hold to confirm. It fills left to right while held, springs back if you let go early, and morphs into a confirmed state when the hold completes: the label lifts away, a check draws itself and the confirmed label rises in, at the same size.",
+ "trigger": "press and hold (pointer, or Space / Enter). Good for destructive actions.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/hold-to-confirm",
+ "fetched": "2026-12-12",
+ "source_bytes": 8710,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "prism-flow",
+ "name": "PrismFlow",
+ "category": "Backgrounds",
+ "path": "Components/Motion-Brew/Backgrounds/prism-flow",
+ "blurb": "A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air.",
+ "description": "A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air. Its edges split into colour the way light does through a prism: a bright core fades out through your four colours on either side, under a wide glow, with a fainter echo band trailing behind. The light leans toward the pointer and settles back when it leaves, and fine film grain keeps the gradients smooth. Put anything on top.",
+ "trigger": "hover (plus a timeline). It pauses off screen and in a hidden tab, and reduced motion holds one still frame. Without WebGL it falls back to a still CSS gradient.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/prism-flow",
+ "fetched": "2026-12-12",
+ "source_bytes": 11154,
+ "license": "MIT (Md Eftakher)"
+}

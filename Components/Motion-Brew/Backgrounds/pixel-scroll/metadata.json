@@ -1,0 +1,20 @@
+{
+ "slug": "pixel-scroll",
+ "name": "PixelScroll",
+ "category": "Backgrounds",
+ "path": "Components/Motion-Brew/Backgrounds/pixel-scroll",
+ "blurb": "A scroll-driven pixel transition.",
+ "description": "A scroll-driven pixel transition. A tall track scrolls past a sticky stage, and as it does a grid of pixels flips from state A to state B. Colors mode goes from one color to another, with optional accent pixels flickering in the moving band; two-layer mode goes from image A to image B. Direction sets where the flip starts, pattern breaks up the front, intensity sets how much the pattern wins over the direction, easing shapes the timing and End At sets how far through the scroll the transition finishes. Pixels that have settled fill their gaps, so the result is seamless; the grid only shows along the moving front.",
+ "trigger": "scroll. Scrolling is the user's own input, so it runs under reduced motion too. The canvas is hidden from screen readers; pass `label` to describe the visual, or put real content in `children`.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/pixel-scroll",
+ "fetched": "2026-12-12",
+ "source_bytes": 12816,
+ "license": "MIT (Md Eftakher)"
+}

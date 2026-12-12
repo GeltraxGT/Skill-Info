@@ -1,0 +1,22 @@
+{
+ "slug": "download-button",
+ "name": "DownloadButton",
+ "category": "Buttons",
+ "path": "Components/Motion-Brew/Buttons/download-button",
+ "blurb": "An ink pill that shows a download from start to finish.",
+ "description": "An ink pill that shows a download from start to finish. The icon is a page with a folded corner and an arrow on it; on hover the arrow eases down a touch. A press sets the arrow floating on a slow, even bob while the page fills from the bottom like liquid, its surface rolling gently sideways and rising in step with the progress. A lighter fill sweeps across the button behind a softly waving edge, the label rolls to Downloading and a percentage counts up in uneven bursts the way real downloads do. At the end the arrow settles and shrinks away, the corner gives a little flip, a check draws on the page, the button turns green and the label rolls to Downloaded with the file size. Pressing again resets it.",
+ "trigger": "press (plus hover). The button is busy while it runs, start and end are announced in a polite live region, and reduced motion keeps the fills but drops the bob and the rolling surface.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/download-button",
+ "fetched": "2026-12-12",
+ "source_bytes": 12499,
+ "license": "MIT (Md Eftakher)"
+}
