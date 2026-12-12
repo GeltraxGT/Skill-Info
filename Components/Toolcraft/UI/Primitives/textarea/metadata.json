@@ -1,0 +1,27 @@
+{
+ "slug": "textarea",
+ "name": "Textarea",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Textarea, from the starter kit's component templates.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/input-control-style",
+  "../../lib/utils"
+ ],
+ "exports": [
+  "Textarea",
+  "textareaVariants"
+ ],
+ "files": [
+  "textarea.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/textarea",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

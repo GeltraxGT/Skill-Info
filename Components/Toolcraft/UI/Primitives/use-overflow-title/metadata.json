@@ -1,0 +1,29 @@
+{
+ "slug": "use-overflow-title",
+ "name": "Use Overflow Title",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Use Overflow Title, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "./browser-transport",
+  "./use-overflow-title"
+ ],
+ "exports": [
+  "getOverflowTitle",
+  "useOverflowTitle"
+ ],
+ "files": [
+  "use-overflow-title.test.tsx",
+  "use-overflow-title.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/use-overflow-title",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

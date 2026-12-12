@@ -1,0 +1,32 @@
+{
+ "slug": "selection-state",
+ "name": "Selection State",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Selection State, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [],
+ "exports": [
+  "activeSelectedItemClassName",
+  "checkedSelectedItemClassName",
+  "hoverImportantSelectedItemBorderClassName",
+  "hoverImportantSelectedItemSurfaceClassName",
+  "importantSelectedItemBorderClassName",
+  "importantSelectedItemSurfaceClassName",
+  "pressedSelectedItemClassName",
+  "selectedImageOutlineClassName",
+  "selectedItemBorderClassName",
+  "selectedItemSurfaceClassName",
+  "selectedItemTextClassName",
+  "toggleSelectedItemClassName"
+ ],
+ "files": [
+  "selection-state.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/selection-state",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

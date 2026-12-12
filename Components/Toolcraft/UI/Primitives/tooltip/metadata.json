@@ -1,0 +1,29 @@
+{
+ "slug": "tooltip",
+ "name": "Tooltip",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Tooltip, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "./portal-layer-context"
+ ],
+ "exports": [
+  "Tooltip",
+  "TooltipContent",
+  "TooltipProvider",
+  "TooltipTrigger"
+ ],
+ "files": [
+  "tooltip.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/tooltip",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

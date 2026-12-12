@@ -1,0 +1,28 @@
+{
+ "slug": "toggle-group",
+ "name": "Toggle Group",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Toggle Group, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "./toggle"
+ ],
+ "exports": [
+  "ToggleGroup",
+  "ToggleGroupItem"
+ ],
+ "files": [
+  "toggle-group.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/toggle-group",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

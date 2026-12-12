@@ -1,0 +1,28 @@
+{
+ "slug": "toggle",
+ "name": "Toggle",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Toggle, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "./selection-state"
+ ],
+ "exports": [
+  "Toggle",
+  "toggleVariants"
+ ],
+ "files": [
+  "toggle.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/toggle",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

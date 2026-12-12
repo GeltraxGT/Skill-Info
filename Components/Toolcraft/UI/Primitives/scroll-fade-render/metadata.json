@@ -1,0 +1,25 @@
+{
+ "slug": "scroll-fade-render",
+ "name": "Scroll Fade Render",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Scroll Fade Render, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils",
+  "./scroll-fade-types"
+ ],
+ "exports": [
+  "ScrollFadeViewport",
+  "useScrollFadeViewportAttachment"
+ ],
+ "files": [
+  "scroll-fade-render.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/scroll-fade-render",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}
