@@ -1,0 +1,39 @@
+{
+ "slug": "dialog",
+ "name": "Dialog",
+ "category": "Overlays",
+ "platform": "Native",
+ "description": "Modal dialog with a backdrop and footer actions.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../hooks/use-back-handler",
+  "../../hooks/use-direction",
+  "../../primitives/portal",
+  "../../primitives/refs",
+  "../../primitives/scrim",
+  "../../primitives/text",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "Dialog",
+  "DialogContentProps",
+  "DialogFooterProps",
+  "DialogProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/dialog/index.tsx",
+ "source_path": "packages/panelui/src/components/dialog/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

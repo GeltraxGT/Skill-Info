@@ -1,0 +1,43 @@
+{
+ "slug": "avatar",
+ "name": "Avatar",
+ "category": "Media and motion",
+ "platform": "Native",
+ "description": "User image with an initials fallback, a badge overlay, and a stack for a group of them.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "./avatar-group",
+  "./avatar-source"
+ ],
+ "exports": [
+  "AVATAR_GROUP_OVERLAP_RATIO",
+  "AVATAR_SIZE_POINTS",
+  "Avatar",
+  "AvatarBadgeProps",
+  "AvatarGroupCount",
+  "AvatarGroupProps",
+  "AvatarProps",
+  "AvatarSizeName",
+  "avatarGroupCount",
+  "avatarGroupOverlap"
+ ],
+ "files": [
+  "avatar-group.ts",
+  "avatar-source.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/avatar/index.tsx",
+ "source_path": "packages/panelui/src/components/avatar/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

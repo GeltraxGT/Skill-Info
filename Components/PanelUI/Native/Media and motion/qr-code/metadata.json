@@ -1,0 +1,52 @@
+{
+ "slug": "qr-code",
+ "name": "QRCode",
+ "category": "Media and motion",
+ "platform": "Native",
+ "description": "A string a camera can read — framed, titled, or folded away behind a button.",
+ "dependencies": [
+  "react-native",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../popover",
+  "./qr-encode",
+  "./qr-shapes"
+ ],
+ "exports": [
+  "QRCode",
+  "QRCodeActionProps",
+  "QRCodeCanvasProps",
+  "QRCodeCaptionProps",
+  "QRCodeContentProps",
+  "QRCodeDescriptionProps",
+  "QRCodeFrameProps",
+  "QRCodeHeaderProps",
+  "QRCodeLogoProps",
+  "QRCodePanelProps",
+  "QRCodePresentation",
+  "QRCodeProps",
+  "QRCodeSize",
+  "QRCodeTitleProps",
+  "QRCodeTriggerProps",
+  "QRCodeValueProps"
+ ],
+ "files": [
+  "index.tsx",
+  "qr-encode.ts",
+  "qr-shapes.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/qr-code/index.tsx",
+ "source_path": "packages/panelui/src/components/qr-code/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

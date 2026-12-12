@@ -1,0 +1,46 @@
+{
+ "slug": "split-view",
+ "name": "SplitView",
+ "category": "Layout and structure",
+ "platform": "Native",
+ "description": "Two resizable stacked panes that settle on one of a few named heights.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../utils/haptics",
+  "./split-view-lifecycle",
+  "./split-view-math"
+ ],
+ "exports": [
+  "DEFAULT_MIN_HEIGHT",
+  "DEFAULT_SNAP_POINTS",
+  "SplitView",
+  "SplitViewDragAreaProps",
+  "SplitViewHandleProps",
+  "SplitViewPaneProps",
+  "SplitViewProps",
+  "SplitViewVariant",
+  "nearestSnapIndex",
+  "normalizeSnapIndex",
+  "resolveLength",
+  "resolveSnapPoints",
+  "useSplitView"
+ ],
+ "files": [
+  "index.tsx",
+  "split-view-lifecycle.ts",
+  "split-view-math.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/split-view/index.tsx",
+ "source_path": "packages/panelui/src/components/split-view/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

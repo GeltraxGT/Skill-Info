@@ -1,0 +1,29 @@
+{
+ "slug": "scroll-fade",
+ "name": "ScrollFade",
+ "category": "Layout and structure",
+ "platform": "Native",
+ "description": "Fades the edges of a scroll container.",
+ "dependencies": [
+  "expo-linear-gradient",
+  "react-native",
+  "react-native-reanimated",
+  "uniwind"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ScrollFade",
+  "ScrollFadeProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/scroll-fade/index.tsx",
+ "source_path": "packages/panelui/src/components/scroll-fade/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

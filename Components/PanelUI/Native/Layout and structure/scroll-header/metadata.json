@@ -1,0 +1,47 @@
+{
+ "slug": "scroll-header",
+ "name": "ScrollHeader",
+ "category": "Layout and structure",
+ "platform": "Native",
+ "description": "A screen title that hands over to a compact bar as the page scrolls.",
+ "dependencies": [
+  "expo-linear-gradient",
+  "react-native",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/refs",
+  "../../primitives/scrim",
+  "../../primitives/text",
+  "../../primitives/web-deps",
+  "../../theme/use-theme",
+  "../../utils/cn",
+  "./scroll-header-math"
+ ],
+ "exports": [
+  "ScrollHeader",
+  "ScrollHeaderActionsProps",
+  "ScrollHeaderBarProps",
+  "ScrollHeaderCoverProps",
+  "ScrollHeaderLargeProps",
+  "ScrollHeaderMaterial",
+  "ScrollHeaderProps",
+  "ScrollHeaderSlot",
+  "ScrollHeaderSurface"
+ ],
+ "files": [
+  "index.tsx",
+  "scroll-header-math.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/scroll-header/index.tsx",
+ "source_path": "packages/panelui/src/components/scroll-header/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

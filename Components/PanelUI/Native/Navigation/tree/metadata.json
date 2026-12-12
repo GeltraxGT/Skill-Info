@@ -1,0 +1,43 @@
+{
+ "slug": "tree",
+ "name": "Tree",
+ "category": "Navigation",
+ "platform": "Native",
+ "description": "A hierarchy you can open a level at a time.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../primitives/web-deps"
+ ],
+ "exports": [
+  "Tree",
+  "TreeActionsProps",
+  "TreeGroupProps",
+  "TreeIconProps",
+  "TreeIndicatorProps",
+  "TreeItemProps",
+  "TreeProps",
+  "TreeSelectionMode",
+  "TreeSize",
+  "TreeTriggerProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/tree/index.tsx",
+ "source_path": "packages/panelui/src/components/tree/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

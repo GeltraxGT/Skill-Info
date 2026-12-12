@@ -1,0 +1,36 @@
+{
+ "slug": "marquee",
+ "name": "Marquee",
+ "category": "Media and motion",
+ "platform": "Native",
+ "description": "Content that travels across its container on a loop.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../primitives/text",
+  "../../primitives/web-deps",
+  "../../utils/cn",
+  "./marquee-math"
+ ],
+ "exports": [
+  "Marquee",
+  "MarqueeDirection",
+  "MarqueeGroupProps",
+  "MarqueeProps"
+ ],
+ "files": [
+  "index.tsx",
+  "marquee-math.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/marquee/index.tsx",
+ "source_path": "packages/panelui/src/components/marquee/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

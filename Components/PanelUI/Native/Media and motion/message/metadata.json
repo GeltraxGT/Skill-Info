@@ -1,0 +1,43 @@
+{
+ "slug": "message",
+ "name": "Message",
+ "category": "Media and motion",
+ "platform": "Native",
+ "description": "Chat turn with avatar, bubble, header and footer.",
+ "dependencies": [
+  "\n        ",
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "Message",
+  "MessageActionsProps",
+  "MessageAvatarProps",
+  "MessageBubbleContentProps",
+  "MessageBubbleProps",
+  "MessageContentProps",
+  "MessageFooterProps",
+  "MessageGroupProps",
+  "MessageHeaderProps",
+  "MessageProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/message/index.tsx",
+ "source_path": "packages/panelui/src/components/message/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

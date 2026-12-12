@@ -1,0 +1,46 @@
+{
+ "slug": "avatar-cropper",
+ "name": "AvatarCropper",
+ "category": "Media and motion",
+ "platform": "Native",
+ "description": "Frame a photo under a circle, and get that circle back as an image.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../utils/cn",
+  "../button",
+  "./avatar-cropper-math"
+ ],
+ "exports": [
+  "AvatarCropOptions",
+  "AvatarCropResult",
+  "AvatarCropper",
+  "AvatarCropperCanvasProps",
+  "AvatarCropperHandle",
+  "AvatarCropperProps",
+  "AvatarCropperResetProps",
+  "AvatarCropperRotateProps",
+  "AvatarCropperSource",
+  "PickAvatarImageOptions",
+  "hasAvatarCropperExport"
+ ],
+ "files": [
+  "avatar-cropper-math.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/avatar-cropper/index.tsx",
+ "source_path": "packages/panelui/src/components/avatar-cropper/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

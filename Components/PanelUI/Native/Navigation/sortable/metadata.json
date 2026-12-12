@@ -1,0 +1,42 @@
+{
+ "slug": "sortable",
+ "name": "Sortable",
+ "category": "Navigation",
+ "platform": "Native",
+ "description": "A list whose rows can be dragged into a different order.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/web-deps",
+  "../../utils/cn",
+  "../../utils/haptics",
+  "./reorder"
+ ],
+ "exports": [
+  "Sortable",
+  "SortableActivation",
+  "SortableHandleProps",
+  "SortableItemProps",
+  "SortableProps",
+  "SortableReorderDetails",
+  "reorderItems",
+  "useSortableItem"
+ ],
+ "files": [
+  "index.tsx",
+  "reorder.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/sortable/index.tsx",
+ "source_path": "packages/panelui/src/components/sortable/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "tour",
+ "name": "Tour",
+ "category": "Navigation",
+ "platform": "Native",
+ "description": "A walkthrough that introduces a screen one control at a time.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "react-native-svg"
+ ],
+ "internal_imports": [
+  "../../hooks/use-back-handler",
+  "../../icons",
+  "../../primitives/portal",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../button",
+  "./tour-card-measurement"
+ ],
+ "exports": [
+  "Tour",
+  "TourLabels",
+  "TourPlacement",
+  "TourProps",
+  "TourShape",
+  "TourStepProps"
+ ],
+ "files": [
+  "index.tsx",
+  "tour-card-measurement.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/tour/index.tsx",
+ "source_path": "packages/panelui/src/components/tour/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

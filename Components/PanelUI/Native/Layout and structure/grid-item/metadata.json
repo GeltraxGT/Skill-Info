@@ -1,0 +1,40 @@
+{
+ "slug": "grid-item",
+ "name": "GridItem",
+ "category": "Layout and structure",
+ "platform": "Native",
+ "description": "Bento tiles, and the grid that places them.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "GridItem",
+  "GridItemActionsProps",
+  "GridItemBackgroundProps",
+  "GridItemDescriptionProps",
+  "GridItemFooterProps",
+  "GridItemGroupProps",
+  "GridItemMediaProps",
+  "GridItemProps",
+  "GridItemTitleProps",
+  "GridItemValueProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/grid-item/index.tsx",
+ "source_path": "packages/panelui/src/components/grid-item/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

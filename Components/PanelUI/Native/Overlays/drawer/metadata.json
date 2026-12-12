@@ -1,0 +1,48 @@
+{
+ "slug": "drawer",
+ "name": "Drawer",
+ "category": "Overlays",
+ "platform": "Native",
+ "description": "A panel that comes in from an edge of the screen and covers the app until dismissed.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-back-handler",
+  "../../hooks/use-direction",
+  "../../icons",
+  "../../primitives/portal",
+  "../../primitives/scrim",
+  "../../primitives/text",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "Drawer",
+  "DrawerBodyProps",
+  "DrawerCloseProps",
+  "DrawerCloseSide",
+  "DrawerContentProps",
+  "DrawerFooterProps",
+  "DrawerHeaderProps",
+  "DrawerProps",
+  "DrawerSide",
+  "DrawerSize",
+  "DrawerTriggerProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/drawer/index.tsx",
+ "source_path": "packages/panelui/src/components/drawer/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

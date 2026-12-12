@@ -1,0 +1,41 @@
+{
+ "slug": "steps",
+ "name": "Steps",
+ "category": "Navigation",
+ "platform": "Native",
+ "description": "Stepper for multi-step flows.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../spinner",
+  "./steps-trigger"
+ ],
+ "exports": [
+  "StepState",
+  "Steps",
+  "StepsIndicatorProps",
+  "StepsItemProps",
+  "StepsOrientation",
+  "StepsProps",
+  "StepsSeparatorProps",
+  "StepsTriggerProps"
+ ],
+ "files": [
+  "index.tsx",
+  "steps-trigger.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/steps/index.tsx",
+ "source_path": "packages/panelui/src/components/steps/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

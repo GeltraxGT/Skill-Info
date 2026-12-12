@@ -1,0 +1,49 @@
+{
+ "slug": "splitter",
+ "name": "Splitter",
+ "category": "Layout and structure",
+ "platform": "Native",
+ "description": "Panes that share a container, with a seam between them you can drag.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../primitives/web-deps",
+  "../../utils/haptics",
+  "./splitter-math"
+ ],
+ "exports": [
+  "DEFAULT_MAX_SIZE",
+  "DEFAULT_MIN_SIZE",
+  "Splitter",
+  "SplitterConstraint",
+  "SplitterConstraintInput",
+  "SplitterHandleProps",
+  "SplitterOrientation",
+  "SplitterPanelProps",
+  "SplitterProps",
+  "isCollapsed",
+  "layoutOffset",
+  "normalizeConstraint",
+  "panelFloor",
+  "resetLayout",
+  "resizeLayout",
+  "resolveLayout"
+ ],
+ "files": [
+  "index.tsx",
+  "splitter-math.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/splitter/index.tsx",
+ "source_path": "packages/panelui/src/components/splitter/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

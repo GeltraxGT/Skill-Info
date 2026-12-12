@@ -1,0 +1,48 @@
+{
+ "slug": "toast",
+ "name": "Toast",
+ "category": "Overlays",
+ "platform": "Native",
+ "description": "Transient notification queue with swipe to dismiss.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/portal",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../button",
+  "./toast-store"
+ ],
+ "exports": [
+  "Toast",
+  "ToastCloseProps",
+  "ToastHandle",
+  "ToastIndicatorProps",
+  "ToastItem",
+  "ToastPlacement",
+  "ToastProps",
+  "ToastVariant",
+  "ToastViewport",
+  "toast",
+  "useToast"
+ ],
+ "files": [
+  "index.tsx",
+  "toast-store.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/toast/index.tsx",
+ "source_path": "packages/panelui/src/components/toast/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

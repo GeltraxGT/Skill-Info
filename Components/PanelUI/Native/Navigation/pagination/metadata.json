@@ -1,0 +1,46 @@
+{
+ "slug": "pagination",
+ "name": "Pagination",
+ "category": "Navigation",
+ "platform": "Native",
+ "description": "Paged navigation over a long result set.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/haptics"
+ ],
+ "exports": [
+  "Pagination",
+  "PaginationEllipsisProps",
+  "PaginationItemProps",
+  "PaginationItemValue",
+  "PaginationNextProps",
+  "PaginationPreviousProps",
+  "PaginationProps",
+  "PaginationSize",
+  "PaginationStatusProps",
+  "PaginationSummaryProps",
+  "PaginationVariant",
+  "paginationRange"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/pagination/index.tsx",
+ "source_path": "packages/panelui/src/components/pagination/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}
