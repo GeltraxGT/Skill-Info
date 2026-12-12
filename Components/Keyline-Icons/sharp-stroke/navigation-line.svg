@@ -1,0 +1,4 @@
+<!-- NavigationLine (sharp-stroke) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M11.999 7V1M6 22L11.999 9.43L18 22L12 20.24L6 22Z"/>
+</svg>
