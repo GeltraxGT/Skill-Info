@@ -1,0 +1,21 @@
+{
+ "slug": "code-block",
+ "name": "Code Block",
+ "category": "Mockups",
+ "type": "component",
+ "description": "Code panel with tabs, line numbers, highlighted lines and a copy button.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "code-block.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/code-block",
+ "registry": "https://velora.colorlib.com/r/code-block.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.9 KB"
+}

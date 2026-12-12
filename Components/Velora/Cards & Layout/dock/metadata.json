@@ -1,0 +1,21 @@
+{
+ "slug": "dock",
+ "name": "Dock",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "macOS-style dock with cursor magnification.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "dock.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/dock",
+ "registry": "https://velora.colorlib.com/r/dock.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.4 KB"
+}

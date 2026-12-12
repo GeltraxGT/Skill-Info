@@ -1,0 +1,21 @@
+{
+ "slug": "animated-modal",
+ "name": "Animated Modal",
+ "category": "Overlays",
+ "type": "component",
+ "description": "Native dialog whose panel springs in with a tilt over a blurred backdrop.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-modal.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-modal",
+ "registry": "https://velora.colorlib.com/r/animated-modal.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.0 KB"
+}

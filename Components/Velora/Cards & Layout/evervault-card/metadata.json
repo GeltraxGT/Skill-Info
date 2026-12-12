@@ -1,0 +1,19 @@
+{
+ "slug": "evervault-card",
+ "name": "Evervault Card",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Card that reveals shuffling brand-tinted characters through a mask following the pointer.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "evervault-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/evervault-card",
+ "registry": "https://velora.colorlib.com/r/evervault-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.7 KB"
+}

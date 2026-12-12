@@ -1,0 +1,21 @@
+{
+ "slug": "flip-words",
+ "name": "Flip Words",
+ "category": "Text",
+ "type": "component",
+ "description": "Cycles words with a springy blur-flip transition.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "flip-words.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/flip-words",
+ "registry": "https://velora.colorlib.com/r/flip-words.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.9 KB"
+}

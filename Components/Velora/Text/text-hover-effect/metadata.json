@@ -1,0 +1,21 @@
+{
+ "slug": "text-hover-effect",
+ "name": "Text Hover Effect",
+ "category": "Text",
+ "type": "component",
+ "description": "Giant outlined word that draws in, then glows in brand colours under the pointer.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "text-hover-effect.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/text-hover-effect",
+ "registry": "https://velora.colorlib.com/r/text-hover-effect.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.3 KB"
+}

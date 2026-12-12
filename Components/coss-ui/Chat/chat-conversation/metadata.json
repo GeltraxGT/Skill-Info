@@ -1,0 +1,28 @@
+{
+ "slug": "chat-conversation",
+ "name": "Chat Conversation",
+ "category": "Chat",
+ "description": "Chat Conversation \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [],
+ "internal_imports": [
+  "./chat-jump-to-latest-button",
+  "./hooks/use-chat-scroll",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatConversationProps",
+  "ChatConversation"
+ ],
+ "files": [
+  "chat-conversation.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-conversation.tsx",
+ "source_path": "packages/ui/src/chat/chat-conversation.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "image-slider",
+ "name": "Image Slider",
+ "category": "Carousels",
+ "type": "component",
+ "description": "Full-bleed image slider with crossfade-zoom, autoplay, dots, arrows and swipe.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "image-slider.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/image-slider",
+ "registry": "https://velora.colorlib.com/r/image-slider.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.0 KB"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "vanish-input",
+ "name": "Vanish Input",
+ "category": "Forms",
+ "type": "component",
+ "description": "Search field whose placeholder cycles while empty.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "vanish-input.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/vanish-input",
+ "registry": "https://velora.colorlib.com/r/vanish-input.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.6 KB"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "resizable-navbar",
+ "name": "Resizable Navbar",
+ "category": "Navigation",
+ "type": "component",
+ "description": "Full-width navbar that shrinks into a floating, blurred pill once you scroll.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "resizable-navbar.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/resizable-navbar",
+ "registry": "https://velora.colorlib.com/r/resizable-navbar.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.6 KB"
+}

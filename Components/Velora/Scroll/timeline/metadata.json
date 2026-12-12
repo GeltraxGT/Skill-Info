@@ -1,0 +1,21 @@
+{
+ "slug": "timeline",
+ "name": "Timeline",
+ "category": "Scroll",
+ "type": "component",
+ "description": "Vertical timeline with sticky labels and a gradient beam that fills as you scroll.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "timeline.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/timeline",
+ "registry": "https://velora.colorlib.com/r/timeline.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.3 KB"
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "chat-jump-to-latest-button",
+ "name": "Chat Jump To Latest Button",
+ "category": "Chat",
+ "description": "Chat Jump To Latest Button \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatJumpToLatestButtonProps",
+  "ChatJumpToLatestButton"
+ ],
+ "files": [
+  "chat-jump-to-latest-button.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-jump-to-latest-button.tsx",
+ "source_path": "packages/ui/src/chat/chat-jump-to-latest-button.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

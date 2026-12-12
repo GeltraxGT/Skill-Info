@@ -1,0 +1,19 @@
+{
+ "slug": "floating-navbar",
+ "name": "Floating Navbar",
+ "category": "Navigation",
+ "type": "component",
+ "description": "Hides on scroll down, returns the moment you scroll up.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "floating-navbar.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/floating-navbar",
+ "registry": "https://velora.colorlib.com/r/floating-navbar.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

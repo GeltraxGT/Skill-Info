@@ -1,0 +1,21 @@
+{
+ "slug": "tilt-card",
+ "name": "Tilt Card",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "3D perspective tilt that tracks the cursor.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "tilt-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/tilt-card",
+ "registry": "https://velora.colorlib.com/r/tilt-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.7 KB"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "card-stack",
+ "name": "Card Stack",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Deck that shuffles the top card to the back on a timer.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "card-stack.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/card-stack",
+ "registry": "https://velora.colorlib.com/r/card-stack.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

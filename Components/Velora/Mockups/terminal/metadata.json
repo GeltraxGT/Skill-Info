@@ -1,0 +1,21 @@
+{
+ "slug": "terminal",
+ "name": "Terminal",
+ "category": "Mockups",
+ "type": "component",
+ "description": "A terminal window that types its lines in view.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "terminal.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/terminal",
+ "registry": "https://velora.colorlib.com/r/terminal.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.4 KB"
+}

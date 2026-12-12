@@ -1,0 +1,21 @@
+{
+ "slug": "text-reveal",
+ "name": "Text Reveal",
+ "category": "Text",
+ "type": "component",
+ "description": "Word-by-word blur reveal on scroll.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "text-reveal.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/text-reveal",
+ "registry": "https://velora.colorlib.com/r/text-reveal.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.8 KB"
+}

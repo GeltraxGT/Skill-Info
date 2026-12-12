@@ -1,0 +1,21 @@
+{
+ "slug": "smooth-cursor",
+ "name": "Smooth Cursor",
+ "category": "Cursor & Pointer",
+ "type": "component",
+ "description": "Dot-and-ring custom cursor; the ring trails on a spring and grows over links and buttons.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "smooth-cursor.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/smooth-cursor",
+ "registry": "https://velora.colorlib.com/r/smooth-cursor.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.9 KB"
+}

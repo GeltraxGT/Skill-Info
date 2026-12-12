@@ -1,0 +1,19 @@
+{
+ "slug": "logo-cloud",
+ "name": "Logo Cloud",
+ "category": "Social Proof",
+ "type": "component",
+ "description": "Customer logos muted until hovered, so they read as texture.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "logo-cloud.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/logo-cloud",
+ "registry": "https://velora.colorlib.com/r/logo-cloud.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.8 KB"
+}

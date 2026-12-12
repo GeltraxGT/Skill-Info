@@ -1,0 +1,19 @@
+{
+ "slug": "morphing-text",
+ "name": "Morphing Text",
+ "category": "Text",
+ "type": "component",
+ "description": "Blurs one phrase out as the next resolves in.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "morphing-text.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/morphing-text",
+ "registry": "https://velora.colorlib.com/r/morphing-text.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.9 KB"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "iphone-mockup",
+ "name": "iPhone Mockup",
+ "category": "Mockups",
+ "type": "component",
+ "description": "iPhone frame with dynamic island — pure CSS.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "iphone-mockup.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/iphone-mockup",
+ "registry": "https://velora.colorlib.com/r/iphone-mockup.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.6 KB"
+}

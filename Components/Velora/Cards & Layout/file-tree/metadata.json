@@ -1,0 +1,19 @@
+{
+ "slug": "file-tree",
+ "name": "File Tree",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Collapsible tree for documenting project structure.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "file-tree.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/file-tree",
+ "registry": "https://velora.colorlib.com/r/file-tree.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.1 KB"
+}

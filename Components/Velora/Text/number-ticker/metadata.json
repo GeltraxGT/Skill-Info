@@ -1,0 +1,21 @@
+{
+ "slug": "number-ticker",
+ "name": "Number Ticker",
+ "category": "Text",
+ "type": "component",
+ "description": "Springs a number up when it enters the viewport.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "number-ticker.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/number-ticker",
+ "registry": "https://velora.colorlib.com/r/number-ticker.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.9 KB"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "wobble-card",
+ "name": "Wobble Card",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Colored card that drifts toward the pointer, with parallax content and grain.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "wobble-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/wobble-card",
+ "registry": "https://velora.colorlib.com/r/wobble-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.4 KB"
+}

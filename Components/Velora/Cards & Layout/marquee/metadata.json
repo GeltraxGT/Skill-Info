@@ -1,0 +1,43 @@
+{
+ "slug": "marquee",
+ "name": "Marquee",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Seamless scrolling loop — horizontal, vertical, hover-pause.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "marquee.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/marquee",
+ "registry": "https://velora.colorlib.com/r/marquee.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.9 KB",
+ "cssVars": {
+  "theme": {
+   "animate-marquee": "marquee var(--duration, 40s) linear infinite",
+   "animate-marquee-vertical": "marquee-vertical var(--duration, 40s) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes marquee": {
+   "from": {
+    "transform": "translateX(0)"
+   },
+   "to": {
+    "transform": "translateX(calc(-100% - var(--gap)))"
+   }
+  },
+  "@keyframes marquee-vertical": {
+   "from": {
+    "transform": "translateY(0)"
+   },
+   "to": {
+    "transform": "translateY(calc(-100% - var(--gap)))"
+   }
+  }
+ }
+}

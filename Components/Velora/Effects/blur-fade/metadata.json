@@ -1,0 +1,21 @@
+{
+ "slug": "blur-fade",
+ "name": "Blur Fade",
+ "category": "Effects",
+ "type": "component",
+ "description": "The workhorse entrance — blur, fade and drift into view.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "blur-fade.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/blur-fade",
+ "registry": "https://velora.colorlib.com/r/blur-fade.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB"
+}

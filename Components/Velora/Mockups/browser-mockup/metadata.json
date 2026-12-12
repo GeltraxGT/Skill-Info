@@ -1,0 +1,19 @@
+{
+ "slug": "browser-mockup",
+ "name": "Browser Mockup",
+ "category": "Mockups",
+ "type": "component",
+ "description": "Browser window frame for product screenshots.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "browser-mockup.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/browser-mockup",
+ "registry": "https://velora.colorlib.com/r/browser-mockup.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.5 KB"
+}

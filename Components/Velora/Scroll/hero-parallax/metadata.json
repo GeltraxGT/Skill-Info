@@ -1,0 +1,21 @@
+{
+ "slug": "hero-parallax",
+ "name": "Hero Parallax",
+ "category": "Scroll",
+ "type": "component",
+ "description": "Hero copy over three card rows that slide apart as a tilted block flattens.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "hero-parallax.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/hero-parallax",
+ "registry": "https://velora.colorlib.com/r/hero-parallax.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.1 KB"
+}

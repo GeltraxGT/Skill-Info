@@ -1,0 +1,21 @@
+{
+ "slug": "typewriter",
+ "name": "Typewriter",
+ "category": "Text",
+ "type": "component",
+ "description": "Types, holds and deletes through a list of words.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "typewriter.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/typewriter",
+ "registry": "https://velora.colorlib.com/r/typewriter.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.3 KB"
+}

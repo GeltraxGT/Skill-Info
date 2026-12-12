@@ -1,0 +1,21 @@
+{
+ "slug": "layout-grid",
+ "name": "Layout Grid",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Bento grid of image tiles that expand in place to reveal rich content.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "layout-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/layout-grid",
+ "registry": "https://velora.colorlib.com/r/layout-grid.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.3 KB"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "hyper-text",
+ "name": "Hyper Text",
+ "category": "Text",
+ "type": "component",
+ "description": "Scrambles through letters and resolves into the real text.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "hyper-text.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/hyper-text",
+ "registry": "https://velora.colorlib.com/r/hyper-text.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB"
+}

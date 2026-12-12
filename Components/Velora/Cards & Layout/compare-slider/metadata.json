@@ -1,0 +1,19 @@
+{
+ "slug": "compare-slider",
+ "name": "Compare Slider",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Before/after wipe with a keyboard-accessible divider.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "compare-slider.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/compare-slider",
+ "registry": "https://velora.colorlib.com/r/compare-slider.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

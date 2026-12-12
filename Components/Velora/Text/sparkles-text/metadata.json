@@ -1,0 +1,41 @@
+{
+ "slug": "sparkles-text",
+ "name": "Sparkles Text",
+ "category": "Text",
+ "type": "component",
+ "description": "Twinkling stars orbiting your headline.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "sparkles-text.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/sparkles-text",
+ "registry": "https://velora.colorlib.com/r/sparkles-text.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB",
+ "cssVars": {
+  "theme": {
+   "color-brand": "var(--brand)",
+   "color-brand-from": "var(--brand-from)",
+   "color-brand-via": "var(--brand-via)",
+   "color-brand-to": "var(--brand-to)"
+  },
+  "light": {
+   "brand": "oklch(0.546 0.245 263)",
+   "brand-from": "oklch(0.546 0.245 263)",
+   "brand-via": "oklch(0.623 0.214 260)",
+   "brand-to": "oklch(0.685 0.169 237)"
+  },
+  "dark": {
+   "brand": "oklch(0.623 0.214 260)",
+   "brand-from": "oklch(0.623 0.214 260)",
+   "brand-via": "oklch(0.707 0.165 255)",
+   "brand-to": "oklch(0.746 0.16 233)"
+  }
+ }
+}

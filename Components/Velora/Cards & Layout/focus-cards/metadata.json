@@ -1,0 +1,19 @@
+{
+ "slug": "focus-cards",
+ "name": "Focus Cards",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Image grid where the hovered card stays sharp while the others blur and step back.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "focus-cards.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/focus-cards",
+ "registry": "https://velora.colorlib.com/r/focus-cards.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.5 KB"
+}

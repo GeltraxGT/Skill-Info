@@ -1,0 +1,19 @@
+{
+ "slug": "globe",
+ "name": "Globe",
+ "category": "Data & Maps",
+ "type": "component",
+ "description": "Dotted canvas globe with markers, great-circle arcs, drag and keyboard rotation.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "globe.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/globe",
+ "registry": "https://velora.colorlib.com/r/globe.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "5.2 KB"
+}

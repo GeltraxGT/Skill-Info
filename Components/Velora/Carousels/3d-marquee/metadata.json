@@ -1,0 +1,34 @@
+{
+ "slug": "3d-marquee",
+ "name": "3D Marquee",
+ "category": "Carousels",
+ "type": "component",
+ "description": "A tilted 3D grid of images whose columns scroll up and down in an endless loop.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "3d-marquee.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/3d-marquee",
+ "registry": "https://velora.colorlib.com/r/3d-marquee.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.8 KB",
+ "cssVars": {
+  "theme": {
+   "animate-marquee-vertical": "marquee-vertical var(--duration, 40s) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes marquee-vertical": {
+   "from": {
+    "transform": "translateY(0)"
+   },
+   "to": {
+    "transform": "translateY(calc(-100% - var(--gap)))"
+   }
+  }
+ }
+}

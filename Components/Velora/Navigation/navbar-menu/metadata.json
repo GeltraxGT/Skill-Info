@@ -1,0 +1,21 @@
+{
+ "slug": "navbar-menu",
+ "name": "Navbar Menu",
+ "category": "Navigation",
+ "type": "component",
+ "description": "Hover-driven menu whose pill and panel morph between items.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "navbar-menu.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/navbar-menu",
+ "registry": "https://velora.colorlib.com/r/navbar-menu.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.6 KB"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "animated-sidebar",
+ "name": "Animated Sidebar",
+ "category": "Navigation",
+ "type": "component",
+ "description": "Icon rail that expands on hover or focus and turns into a drawer on narrow screens.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-sidebar.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-sidebar",
+ "registry": "https://velora.colorlib.com/r/animated-sidebar.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.9 KB"
+}

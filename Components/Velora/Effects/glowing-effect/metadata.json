@@ -1,0 +1,19 @@
+{
+ "slug": "glowing-effect",
+ "name": "Glowing Effect",
+ "category": "Effects",
+ "type": "component",
+ "description": "Border glow that follows the pointer around a card's edge as it comes near.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "glowing-effect.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/glowing-effect",
+ "registry": "https://velora.colorlib.com/r/glowing-effect.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.8 KB"
+}

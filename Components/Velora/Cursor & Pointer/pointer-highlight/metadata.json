@@ -1,0 +1,21 @@
+{
+ "slug": "pointer-highlight",
+ "name": "Pointer Highlight",
+ "category": "Cursor & Pointer",
+ "type": "component",
+ "description": "Draws an outline around a phrase on scroll, then glides a pointer icon to its corner.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "pointer-highlight.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/pointer-highlight",
+ "registry": "https://velora.colorlib.com/r/pointer-highlight.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

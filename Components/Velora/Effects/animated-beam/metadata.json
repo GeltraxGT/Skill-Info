@@ -1,0 +1,21 @@
+{
+ "slug": "animated-beam",
+ "name": "Animated Beam",
+ "category": "Effects",
+ "type": "component",
+ "description": "Draws an animated connection between any two elements.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-beam.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-beam",
+ "registry": "https://velora.colorlib.com/r/animated-beam.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.5 KB"
+}

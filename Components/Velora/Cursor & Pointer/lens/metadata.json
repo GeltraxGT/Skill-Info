@@ -1,0 +1,19 @@
+{
+ "slug": "lens",
+ "name": "Lens",
+ "category": "Cursor & Pointer",
+ "type": "component",
+ "description": "Circular magnifier that follows the pointer or arrow keys to zoom into an image.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "lens.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/lens",
+ "registry": "https://velora.colorlib.com/r/lens.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.7 KB"
+}

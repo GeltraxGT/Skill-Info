@@ -1,0 +1,19 @@
+{
+ "slug": "world-map",
+ "name": "World Map",
+ "category": "Data & Maps",
+ "type": "component",
+ "description": "Dotted SVG world map with markers, pulsing hubs and animated connection arcs.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "world-map.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/world-map",
+ "registry": "https://velora.colorlib.com/r/world-map.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.8 KB"
+}

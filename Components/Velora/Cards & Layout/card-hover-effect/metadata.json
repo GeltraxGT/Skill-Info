@@ -1,0 +1,21 @@
+{
+ "slug": "card-hover-effect",
+ "name": "Card Hover Effect",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Link-card grid with a highlight that glides to whichever card you hover or focus.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "card-hover-effect.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/card-hover-effect",
+ "registry": "https://velora.colorlib.com/r/card-hover-effect.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.7 KB"
+}

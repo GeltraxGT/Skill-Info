@@ -1,0 +1,34 @@
+{
+ "slug": "orbiting-circles",
+ "name": "Orbiting Circles",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Items evenly distributed on rotating orbital rings.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "orbiting-circles.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/orbiting-circles",
+ "registry": "https://velora.colorlib.com/r/orbiting-circles.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB",
+ "cssVars": {
+  "theme": {
+   "animate-orbit": "orbit calc(var(--duration) * 1s) linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes orbit": {
+   "0%": {
+    "transform": "rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * -1px)) rotate(calc(var(--angle) * -1deg))"
+   },
+   "100%": {
+    "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * -1px)) rotate(calc((var(--angle) * 1deg + 360deg) * -1))"
+   }
+  }
+ }
+}

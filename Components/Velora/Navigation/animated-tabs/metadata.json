@@ -1,0 +1,21 @@
+{
+ "slug": "animated-tabs",
+ "name": "Animated Tabs",
+ "category": "Navigation",
+ "type": "component",
+ "description": "Tabs with a gliding pill and panels stacked like cards that peek behind.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-tabs.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-tabs",
+ "registry": "https://velora.colorlib.com/r/animated-tabs.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.9 KB"
+}

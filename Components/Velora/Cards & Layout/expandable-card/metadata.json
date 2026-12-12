@@ -1,0 +1,21 @@
+{
+ "slug": "expandable-card",
+ "name": "Expandable Card",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Expands into a centred panel with shared-layout transitions.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "expandable-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/expandable-card",
+ "registry": "https://velora.colorlib.com/r/expandable-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.9 KB"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "loaders",
+ "name": "Loaders",
+ "category": "Loaders",
+ "type": "component",
+ "description": "Five tiny CSS loading indicators — dots, pulse, orbit, bars and spinner.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "loaders.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/loaders",
+ "registry": "https://velora.colorlib.com/r/loaders.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.6 KB"
+}

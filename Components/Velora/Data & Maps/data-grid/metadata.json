@@ -1,0 +1,28 @@
+{
+ "slug": "data-grid",
+ "name": "Data Grid",
+ "category": "Data & Maps",
+ "type": "component",
+ "description": "Sortable, searchable, filterable table with selection, column toggles and pagination, built on TanStack Table.",
+ "dependencies": [
+  "@tanstack/react-table@^8.21.3",
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "dropdown-menu",
+  "input",
+  "select",
+  "skeleton",
+  "table"
+ ],
+ "files": [
+  "data-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/data-grid",
+ "registry": "https://velora.colorlib.com/r/data-grid.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "5.4 KB"
+}

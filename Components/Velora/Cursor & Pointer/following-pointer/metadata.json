@@ -1,0 +1,21 @@
+{
+ "slug": "following-pointer",
+ "name": "Following Pointer",
+ "category": "Cursor & Pointer",
+ "type": "component",
+ "description": "Swaps the cursor for an arrow and a name tag that trail the pointer inside a region.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "following-pointer.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/following-pointer",
+ "registry": "https://velora.colorlib.com/r/following-pointer.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.7 KB"
+}

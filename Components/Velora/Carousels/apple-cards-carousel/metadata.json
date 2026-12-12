@@ -1,0 +1,21 @@
+{
+ "slug": "apple-cards-carousel",
+ "name": "Apple Cards Carousel",
+ "category": "Carousels",
+ "type": "component",
+ "description": "Snap-scrolling row of tall image cards that morph into a full modal story.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "apple-cards-carousel.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/apple-cards-carousel",
+ "registry": "https://velora.colorlib.com/r/apple-cards-carousel.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.1 KB"
+}

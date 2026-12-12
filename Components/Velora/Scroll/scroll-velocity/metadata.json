@@ -1,0 +1,21 @@
+{
+ "slug": "scroll-velocity",
+ "name": "Scroll Velocity",
+ "category": "Scroll",
+ "type": "component",
+ "description": "Marquee whose speed and direction follow your scrolling.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "scroll-velocity.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/scroll-velocity",
+ "registry": "https://velora.colorlib.com/r/scroll-velocity.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.4 KB"
+}

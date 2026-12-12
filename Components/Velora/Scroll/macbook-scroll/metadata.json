@@ -1,0 +1,21 @@
+{
+ "slug": "macbook-scroll",
+ "name": "Macbook Scroll",
+ "category": "Scroll",
+ "type": "component",
+ "description": "A CSS-drawn laptop pins in place and opens its lid as the screenshot scales up.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "macbook-scroll.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/macbook-scroll",
+ "registry": "https://velora.colorlib.com/r/macbook-scroll.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.0 KB"
+}

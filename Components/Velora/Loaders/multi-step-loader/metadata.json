@@ -1,0 +1,19 @@
+{
+ "slug": "multi-step-loader",
+ "name": "Multi Step Loader",
+ "category": "Loaders",
+ "type": "component",
+ "description": "Full-screen overlay that ticks through a list of steps, keeping the active one centred.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "multi-step-loader.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/multi-step-loader",
+ "registry": "https://velora.colorlib.com/r/multi-step-loader.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.0 KB"
+}

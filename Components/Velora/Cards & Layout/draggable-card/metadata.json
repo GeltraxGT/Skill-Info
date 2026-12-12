@@ -1,0 +1,21 @@
+{
+ "slug": "draggable-card",
+ "name": "Draggable Card",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Scattered photo cards you can fling around with inertia, tilt and bounds.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "draggable-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/draggable-card",
+ "registry": "https://velora.colorlib.com/r/draggable-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.4 KB"
+}

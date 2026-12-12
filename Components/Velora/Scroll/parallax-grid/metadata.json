@@ -1,0 +1,21 @@
+{
+ "slug": "parallax-grid",
+ "name": "Parallax Grid",
+ "category": "Scroll",
+ "type": "component",
+ "description": "Gallery columns drifting at different rates for depth.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "parallax-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/parallax-grid",
+ "registry": "https://velora.colorlib.com/r/parallax-grid.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.8 KB"
+}

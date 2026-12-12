@@ -1,0 +1,21 @@
+{
+ "slug": "word-rotate",
+ "name": "Word Rotate",
+ "category": "Text",
+ "type": "component",
+ "description": "Swaps a single word on a quiet vertical roll.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "word-rotate.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/word-rotate",
+ "registry": "https://velora.colorlib.com/r/word-rotate.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.9 KB"
+}
