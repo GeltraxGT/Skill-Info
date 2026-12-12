@@ -1,0 +1,33 @@
+{
+  "$version": "1.0",
+  "aliases": {
+    "proto": "@/components/proto",
+    "utils": "@/lib/utils",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "tailwind": {
+    "css": "app/globals.css"
+  },
+  "compose": {
+    "provider": "anthropic",
+    "endpoint": "/api/compose",
+    "catalog": "auto"
+  },
+  "ai": {
+    "mcp": true,
+    "skills": true,
+    "endpoints": {
+      "docs": "https://prototyper-ui.com/docs",
+      "llms": "https://prototyper-ui.com/llms.txt"
+    }
+  },
+  "shadcn": {
+    "extends": false
+  },
+  "theme": {
+    "hue": 250,
+    "chroma": 0.15,
+    "radius": 0.5
+  }
+}

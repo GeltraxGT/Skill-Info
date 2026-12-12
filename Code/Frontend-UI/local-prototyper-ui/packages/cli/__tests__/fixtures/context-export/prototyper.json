@@ -1,0 +1,15 @@
+{
+  "$version": "1.0",
+  "aliases": {
+    "proto": "@/components/proto",
+    "utils": "@/lib/utils",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "tailwind": {
+    "css": "app/globals.css"
+  },
+  "shadcn": {
+    "extends": false
+  }
+}
