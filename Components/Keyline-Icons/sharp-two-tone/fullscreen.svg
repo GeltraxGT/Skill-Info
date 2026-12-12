@@ -1,0 +1,5 @@
+<!-- Fullscreen (sharp-two-tone) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M13 3L21 3L21 11M13.7071 10.2929L20.8243 3.1757" stroke-opacity="0.4"/>
+  <path d="M11 21L3 21L3 13M10.2929 13.7071L3.1757 20.8243"/>
+</svg>
