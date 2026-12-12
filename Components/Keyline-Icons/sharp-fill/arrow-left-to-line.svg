@@ -1,0 +1,4 @@
+<!-- ArrowLeftToLine (sharp-fill) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M23 12H6.941M13.176 4.706L5.754 12L13.176 19.294M2 4V20"/>
+</svg>
