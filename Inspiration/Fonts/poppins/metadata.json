@@ -1,0 +1,729 @@
+{
+ "slug": "poppins",
+ "name": "Poppins",
+ "category": "Sans",
+ "version": "6.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Jonny Pinhorn",
+  "Indian Type Foundry"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Apps",
+  "Corporate",
+  "Poppins",
+  "Broadcast",
+  "Banners"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 740.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/THZOUZ5SF6TWHGJQNJCJ6C77ZRCSC2FW/HNYXBNMUFJZ6BBC5VO6PPE2QFCNCQO3T/INWGKS74L5VTUIW6ADHKODJVPL7JC2FI"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2M4IQEUWOCJWVXR6REJREYFOZ7AH3QRL/P6EISOGWPZ3JKUWUDTRU4KUXLEBFKULX/SGT5SP2PL3AMUTZKK4LYVOPO2JBI7HAG"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/746LFUUAG7V4ACYR4YIZFEUFEWJI3QZI/LGUZ236ABX2OTLKMHI7ROM6LYSJCTL44/FNBG6PUU2GJWTV6NWWOPT2JVN5PUJ4UC"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/H76LDSLUXCVRW3NFQ3ZNZ6W5RZUFJJVT/OI4DG2T5WW7OAUDB4QBJRO44UHXFVORA/LENXCZYHYJGMA4MFKHZWRFG3OS34OJXC"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SC7QJW6HNT3W42YFCVAWB3GI66BMNCKY/Q4ANQB6YZL7K35IAB3IPAE75W7PRJSDF/3HCNXVAKPOHOEI7LK7TGC54FOZT77SNM"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DBX4JBGXRKGWSILQFR3B362YJUABY47Q/4HLNBCNPEJKDRYNGKW2TXDMFSAICHZ6O/GVIYM5ATH5FB3COBZUXB4WAW4QXO6VSQ"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NC2MP33RO4WQTSTEEAWBJLAEXNCNEQVF/7F4U3COKLHQH4WUH3AXPC7N4UELEWJQN/JMWNCAGBH3TLANIVQPVABVAVNV5QERTH"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7LLTLAW3NRWOADG4II2JGKZC6OSEMBQC/EYFXWX77PEMPU645EAWOTG22E375GULW/SSNNTU67MMJH4CSWT443B4KJ7OB4WFHF"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/K4RHKGAGLQZBXEZQT2O2AGSLKJF2E4YC/JRUTXNFPWLFGIEVSSEYOW7EP7TYM3V6A/UCDYLFFGLZRGCFY5GYDYM5LDB52BAR5M"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4HH4RITHYMRL7VREMN2WV2L6LQZKPRWE/ZWMGJ4LKTJ4NT5NKCHS5WLI6CRRRO2SE/OFRM3ATAEVJKZWGG6S4JN4P6SBPN2BLD"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/E6J4GS76KHNRRUWODFCFOX2JRKNRSFVY/3GYVT5S4AH7VMPASDDKOTIPV6P3WJXGI/24R4YOH3G2SFDSTCNHOVGYEX3DMRC3CE"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UIZNW6TUIPHAJY7PGO5Z3D35Q2C3IESY/VMTPLIFREYY73Z7SYHLS2AWXATFX2ZHJ/3Y2FFVDRGJIJT6SO3BLMSB5PFJTFIJG2"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/EOHGWBZYYKO6R4PWP4S2B3FFWHHBEZN6/UWQLMF4AFWLXCJQCFV3WRVYC77KZXPRB/FYG6OCH7XOLUUSZTIZE65ATBZWF623O4"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JQL34MORONR7D7BXOVTX3KBGJGEJQ5BJ/CKUZVY5SFANCFAT7FS3MP6ZL4BMEWCJE/NOLRWF3JBJ434MILPG5RB6R2B4HGRSZB"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GCE3CQJHNQPET5GTQTXRVLUNQRTTGRYD/PW7XXFU476CRE7KBIKF63THLLGCBMQ4S/IX2APREQD7NDYAG5A6YIV4Q2246OG5XH"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ILYTFCIBYFKNUGPGWYAZTJELAKCNDB4J/ZWI5FNCSXZSHCZV63OJRI232MGUFDP4X/NXLZOJGFSJQ6MBNFMQQS5KVIKGSXHCST"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/22GWRXQXMICIWABQXFWKIWZIILKO5JDJ/2BBKMSVLV5CSDOZ7HEEECOTKPOVVJOC3/RNFY4UJD36462ZMGEIC5I7KNE73BPOAU"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2PWH5ACYHQEXIHGDLY5OWYMAC3F65AK5/OD6JOLYDRZZOKZGAPOMF7QEWPC5DTZS6/F5IVXJVPQ2DIFNG5HQZ7NI5VG7P7VDLV"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/DXWQGUHDKBI6OC6VABLBIH32VNWJYNX7/AHNAY7DQAEGE2SZPLPBG5BENKLEA34XN/KYQLPR2735WAT5CT22Y22PYHV3W52QJO"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/YKPJIPSJMXK3FKK4ZVTBAOLRYBXT6SM4/OAPY33V5LB73I2RR3HPJ5UMNTZVAGBDZ/PLYNRGRBH4F76UMPRAV52NSRBJKIMKKH"
+  }
+ ],
+ "description": "<div>Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=poppins@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/poppins",
+ "page_url": "https://www.fontshare.com/fonts/poppins",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/poppins/",
+ "zip_size": 2413872,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Poppins-VariableItalic.ttf",
+   "size": 122892,
+   "sha256": "704aab75101586459435a9e809db7df46444bb96e1ef1eadb8fbe33d672ead66"
+  },
+  {
+   "path": "Fonts/TTF/Poppins-Variable.ttf",
+   "size": 119012,
+   "sha256": "649cf0e9323e16bf51fc3a6a1f05dc27c2163b4a029a9cc13a32be8b34ffcb49"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-BlackItalic.otf",
+   "size": 26984,
+   "sha256": "db531f326e73b2006d80b43789cf8ecccd75db6c3452bd0fc3091cf8e627f498"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Black.otf",
+   "size": 24608,
+   "sha256": "6cf0378f5e0e7323f0132c9f4ac43b5068272c9046dbd52f3b9bd474dea20a4d"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-ExtraBoldItalic.otf",
+   "size": 29736,
+   "sha256": "8c2f760abb5b02f8764bf1b80e6a9acd7e5491f5b483eee9e3dd44bc2fb9f7c8"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-ExtraBold.otf",
+   "size": 27132,
+   "sha256": "9c63eb88ec5ad3a8db6c32eae49f70304d4e7b5267550b01beb038404672a646"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-BoldItalic.otf",
+   "size": 29028,
+   "sha256": "352a35c788f17232384ae80b96fc78e814de0b4321b4062dfb10bdce82bc7964"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Bold.otf",
+   "size": 26664,
+   "sha256": "a63e9a621d6b6ff0f38c6bc22344d58b6c4d14126b5f9f2f35777814c3614566"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-SemiBoldItalic.otf",
+   "size": 29612,
+   "sha256": "2f7ead617a35a5a766e5af8d16c4e0b9d400b7d145ceb456383d2f65afd56683"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-SemiBold.otf",
+   "size": 27064,
+   "sha256": "e522cd11cff1097efcadbdb77a5614e8fb43152f37c8adc5917322cfb87fa48a"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-MediumItalic.otf",
+   "size": 26972,
+   "sha256": "49a63e2e581615fc6419e6202f35debd6289777f7ebbe1f4fa42a42252d6ff26"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Medium.otf",
+   "size": 24656,
+   "sha256": "73eded378e577068c065336b35d6e6154eac2e53dd372eaade4946bf9373653f"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Italic.otf",
+   "size": 28988,
+   "sha256": "5643dad0132e661ccf4fb0851a0c18607d881e45e1bd051088628aa3555f05a5"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Regular.otf",
+   "size": 26576,
+   "sha256": "dbf1546ff1b65702bd4b3df2fe2cbba4344d65b9b15428fb4343d7862ea38848"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-LightItalic.otf",
+   "size": 28876,
+   "sha256": "be6955c4bae35382ff92fe410e32e0c70619d393e387f2e6ed8b9f9e203ffb54"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Light.otf",
+   "size": 26272,
+   "sha256": "ff3c69c682dde4665a02fcaf038e00e1feb0d6110313d6f74b271219596b81a6"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-ExtraLightItalic.otf",
+   "size": 29412,
+   "sha256": "72946cca9e32cb5166eb6a8de3eda74bd1dc2cb2b17d16d31152d2e791bf9c3d"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-ExtraLight.otf",
+   "size": 27064,
+   "sha256": "a038e5b302a10c7ceae7404f4d2786f8b5160e154d0ad4fd98e8090a5d0f1d30"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-ThinItalic.otf",
+   "size": 26308,
+   "sha256": "6fcab0b6975099526ef72e6ae40fce8cacda0317866fe00be580b5ca6dd2342c"
+  },
+  {
+   "path": "Fonts/OTF/Poppins-Thin.otf",
+   "size": 24236,
+   "sha256": "14bbe8340d3807176c89f552380f0bd74f7fd012245863e2745b1bc232b50af1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-VariableItalic.eot",
+   "size": 123108,
+   "sha256": "6dee06be366d6fbe868778af5fcac93fa094c648bf3079b167a057995a6b0cad"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-VariableItalic.woff2",
+   "size": 47224,
+   "sha256": "1498935899603eb435b7c408b3b881935cb7ade3aef262166b4fd98618322e36"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-VariableItalic.woff",
+   "size": 22912,
+   "sha256": "2fa02f22855ed9f2627d567aa34ede87dca711ab04bea4d47f34913446ba04a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-VariableItalic.ttf",
+   "size": 122892,
+   "sha256": "704aab75101586459435a9e809db7df46444bb96e1ef1eadb8fbe33d672ead66"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Variable.eot",
+   "size": 119232,
+   "sha256": "d99c6ad4fab67f90f626f2f9ee954e593741dc9d5a1b6f6543811bc00a5506cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Variable.woff2",
+   "size": 44760,
+   "sha256": "78bfe98d2e922296e5f7ad050b6b8dea5264486fafb8b43c077b964aaa27994b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Variable.woff",
+   "size": 21356,
+   "sha256": "794545f6e0c5d92cb9a446357414f1da730c1603617a92213b065fb03f407a17"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Variable.ttf",
+   "size": 119012,
+   "sha256": "649cf0e9323e16bf51fc3a6a1f05dc27c2163b4a029a9cc13a32be8b34ffcb49"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BlackItalic.eot",
+   "size": 27188,
+   "sha256": "5eb3a9012ece47a1de97ba8eb4acf1a8091146d7edfec08988e9d205dde0b743"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BlackItalic.woff2",
+   "size": 17452,
+   "sha256": "fae3e4d8452b110d6635c6946159377bcd8cd645c520ad452ba0c4940a4d6e0a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BlackItalic.woff",
+   "size": 19884,
+   "sha256": "57ce7d9bd740e36b28a30fa2a735005bd051987d19e427fb1116ee2dcdc56697"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BlackItalic.ttf",
+   "size": 44424,
+   "sha256": "f29621f7a5fd13d32b3452a1f6fd2d05a0fc5f3f2457c6162a72d24648ce0774"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Black.eot",
+   "size": 24800,
+   "sha256": "be248a6c891ecba40829bed88abb992c68b1e07b5fa7a4f6982f41e9d5bdc57a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Black.woff2",
+   "size": 15864,
+   "sha256": "96eb584ca8493cda7e1caf3874af8e77ec22cbc11e78480ead5800c8a2634190"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Black.woff",
+   "size": 18764,
+   "sha256": "ea63a18a7360cfdde54f4cece0741b5e6bab42af1f8616d5ea5efab016e5ffbe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Black.ttf",
+   "size": 41912,
+   "sha256": "ef11d93d6d390729912e748cdae636871633eca7e6db5ab0ff75158009989a61"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBoldItalic.eot",
+   "size": 29956,
+   "sha256": "73e3c4eb03875360c9aaea1e8925b8c462bcf9fbaf23e8d4f03bd2d28e805451"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBoldItalic.woff2",
+   "size": 19512,
+   "sha256": "edcae4070f08dad07e0d4eb9f0510cfbc2cda57a15cead762a90dc0a009769b5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBoldItalic.woff",
+   "size": 21732,
+   "sha256": "e85337651e70371522e6e2b8ec7553720e4c83ea123c9c1faaad2cadacec36ab"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBoldItalic.ttf",
+   "size": 44856,
+   "sha256": "3e62b8d0adbd249ef75bf09da54d516bfac8817f8de8a3087865b2bcb661badb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBold.eot",
+   "size": 27340,
+   "sha256": "b5daf892cffeac901c82de7b0d59f9dce64cd949aab10069dbf34cb625ec940e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBold.woff2",
+   "size": 17564,
+   "sha256": "80934241dd7d12d6c6d7802d766a94b5d9d59b7325ff60231d8ab16068388f8d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBold.woff",
+   "size": 20292,
+   "sha256": "6ef136d4fa58d4ae842f1228202113f843985f9a0f26bb228e9ee62f5964c602"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraBold.ttf",
+   "size": 42152,
+   "sha256": "325cc1674bb7e49d98f548355cc027b0f8e6405eeab431a93406f00cbc596ad0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BoldItalic.eot",
+   "size": 29228,
+   "sha256": "eb67e9cdb91082eb6f40472c904a84feabf4d86ab9c78421cd81d2bc58abc4eb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BoldItalic.woff2",
+   "size": 19120,
+   "sha256": "bef542ea0c7958f552a6e53c774c426a161442fdc68f9f9df9c5cc77481416a0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BoldItalic.woff",
+   "size": 21248,
+   "sha256": "1237e032c3c01fc2322bc1b73cd323dcca2145bc9237062e83e53fa6b78aad1c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-BoldItalic.ttf",
+   "size": 44716,
+   "sha256": "5a45c9e1cf47bdeacf34ee467f95be6620e5a60c3544f1954794bc197ea940ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Bold.eot",
+   "size": 26836,
+   "sha256": "cdd673faf826fc849f44d9ac498676dfcb08974f3c9401a34fb511bb0fda4acb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Bold.woff2",
+   "size": 17028,
+   "sha256": "ca2f92dadf88921331b7420eca3f30ca2db3548dc0d1e17c4f019567e4c9f936"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Bold.woff",
+   "size": 19764,
+   "sha256": "b329cd9b51b5ae2239bcd7e1db3500c215cac0195fe6bd0b6b5a2970694ba724"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Bold.ttf",
+   "size": 41852,
+   "sha256": "32fff03b7277bfe688c20db402fefef69b2043a04dcbc8eb2bd4845d5913e9ae"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBoldItalic.eot",
+   "size": 29828,
+   "sha256": "294d0bcaf7d60111c6cc98374a7a61bdd7f090dfc35c058b1e138d8a95aefa8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBoldItalic.woff2",
+   "size": 19396,
+   "sha256": "ac7fae336f5b66ac60d7786c368ae95fa79ef16659c6168bfcbd06300c5bb07d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBoldItalic.woff",
+   "size": 21592,
+   "sha256": "4f7947f248c850caec73620e577d9512691dd95ffcd7b7c40c34dae059488725"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBoldItalic.ttf",
+   "size": 45052,
+   "sha256": "7af2fb93563a076f09f80ac1abf5e8113edcada69cc5d6a4cf346396689958e6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBold.eot",
+   "size": 27268,
+   "sha256": "4368a9349d672f1655c71f9c4417ffc3b8e80ae5fdb4f0176fb611a118a4e709"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBold.woff2",
+   "size": 17532,
+   "sha256": "843b85e090af68e248d22439659b99b65b2002bbb25ae63d917a93516b5cb365"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBold.woff",
+   "size": 20284,
+   "sha256": "c9b4a2d6889542a8940dae822e6e6d655448ac05b158b49b2cf21371adc4e925"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-SemiBold.ttf",
+   "size": 42272,
+   "sha256": "cae8789c8d5172055a86200a873678b26003cd00f215fc0b1b83360567cb9cb7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-MediumItalic.eot",
+   "size": 27180,
+   "sha256": "92b92a9b704efb166a1f8c67f58918b34de5bef76a8afd80beac7a7b2fae10b8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-MediumItalic.woff2",
+   "size": 17508,
+   "sha256": "44c0f299b0df384c0d2b48965914f5ab5883f3e1dcfc463c4d9039630832989a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-MediumItalic.woff",
+   "size": 19844,
+   "sha256": "c71ecf7ee37019fd5c602e237f0abadca6c2a6f6de4f15756e31e03e8d7a84db"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-MediumItalic.ttf",
+   "size": 45228,
+   "sha256": "39e1654b4a29ad7907ea33a68f6c8c5bbe03d9de477e865a0f19ac92182bbbcd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Medium.eot",
+   "size": 24852,
+   "sha256": "ffb4cd861eee45da015b4c1bfc0b03cbe6fe0c20a78cb7c077062b8384b8fd32"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Medium.woff2",
+   "size": 16004,
+   "sha256": "0090e59d13a4d1984b894e1aa4d0568b481a183f42ee567ae6fde6a2517cfbd3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Medium.woff",
+   "size": 18832,
+   "sha256": "f48986785802b7a24c7d233e102aa4931db8743c3ee742ef3006ea59b0b7ba6c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Medium.ttf",
+   "size": 42328,
+   "sha256": "e0dd97bd01c118358b5c7c3c74109e1c4d972ea6e766adcf27a49baf661b7b09"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Italic.eot",
+   "size": 29168,
+   "sha256": "8bd21c62ec8dcb6f3d11e9a5026d996efaf59ba6b37ab66e7166ce87cba6b0af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Italic.woff2",
+   "size": 19304,
+   "sha256": "a52550f635b3fd49f81fb3aaf4be081303b0d6f13d29c30aca35de361766082d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Italic.woff",
+   "size": 21296,
+   "sha256": "e6c0ca9ee49130ba380cbf9a7f12886363a25d51925c47b4e1426e30b87c524f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Italic.ttf",
+   "size": 45328,
+   "sha256": "737f1953ed5a027cd514fa55e67c9839310849dfa5cd48073ef844dc40aec247"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Regular.eot",
+   "size": 26760,
+   "sha256": "18726512d25aaeaff1e1379ee1aae2527e166fa11efcc1a47bfa6e8da8048830"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Regular.woff2",
+   "size": 17272,
+   "sha256": "e4c7952055abf03df380f49f25cd43c7efcc959ca033e72b6dce9ee85a458a87"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Regular.woff",
+   "size": 19916,
+   "sha256": "e73aa7938fc262a466e7c7538497b57fdbd39a726184d52d063a025a72a3b7e6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Regular.ttf",
+   "size": 42636,
+   "sha256": "93257db02dba93e3735322876f784b8c3770b13b427cdfe6f4c5044dcf6237dd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-LightItalic.eot",
+   "size": 29080,
+   "sha256": "82160b7e44a1e7f787d084b87cef7f24de36fe7d9ff8cbc8520363624d2631d3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-LightItalic.woff2",
+   "size": 19064,
+   "sha256": "aa4b2ef34d999d85b03a474722b10c241cd056b99e35cf984aaea38770bd46c5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-LightItalic.woff",
+   "size": 21208,
+   "sha256": "4f37633fefbb06c1ce4bb688fb7a8ca4311c77ffdec1c093daafb9ee0b39878d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-LightItalic.ttf",
+   "size": 45656,
+   "sha256": "7fb9c3f6d979e75335a3fa889c42493f5d0fd8809b3549acc1e2d32eb8beef95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Light.eot",
+   "size": 26464,
+   "sha256": "1386cb0e2c77c889a1a2787937f6bc9c7acade7bc3c0b14c64d9be9af6ba81db"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Light.woff2",
+   "size": 17188,
+   "sha256": "73a8dada947a1aee75a409f898af8200c30f5617008b5000de69448e70333bdb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Light.woff",
+   "size": 19800,
+   "sha256": "f4790709aabb583b20dd2d070306ee9de2512d9efb3636a15f363321ef441746"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Light.ttf",
+   "size": 42700,
+   "sha256": "3a4ac182ed0c57c4a0efab5bdc6ad8a51099a927a4df553983e2810c014cdf38"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLightItalic.eot",
+   "size": 29636,
+   "sha256": "aaaa0f60362b44f69994fa3cdbaac4483900f694702e7858aecc0173a57c3d2f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLightItalic.woff2",
+   "size": 19308,
+   "sha256": "bc95a59474606d84227f6c24e750c477c6ab5031f47f810a4b8a174524254827"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLightItalic.woff",
+   "size": 21400,
+   "sha256": "906d8423668439b501561893ddb029f9f09eb3078f4e4f55464c84db1b1610b2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLightItalic.ttf",
+   "size": 45936,
+   "sha256": "9dcca7d63e894c99513fd928a57101a154cb5ad64bd9cadcf9a1bccb4a505c38"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLight.eot",
+   "size": 27276,
+   "sha256": "29cae1561eee8d04ff83d2e074ce788e682c736f9c779cfc28dc1a27a34aa2f0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLight.woff2",
+   "size": 17564,
+   "sha256": "a78e44e7a2994f6ed6acb28c773e93c7a08827dc6373938cfa34335839ae0644"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLight.woff",
+   "size": 19976,
+   "sha256": "4824537221bcfe15d4b7bb74b9a888e6c4d4cc1c7ecb023eab776ae6cf41153b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ExtraLight.ttf",
+   "size": 43164,
+   "sha256": "3930eb395c94e4b77a26c93f3c3fe7514fa44965b9bb5184ffb690dc3fa32484"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ThinItalic.eot",
+   "size": 26508,
+   "sha256": "0fb44cd2694727ed96a61dcf733f0b791be0d3062afcaebbd8555b5fe2c6683f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ThinItalic.woff2",
+   "size": 17168,
+   "sha256": "6fdf98846b730f49b3d7fe50a49aa739c25553131555170f1a048feb13a3dc4d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ThinItalic.woff",
+   "size": 19448,
+   "sha256": "7d30ce645e4416bd015fb85834f340b2381b818b1c9f258426f94bed3329bc82"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-ThinItalic.ttf",
+   "size": 45916,
+   "sha256": "8df6214dbdae89cacc7047f242e1963eae7cda06f3a6dd64b943a4bc23c662b5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Thin.eot",
+   "size": 24424,
+   "sha256": "f3976eff749508f7b33f4d4ff005fe90184803be4140e0a4aa0d6983de76a24a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Thin.woff2",
+   "size": 15744,
+   "sha256": "b11e95f81e4557f890da011380e58608cb5943c47e6848c41eeca58a8cb6a8be"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Thin.woff",
+   "size": 18292,
+   "sha256": "e62bd34dc06e2f7ba61736cefa1f45eb1c0524241a4e7f9b08c32707771135b9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Poppins-Thin.ttf",
+   "size": 42928,
+   "sha256": "2ea0d03ee82418fdfbabf90786ba10159f2e8a8d1e718cf2127c8a130294578f"
+  },
+  {
+   "path": "Fonts/WEB/css/poppins.css",
+   "size": 7127,
+   "sha256": "5cc3b5952b3a05b90941da3e3f9be4d04e8e3cdfa88ef87b6da4539940088d65"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1259,
+   "sha256": "6b11d64e3cb2848ef238eaf6c065a858b25b2638d3e8d206c96f0970304b6b1e"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4173,
+   "sha256": "4fb08b4d23948e0ce10a098da5ea4c48aa54c5e23f3d02f52bae7636c78b8e46"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/poppins/"
+}
