@@ -1,0 +1,300 @@
+{
+ "slug": "oswald",
+ "name": "Oswald",
+ "category": "Sans, Display",
+ "version": "4.103",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Vernon Adams",
+  "Kalapi Gajjar",
+  "Cyreal"
+ ],
+ "publisher": null,
+ "tags": [
+  "Compact",
+  "Magazines",
+  "Posters",
+  "Headlines"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 700.0,
+   "range_default": 350.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CGBNFL2OJDWATLUAFGDDFRZWYHXL3EQT/ZVN53ITQO6JKECGPVAL2A7SIRW35WY7S/NUMTPTEYCMINPSCZGI5PBNQTPFSQPYQK"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZOR22KP25PZROQGCRRBKWSE7CVTGAG7E/OZOXPALMJ6GY2TBHHQLNQXL4AJ23GOX4/NJVXI3MMTAZW7PTAXYIMH74NXUYHAFWP"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/PYCLPQS6HZBLJGMCPKBPEXQKWPKQ7OHE/TPDXSFLT6F2DLRHVAQNPEX367ZCFB6CP/OF7M536OVLRNXVSLVYIW3HQVUIUZ56CU"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UYVP6QOYOTHZUSD2QESI7SGUJJDFR5CG/7MQKA3KJYIKEEWMGAVUTITXKM7LENDLO/ZMUCZ2PRQ3LQ3YQOHTCZ7VJCQHAOURPY"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XUKZCD4YXMROH2RFN7AVQI3ZBPZDZBBJ/TICF42Y6EVCHCW6VT7HP2KTG7LYEAL6Y/QJ44H4IY5JEWLICE2IBFYKPCK7EJANPW"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4BEU2H62BE4J563L6WLMVQKHOL2QMEWK/KH4J4NPLOSGQTTA3TD7LQA62CQTZ5NMO/J6GZW3TVVNILH7PYSPMC3JPNPGFXNPSF"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/Q7RBURUGZ5EC7OBKSK45RKXFEI6CPBRB/GNZ65FIIMPIGGEOE7ACSQQSRKZ4G7GT3/2YLAB5LRWA2GNUJL6RF4YS2GXLNGS224"
+  }
+ ],
+ "description": "<div>Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=oswald@1,200,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/oswald",
+ "page_url": "https://www.fontshare.com/fonts/oswald",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/oswald/",
+ "zip_size": 1885784,
+ "formats": {
+  "css": 1,
+  "eot": 7,
+  "md": 1,
+  "otf": 6,
+  "ttf": 8,
+  "txt": 1,
+  "woff": 7,
+  "woff2": 7
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Oswald-Variable.ttf",
+   "size": 172236,
+   "sha256": "055d66915f503f893aeea16e9914864a93618a36a1e18a0c6b6fa95b208f2926"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-Bold.otf",
+   "size": 74156,
+   "sha256": "b51e54cabb60858a66f219c5a5a3a94140f2326a0339b855ac0a6de3ba5779b2"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-SemiBold.otf",
+   "size": 75736,
+   "sha256": "f995ed3d5bf205f4f4c050a8e1e4d09d4df45121f4ae39656d9f6b492169752a"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-Medium.otf",
+   "size": 75000,
+   "sha256": "2fb5e43c2c955bb2840594311db7f374011aaac6fccc1a6c0e7ac05d554a7253"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-Regular.otf",
+   "size": 71500,
+   "sha256": "56358746886dad3721543b814dbf0b38a8ca4840959a418e1f4fce6bc30595ea"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-Light.otf",
+   "size": 74260,
+   "sha256": "eddac7649868e8f7693a6a235777b6a69e48110fdcebbbb40cc26c5bcbf77541"
+  },
+  {
+   "path": "Fonts/OTF/Oswald-ExtraLight.otf",
+   "size": 64440,
+   "sha256": "6d16e498825df207ed6832609d7c7463804fdce7e8dc7572a234013a159c7796"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Variable.eot",
+   "size": 172416,
+   "sha256": "77f7a02d3d7822dbbcd693f2a8e8503a770ad2595c2b1a61b6212ac24b96c2d0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Variable.woff2",
+   "size": 71852,
+   "sha256": "b66fd4731eaea3087b6ad7f231ee7cc8649f2f7c554d542b49e55dfb2af2dfa8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Variable.woff",
+   "size": 49948,
+   "sha256": "4ef7bb710b2f816ea60686faa9ede2406ad13e95a5988eacc939c0e84696d6ff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Variable.ttf",
+   "size": 172236,
+   "sha256": "055d66915f503f893aeea16e9914864a93618a36a1e18a0c6b6fa95b208f2926"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Bold.eot",
+   "size": 74324,
+   "sha256": "b3d104e5be0de0e9ee4394c07dc577ea2583f4a46f089636d0ef534a8b51c110"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Bold.woff2",
+   "size": 37960,
+   "sha256": "49dfac09da7e67d05a6be6b609c85bca7718fc62ad1ca300bf8d9d04203faebe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Bold.woff",
+   "size": 50196,
+   "sha256": "da8c679450595261c8d49084373fef151e8cd36ec00e36fd92ace8439e8fef78"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Bold.ttf",
+   "size": 126728,
+   "sha256": "e0ed0434b7e29bf1f33fd099dd44c57ba492fb111d0be18bb92c3df78fe368f4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-SemiBold.eot",
+   "size": 75936,
+   "sha256": "80301035d3b91d449fb093451812b6069099ea6e3b85ceb7eb9503c681648647"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-SemiBold.woff2",
+   "size": 39680,
+   "sha256": "307dbcdd8b43ebc138e13883278c6e06bd95b9b97d510ae1bf11800692f6f96f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-SemiBold.woff",
+   "size": 51212,
+   "sha256": "edb9bc13975e87de4b02010d80cb901739c659496126342a3832e755c29476f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-SemiBold.ttf",
+   "size": 126988,
+   "sha256": "e2c3245b228f629a08c91428d40b756d30b6499ff616f41ad02c4a2902ae1c43"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Medium.eot",
+   "size": 75192,
+   "sha256": "5252f424bafe5ba09e36048fde201c9982d9f306e4f12b1b1dc236d5c9ed63f6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Medium.woff2",
+   "size": 38960,
+   "sha256": "07fbf1b4c84397a578b2e5dbf96700f05aa578e3514f77a6308e072972c7d8e6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Medium.woff",
+   "size": 50804,
+   "sha256": "19fd01d4745bd7a15c86d895ca1b5ce7fcc1bd2ba46f74a01816efc87020de1c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Medium.ttf",
+   "size": 126424,
+   "sha256": "b85bfcf023fa2fc4b02d78d65233e29eae24020ee49e236a8e4935f772cabbc3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Regular.eot",
+   "size": 71680,
+   "sha256": "2ca1e87cd6df2db5d4c885b957bb41b703e165866d566345248c6301997229ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Regular.woff2",
+   "size": 36556,
+   "sha256": "490662d6c55e49d4f0beb5891f31df6f12491758218fc5b242a99eccb5c1aaeb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Regular.woff",
+   "size": 47792,
+   "sha256": "0afe59e4b35b0bdc5aa57dccbcb4f595c559f5b7deb9c15f455040162f277f3b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Regular.ttf",
+   "size": 127972,
+   "sha256": "48be7b58192bb2defe9b04850275524694cff59e1ff52b703491cc1cdee11e34"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Light.eot",
+   "size": 74448,
+   "sha256": "c16297451c2fa07819c82a010db02bc74388ec9214303c981edd568aa1e29291"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Light.woff2",
+   "size": 38720,
+   "sha256": "e5dfba10dd70e34e00413125c5891021446ff2cd52f42ebeeaddd44c705a5e28"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Light.woff",
+   "size": 49828,
+   "sha256": "173669a36849519e10f3b033dc356a13387b3ecbfc20cc7499ba398888b324b5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-Light.ttf",
+   "size": 127720,
+   "sha256": "0b03d9a044d1bc5c7a2486e1ab0c4c663dda6401617796c5629001180d59a9d4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-ExtraLight.eot",
+   "size": 64648,
+   "sha256": "5fbe1d785cf450a3a676504759133608d576604331a584fab1fdd3e9fcd6082b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-ExtraLight.woff2",
+   "size": 34676,
+   "sha256": "d65eed841d7ba1470d1f0b4057cf850b0b77974d945a9a12cc50cf1bb64eef1b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-ExtraLight.woff",
+   "size": 44828,
+   "sha256": "81d7f12bb7d0b644e6113ad99d5b8049d65048b80d77551c8030aa596d0a6cbe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Oswald-ExtraLight.ttf",
+   "size": 121104,
+   "sha256": "5c5ae3e4257afcc5ef442dfe12a32d566fd11a2dafb2a64d6dd9445d8ce0a41f"
+  },
+  {
+   "path": "Fonts/WEB/css/oswald.css",
+   "size": 2547,
+   "sha256": "db5dcaa02a04a80ab21aa1e37b39806000c4544e5a93a1d4438f5febabbf7042"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 811,
+   "sha256": "a24ead396dbfb41b4b1b1120a6b606e1aea76d106281297e63992e3924a4514b"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4226,
+   "sha256": "89e004d5b6b1db1b272f10c9b107819594663482c35d9b81c265963b1ed13dfe"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/oswald/"
+}

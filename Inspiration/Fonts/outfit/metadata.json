@@ -1,0 +1,399 @@
+{
+ "slug": "outfit",
+ "name": "Outfit",
+ "category": "Sans",
+ "version": "1.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "On Brand Investments Pty Ltd",
+  "Rodrigo Fuenzalida"
+ ],
+ "publisher": null,
+ "tags": [
+  "Screen",
+  "Headline",
+  "Magazines",
+  "Websites",
+  "Packaging"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 180.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZJWRO7FKM5ZBUEHT27BKF46RB7XYPTMZ/ARCHRLRRO3FQFSPFOALQ7MLP3RVYLQIH/MVYF4ESEAKEH43KA4UAEJXCVA2XP4RZO"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2SOW6DHFFHOZ7OB3B22STBMXCS6CR7UC/PZ4A3YANQPM42IB3LN23DRKAOYOKPSN3/5J3FGYGCOVESHURSCE4MPXJ2KRH2E7ER"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HGVZO4W7MOWSOT5FITRR2LXJL4LPEVKA/JGNFYTACJN27RPO2O5AUTRRZD4FNRJPI/W7JHARPQSG6P4YAUJKIMUM6JNAX2RFW3"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RPEPC24XXAVK6EWUOKWQUPTOZQR35AS2/BVWMEQ5ZCLZP2VOXOHXQDCZADXNFBXUF/5REHZLR2B5PQAKMITIQJK6BDK34RDHS4"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YEOHRCKDRRMJG7KXODMRI7H3TDTC7DCR/GSC37XQOTJL5UUXY7GT63Z6TK3GPURF7/3JX43FCBGINLH25MK4NSVCHCDXUSMHUE"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LLL2G3NRT7NQD2GKJUPGXM7TQ2DC6HXX/PW5PSBLUQB3EYD5A5UFT4XOSWCSQOKTH/P65L7VCWZE3ZYHD2XJZ2WDLQCATH7Y3R"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/EUV6IZMPXOYBUY6KFIXKZWM47ESY5XYA/BLW2AGODUKQKRMYEVOEMMPY2ITRKBJIP/OKGWSU2PUNNFKQVFV2XFOSAHRXYREMR2"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/VMAVI5EHLU77KACBXFKSI223A33BYMYT/KGPZSBKAZPJQJIDUI6CQETV3BKZULTEA/H5PDA446U7YOJH5A6HXMFOX33XDBMWB5"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WAAMEHKHJC5RGH5HYZXARMZDOGNO2EWO/IMX7NRNUMJVK7YFRJRZSA3UNPLUBPYIJ/QWBFHLNJNNJC3X2PA4WN6Q2H5G7OG6MX"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/5CUYQY5BTX2W3ZPVRCCCLWNDFRFO4X2Q/4ZFWCKR7SZIG5QK3WRRMPJIO3T4V7P3P/MSBFVUKVELIKYOCZRGPPNF2NPYHTJ4RR"
+  }
+ ],
+ "description": "<div>Outfit is the official typeface for brand automation company <a href=\"https://outfit.io/\">outfit.io</a>.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=outfit@1,100,200,300,400,500,600,700,800,900&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/outfit",
+ "page_url": "https://www.fontshare.com/fonts/outfit",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/outfit/",
+ "zip_size": 1078671,
+ "formats": {
+  "css": 1,
+  "eot": 10,
+  "md": 1,
+  "otf": 9,
+  "ttf": 11,
+  "txt": 1,
+  "woff": 10,
+  "woff2": 10
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Outfit-Variable.ttf",
+   "size": 76868,
+   "sha256": "63bf759fb9d5f96edf6909adbfd3c8e6d44f7d1681064d6065dd2d1d258468e7"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Black.otf",
+   "size": 27780,
+   "sha256": "319d4e1c1c22dc0b916c3502b5c1a143e69923e33f246b4def4418e2c88fe0a1"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-ExtraBold.otf",
+   "size": 28788,
+   "sha256": "34e59a9889a77499f24d9c5d7296aae0d96205d40701c32677a978265c2f9630"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Bold.otf",
+   "size": 28448,
+   "sha256": "843bc060677dbee4a28d822d6f35a0b5d9d71c53d34404a2eccda7737517dfb6"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-SemiBold.otf",
+   "size": 28708,
+   "sha256": "c6dc8070f6739e0e7f32abd1aaa367a893a3746a73d7cf4f379711344d0c9110"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Medium.otf",
+   "size": 27620,
+   "sha256": "aee059743faff60184fc41ff2a032776fe867b81f202fbf3747ecb02ac660d50"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Regular.otf",
+   "size": 28608,
+   "sha256": "fca0ede7b7afbeb5400d0807dca3f7aaa45553b9e0b15f7cf18b9dda8dbdcf9f"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Light.otf",
+   "size": 28404,
+   "sha256": "337f92fb2b40f3ea374088279153d10a1af7194585ff584df485dae0493b3451"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-ExtraLight.otf",
+   "size": 28736,
+   "sha256": "a159068a868ebc5adbd4dfa6b20a52e208501e1b3b1a215f2d8c1155567a2fc1"
+  },
+  {
+   "path": "Fonts/OTF/Outfit-Thin.otf",
+   "size": 27816,
+   "sha256": "6aab3a9229f4f98f462a88a95e1aa23472ee69dab6de7ec2e5f1fd09d8c691e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Variable.eot",
+   "size": 77052,
+   "sha256": "4cece33d7ae0202632a0c527ac31e779c9e91135fb5c304bc10fb7641deea0f3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Variable.woff2",
+   "size": 34796,
+   "sha256": "a8a1fe406bb4b86b02bf3165fa4c2774b706aee8d08204036abe7da02eff719f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Variable.woff",
+   "size": 21132,
+   "sha256": "f9ee42ceecd278783c095e480ed2de1075515e28f1d5a679e48ec8bcc10d8e07"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Variable.ttf",
+   "size": 76868,
+   "sha256": "63bf759fb9d5f96edf6909adbfd3c8e6d44f7d1681064d6065dd2d1d258468e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Black.eot",
+   "size": 27968,
+   "sha256": "d095346ecf5ad72424bd7a22e91a2a7823286473066c7a71f426c4b13fe9da7b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Black.woff2",
+   "size": 15280,
+   "sha256": "6620ff5d4d2d826e7cdd1b3c3d33c60816a0ab8f57c39c5dcf9eb6f64986ff8e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Black.woff",
+   "size": 19500,
+   "sha256": "2cdd229ef9a17cd0b2b4da8f37934731874574d0b2b9ef1cc3afc112fbacadd7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Black.ttf",
+   "size": 37724,
+   "sha256": "ec86fb2f8c00d63004097e3abb04996505ea6a6741fbab3afb4d93aaf897ad57"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraBold.eot",
+   "size": 28992,
+   "sha256": "cd0475794caaa572b5476d0b358ad03ae00effaf2f55225b4491d6c797837278"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraBold.woff2",
+   "size": 16360,
+   "sha256": "c784eee0ff3b0d9413043cb9ccde802b8abcfa7fa538b6e7caaf154f99653ba7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraBold.woff",
+   "size": 20764,
+   "sha256": "6215bc45cc095de4f860c5ffcb9067700d83df02287452bc4ac78b7a3a805688"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraBold.ttf",
+   "size": 38268,
+   "sha256": "cccfe9315d6f17179494e1b2827cfa4fc5de1a4f316cd5d2a913f8c665988524"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Bold.eot",
+   "size": 28616,
+   "sha256": "4ca02c38a6ee0de00f4b6d29ba7ac8220c400b69abd2eb0a54fa5ddab5dd9323"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Bold.woff2",
+   "size": 16192,
+   "sha256": "592c7efe36cbcbd32fc95987c2b04b3d00de964c4566e3f847b81fe0c8998343"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Bold.woff",
+   "size": 20660,
+   "sha256": "f2b05bd540ee499c3bf622e4bcfa8ff8c43dcdb644593b64067c4c0e0fb70407"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Bold.ttf",
+   "size": 38068,
+   "sha256": "99f09b7ee147d0072d47d35a55bbb540bee0e49c764324b1526565251a66d14d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-SemiBold.eot",
+   "size": 28908,
+   "sha256": "8b2c0e6290f5e41005a86c21b7e3443d52263d5530662cf9fea8bde33b20ee11"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-SemiBold.woff2",
+   "size": 16336,
+   "sha256": "b4177c070be9c2c724ba8a9a19dc72d0e9b5a7a3d38efdc9cc22f64f08239e7a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-SemiBold.woff",
+   "size": 20916,
+   "sha256": "e7c9cfa44fd94139e75f6d91d132185297fb8bf44c4d28ba88cb348f0c48eef6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-SemiBold.ttf",
+   "size": 38400,
+   "sha256": "6dc6862911bb4952bc234d3e127e5e85f3bfd8751450bdc6051b0f50b8f2a29f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Medium.eot",
+   "size": 27812,
+   "sha256": "f6a778878c33a7c42ade3e105e3c181c50192c7865641245ef768d81cf0735eb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Medium.woff2",
+   "size": 15568,
+   "sha256": "20aa57a6bc1903671d95910fe386050527373c1ff8b240979410bc6347a68072"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Medium.woff",
+   "size": 19624,
+   "sha256": "2f6edbfbe026f8f9f28c7b7f9ba842198fecb522bf888e7c01c2ac1d0c5b4865"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Medium.ttf",
+   "size": 38356,
+   "sha256": "bf23622f192ebeb88e3692aba57cee46f58521e8d7209895d285bfd3feae9c83"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Regular.eot",
+   "size": 28788,
+   "sha256": "bff93768edb04fcc85ee35e0948fc4fd20bc953267a3f91efe03643f9b885fe8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Regular.woff2",
+   "size": 16544,
+   "sha256": "24db266e04b2d3d9511236ffb739d6558d4090b1f0e9067955fce2647c5d7643"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Regular.woff",
+   "size": 20944,
+   "sha256": "53e1d062a92df647e4ec2b043db4723e0ae36d37d261540e693b79107463da53"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Regular.ttf",
+   "size": 38528,
+   "sha256": "0e20d8aa4d3b69a3b0053111329ddea836d566eb05920cedfe4db54aee3b884d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Light.eot",
+   "size": 28592,
+   "sha256": "75bbf45fd0e848eff89da50e5fac932c064d489750caf495e991fef3f5455ffb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Light.woff2",
+   "size": 16196,
+   "sha256": "01b3ed3ecdca4905034a28c9d921d708fd4459c936673432d8ed3697484ff874"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Light.woff",
+   "size": 20704,
+   "sha256": "fe31fe9e17e2dd3f05d891ff414cb3ba1d932276e09908ad2dd510ff3ae74f23"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Light.ttf",
+   "size": 38668,
+   "sha256": "1fa358e661a7e82d15dda5a51076fdfa673c6764f2ab1d1079bb327bb11ecabb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraLight.eot",
+   "size": 28944,
+   "sha256": "61a99c10d81f0859dc13a220838ff50f0cbf36bcb9f2842998df8cca017c27fe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraLight.woff2",
+   "size": 16420,
+   "sha256": "d71031cb45eee23a6cdfb92a9501c7c860401a2e40332e4c32a862f1a116a709"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraLight.woff",
+   "size": 20784,
+   "sha256": "ab0cf71dd90a76b862bb8626385a45bcebbd592c3ff221da29fcbbed55838322"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-ExtraLight.ttf",
+   "size": 39076,
+   "sha256": "d9cf347a1d6a805626002de0a44e2f7eb53ab05798c1b0c5c5811274053e8c13"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Thin.eot",
+   "size": 28000,
+   "sha256": "2c00fa0aaecc8fab979888c51a3a0c7288aa63d9dc9796842452cc7b684f02dc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Thin.woff2",
+   "size": 15504,
+   "sha256": "30282310b4f931e293138b756c7e0b0c75ce5950d7ea7f8c5cf1254da4a1aa30"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Thin.woff",
+   "size": 19664,
+   "sha256": "71ea5ac2801db7e936c6013b62f36991abd6fd3c0643a4f56c18914ca22a2170"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Outfit-Thin.ttf",
+   "size": 38852,
+   "sha256": "e22d8b0509f3ad7e34efb88dc83fba5b5e1c1c5415c07cf8f94098fcf152238e"
+  },
+  {
+   "path": "Fonts/WEB/css/outfit.css",
+   "size": 3481,
+   "sha256": "3a1a60611ec3ac38a2545b45aa32e60b85b4075ddf14e83d3e95e1fbd2200aae"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 895,
+   "sha256": "509a1a976b14a63690a0cd49245708756b6ea52d78b387de59f4d5c5b6b59097"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4240,
+   "sha256": "ba8f2491251b453b88d5ca08f79a8cc9f3ed6e7672060dec6766bf046275e96b"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/outfit/"
+}
