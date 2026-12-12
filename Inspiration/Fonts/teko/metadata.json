@@ -1,0 +1,264 @@
+{
+ "slug": "teko",
+ "name": "Teko",
+ "category": "Sans",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Manushi Parikh"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Banners",
+  "Headlines",
+  "Credits"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 380.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/W7DDD45MO2CKR5R56PNBLF34C25WIXOY/3S5DIPXON5VMRK5W6PJFZQK4XCRI2OKG/VQTF6ZKMDVZPMLHHU7SEKYL6O62DY34H"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CTFM3XNPXFOUMWHQSWGF2CPT3XRDX64U/ZFKW4ADEPCCMUUZG37MWIK4RASCDZEEE/CG3A6KULZUEXYEDL7DUW2MB7737SR2ZJ"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/EYGIVXHIFKTHIRQMMCZQWCC2PEEAXKLE/4SQIRQNNE7RFGLM26QC5N5RIUMOMRGSG/HTR57LOXIB2KDYBWQHQRRNRG5ITMEISW"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WXNOYRYFH2EHO3LL3ZARCUSZ2IUGNJLM/P2GN72QP6N4OTSP35GBO7MT6BWBQNNBY/EEVLZMTJ3ATDRYDDFBSHLUIQOMOICNJC"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4L24HYGG5MO3KIKOY3JQDYVWMP2FFGKY/DBKZHJK7KFUGWQ6XU33L6RQYSJBRQGEW/PGDLMK64SIV752UBDQ2IIR4R3QAJQ6G7"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/2A6FF6RCUSZVPCOVVSUBPPQYVV6E2EPR/GFYQEM6OOSQYT5U3YTE25XEU7DUL4ZYF/PBW3NTE4FU33NCO3YICSTDME7HU5MKRD"
+  }
+ ],
+ "description": "<div>Teko is an open source typeface created for use in headlines and other display-sized text on screen.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=teko@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/teko",
+ "page_url": "https://www.fontshare.com/fonts/teko",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/teko/",
+ "zip_size": 525530,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Teko-Variable.ttf",
+   "size": 67364,
+   "sha256": "c5bbcc26020034d04f0a22691b8d0f7976b7de1bbfb61929c4b0281d07c23d05"
+  },
+  {
+   "path": "Fonts/OTF/Teko-Bold.otf",
+   "size": 17992,
+   "sha256": "07814027cedcc99fa55957db2e7f32e152e1fea858639cb2fe9e660093b10eb5"
+  },
+  {
+   "path": "Fonts/OTF/Teko-SemiBold.otf",
+   "size": 19764,
+   "sha256": "87026da2fdb27712e1d2837500c8f80a42d25b738393060efaff6fafffa41f75"
+  },
+  {
+   "path": "Fonts/OTF/Teko-Medium.otf",
+   "size": 19584,
+   "sha256": "cce9f52406e96ddd6bbdac721d1afd76ea7784858a08b3bcebfd36953049985e"
+  },
+  {
+   "path": "Fonts/OTF/Teko-Regular.otf",
+   "size": 19280,
+   "sha256": "62d214413aae0bef1bcd50f69f6e96d6e7c1954f42ac7d4068b4b41f9d3ec803"
+  },
+  {
+   "path": "Fonts/OTF/Teko-Light.otf",
+   "size": 16832,
+   "sha256": "a4ba9ac56c6cf483445bccc1de9280d6d8f2609dbb7867de3650ea407f9f0e11"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Variable.eot",
+   "size": 67580,
+   "sha256": "8a78dc20b49e0b46bac3eb0299de89cb7c494e7b7bf00a0365351cf41d10115e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Variable.woff2",
+   "size": 23068,
+   "sha256": "ae07fe1d2ea600862ea395d2ecf89697be6edf99e12582fefc19c224bf627eeb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Variable.woff",
+   "size": 16572,
+   "sha256": "95b40303c751ba289df712ac40b903e5c283d30c533faf1751d3af1eddc12680"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Variable.ttf",
+   "size": 67364,
+   "sha256": "c5bbcc26020034d04f0a22691b8d0f7976b7de1bbfb61929c4b0281d07c23d05"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Bold.eot",
+   "size": 18152,
+   "sha256": "a640130c58f91266d3d1b5d66a2b76ab6966c5418cffdc2c5b73f69031ecc02b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Bold.woff2",
+   "size": 12116,
+   "sha256": "23ec26e97733a9cbc49bab6a9cb15f5283cc5743357a6ab6e5a5f93a456caeda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Bold.woff",
+   "size": 14268,
+   "sha256": "13c092ee0eb0fe09178b4dbcfb4f9ad53b3d43230c64cbab4cc22c04796864a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Bold.ttf",
+   "size": 31964,
+   "sha256": "955400c955b706079f8574b7905b516f165518ab05c5bbca6ff9294606e423c6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-SemiBold.eot",
+   "size": 19956,
+   "sha256": "4848249aac685839725a2d70d6c5e03486a21e1830f2c8a16f7d2884c2bab676"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-SemiBold.woff2",
+   "size": 13484,
+   "sha256": "133806c452dbe00e2af599f5c32bd9d60394d50bfb23895638d0cb6599bab1f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-SemiBold.woff",
+   "size": 15488,
+   "sha256": "224719d4be48675649851c37e0d7d4b198c4fd1b87ed49ad8c594e6e0bea731f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-SemiBold.ttf",
+   "size": 32688,
+   "sha256": "098e7d30867966817bf747d69c354e480e863ab14997bee522b3d5ccb6e54700"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Medium.eot",
+   "size": 19768,
+   "sha256": "ee76e597915c5cf9241ce5e48b2a3ed25644f8d215b96bdaa5aa2a87d97117c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Medium.woff2",
+   "size": 13432,
+   "sha256": "051e519d4a22592f2eb79e79261c5c980b4e5989308dd162b9885732d39b55b9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Medium.woff",
+   "size": 15328,
+   "sha256": "18856fc960698d1ea363dfc12809b0a6974f4b5ae3031de88e8d983e1f4c66d1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Medium.ttf",
+   "size": 33532,
+   "sha256": "6ad96d0bbdc103a2c27a4b78e91cdf5c12225bafaaafc21049cba48adfb4a961"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Regular.eot",
+   "size": 19452,
+   "sha256": "d4e2e37b89ebc3188a3279fd9c7693d06c1c5754ea19c9f8dfa721f88ee535d7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Regular.woff2",
+   "size": 13304,
+   "sha256": "a05dbd11bd8accf440d1eebb32d7550ae325e19d1bbc087ef0002581c88ef988"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Regular.woff",
+   "size": 15172,
+   "sha256": "1ae9fbaa85d6bb74de0710221f151e216f97964b913e40175cb2ae79e3c99704"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Regular.ttf",
+   "size": 33588,
+   "sha256": "989274c54b7f594e75863b5328465fa78fa48221cae67805dbd06f823fefae52"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Light.eot",
+   "size": 17012,
+   "sha256": "13be65abfdfe1231cda394d5cf049ba11e58672921adcc5e0baaed5a00b46b29"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Light.woff2",
+   "size": 11576,
+   "sha256": "6d49c89575c0ab52ac861283287c428712ed065aa5f8f4cf39b0df9e16970de3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Light.woff",
+   "size": 13812,
+   "sha256": "2869cb590a02e6143c107ac24b715ce19e330faaae1333c24c054614031f7f78"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Teko-Light.ttf",
+   "size": 33632,
+   "sha256": "722cfc7d8978897f65f669694b9dadc3ab4d0b2fb22656a5dbb640bcafc38620"
+  },
+  {
+   "path": "Fonts/WEB/css/teko.css",
+   "size": 2135,
+   "sha256": "4a2af2fbaeb18ee960a533f87750bf45b0217168d3b657cd6db459f08b3cc43e"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 757,
+   "sha256": "066684a76ba88950639209260bfa6045c68de708bbcc2166080fb628c02c939d"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4206,
+   "sha256": "939ec47a7093d2b4d283e1406fb9151042657205937c5e3a998e76e0785bd4cb"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/teko/"
+}

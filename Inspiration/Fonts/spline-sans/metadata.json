@@ -1,0 +1,265 @@
+{
+ "slug": "spline-sans",
+ "name": "Spline Sans",
+ "category": "Sans",
+ "version": "1.001",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Eben Sorkin",
+  "Mirko Velimirović"
+ ],
+ "publisher": null,
+ "tags": [
+  "Apps",
+  "workhorse",
+  "Headlines"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 500.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2ZARRAV6I6GOYT3KWQKELGMSK6RKOODI/DEFIAKBYLWATBPPUKVAJSMO5MJCU767X/726SEWPAJOKQ7QJZ7TUZKAKKABL3IBSN"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JS6BLFINJBKRL63KLC4DEWDP5SS44U75/DB7QM3UCDHHQ27Z6JP3ND37AOG2UJRCD/6GXXGWV7H6GFDILIXG6O3VO5YT3LCBJ3"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YKCAVIKHEOUYQR2TWZKRRWDRLQNJDY6U/IV5MXDMKNZE65RKUFF4TGIOQLQUC3PCL/CKYRRHOBS73L54CDJB6M3Q227BPYGRWW"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HCZXXPINU46XYN6HM6CN52UFRP7PKYMO/EZMYKLOKT2X7IFR2JWFJ4EXTESNC5FPY/ET47ZE7EE7PV64QS3FB4TKOB2VMVFFW2"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GYAVYW26W7KJ22KXYKWDHOJVACHM2M4B/7XOUD2SDCWCZTNO6DLGXEIMVGKXKODKF/BIDYWR33G7NBDCZJJRNT4Q2JHUS2KAON"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/46UJ33OYOF5UDCNVXP42THEXVI6VBZQL/KLC5VXCNIMPINEATFNW64JZT4QPZQ7KY/4ULUHWL3GJQTLGSFKOVG73EYRPKPYWAX"
+  }
+ ],
+ "description": "<div>Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=spline-sans@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/spline-sans",
+ "page_url": "https://www.fontshare.com/fonts/spline-sans",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/spline-sans/",
+ "zip_size": 1298559,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/SplineSans-Variable.ttf",
+   "size": 146896,
+   "sha256": "65250939de0ab412d2b2349c9cb85304a5919fc3c5d4e74713a2d8a1f45f2947"
+  },
+  {
+   "path": "Fonts/OTF/SplineSans-Bold.otf",
+   "size": 48776,
+   "sha256": "93fd40124d79f5411bad96b6a38324fcfb0fcccaac9ce5d695297b93e31fe3ac"
+  },
+  {
+   "path": "Fonts/OTF/SplineSans-SemiBold.otf",
+   "size": 52776,
+   "sha256": "09b667cb50957c8eb598fc5fc4eb7d1c9078ee7b47308daffa51dd99e3b9458e"
+  },
+  {
+   "path": "Fonts/OTF/SplineSans-Medium.otf",
+   "size": 52912,
+   "sha256": "c521875f20eec11f1eeb5ef95df8e8b9aba6908dc2c41715ee1c775411054310"
+  },
+  {
+   "path": "Fonts/OTF/SplineSans-Regular.otf",
+   "size": 48072,
+   "sha256": "6e5da18292eb926e0b808ad5b51b01b0038bcc9cdcd3166d1a26620d134e5814"
+  },
+  {
+   "path": "Fonts/OTF/SplineSans-Light.otf",
+   "size": 48904,
+   "sha256": "6d71428d30ccb79987b8d7eb08d0434612f82c10915d2ae105bf7716466453da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Variable.eot",
+   "size": 147096,
+   "sha256": "8960dbf0fadb14ab95d9fef64e44482aaba2abbcd81e48b418cf049665c81a64"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Variable.woff2",
+   "size": 72300,
+   "sha256": "6b71fe81e44d8a6861ba9d50a8cd0487df053997d35c1777dffd375fcc038397"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Variable.woff",
+   "size": 49608,
+   "sha256": "0b91d1a91af23210c625918bdf2f675010903c55d3de208e2c6fad2609c218ea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Variable.ttf",
+   "size": 146896,
+   "sha256": "65250939de0ab412d2b2349c9cb85304a5919fc3c5d4e74713a2d8a1f45f2947"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Bold.eot",
+   "size": 48964,
+   "sha256": "09d411e6aaf6aeded71b023b813e4134d2ca54c5baf77b5f668bd7e15f576709"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Bold.woff2",
+   "size": 27528,
+   "sha256": "4217dabeaf626d894ca4cf245db58def4c85409a30108a0d528b00f137f4dfd7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Bold.woff",
+   "size": 34600,
+   "sha256": "068af2e742502dbefe953b017875bd5b9499561b9990300c7c45114e23cbc5ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Bold.ttf",
+   "size": 81068,
+   "sha256": "536a4025f54421f54b0fa7f70e4d7f6cee70e43fc4bcddc85297a7ac467dec79"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-SemiBold.eot",
+   "size": 52996,
+   "sha256": "c5c08464f522a906938a20ad667017fd4a34bb2df46d3cd9ce1e26655258bb95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-SemiBold.woff2",
+   "size": 29440,
+   "sha256": "5f3a6e20bbaa8d38742badf10634b1e464f29de8d7cd1bd2f4ff29f3df52db62"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-SemiBold.woff",
+   "size": 37000,
+   "sha256": "83275791f849b6263efba0f9b8f9668d9ff58efcbdf4fcc372b1f6734688a3df"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-SemiBold.ttf",
+   "size": 82380,
+   "sha256": "c98fcfe44738ab88592cdd4e51680de68681963333c393129fbd5401bddfd5e5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Medium.eot",
+   "size": 53124,
+   "sha256": "d23d7ae053e3752aa0f1b11568f6af457ed05540802dafea3913d3b6f1d1006f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Medium.woff2",
+   "size": 29260,
+   "sha256": "2a706ca5da4f59e1de91c1b51330516a0694d656b50d1f7017919be98fd6ddf6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Medium.woff",
+   "size": 36572,
+   "sha256": "93747d60156903d6bb2f8f6e8787e0148a86ac78d4b06bb2f4f40f6bd177e7fa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Medium.ttf",
+   "size": 82564,
+   "sha256": "5acf09f16fb23e53107b1543ce5c2aef63f8990e26868d83f0d8c194b349f69f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Regular.eot",
+   "size": 48272,
+   "sha256": "21581d9a3644d97613c80ebfaafe7a22944c146301ea2f38f13d0244932e797d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Regular.woff2",
+   "size": 27208,
+   "sha256": "618e8fc7878ed31a9a6211f684fad27e5fbab69da01952bfa73a30a68a54953b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Regular.woff",
+   "size": 34120,
+   "sha256": "b8a69bafef712a9834ebe828f6b4d9f9a76cdeb0f1fbd329f349a506911d31cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Regular.ttf",
+   "size": 80144,
+   "sha256": "9b2adfe83bc0edf43729e8d9aef300c3ffdeea19a02bb404cb8e80818e8bf031"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Light.eot",
+   "size": 49112,
+   "sha256": "af9414d7b21d7af1c867fcca6a6021d5c22cc40f281b4c0fa4959b5f79aa3fd8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Light.woff2",
+   "size": 27084,
+   "sha256": "e6f87d7d960a1ed8ab3a4558e905f614f43980d9ff5ccef9a4433ac248fa7af6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Light.woff",
+   "size": 34308,
+   "sha256": "dc8a1a83c6afa2ed501aba6c48acfd7b796dc90c72596e2333efecef4fd7e174"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SplineSans-Light.ttf",
+   "size": 82508,
+   "sha256": "06d128d20b0d139ece6e02044d932e638b0cc91c7468bf0e76fc28a0017aa0e7"
+  },
+  {
+   "path": "Fonts/WEB/css/spline-sans.css",
+   "size": 2352,
+   "sha256": "14fc57b0ec6d9b4a8fbc5f9ac4b8e7c26cfb8b93d0f16ebfaf7911331c85b695"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 828,
+   "sha256": "bfb094ab748183805f9f95986405d21a7b04307c127d9e71d4db50b1fa3ceb1c"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4223,
+   "sha256": "ee2d2cee2389ac4f14be6f16e362a6d716d372c1e457f29c458e148af0265e69"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/spline-sans/"
+}
