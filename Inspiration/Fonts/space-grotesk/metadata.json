@@ -1,0 +1,265 @@
+{
+ "slug": "space-grotesk",
+ "name": "Space Grotesk",
+ "category": "Sans",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Florian Karsten"
+ ],
+ "publisher": null,
+ "tags": [
+  "Modern",
+  "Corporate",
+  "Banners",
+  "Apps"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 540.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/VSNXONY2BLKCCCIIFN3QP3P5BXXEA5YH/A2J6XXDN7IS2QQTDF3NMODLJZST4TPB3/FZLOZKW4QKL7ZPKPM3GBO5JS4J3JL2DF"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6DG6HUOGHOB35UGAANBDBVY77OCFNQOA/MX56D7EXTFRCL3EZPNM332VF6D5TDENT/2MGP255ZY2RSFHKW6LNN6W6BWQGC2LUO"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LQZILVYBY2UXBMF3ZGAZKDS2P53HB2G5/XB4XS4AXY7LIGYBYPO7RTAIGNPOSSI7K/V2SN6OQGC3Z2CCFHLOEJRJKQXUTOKEBX"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FOIKAJFLDFRPJ452NHBMMHCNDL4FUUBB/5AC3Y6FTG5H7IECKNZVIR7XI64O5YW5S/OB3CIWMGQGGYEGXRXPOVBXWAH4INE6T4"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GFEQC7SZ2XMFHB2INR6RE24JKHO5JNTS/R2HDHPNP7PMXFG5AIIV7PF3KFELSLGKJ/COAKOVM7H37QQIPEFBZNVR5EL4GEPLQU"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/LLDTU5IBGILM4TSXOAMDTWNJV35KBJWC/LYWYE3G3V5JOPYD3OWV4MDZKNYGJZ4DA/XJLULP2KEJI5ZCOQKN5ZUVKPBUCWRA4C"
+  }
+ ],
+ "description": "<div>Space Grotesk is a proportional sans-serif typeface variant based on <a href=\"https://www.colophon-foundry.org/\">Colophon Foundry's</a> fixed-width <a href=\"https://github.com/googlefonts/spacemono\">Space Mono</a> family (2016).",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=space-grotesk@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/space-grotesk",
+ "page_url": "https://www.fontshare.com/fonts/space-grotesk",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/space-grotesk/",
+ "zip_size": 1622458,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/SpaceGrotesk-Variable.ttf",
+   "size": 243512,
+   "sha256": "76a671a02c013c1d6dc26c6f7bff17596e23e9b9bcc116618f8ad8389cffe627"
+  },
+  {
+   "path": "Fonts/OTF/SpaceGrotesk-Bold.otf",
+   "size": 76152,
+   "sha256": "5ff543f2c1945ebfa24a49c593bafa7f31b8f6531d0e3bfd8e8c54384da48bdd"
+  },
+  {
+   "path": "Fonts/OTF/SpaceGrotesk-SemiBold.otf",
+   "size": 79856,
+   "sha256": "179b1d9c494d810f2496521029cf22110e9a204fd783fcac0cc0ceaad1391c1c"
+  },
+  {
+   "path": "Fonts/OTF/SpaceGrotesk-Medium.otf",
+   "size": 77656,
+   "sha256": "935db4409ad6ed070e0542633a28ad3af46c4b55e918cd312fb4e2fbccc92cf4"
+  },
+  {
+   "path": "Fonts/OTF/SpaceGrotesk-Regular.otf",
+   "size": 79896,
+   "sha256": "43b0d4b4d3cd5abc3a6c9a2194e62e4af4decadffdbab5b05fa4d88bf8e24eef"
+  },
+  {
+   "path": "Fonts/OTF/SpaceGrotesk-Light.otf",
+   "size": 75836,
+   "sha256": "8b9f7869eab5a2620032ebed3648fd15ef5c9f74fd6c184d47446f781d159e81"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Variable.eot",
+   "size": 243764,
+   "sha256": "312e87f05eca9dc02a836e5414f15d078017fb9bb6c64f4916f1c0d7f57a76c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Variable.woff2",
+   "size": 59700,
+   "sha256": "3874f67f3fd5ff747b113a950147e63c8a6afe59c61388ed430ec4f542c2789d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Variable.woff",
+   "size": 51844,
+   "sha256": "a995ed91c9dca659ad034950dd0630da8f20fe042472191daee1870addb42115"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Variable.ttf",
+   "size": 243512,
+   "sha256": "76a671a02c013c1d6dc26c6f7bff17596e23e9b9bcc116618f8ad8389cffe627"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Bold.eot",
+   "size": 76348,
+   "sha256": "df2918410c06e68c47c84145596c9183a0b06646a95bb53155110cf9088123ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Bold.woff2",
+   "size": 35584,
+   "sha256": "355c4b0328ffe7a2e1ea98398cf548d081bbf175d9e2f2d806a1cea32549f323"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Bold.woff",
+   "size": 43640,
+   "sha256": "bf996ab5242bb97a7320a229d090afc414b43636566bc43ddf1ef93d263fa40c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Bold.ttf",
+   "size": 140452,
+   "sha256": "42c2abe5fddba9a6da76fabab653246fcf48daa3ae3fc6251e61f8215fdda006"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-SemiBold.eot",
+   "size": 80084,
+   "sha256": "7e085b9eb84acd7219cd442566edcc1040777ccdc305b09fb3a92dbd81891c72"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-SemiBold.woff2",
+   "size": 38904,
+   "sha256": "02c7b1c90b161303269b49b4dda30e39206f99eee6a02ec21b376b310e69b19f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-SemiBold.woff",
+   "size": 47060,
+   "sha256": "75ce921069a265fbb1e98b2dc22960c37b26f8097cb93727966ebedf2991a21a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-SemiBold.ttf",
+   "size": 141508,
+   "sha256": "bf3418f8ab02be51ee47cb80a526fc9da42a03bde4292797d3d592e01ffa8b1b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Medium.eot",
+   "size": 77876,
+   "sha256": "5b4e30f90589c7af54dd5f1ca04919f1f465a16d14e2f6067c5aea5193675b7a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Medium.woff2",
+   "size": 37516,
+   "sha256": "f6fd6a6966129f00b3474a7579cc95e5575824c480ec8b930cd0bf9fd722d379"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Medium.woff",
+   "size": 45792,
+   "sha256": "91aaa84bbdf079287900f3016384948329af7efc61ef699649a2444fe340540d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Medium.ttf",
+   "size": 141520,
+   "sha256": "5ac7805812bc1ab17c7c8483f1665a52eefe54e3cefaf991ee0ba587d1f8ffff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Regular.eot",
+   "size": 80104,
+   "sha256": "298911d32e0efd4ab297b34cde78aff06d3b042d1121d3f5ce76988f6db7c23e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Regular.woff2",
+   "size": 39028,
+   "sha256": "b3451ee4882242c2c34ce70af304733310ecf0f7c15747b6ccf9dac4b3069136"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Regular.woff",
+   "size": 47092,
+   "sha256": "553ffe7c40026890cf94f1614068ce46bda550bb8a2244433928be4637994241"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Regular.ttf",
+   "size": 142024,
+   "sha256": "77152b2ff1e6420ee7e27fa95ea2491a86f91b7c35ed71521fa16c16ef8aa010"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Light.eot",
+   "size": 76052,
+   "sha256": "e9df730267515d13f5f3e76d8bc06a43a0bac8321f6a2f4fe9782004bf536bbe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Light.woff2",
+   "size": 36064,
+   "sha256": "86edfd50ad3574d8ac72586908bd97128182feeea02b2252bd160239b9aa9c17"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Light.woff",
+   "size": 43780,
+   "sha256": "eeb4c721cd3a4f587897cc45ebc1543bdf9ea683892b06090d47253f3540cd9e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/SpaceGrotesk-Light.ttf",
+   "size": 141032,
+   "sha256": "0a2228ffe3b2e63e97239e1386f83839f4eb55afd42477192e3c6687b196e05d"
+  },
+  {
+   "path": "Fonts/WEB/css/space-grotesk.css",
+   "size": 2400,
+   "sha256": "a47b3952f92c6aab3b69a401605484432011dc1bc4064fe138855d9542e136d5"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 850,
+   "sha256": "62f52342712c8cc24e8c0901c002e042214c2b4b55db5abc00a41676fabb05ad"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4216,
+   "sha256": "5134a4aedeef9cf7db7aa28babceaf4f3c89ca3ef5b556d4c701acfd2b402437"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/space-grotesk/"
+}

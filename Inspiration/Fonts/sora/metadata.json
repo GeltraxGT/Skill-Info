@@ -1,0 +1,662 @@
+{
+ "slug": "sora",
+ "name": "Sora",
+ "category": "Sans",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Jonathan Barnbrook",
+  "Julián Moncada"
+ ],
+ "publisher": null,
+ "tags": [
+  "Legible",
+  "Logotype",
+  "Websites",
+  "Products"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 800.0,
+   "range_default": 520.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5GEIVEALDZLZ3IDOL7RXBQAAQCRQVNL7/NJCRGNPK5OHZBKO77MGV3BZRMHS2NSWO/ON3D4TO4RODYPXXVC6UMBH6EMM2QEN4R"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BY7CSVKWXPJIHNLBVH6WCBSJSYLJ32VL/JKXLTV7PGYXSEPQ724ENUVVXDRFFY2LO/A7G6YGATNPEXCGUPDPRRUWF7MCU7VWFI"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MXK4DUZ4HAURBXCVVNTSP6NKJ2M4YFKL/WKIILMXARZRIBJ5B4H5IYPIGWODOUBCO/Z72ZC4OTOQSFPKGXSDNAKYP22Q3Q5NM2"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DI5WGOVLGZ4JCBIDJ2T4DT23ST2TAEXW/BF5JGWHTYNTV2CSZKX3YP5OXYQP4DE5K/GT5PNJ7MC5QGAGEA3IXXX4NYJQUE5SIA"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RQNAS2PYEQW2XYBN4FVPGPE4NPGUNIHT/CH2HPQRKNZPSVXOMHBVWSBUNDK7GGI6B/LGGBMNVYFCEE4PBKR77UV5QOESITBLZC"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/W4RY7ZU26BQUCEFDPR4CL3YDHJEB2PXS/23JUYY5G3OFHZPATPPB7TRSLOTNNYGB6/EF2JFYL5FHE6OLKTYDM6EU4EOVNDHNOJ"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XR5REPALAPN54FEEIVU4Z7ZE3Z5TYAXV/ZVSCLT36TMKD3NSNAKQISILPVOHE4VFU/NTHDIHEFNRRDAFXF6EKGHNYZ4FA3VMWE"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7XRMVNAM3ZG4JEOSS5ZCC4RGBVZURIVX/2DA4FFIXTHA3AMRNPBF34MQKAL74S6Q4/SHCEFA7WWZADWWHDSJZZ2M2R4Z6LTAWX"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SJWETCERZXVLDCL4K6NJGS3H7NAV5YTM/F5EBUUP2RO5CM2W74SL4R7M6IUX4GDPL/OAO3FLMO5KOXWLXSTUJGS4EGOYFMSDQ3"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5BMPU6GV6LOBIPBWHNC6IG3FMUNT6CGX/4QCDZ3VZ42H4ADXXDQZEDEBAYGH324MN/6R5O4NUMV3KV7EQ4WCQAB7FGLKVN5SCW"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GLVBSLTLGSCYENHQZEZZBTPERIGASIAQ/CT5J6DRJRGN4DH5H6MRQDPOBOI4XDORK/ECOUY4IVDS6VGQYSST232TDR3EZRRMCW"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ASFGCOYEHARCP24ORH6UVUJ25DYL3IAO/6ZQB72YF6O4TBKRA2UW2G777E4GCZCAH/52D4WKNUZOO654KEXOLWKBWXLPNYTTU5"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/O6APDGOOI6KPTOYLMG2WT7AMVFBAEQQ2/YA4HXMMXHUGDD7BGRS5L5DM7AVKBZQ5D/BB6C7YWXOMIC6G7LPBRQNIGD2FKV5DQB"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/PWVVF4DQKI6RDWWIV2CZRSEEK2QLO253/LTCJDNALIL47LGXZ4DEZIAUJXHVCCYEV/UFYKCUM5A2KFQ5SWUWLYKBUQT26DDAI4"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IROOBKNKIIOJFIZNAKLMNWBMPTDRIFCT/WGIWF72OEHPTAWLXWCHXW5RU2OUPSEZF/GIKLZNBPSV72D7MCPBP7XCDQQSW2G57C"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CUZ5ZOGKVCXD4I2DM6U42VR6WUAMREHS/FF3INGYRAIXTEUUKRJ7I3RP5FWHITZBU/UXVF3N2ZTDTVOYELAEOT76DV7FCSLE5X"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/5SAXTJYI4XD3Z66CFW6G5LR33KVGTM5T/GQBBAK2REMCX3BW6VDN5D3U64P37QBSQ/QWRDVCJAP7EYML2HV4WVCQBCG3PHZVDO"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/2AGXGF3WG3UA5AQJOZW4GNP7MRQBMOVU/MYQK6RM5RNMC622DW6PCU2PNOP5SB5HI/GT7SRCLZSH5VNGZQ3WTBMC56CWTUBAWZ"
+  }
+ ],
+ "description": "<div>SORA is a typeface family commissioned for the <a href=\"https://sora.org/\">SORA</a> decentralised autonomous economy as a custom solution for branding and interface design.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=sora@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/sora",
+ "page_url": "https://www.fontshare.com/fonts/sora",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/sora/",
+ "zip_size": 3032429,
+ "formats": {
+  "css": 1,
+  "eot": 18,
+  "md": 1,
+  "otf": 16,
+  "ttf": 20,
+  "txt": 1,
+  "woff": 18,
+  "woff2": 18
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Sora-VariableItalic.ttf",
+   "size": 143252,
+   "sha256": "2973c23c5f92793cc517f466177ba3ea49261677005b990d2876d5129823d86d"
+  },
+  {
+   "path": "Fonts/TTF/Sora-Variable.ttf",
+   "size": 164584,
+   "sha256": "9a60e28f64b3456524cc6b7bec29fe60f22c8f0d40b26090599f56ca3bd52934"
+  },
+  {
+   "path": "Fonts/OTF/Sora-ExtraBoldItalic.otf",
+   "size": 36972,
+   "sha256": "dd9a99efd89fdbcf29da20b567b8e0fce2282ab27f73987dba9833598d18ebff"
+  },
+  {
+   "path": "Fonts/OTF/Sora-ExtraBold.otf",
+   "size": 47296,
+   "sha256": "e2c13f1913dc41085687fc39385236e1f1685b52174926232a21c77c5ffecd4c"
+  },
+  {
+   "path": "Fonts/OTF/Sora-BoldItalic.otf",
+   "size": 39420,
+   "sha256": "9c2f356877026a39374e37e54b9da68ffbfe44d27442c72f7e44c1a0f1edba4c"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Bold.otf",
+   "size": 49148,
+   "sha256": "e0531178a5d9197f2a2e9f02685711f1c9b8c089f5a535570f0067a0aba39845"
+  },
+  {
+   "path": "Fonts/OTF/Sora-SemiBoldItalic.otf",
+   "size": 38716,
+   "sha256": "b8928df88b6589e311b930045f1b7c860f259b93e519d9652a0625bccb998c77"
+  },
+  {
+   "path": "Fonts/OTF/Sora-SemiBold.otf",
+   "size": 48164,
+   "sha256": "0e7798678edc05c40c05641a2140f5ad850d4a0740716f4e2d69445132a897ae"
+  },
+  {
+   "path": "Fonts/OTF/Sora-MediumItalic.otf",
+   "size": 39320,
+   "sha256": "0ea0a89e04f3bf2fb8daa3290ffcb5cf710649e89ba4e6976fc0b7e5e9b007b5"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Medium.otf",
+   "size": 49112,
+   "sha256": "e90969df82ed815a3fe3d01a77ba168e6e1dcf635e2eafb204b83677395aaa11"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Italic.otf",
+   "size": 36520,
+   "sha256": "a6480faabec1ffbf7627cf7d0d855dcee9e43b897a073d6a9fac3b1ec6d98bfa"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Regular.otf",
+   "size": 46872,
+   "sha256": "787e765f2d1c7eb0a64e375736b593429df3ea98cee1eff0082e5ca094a09a0d"
+  },
+  {
+   "path": "Fonts/OTF/Sora-LightItalic.otf",
+   "size": 39256,
+   "sha256": "c663c51c1b5bb2dec0a32380ff2f70466855bf817ea3458701c2a0dbc57da542"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Light.otf",
+   "size": 48484,
+   "sha256": "570d10f8aa84201d5ade5c4af381c0f2b7976073d75931e2d8f84787b73394be"
+  },
+  {
+   "path": "Fonts/OTF/Sora-ExtraLightItalic.otf",
+   "size": 39796,
+   "sha256": "0c74996e25c17d2d55ea014388aeddcf7854e2857e88c1cfe50e7c1476d49324"
+  },
+  {
+   "path": "Fonts/OTF/Sora-ExtraLight.otf",
+   "size": 48772,
+   "sha256": "9e50a2e8d3f0306cdcf18505ac8bf03f041ff5485e5c3d56e74c9c7c645bd14b"
+  },
+  {
+   "path": "Fonts/OTF/Sora-ThinItalic.otf",
+   "size": 36936,
+   "sha256": "89e350247e3f675928ef0914867f89d7c68196c390077adddbe91b2c64a7cc26"
+  },
+  {
+   "path": "Fonts/OTF/Sora-Thin.otf",
+   "size": 47108,
+   "sha256": "7cb7498293141f0de1ff5aeb84f8592b7e7b6428ee8aac08024e97d04ab33189"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-VariableItalic.eot",
+   "size": 143472,
+   "sha256": "cddeafbdff7e6c16fec19a14ddb390be7d42d53d53e80cd82607df8481396445"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-VariableItalic.woff2",
+   "size": 52560,
+   "sha256": "46914f5cc36d942015ae59a361f3460094506ca8b744536296ea0b4213aa600a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-VariableItalic.woff",
+   "size": 29944,
+   "sha256": "9e3c9fe2db7b4cfa4f931e6db0ef4c8cab3bae83687e0ca5f6c7f6ca28567d3f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-VariableItalic.ttf",
+   "size": 143252,
+   "sha256": "2973c23c5f92793cc517f466177ba3ea49261677005b990d2876d5129823d86d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Variable.eot",
+   "size": 164792,
+   "sha256": "c194e1b7cdc55ed7aa7b3fdfd646e338a25281de6c17ee57406f80c2acf70d31"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Variable.woff2",
+   "size": 55932,
+   "sha256": "d1df497ac5e957509f558e85c477c4163d7cc8234a490623b396a22020135831"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Variable.woff",
+   "size": 35196,
+   "sha256": "99d6062413e9eb3b2d078d2c3d870571b283ff36a7d3f5fd57153da382bb3d27"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Variable.ttf",
+   "size": 164584,
+   "sha256": "9a60e28f64b3456524cc6b7bec29fe60f22c8f0d40b26090599f56ca3bd52934"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBoldItalic.eot",
+   "size": 37196,
+   "sha256": "88df835447c69bf39238ab803348d609bb4178d2ad46f9d30d19759c74bde16b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBoldItalic.woff2",
+   "size": 22448,
+   "sha256": "4842d91a7da2a1d8bda02f476bd014f6e03403bdc438a85908ecd7d949980acc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBoldItalic.woff",
+   "size": 25996,
+   "sha256": "f9fc48fa3251b9b54de05cf9e7542fec6848a66cf39116745db25a4f37dbb7e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBoldItalic.ttf",
+   "size": 60740,
+   "sha256": "c164ee80f68326ea24045726393c2cd7e3df0837de0a20760b2d3bc1a7d0d35c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBold.eot",
+   "size": 47492,
+   "sha256": "2bc32f04668bf37ab459aedd832627c167ce8cc846199397c5b3eee15c6e5065"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBold.woff2",
+   "size": 24628,
+   "sha256": "7bb48421322517739e27a2cf8d766d332c2a9ff398b8ac57aa1ee9957785d457"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBold.woff",
+   "size": 30840,
+   "sha256": "c10a78362487a953814167cd959f80c046d2b904956339b88c936ee368cb64ea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraBold.ttf",
+   "size": 71072,
+   "sha256": "4dc26c3e156de77cf73df26c888795c6dec3d7767b1c65f7f6c110b919c84675"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-BoldItalic.eot",
+   "size": 39608,
+   "sha256": "e70d02e47979de26bdfe61e609ac559becf3cfb7bb5aa99f66b213bd4874a1d3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-BoldItalic.woff2",
+   "size": 24876,
+   "sha256": "d4bc5852c53eb423b67097db7542ef3af842b054d47e777827c4d617f990afef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-BoldItalic.woff",
+   "size": 28112,
+   "sha256": "e7bba72f59fed5f2acf45147279486e1cd0e1da4bbd7074b67733860897c62a1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-BoldItalic.ttf",
+   "size": 60932,
+   "sha256": "b689e3c553763d011009f21c4f2ecef44dba9d167f342cbd76eacbe26a67eede"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Bold.eot",
+   "size": 49308,
+   "sha256": "026a90847ab17672ac9f58a6b479bfdc4596effce38e0d56bf1540dd14a02566"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Bold.woff2",
+   "size": 26344,
+   "sha256": "5ba60697be40accfb314a04cc978f29f977a3dc4b640dc06a63307196c29b114"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Bold.woff",
+   "size": 32608,
+   "sha256": "f657ac5f6fb8468c050d36e79686c172c97a5fb1c00fa7ef828cb1d0a47a7331"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Bold.ttf",
+   "size": 71464,
+   "sha256": "43a8920281d236480f0d9a21d7819e2065ba7eb0b573bfc6ef81c7337b087ad3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBoldItalic.eot",
+   "size": 38936,
+   "sha256": "88f021dd277a395e786d2213dcc980bb34b142e63b5961689cc3e22d9ac46e4e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBoldItalic.woff2",
+   "size": 24008,
+   "sha256": "9d24a3e0d5e0fced85ffd5b59c5c465beb5f2f455bfdda3284ddc1a32a97d036"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBoldItalic.woff",
+   "size": 27312,
+   "sha256": "ec472cd95f8e243f17ce149b844ea5f86168f7cf44fc60f5479a10df9e38fa0b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBoldItalic.ttf",
+   "size": 61144,
+   "sha256": "1b0f431d51375d820d0666ae8115032b27e2db2a6af45857190b2f571a465be2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBold.eot",
+   "size": 48356,
+   "sha256": "cc67cf58a1baa42f7c92e5e253b298ad29188fe8c5e7152c10c12c154e069846"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBold.woff2",
+   "size": 25560,
+   "sha256": "25ee57eeebd4c829e1f94ea3365d722d1f1bc4d715ce26996e0503cda9f3dca4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBold.woff",
+   "size": 31924,
+   "sha256": "8d9f5d348af74cacd15b550e61485349d4231e2edd7a635eda54aca4040f9f03"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-SemiBold.ttf",
+   "size": 71896,
+   "sha256": "d494d64bd17290dc987ae91fd86b9c05d0eb9f5a8b333791ff44f8b91adca6e1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-MediumItalic.eot",
+   "size": 39532,
+   "sha256": "8768c1b2fe54119f248b9fa60d03a6a59d4c271ca931571918a24b6bec960abd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-MediumItalic.woff2",
+   "size": 24696,
+   "sha256": "85076a99627ff19eed7e5abb0a95e59f029c43fa627e27ff9e256924df218118"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-MediumItalic.woff",
+   "size": 28160,
+   "sha256": "7ae421d9a6fd5060b5c026cac0e7b816d54e5a2f10b0e7e03301ca59894fa870"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-MediumItalic.ttf",
+   "size": 61052,
+   "sha256": "049185f2ba3f358021eb0b400e99cf8d270e8fc586ff94faa46460de1b420dfe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Medium.eot",
+   "size": 49296,
+   "sha256": "453c4be264217ca33bba4edfb7dd2c3edc92e3b04051b9e5b999d2231a87cd29"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Medium.woff2",
+   "size": 26404,
+   "sha256": "971ba446de851b760a203ca92a8759b5b44dbe532391bcc0bfa826a8ada6ac85"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Medium.woff",
+   "size": 32656,
+   "sha256": "2d91bef1d746d5006207b58040dee3d41b682d602c14633afbb1141849eb8ce8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Medium.ttf",
+   "size": 71940,
+   "sha256": "a3e3c3edeba89e5e8286a2c1521b97a87be18edb2a1df579a490cbce430fb426"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Italic.eot",
+   "size": 36704,
+   "sha256": "919a009198b3f8fe660190a4754adf3dff35db57f959d8667df4394a5a43bd86"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Italic.woff2",
+   "size": 22640,
+   "sha256": "022052d7300eb640e2cfe4fd60791b0dda2acd7a81b98c666fe472464f9af18c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Italic.woff",
+   "size": 25904,
+   "sha256": "fe1a1fa0bf0e86e8058f98dd3e0931a26ea02033ce3b4b69c61dc5e70b3362f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Italic.ttf",
+   "size": 60948,
+   "sha256": "84d60f6c922bdece0258bbbe55bac91fa6ce555cec4062edb7b89c8b88b40028"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Regular.eot",
+   "size": 47044,
+   "sha256": "1764394bba0bdc082b0e195de46203e86362e0de36dc6736d0bea52007d3be0e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Regular.woff2",
+   "size": 24488,
+   "sha256": "93c0278dc248d079b844731d9ca2a1ad1ba7bdeb3818be83abe939311deb908e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Regular.woff",
+   "size": 30572,
+   "sha256": "29bec9c3b160de235586b79cccd86464f56deb063f6e9306d71337ef22454b66"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Regular.ttf",
+   "size": 71356,
+   "sha256": "5b6dd240b7c190f1e709c3727bbd9e6bd67c7121c15298afcc8edfdc13b99b71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-LightItalic.eot",
+   "size": 39448,
+   "sha256": "285763284a3e1ca628114041ab39949d3fde4f0b272dd35605180446e6099329"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-LightItalic.woff2",
+   "size": 24800,
+   "sha256": "52f5da7dc5c02c722695691ece3c55e88e40ffb9359b85a1430c3b41bc40a805"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-LightItalic.woff",
+   "size": 28352,
+   "sha256": "9dc9f4252ea41f35c3f87ec5dcca15f58fe293cbb75da6dbe58f266009a54abe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-LightItalic.ttf",
+   "size": 61872,
+   "sha256": "bf2a48975c68dec73bebf34cb689563ec24b6ad3f8eb76de0d994c66ae73597a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Light.eot",
+   "size": 48664,
+   "sha256": "a48c060543001eb2e571777e787e9b4e89d35bd27ee9b76ef8f92943f0d02afe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Light.woff2",
+   "size": 26060,
+   "sha256": "32a1bfae83d1721c2f9fbbdd3714cba9cffffe423cca93bab594449cf6bf0294"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Light.woff",
+   "size": 32272,
+   "sha256": "011dc69cff6ff9150d567c5c48b6cb1d5b9c8897687d1ca569e56e70c6b5eb36"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Light.ttf",
+   "size": 71744,
+   "sha256": "13f3e82112c75dc4d985ac2060e264de38f3b1f3e0867ef7bbde1bfa56a56cc6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLightItalic.eot",
+   "size": 40008,
+   "sha256": "6aad3eb4c1ff40b3a22a135402419a4eb502933ae763ea9dc8b56a26cf769128"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLightItalic.woff2",
+   "size": 24784,
+   "sha256": "b7296172b137537576f232a467ce11f48b7abfaa8bf0ec0873bea7725962e148"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLightItalic.woff",
+   "size": 28424,
+   "sha256": "973bc9ae89a79a4196d563d45f162bb2073cb0228aa0d9904d255682c7e1f10e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLightItalic.ttf",
+   "size": 62004,
+   "sha256": "cb18d31506d7c377361d635d18f4c52667ab6be3c076b0975ee998658fd49c20"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLight.eot",
+   "size": 48972,
+   "sha256": "9e530b34a75a3fe5fb7db988287e9c14c455e4b3a36dadf1a64aaa464ccd1d24"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLight.woff2",
+   "size": 26060,
+   "sha256": "b3d623e15f2b67852229336fc367eb06353a720310806c80975b201019f0464a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLight.woff",
+   "size": 32384,
+   "sha256": "d44074f88510fb87254934fa9bbb3ddc4726b1a2a2c1d69589eba724fd8e59cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ExtraLight.ttf",
+   "size": 71976,
+   "sha256": "ccae7b79b6a084b855541b1612ddd16a35350224d8170ed5c79bb6302eb4cb5e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ThinItalic.eot",
+   "size": 37124,
+   "sha256": "b0a877cbe13a860fd43875519c2a86696393153c798eaaea288e129c03996edb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ThinItalic.woff2",
+   "size": 22572,
+   "sha256": "9766f63bb0de9cb731c13a3aae7aae850141c37ea642091c3019354b864f0c04"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ThinItalic.woff",
+   "size": 26172,
+   "sha256": "5343b061733f710a3ce30ac9bbcaa5a540b52cccd614522bbeb1336c21a0e09e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-ThinItalic.ttf",
+   "size": 61696,
+   "sha256": "92e05a0f5c4eb27841e76a7ff2ba3bcf2ac2b17fe031591d48bc57b8915811a1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Thin.eot",
+   "size": 47284,
+   "sha256": "5bae59bb1fe4eb9a506d07afee2a776c5ef5475b4a4a420f17ac95ebd0c6509d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Thin.woff2",
+   "size": 24140,
+   "sha256": "370ba1449829a4b659e37e4040a4c272f26ddbe5159b2812711bee0694e839e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Thin.woff",
+   "size": 30236,
+   "sha256": "b3d54bde1fe5af9ea2312a68b993b90ad48b6839dc865e93251a9d5fba8d84d6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Sora-Thin.ttf",
+   "size": 71832,
+   "sha256": "55719de38691ad44f751cd2c07ce4fd835daaf105f92d767dafced42660725e8"
+  },
+  {
+   "path": "Fonts/WEB/css/sora.css",
+   "size": 6208,
+   "sha256": "10f8ab504a35572f00b8d43fa1ef9a42a11deaa7c2dd74d94293542a422a863d"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1128,
+   "sha256": "3670d24409e259747f82de9595420c6ac7e989550381b67700da7d4556eb787e"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4224,
+   "sha256": "6dae6eafdfc08eeb4be656f8e7ea7995212edc1e6191081ae626dbd662439838"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/sora/"
+}
