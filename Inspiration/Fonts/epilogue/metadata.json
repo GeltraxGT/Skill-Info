@@ -1,0 +1,729 @@
+{
+ "slug": "epilogue",
+ "name": "Epilogue",
+ "category": "Sans",
+ "version": "2.112",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Tyler Finck",
+  "Etcetera Type Co"
+ ],
+ "publisher": null,
+ "tags": [
+  "Headline",
+  "Banners",
+  "Logo",
+  "Websites",
+  "Products"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 580.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CN3FU466ZPJJLBSW66VACD6SKSK7FDCS/RSS7Q2UFJSFRGCG4BIAUVDHDIMDDYYNL/2Y6EQ5OZGKSAOYSBI6IZAS6ZUVJYZST4"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/AWWXHSBUGZLBZOFUDYMEPX7LEWC6LR3A/BJQ3V2GPY4SOZI3GSCPILYXA62DIGSIW/SOGCJY6OJDGKLO3KRGLB5ECIOPBCCOPG"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IW4OIJAC43XGTZAUUULOHWMP7XYFVJN7/I7LHPWXRJGTTJTU4CH4DAAXB7RT3ZPVD/XP3GZRPRSQ6LBZ22BQ3NHBXVESOR3HTX"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KVJSQMNJOXT3SI5KEHSYVONYJCHDQQYF/HIOTCPG7WVFKMVE6XBX3YL2DLYI343VU/FI2YEFKWBQLQ2JVHU3DXKHY3DWN2ZOFC"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WZPU7QGPINOLHFT3FTHOGXWUKWT5IQCW/EFID5YYUAJR77JR3CRRPDOBLYLPQOS4Y/YRJ2TVQJ4CMARMCYXVBPKECV7AKCDIND"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/PQ66FP3NG25YLLOSTJLM45YKMHUBY2TM/YXPMHSMAP7HJ326GZLIOQFMD54VTOHBQ/JU6542LO3WCYYHTHYLB2IHA4T7BQL2WW"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TBAM3F2B3Q62J3EFZZOFBKD7FY2D2ABJ/UXFRFNKWVYOJXQY4ZT3GUSK23QFKNFJY/FXFHMD66ZLUDCPUIIIVS5BUZ2MFAWPYU"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KWLZTFPEA4723LEVLYZXLKTL4WVDOH2O/IWOTC5SPMRT64SBDFF2NYBGUX2REAZU5/T7T65M73WIMKNLHBHJ7Z4UDNIFBBEYY6"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WDPE67UE6MLVKZVLWNP7I6K4BJNXYM75/MEDFVVGRWXNVGRX77CSMLVJYEDA7HC6N/ZCQFQWYK27HETQBG4QFK4TEYPCJZ4KXY"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WUXJSSKNWIQSBS5SOEF53KSM42GJBD2L/GLVVTIRT64ZZSWHWACX4KYGJT77NJ2IR/UKD6R7XGPWDZNKQOKYGNPNULQCN345NT"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/VET5UWA4MEKQA4WBV5EGM57GLZ6RJ3WC/S45ZC4DS7EIJMXUV6L2BAG5ELV3HN4S3/YDPYKQPH3JEREPOH5AQV4HHIWBADML7M"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KZK76QFVJPX47G2C3ZTNKGC42SYYWS67/3WOAM4PR2AON6CDBHRHFSGN7CO76MGUE/IGCNSV5UWP6LARUW5ZFONL6SRWA3POXI"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/Q6PBDKMW3ILHZCUUHJUL7Z5CAEUYIYJT/ACU6JUVISLUN5YPIBAVSNVQX7TIXK7LY/XVEXE7YCBGUS6ROKRHQHPQAR7KODNVQ3"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ONZH6ZASWZCELVW4GZ5FS2DD4KV34DZY/IWL64III3URHKBZSTXXZCIKPZUGZBYJJ/KVA3QGLTXVRAZQOOPC6T3N7AGN5JIOM5"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FY7ANKOTISJTCXYFDZKYCSEBVRQAX42E/Y4HPMMHHK6JHEGH5L7OPEYJKWNOOIJBN/4MAIFDYTRBILHIA6IEW7WPSIQRUTWQJQ"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5DHRU6YW2VWZTVLEDXWKZVIKP5CDYFED/N7VMXE7USHMKOAGL4JOJLTG5GKJS73KH/FYNEW4OSEGJTPZ3X6IEEBE2DKQ26J5U3"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HW7DA5MZIQCIMCOUSVAFDKYIAGBQ2EPW/64YUI6PFX4KLJZLCCPVY7Z5FARAYQ3DX/NJMCUXH2I67M6ZVSE6EO6LRTO3M22XCT"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KK544MJIFZ3MDT67AKIUKOFLISMBMXOA/D7CFVQTPQ3OCLOZ7ZC772LEWAQV7R7EN/KZRBQZD7DG3TFKTGCJMNODPANWHK6W6G"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/3LNUQ7KWGFCDTUNUIW6Z45EL24BL3VDA/TQOEDM5YHMDBV26PWK2EGHFVGTCCC2T7/PPZTQ5DYT7VMEBLVSFMYYGIYQMMSWTIM"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/X3F7P25BBTOF4RVUGNCS35N4B6NRHKXD/E6PID7OCTU34L6VY5PARHJW3I2FAIQB5/SAEWUMIYX6BIQ6IS6MWDPGJXDDAWP46F"
+  }
+ ],
+ "description": "<div>Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics).",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=epilogue@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/epilogue",
+ "page_url": "https://www.fontshare.com/fonts/epilogue",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/epilogue/",
+ "zip_size": 6532855,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Epilogue-VariableItalic.ttf",
+   "size": 209304,
+   "sha256": "7e5263bfe5b8ea9d46201fc3e3d59c354628de2220c3f3fe831fad946a1f7db2"
+  },
+  {
+   "path": "Fonts/TTF/Epilogue-Variable.ttf",
+   "size": 202996,
+   "sha256": "012f651b45f47c10c7714cb7e3f2f7d9ccb7f235a2cc72c6b273ddc735705c67"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-BlackItalic.otf",
+   "size": 89300,
+   "sha256": "eff9547cbaddd4a80d74226b4bcfb161a1f8cf680f911b82d5c2dd3c0c677763"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Black.otf",
+   "size": 86056,
+   "sha256": "147d4a5564d337d49e912750a190e590fca1528fd15fd2c6a6b176f95a74b620"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-ExtraBoldItalic.otf",
+   "size": 96432,
+   "sha256": "58cb2ef23991ce1d7f3a8bf7b933b8a2510b0ffd991001747ca66a6986b29d32"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-ExtraBold.otf",
+   "size": 93496,
+   "sha256": "a4ea0ab9585c1632ca8cffd6b7c8d237ab8f14c80291a83c74cdec793f206acb"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-BoldItalic.otf",
+   "size": 95804,
+   "sha256": "c33af4e0d3e8345f978a691174389df90053f93e6e8e4d67e4bfc22249b2ecaf"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Bold.otf",
+   "size": 93708,
+   "sha256": "6aa6f6e327b5e770287d898022d19a3035d0f4f3a5ddbe0b5377f475c85190ef"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-SemiBoldItalic.otf",
+   "size": 96572,
+   "sha256": "2bca885baf929958b69da41d8a99109c58da8bb8222f0027cdf554f4159daed1"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-SemiBold.otf",
+   "size": 94064,
+   "sha256": "48660f4806baf430b9cbe0f0e6d09b2a8cea4de16004407b0535d2204d44885e"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-MediumItalic.otf",
+   "size": 96740,
+   "sha256": "a9f3046ec94c86addba4b27dd90364a7bf5a47b3b01363e510764a30739f9ba8"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Medium.otf",
+   "size": 93300,
+   "sha256": "168fd51117622541874a1faa746a68925f2b1ebe614f46f8cda939aa977437d3"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Italic.otf",
+   "size": 90188,
+   "sha256": "67c8c3af668a22e818a984f1e7c95d773d6cf55475e3a126f8677e96cf2a7377"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Regular.otf",
+   "size": 87908,
+   "sha256": "0f172c924ba256fa31e39501ae7893067861ec445317c11fdcc34fa1e4d32aa5"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-LightItalic.otf",
+   "size": 94748,
+   "sha256": "0c8e2129e1617239740a814e4e070c1f2c8586515464fccc3e2544f3cad0a602"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Light.otf",
+   "size": 91440,
+   "sha256": "72941e2ed8a88cc6897c65b6fb1af72289232b165185bb69eea8169655d2bccd"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-ExtraLightItalic.otf",
+   "size": 94736,
+   "sha256": "d1e0fa728411efa571c4026d9a15249f9b8764ed7c0373e7cf5eec5df2a9882d"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-ExtraLight.otf",
+   "size": 92012,
+   "sha256": "106513e39631c4068485b0ed1eac42bfe436e153bc8bf1cc25637d7e8d7f27ca"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-ThinItalic.otf",
+   "size": 88700,
+   "sha256": "f4c956f74131b3a925d75c8ec51ec7844ba2250b77c7408a863777c7715d1dcc"
+  },
+  {
+   "path": "Fonts/OTF/Epilogue-Thin.otf",
+   "size": 86028,
+   "sha256": "9955695c032324afa11c69275bd5493ec4b8e36f07db75e720fa7fa73dce3118"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-VariableItalic.eot",
+   "size": 209488,
+   "sha256": "e586716871b933b2e06204067e8b22bc9021f10b1227ab8aa986dcc81d19a1e8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-VariableItalic.woff2",
+   "size": 85928,
+   "sha256": "ba5e0e134e9dcb9acf7c83ee07c1b992647a9bc45f4af7d6a97f3b1561021823"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-VariableItalic.woff",
+   "size": 59792,
+   "sha256": "0bf7e8d4c6b0f05f48399bf1a0ae1d1fd89a5187446693d528aa9bb7887761a6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-VariableItalic.ttf",
+   "size": 209304,
+   "sha256": "7e5263bfe5b8ea9d46201fc3e3d59c354628de2220c3f3fe831fad946a1f7db2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Variable.eot",
+   "size": 203184,
+   "sha256": "0537e93a4688e208737898d4224a0c400cf6d09191f5d1a4f5596580a89c98d7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Variable.woff2",
+   "size": 80868,
+   "sha256": "295256ffb8589fe04251701469fcc124770172bf96752813a4a73f9c8831c5c3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Variable.woff",
+   "size": 57224,
+   "sha256": "1eeb2554b8732700c22f043d7e55b7de604d6ab408e35183f4dd3bad4a71d02e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Variable.ttf",
+   "size": 202996,
+   "sha256": "012f651b45f47c10c7714cb7e3f2f7d9ccb7f235a2cc72c6b273ddc735705c67"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BlackItalic.eot",
+   "size": 89508,
+   "sha256": "164fd7bc2a0138b04cf1fa3b096ad7f18ea308762907bd39a2abb41675c68a48"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BlackItalic.woff2",
+   "size": 43188,
+   "sha256": "c82aeae8548222751598ecdc9b468c4bcd1ec8fa33e777bebba9300779497694"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BlackItalic.woff",
+   "size": 60764,
+   "sha256": "51cb88f4864a79da305ce355bba97db418f9f21e396156f2b51dcd91a0a29fec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BlackItalic.ttf",
+   "size": 197176,
+   "sha256": "72327baab6154d542217f2d79847a8d6b16c3b11a3d71265c83a54f73792cc43"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Black.eot",
+   "size": 86252,
+   "sha256": "8463a04d379b3de723cb7772857744c3eaea948a29605e5f9e00ae5fd8fbeadc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Black.woff2",
+   "size": 40692,
+   "sha256": "fd0229ed55543cea5d35bd241bf1a275e75b759585e017d57281583f29cf17bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Black.woff",
+   "size": 57288,
+   "sha256": "c8962b79a71a3700a329330228a474db835b38e3d173f09756a114b7cfcd31d4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Black.ttf",
+   "size": 189856,
+   "sha256": "41788ba6f6bb27140320cb4a5398874ca4fd90a5087c649d76f0a455cc3f99d8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBoldItalic.eot",
+   "size": 96656,
+   "sha256": "83337d34904311613549404c3627111e0f762d70428e7807bec442436e6e67c3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBoldItalic.woff2",
+   "size": 48160,
+   "sha256": "a971df13fdfa838e4981e2fa913144ab8ead81e6bab99b5e6525e0f27cfad389"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBoldItalic.woff",
+   "size": 64072,
+   "sha256": "8a6f76030c75cb9966e1cbb1a66f68a115791209b38570cc86f48663eae51a53"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBoldItalic.ttf",
+   "size": 197788,
+   "sha256": "bc1d0104a1674fede62f76da5c47d24c8a988219114891d4f8f5bf4c2c119ced"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBold.eot",
+   "size": 93708,
+   "sha256": "6505661d5cbbdb72bd5942c92ccad1aacadee8cd0105b0bc6c3c1b3a8ae3d74e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBold.woff2",
+   "size": 45452,
+   "sha256": "85f4b10af2ccff2e4b78605e369ff35c49b75c9b664f9a82cacc6277605e527c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBold.woff",
+   "size": 61088,
+   "sha256": "9d42e341d4786d5e2427710f6d6fc6f1d4280c7a408d409586ab58b59542452c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraBold.ttf",
+   "size": 189756,
+   "sha256": "a5020948ee37dd2a0025494b0e1b99e85517d73454816d550c69ab0a6d9caf0e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BoldItalic.eot",
+   "size": 96008,
+   "sha256": "ed2b1f4faf85b66618710734d27dc2472f18fcf75b6d09ec609863fcb31d4b62"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BoldItalic.woff2",
+   "size": 48212,
+   "sha256": "4395d17ee0e341a6edea8407b9940d3c74642681f4a28a6f79f63724c3698c11"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BoldItalic.woff",
+   "size": 64324,
+   "sha256": "d74b2444115c6cb425a69cff9437260dea669004a457f9d2a5a223e083517229"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-BoldItalic.ttf",
+   "size": 195316,
+   "sha256": "3d1fabcccb3939ac4a1e9886dfd106ca0263aaefef37758a68d2eab57a8c4745"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Bold.eot",
+   "size": 93884,
+   "sha256": "57d7bd2a045387eb8bfdf3525f2eeaaf0c926d177decf963cea43c159c29f591"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Bold.woff2",
+   "size": 45696,
+   "sha256": "557cbc27f2ee02fe9a9458c78026b84e6c67367cf5617e42e87cf966e9819346"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Bold.woff",
+   "size": 61212,
+   "sha256": "2230289e32706611a5364ef8dce31ede9cf4f1fb37845415b62b9bc9103f7246"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Bold.ttf",
+   "size": 188084,
+   "sha256": "b1fdffc104f6f4970051a769ac76d1d95a484f0ab20bf13bc0981ccaf45e1972"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBoldItalic.eot",
+   "size": 96792,
+   "sha256": "4546d2843f2d84d161b46b6a3d707e9f0dfeda07a3d0427d81d9af42ad4847b5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBoldItalic.woff2",
+   "size": 48228,
+   "sha256": "3b3790194c919f40fde36786606938e6194e4da473d018af89d9659f08c0fa2b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBoldItalic.woff",
+   "size": 64520,
+   "sha256": "64db591b241f8326c0f95658f5e9275eb18b61cf865eb8313e2cb3566035d7ec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBoldItalic.ttf",
+   "size": 195560,
+   "sha256": "54e87b58a6d23efa4c7cd3c74a1113a14f98190f5f3a803497dfc9cc956b6cca"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBold.eot",
+   "size": 94272,
+   "sha256": "deecadeb9b43f9fafa4e5f533001782ae048a9408a82f736808004117896ed2b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBold.woff2",
+   "size": 45664,
+   "sha256": "ce38f1ee003b0c023e291743a1a1814809e7337801509bca9e92577c7eb522e0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBold.woff",
+   "size": 61544,
+   "sha256": "448bd2dd2fb4645d5089ac9fb0ea38e68376a0d6702b205670dcef96e7635eda"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-SemiBold.ttf",
+   "size": 188008,
+   "sha256": "17f49c17f67640f6bedd5ae7de802cd0939c88e8367a04651ae15c44836600ff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-MediumItalic.eot",
+   "size": 96952,
+   "sha256": "41c84a77dfdf5a0b97164a305a52f9a028d3883fbae96989b583008347293fa7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-MediumItalic.woff2",
+   "size": 48312,
+   "sha256": "bbf544d91dd68db3c6b8e496e64401bc005665b61cc68037bcaade04ec3a30e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-MediumItalic.woff",
+   "size": 64528,
+   "sha256": "b4766493a4b07512cd396e30762c1aa53afe0cd8a294ddd517c45cf88b0d6f40"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-MediumItalic.ttf",
+   "size": 194328,
+   "sha256": "c193cadf384419b8a67600ec2b9aac51a0fbe44cc654d0e8ef187717c11d2268"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Medium.eot",
+   "size": 93500,
+   "sha256": "746a6d924d7192ac79d592418f1371b6d828b7279d371d964a3c4f6eb90b8b71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Medium.woff2",
+   "size": 45584,
+   "sha256": "ae09dd5e5aab6d132c7b4b1f27322db6461f32cbe22e12bc0935e97d5ed10f6b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Medium.woff",
+   "size": 61368,
+   "sha256": "caa109d94fd2e3d7e9e05d95950a81288da856cb03a80a214ba08cbb6b2a429e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Medium.ttf",
+   "size": 186108,
+   "sha256": "4bf3afb0167f6fea2ba2711ad2d0cf0cc4ece644f3d2b0f049e864060dfe7c35"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Italic.eot",
+   "size": 90372,
+   "sha256": "ca3129caaffd3a650161fb737813b01969ae24162abba75ffe15c293362d96fd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Italic.woff2",
+   "size": 44028,
+   "sha256": "a0d46ab7ac070a6e25314557e9c3fb7cefda79a2f522dadd792ff9965fa1f9cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Italic.woff",
+   "size": 60224,
+   "sha256": "668f00cc4dd6470694a46a8996b729b904953c183fcbd1ace9d72327bea212e9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Italic.ttf",
+   "size": 194576,
+   "sha256": "fa3823186ce2f099dd7110e792334e1101a01f80dacc79d4ef44e4ea231d2c19"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Regular.eot",
+   "size": 88096,
+   "sha256": "d083f9fea4d321532858436ae069e94fb37a87c58fbcf28874be6ae5376bcd08"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Regular.woff2",
+   "size": 41428,
+   "sha256": "a3f728eeb79c1b269d75b6fe6f7af32ebbc535799e763576b1ade0468dd6f74c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Regular.woff",
+   "size": 57480,
+   "sha256": "fa1270d4b0dc2002fe1dc36f71b5b95d870af7f1d2bee267298a595910e3403c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Regular.ttf",
+   "size": 185400,
+   "sha256": "be95a1bfc8de8b66cc6a41e83caa0fccf988354e5255b35533202158eed57fdc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-LightItalic.eot",
+   "size": 94956,
+   "sha256": "f6c089c30872df911fd702d572a814197759a25fe99e6abf6e4c898e084b220e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-LightItalic.woff2",
+   "size": 47112,
+   "sha256": "0a14b4924a38afa0dc83a76a0d7af7aa8cd8b210e6d649a9bea8677ed64adb8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-LightItalic.woff",
+   "size": 63236,
+   "sha256": "fc051eacf352de4bff277f455b8e8422ba3c42b8948da0102c291fe8c1266fa8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-LightItalic.ttf",
+   "size": 195332,
+   "sha256": "955597c2aa534260a49ec7f67999868bf418c0cc07fd4636f4bc8725d652caa0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Light.eot",
+   "size": 91636,
+   "sha256": "a672e635cbb00faa59f18f4d640ce3cbc0f849010b8cd813456025110a68cd8c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Light.woff2",
+   "size": 44392,
+   "sha256": "f4b7f68bd6764d046113474b3948abaaabfc278ae821a327e4557713b7e453d6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Light.woff",
+   "size": 60176,
+   "sha256": "1210adcd59fe7d3925ddc2d0636e18626faa314b17270d91e53d858cac2d3fa7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Light.ttf",
+   "size": 185856,
+   "sha256": "5cebff8ac08dbf36ef0f2ba3c2b9e9d2cb730cb3986122eb5e67de7aa7af6e55"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLightItalic.eot",
+   "size": 94964,
+   "sha256": "e0bf1a23c701f7de468a0aa8d8572b3ab0541f1ffa99465deef903f1f3679b21"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLightItalic.woff2",
+   "size": 46960,
+   "sha256": "676df7a39191d9346f3ea9e96cb38c1d0148c47e7d6194c50ef13b6a2b58d9c0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLightItalic.woff",
+   "size": 63068,
+   "sha256": "1eb1b77aeccf261b2f2d03b86e5d65a226c12e2760a466b0bea77d8dfdf741fa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLightItalic.ttf",
+   "size": 196364,
+   "sha256": "72f48be772be59cad17023facbeb89d84db77e58e32a565f9473165bc73fcc3c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLight.eot",
+   "size": 92228,
+   "sha256": "7134128f86f9a85b8d8dce1b8239ae6373939addafed94dfeb40e37fc0055922"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLight.woff2",
+   "size": 44132,
+   "sha256": "d3995ee7237c12c6afb17a4a108b6677c22a2aac3c8842ae37df7cb5fa69a248"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLight.woff",
+   "size": 59792,
+   "sha256": "4c2bf3bff025af246c8eeb4d8bbcb6cdc937079ea37c01c1259cfca7cc32ef26"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ExtraLight.ttf",
+   "size": 187400,
+   "sha256": "c28a8db4252d0bb5028c2450ad844d136e9b43cf550188f209814f3d25b89864"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ThinItalic.eot",
+   "size": 88904,
+   "sha256": "0edd5fb5a814d185d65c5a95f4fda151a1ec6ea150288152ad4c52cc0b0ff193"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ThinItalic.woff2",
+   "size": 43204,
+   "sha256": "00fd1d96e4e5387180e3152734e984376e6a0a6a55f1d77cc2175d8d92095a98"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ThinItalic.woff",
+   "size": 59552,
+   "sha256": "c72c818892317f89b3d92106b292e50acd5c2096f42f78c0d8758bed0aee7b12"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-ThinItalic.ttf",
+   "size": 194776,
+   "sha256": "9cfa108a5674332338b4625f40094eda00e6d4623f2b639ac5eb562c21bc2fc5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Thin.eot",
+   "size": 86220,
+   "sha256": "641e812d549b6ad53c1b18b38cdab2d19676b172f60fcdc58afadc8064fcd6d5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Thin.woff2",
+   "size": 40416,
+   "sha256": "00acf2c9f86491b3c19780064887105e80ff6695c3e44bfa7b076aa07953b242"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Thin.woff",
+   "size": 56708,
+   "sha256": "aad854652186b903a29844b64f0ea00a1288bb410999e4db4a038caae787a8d0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Epilogue-Thin.ttf",
+   "size": 186472,
+   "sha256": "ec42d685307720d761c6e57aacc9f20223d05a485ee3a3bf8d21b9e56a01a3d7"
+  },
+  {
+   "path": "Fonts/WEB/css/epilogue.css",
+   "size": 7224,
+   "sha256": "84f11a542018c39b18c549f9b8b028601ceda51a3a413f09533169f9abeb91e6"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1284,
+   "sha256": "4e3806f629b8d581fdb30749c8e29189c09b75892f01c8d2801783deae1d1348"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4225,
+   "sha256": "2b0cd8d9009a65c061a3cdc03103d1068478568129d0c2cce829dc35b665e094"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/epilogue/"
+}
