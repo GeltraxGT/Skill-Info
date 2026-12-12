@@ -1,0 +1,22 @@
+name: local_12_principles_of_animation
+title: Local 12 principles of animation
+description: Audit animation code against Disney's 12 principles adapted for web. Use when reviewing motion, implementing animations, or checking animation quality. Outputs file:line findings.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-12-principles-of-animation/SKILL.md
+  - inventory revision 1ae7aeff7fcd2975501d55fd551e63cea096fcda4c225b71123286502245dcd5
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Zero loads of the retired local_12_principles_of_animation name; motion audits that would have matched it resolve to motion_design instead.
+    window_days: 21
+  rationale: Retirement of the animation_skill_overlap consolidation. local-12-principles-of-animation is superseded by the merged motion_design skill. Proposed again at its inventory revision with skill_improvement.status retired.
+  review_after: 2026-11-07T08:47:26.070849+00:00
+  reviewed_at: 2026-10-17T08:47:26.070849+00:00
+  run_id: sirun_961307f7fc234d7fb6621036ed7db228

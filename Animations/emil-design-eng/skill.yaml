@@ -1,0 +1,22 @@
+name: local_emil_design_eng
+title: Local emil design eng
+description: This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-emil-design-eng/SKILL.md
+  - inventory revision 777a90fa68fdfee3d757c1704388d0e054d8b4d5774f2c34ab94903ec1f0fc33
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Zero loads of the retired local_emil_design_eng name; UI-polish tasks that would have matched it resolve to interface_polish instead.
+    window_days: 21
+  rationale: Retirement half of the ui_polish_skill_overlap consolidation. local-emil-design-eng is superseded by the merged interface_polish skill, which carries its animation framework, component recipes, and review format with reconciled values. Proposed again at its inventory revision with skill_improvement.status retired.
+  review_after: 2026-11-05T08:45:52.429976+00:00
+  reviewed_at: 2026-10-15T08:45:52.429976+00:00
+  run_id: sirun_0ba21e3b45e7405f88c60c27970a8520

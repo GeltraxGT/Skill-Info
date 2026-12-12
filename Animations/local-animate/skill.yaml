@@ -1,0 +1,22 @@
+name: local_animate
+title: Local animate
+description: Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-animate/SKILL.md
+  - inventory revision 8a859715ce74b8abc19b1c419fb4c276b8c5467a13c04d8cf7623c9746061610
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Zero loads of the retired local_animate name; motion tasks that would have matched it resolve to motion_design instead.
+    window_days: 21
+  rationale: Retirement of the animation_skill_overlap consolidation. local-animate is superseded by the merged motion_design skill. Proposed again at its inventory revision with skill_improvement.status retired.
+  review_after: 2026-11-07T08:47:26.070849+00:00
+  reviewed_at: 2026-10-17T08:47:26.070849+00:00
+  run_id: sirun_961307f7fc234d7fb6621036ed7db228

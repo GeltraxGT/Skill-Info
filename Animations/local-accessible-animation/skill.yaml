@@ -1,0 +1,22 @@
+name: local_accessible_animation
+title: Local accessible animation
+description: This skill should be used when the user asks to "respect prefers-reduced-motion", "honor reduced motion", "make my animations accessible", "fix vestibular / motion-sickness issues", "add a useReducedMotion hook", "gate GSAP / Framer Motion / Lenis for reduced motion", or "meet WCAG 2.3.3 / C39". Provides tiered (not all-or-nothing) reduced-motion patterns in CSS and JS.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-accessible-animation/SKILL.md
+  - inventory revision 528f293688a7d080e5f21a8f76d34f2f6dd81c5d768ad2085c64ce4ddc30dc80
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Zero loads of the retired local_accessible_animation name; reduced-motion tasks that would have matched it resolve to motion_design instead.
+    window_days: 21
+  rationale: Retirement of the animation_skill_overlap consolidation. local-accessible-animation is superseded by the merged motion_design skill. Proposed again at its inventory revision with skill_improvement.status retired.
+  review_after: 2026-11-07T08:47:26.070849+00:00
+  reviewed_at: 2026-10-17T08:47:26.070849+00:00
+  run_id: sirun_961307f7fc234d7fb6621036ed7db228

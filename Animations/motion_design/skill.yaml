@@ -1,0 +1,26 @@
+name: motion_design
+title: Motion Design
+description: 'Design, audit, and accessibility-gate web animation: decide whether anything should move, build it with the right tool and curve, check existing motion against the principle rules, and tier fallbacks for prefers-reduced-motion.'
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-animate/SKILL.md
+  - /home/hatch/workspace/custom-skills/local-12-principles-of-animation/SKILL.md
+  - /home/hatch/workspace/custom-skills/local-accessible-animation/SKILL.md
+  - /home/hatch/workspace/custom-skills/interface_polish/SKILL.md
+  - inventory revision 8a859715ce74b8abc19b1c419fb4c276b8c5467a13c04d8cf7623c9746061610 (local_animate)
+  - inventory revision 1ae7aeff7fcd2975501d55fd551e63cea096fcda4c225b71123286502245dcd5 (local_12_principles_of_animation)
+  - inventory revision 528f293688a7d080e5f21a8f76d34f2f6dd81c5d768ad2085c64ce4ddc30dc80 (local_accessible_animation)
+  - 'run brief: 10 active learned skills, consolidation required before adding more'
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Motion and animation tasks that would have matched any of the three retired skills load motion_design at least as often as the trio were loaded in the prior window, with zero loads of the retired names and no reports of conflicting prescriptions between motion_design and interface_polish.
+    window_days: 21
+  needs_review: false
+  rationale: 'The run brief counts 10 active learned skills and mandates consolidation before adding more. Three managed skills teach one job (web motion) with the same triggers and overlapping, partly conflicting prescriptions: local-animate builds, local-12-principles-of-animation audits, and local-accessible-animation gates reduced motion. Discovery shows three entries for one task, and an agent cannot follow both a 50ms stagger cap and a 30 to 80ms stagger range, or both ease-in exits and ease-out-for-both, at once. Merging them into one motion_design skill with reconciled values removes the conflict while preserving all three methods, and finishes the review for the three recovered notes. The window shows otherwise healthy operation: the Simpedu review pass, YC and email fixes, verify-and-report on the user commits, and Gazette research all landed per contract. The 17 terminal tool failures carry no detail or transcripts that map to a skill gap, and the deterministic handoff-suppression candidates are objective-loop policy items rather than skill gaps. Note for a later pass: interface_polish Alternatives hand-offs still name the three retired skills and should be repointed at motion_design.'
+  review_after: 2026-11-07T08:47:26.070849+00:00
+  reviewed_at: 2026-10-17T08:47:26.070849+00:00
+  run_id: sirun_961307f7fc234d7fb6621036ed7db228
