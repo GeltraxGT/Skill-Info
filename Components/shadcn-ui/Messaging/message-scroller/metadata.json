@@ -1,0 +1,36 @@
+{
+ "slug": "message-scroller",
+ "name": "Message Scroller",
+ "category": "Messaging",
+ "description": "A chat scroll container that anchors turns, opens saved transcripts, follows streamed responses, loads history without jumping, and jumps to any message.",
+ "dependencies": [
+  "@shadcn/react",
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "MessageScrollerProvider",
+  "MessageScroller",
+  "MessageScrollerViewport",
+  "MessageScrollerContent",
+  "MessageScrollerItem",
+  "MessageScrollerButton",
+  "useMessageScroller",
+  "useMessageScrollerScrollable",
+  "useMessageScrollerVisibility"
+ ],
+ "files": [
+  "message-scroller.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/message-scroller.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/message-scroller.tsx",
+ "install_command": "npx shadcn@latest add message-scroller",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

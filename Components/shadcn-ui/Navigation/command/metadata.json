@@ -1,0 +1,39 @@
+{
+ "slug": "command",
+ "name": "Command",
+ "category": "Navigation",
+ "description": "Command menu for search and quick actions.",
+ "dependencies": [
+  "cmdk",
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/dialog"
+ ],
+ "exports": [
+  "Command",
+  "CommandDialog",
+  "CommandInput",
+  "CommandList",
+  "CommandEmpty",
+  "CommandGroup",
+  "CommandItem",
+  "CommandShortcut",
+  "CommandSeparator"
+ ],
+ "files": [
+  "command.tsx"
+ ],
+ "examples": [
+  "command-demo.tsx",
+  "command-dialog.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/command.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/command.tsx",
+ "install_command": "npx shadcn@latest add command",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

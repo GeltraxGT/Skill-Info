@@ -1,0 +1,31 @@
+{
+ "slug": "accordion",
+ "name": "Accordion",
+ "category": "Layout",
+ "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Accordion",
+  "AccordionItem",
+  "AccordionTrigger",
+  "AccordionContent"
+ ],
+ "files": [
+  "accordion.tsx"
+ ],
+ "examples": [
+  "accordion-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/accordion.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/accordion.tsx",
+ "install_command": "npx shadcn@latest add accordion",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

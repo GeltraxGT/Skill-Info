@@ -1,0 +1,29 @@
+{
+ "slug": "scroll-area",
+ "name": "Scroll Area",
+ "category": "Layout",
+ "description": "Augments native scroll functionality for custom, cross-browser styling.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ScrollArea",
+  "ScrollBar"
+ ],
+ "files": [
+  "scroll-area.tsx"
+ ],
+ "examples": [
+  "scroll-area-demo.tsx",
+  "scroll-area-horizontal-demo.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/scroll-area.tsx",
+ "install_command": "npx shadcn@latest add scroll-area",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

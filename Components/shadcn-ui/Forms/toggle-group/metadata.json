@@ -1,0 +1,37 @@
+{
+ "slug": "toggle-group",
+ "name": "Toggle Group",
+ "category": "Forms",
+ "description": "A set of two-state buttons that can be toggled on or off.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/toggle"
+ ],
+ "exports": [
+  "ToggleGroup",
+  "ToggleGroupItem"
+ ],
+ "files": [
+  "toggle-group.tsx"
+ ],
+ "examples": [
+  "toggle-group-demo.tsx",
+  "toggle-group-disabled.tsx",
+  "toggle-group-lg.tsx",
+  "toggle-group-outline.tsx",
+  "toggle-group-single.tsx",
+  "toggle-group-sm.tsx",
+  "toggle-group-spacing.tsx"
+ ],
+ "examples_count": 7,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+ "install_command": "npx shadcn@latest add toggle-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

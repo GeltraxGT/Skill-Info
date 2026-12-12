@@ -1,0 +1,30 @@
+{
+ "slug": "textarea",
+ "name": "Textarea",
+ "category": "Forms",
+ "description": "Displays a form textarea or a component that looks like a textarea.",
+ "dependencies": [
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Textarea"
+ ],
+ "files": [
+  "textarea.tsx"
+ ],
+ "examples": [
+  "textarea-demo.tsx",
+  "textarea-disabled.tsx",
+  "textarea-with-button.tsx",
+  "textarea-with-label.tsx",
+  "textarea-with-text.tsx"
+ ],
+ "examples_count": 5,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/textarea.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/textarea.tsx",
+ "install_command": "npx shadcn@latest add textarea",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

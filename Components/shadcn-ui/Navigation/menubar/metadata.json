@@ -1,0 +1,43 @@
+{
+ "slug": "menubar",
+ "name": "Menubar",
+ "category": "Navigation",
+ "description": "A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Menubar",
+  "MenubarPortal",
+  "MenubarMenu",
+  "MenubarTrigger",
+  "MenubarContent",
+  "MenubarGroup",
+  "MenubarSeparator",
+  "MenubarLabel",
+  "MenubarItem",
+  "MenubarShortcut",
+  "MenubarCheckboxItem",
+  "MenubarRadioGroup",
+  "MenubarRadioItem",
+  "MenubarSub",
+  "MenubarSubTrigger",
+  "MenubarSubContent"
+ ],
+ "files": [
+  "menubar.tsx"
+ ],
+ "examples": [
+  "menubar-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/menubar.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/menubar.tsx",
+ "install_command": "npx shadcn@latest add menubar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "switch",
+ "name": "Switch",
+ "category": "Forms",
+ "description": "A control that allows the user to toggle between checked and not checked.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Switch"
+ ],
+ "files": [
+  "switch.tsx"
+ ],
+ "examples": [
+  "switch-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/switch.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/switch.tsx",
+ "install_command": "npx shadcn@latest add switch",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

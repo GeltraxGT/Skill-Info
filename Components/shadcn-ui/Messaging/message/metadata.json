@@ -1,0 +1,29 @@
+{
+ "slug": "message",
+ "name": "Message",
+ "category": "Messaging",
+ "description": "Displays a message in a conversation, with optional avatar, header, footer, and alignment.",
+ "dependencies": [
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "MessageGroup",
+  "Message",
+  "MessageAvatar",
+  "MessageContent",
+  "MessageFooter",
+  "MessageHeader"
+ ],
+ "files": [
+  "message.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/message.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/message.tsx",
+ "install_command": "npx shadcn@latest add message",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

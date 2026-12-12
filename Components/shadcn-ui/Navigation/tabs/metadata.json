@@ -1,0 +1,32 @@
+{
+ "slug": "tabs",
+ "name": "Tabs",
+ "category": "Navigation",
+ "description": "A set of layered sections of content\u2014known as tab panels\u2014that are displayed one at a time.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Tabs",
+  "TabsList",
+  "TabsTrigger",
+  "TabsContent",
+  "tabsListVariants"
+ ],
+ "files": [
+  "tabs.tsx"
+ ],
+ "examples": [
+  "tabs-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/tabs.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/tabs.tsx",
+ "install_command": "npx shadcn@latest add tabs",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

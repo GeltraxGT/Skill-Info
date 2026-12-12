@@ -1,0 +1,72 @@
+{
+ "slug": "sidebar",
+ "name": "Sidebar",
+ "category": "Navigation",
+ "description": "A composable, themeable and customizable sidebar component.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/hooks/use-mobile",
+  "@/registry/new-york-v4/ui/button",
+  "@/registry/new-york-v4/ui/input",
+  "@/registry/new-york-v4/ui/separator",
+  "@/registry/new-york-v4/ui/sheet",
+  "@/registry/new-york-v4/ui/skeleton",
+  "@/registry/new-york-v4/ui/tooltip"
+ ],
+ "exports": [
+  "Sidebar",
+  "SidebarContent",
+  "SidebarFooter",
+  "SidebarGroup",
+  "SidebarGroupAction",
+  "SidebarGroupContent",
+  "SidebarGroupLabel",
+  "SidebarHeader",
+  "SidebarInput",
+  "SidebarInset",
+  "SidebarMenu",
+  "SidebarMenuAction",
+  "SidebarMenuBadge",
+  "SidebarMenuButton",
+  "SidebarMenuItem",
+  "SidebarMenuSkeleton",
+  "SidebarMenuSub",
+  "SidebarMenuSubButton",
+  "SidebarMenuSubItem",
+  "SidebarProvider",
+  "SidebarRail",
+  "SidebarSeparator",
+  "SidebarTrigger",
+  "useSidebar"
+ ],
+ "files": [
+  "sidebar.tsx"
+ ],
+ "examples": [
+  "sidebar-controlled.tsx",
+  "sidebar-demo.tsx",
+  "sidebar-footer.tsx",
+  "sidebar-group-action.tsx",
+  "sidebar-group-collapsible.tsx",
+  "sidebar-group.tsx",
+  "sidebar-header.tsx",
+  "sidebar-menu-action.tsx",
+  "sidebar-menu-badge.tsx",
+  "sidebar-menu-collapsible.tsx",
+  "sidebar-menu-sub.tsx",
+  "sidebar-menu.tsx",
+  "sidebar-rsc.tsx"
+ ],
+ "examples_count": 13,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sidebar.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/sidebar.tsx",
+ "install_command": "npx shadcn@latest add sidebar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

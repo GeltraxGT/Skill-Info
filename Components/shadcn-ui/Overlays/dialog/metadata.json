@@ -1,0 +1,40 @@
+{
+ "slug": "dialog",
+ "name": "Dialog",
+ "category": "Overlays",
+ "description": "A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "Dialog",
+  "DialogClose",
+  "DialogContent",
+  "DialogDescription",
+  "DialogFooter",
+  "DialogHeader",
+  "DialogOverlay",
+  "DialogPortal",
+  "DialogTitle",
+  "DialogTrigger"
+ ],
+ "files": [
+  "dialog.tsx"
+ ],
+ "examples": [
+  "dialog-close-button.tsx",
+  "dialog-demo.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dialog.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/dialog.tsx",
+ "install_command": "npx shadcn@latest add dialog",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

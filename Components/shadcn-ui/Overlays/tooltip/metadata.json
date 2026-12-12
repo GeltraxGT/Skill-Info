@@ -1,0 +1,30 @@
+{
+ "slug": "tooltip",
+ "name": "Tooltip",
+ "category": "Overlays",
+ "description": "A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Tooltip",
+  "TooltipTrigger",
+  "TooltipContent",
+  "TooltipProvider"
+ ],
+ "files": [
+  "tooltip.tsx"
+ ],
+ "examples": [
+  "tooltip-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+ "install_command": "npx shadcn@latest add tooltip",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

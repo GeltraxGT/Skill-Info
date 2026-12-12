@@ -1,0 +1,35 @@
+{
+ "slug": "pagination",
+ "name": "Pagination",
+ "category": "Navigation",
+ "description": "Pagination with page navigation, next and previous links.",
+ "dependencies": [
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "Pagination",
+  "PaginationContent",
+  "PaginationLink",
+  "PaginationItem",
+  "PaginationPrevious",
+  "PaginationNext",
+  "PaginationEllipsis"
+ ],
+ "files": [
+  "pagination.tsx"
+ ],
+ "examples": [
+  "pagination-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/pagination.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/pagination.tsx",
+ "install_command": "npx shadcn@latest add pagination",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

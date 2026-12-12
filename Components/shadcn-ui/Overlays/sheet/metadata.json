@@ -1,0 +1,36 @@
+{
+ "slug": "sheet",
+ "name": "Sheet",
+ "category": "Overlays",
+ "description": "Extends the Dialog component to display content that complements the main content of the screen.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Sheet",
+  "SheetTrigger",
+  "SheetClose",
+  "SheetContent",
+  "SheetHeader",
+  "SheetFooter",
+  "SheetTitle",
+  "SheetDescription"
+ ],
+ "files": [
+  "sheet.tsx"
+ ],
+ "examples": [
+  "sheet-demo.tsx",
+  "sheet-side.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sheet.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
+ "install_command": "npx shadcn@latest add sheet",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

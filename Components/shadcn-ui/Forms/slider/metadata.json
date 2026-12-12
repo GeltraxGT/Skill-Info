@@ -1,0 +1,27 @@
+{
+ "slug": "slider",
+ "name": "Slider",
+ "category": "Forms",
+ "description": "An input where the user selects a value from within a given range.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Slider"
+ ],
+ "files": [
+  "slider.tsx"
+ ],
+ "examples": [
+  "slider-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/slider.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/slider.tsx",
+ "install_command": "npx shadcn@latest add slider",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

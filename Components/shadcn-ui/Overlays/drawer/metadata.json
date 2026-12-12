@@ -1,0 +1,37 @@
+{
+ "slug": "drawer",
+ "name": "Drawer",
+ "category": "Overlays",
+ "description": "A drawer component for React.",
+ "dependencies": [
+  "cn",
+  "vaul"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Drawer",
+  "DrawerPortal",
+  "DrawerOverlay",
+  "DrawerTrigger",
+  "DrawerClose",
+  "DrawerContent",
+  "DrawerHeader",
+  "DrawerFooter",
+  "DrawerTitle",
+  "DrawerDescription"
+ ],
+ "files": [
+  "drawer.tsx"
+ ],
+ "examples": [
+  "drawer-demo.tsx",
+  "drawer-dialog.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/drawer.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/drawer.tsx",
+ "install_command": "npx shadcn@latest add drawer",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

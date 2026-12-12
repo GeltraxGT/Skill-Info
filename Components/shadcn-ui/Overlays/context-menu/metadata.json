@@ -1,0 +1,42 @@
+{
+ "slug": "context-menu",
+ "name": "Context Menu",
+ "category": "Overlays",
+ "description": "Displays a menu of actions triggered by a right click.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ContextMenu",
+  "ContextMenuTrigger",
+  "ContextMenuContent",
+  "ContextMenuItem",
+  "ContextMenuCheckboxItem",
+  "ContextMenuRadioItem",
+  "ContextMenuLabel",
+  "ContextMenuSeparator",
+  "ContextMenuShortcut",
+  "ContextMenuGroup",
+  "ContextMenuPortal",
+  "ContextMenuSub",
+  "ContextMenuSubContent",
+  "ContextMenuSubTrigger",
+  "ContextMenuRadioGroup"
+ ],
+ "files": [
+  "context-menu.tsx"
+ ],
+ "examples": [
+  "context-menu-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/context-menu.tsx",
+ "install_command": "npx shadcn@latest add context-menu",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "alert-dialog",
+ "name": "Alert Dialog",
+ "category": "Overlays",
+ "description": "A modal dialog that interrupts the user with important content and expects a response.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "AlertDialog",
+  "AlertDialogAction",
+  "AlertDialogCancel",
+  "AlertDialogContent",
+  "AlertDialogDescription",
+  "AlertDialogFooter",
+  "AlertDialogHeader",
+  "AlertDialogMedia",
+  "AlertDialogOverlay",
+  "AlertDialogPortal",
+  "AlertDialogTitle",
+  "AlertDialogTrigger"
+ ],
+ "files": [
+  "alert-dialog.tsx"
+ ],
+ "examples": [
+  "alert-dialog-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/alert-dialog.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/alert-dialog.tsx",
+ "install_command": "npx shadcn@latest add alert-dialog",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

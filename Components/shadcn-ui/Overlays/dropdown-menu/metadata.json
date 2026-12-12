@@ -1,0 +1,45 @@
+{
+ "slug": "dropdown-menu",
+ "name": "Dropdown Menu",
+ "category": "Overlays",
+ "description": "Displays a menu to the user \u2014 such as a set of actions or functions \u2014 triggered by a button.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "DropdownMenu",
+  "DropdownMenuPortal",
+  "DropdownMenuTrigger",
+  "DropdownMenuContent",
+  "DropdownMenuGroup",
+  "DropdownMenuLabel",
+  "DropdownMenuItem",
+  "DropdownMenuCheckboxItem",
+  "DropdownMenuRadioGroup",
+  "DropdownMenuRadioItem",
+  "DropdownMenuSeparator",
+  "DropdownMenuShortcut",
+  "DropdownMenuSub",
+  "DropdownMenuSubTrigger",
+  "DropdownMenuSubContent"
+ ],
+ "files": [
+  "dropdown-menu.tsx"
+ ],
+ "examples": [
+  "dropdown-menu-checkboxes.tsx",
+  "dropdown-menu-demo.tsx",
+  "dropdown-menu-dialog.tsx",
+  "dropdown-menu-radio-group.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+ "install_command": "npx shadcn@latest add dropdown-menu",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

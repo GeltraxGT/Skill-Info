@@ -1,0 +1,33 @@
+{
+ "slug": "resizable",
+ "name": "Resizable",
+ "category": "Layout",
+ "description": "Accessible resizable panel groups and layouts with keyboard support.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "react-resizable-panels"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ResizableHandle",
+  "ResizablePanel",
+  "ResizablePanelGroup"
+ ],
+ "files": [
+  "resizable.tsx"
+ ],
+ "examples": [
+  "resizable-demo-with-handle.tsx",
+  "resizable-demo.tsx",
+  "resizable-handle.tsx",
+  "resizable-vertical.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/resizable.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/resizable.tsx",
+ "install_command": "npx shadcn@latest add resizable",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}
