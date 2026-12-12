@@ -1,0 +1,267 @@
+{
+ "slug": "rajdhani",
+ "name": "Rajdhani",
+ "category": "Sans",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Shiva Nallaperumal",
+  "Indian Type Foundry"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Headlines",
+  "Tech",
+  "Websites",
+  "Branding",
+  "Broadcast"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 460.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/LD4GN5DAY3TSLWUL3GLS46MEB6VPUTR3/Q7KOJ6SEN53YLOGH553ZT4C4CRM26FS5/KEUOY5K2E2AMUOGQQJXBQIRNTOH7KQHK"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TORRJZXM2VMPF273F2CW63EE7L3YA4M6/BFYFLXKSXG7BLHOLOWBOHF5NM7G6JOGB/LDKU4RGE4SF5XSV27OQVKWRBND7BGDBM"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NA4IAGUSLF4EHK37TDKERPZ7NDGSDIRO/4XGPZHVJIUBBZRT537KB4JKL6RNS3XIB/VX4XSJAXNZJ4VVJS4IPP5XNZGYR2DJJL"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/3YMFAGHETBCEBNTBSRMIDXZ6E24ARXRZ/ECW7GXGVRFMXAJVR23A2AEV3VB6POCLM/O6HA6YRXLOW7WGNAXUQYSMKUL6HRPNEV"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HWEVYDWNEA25ABA6YXCAQYCSVDGT2JQF/AURV42SMU5UVKKBWBHHSOHVPHFYA5SHQ/3HBRNX5OMPHHFNBDA65YLCJ5FPUVDT52"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/LPL45WV6PBQDAQO2EGRN7IZVM4US4CEM/OS4KQPSFTL45TTW6SMWZ7C2N34TMOZRQ/VQ7Y6SAXUOL2WTUJYODFU35YK2OUIKDV"
+  }
+ ],
+ "description": "<div>Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=rajdhani@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/rajdhani",
+ "page_url": "https://www.fontshare.com/fonts/rajdhani",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/rajdhani/",
+ "zip_size": 689346,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Rajdhani-Variable.ttf",
+   "size": 82708,
+   "sha256": "4eeb4c8d4f96a8fd29f2b05fa2d05b860be23e75709c38786de5b2d7f3fe356e"
+  },
+  {
+   "path": "Fonts/OTF/Rajdhani-Bold.otf",
+   "size": 26324,
+   "sha256": "03d4c893f1406cb68cf0c26c1c3112f2758e5e836d7b9cd3825b974f452ff261"
+  },
+  {
+   "path": "Fonts/OTF/Rajdhani-SemiBold.otf",
+   "size": 28780,
+   "sha256": "8fd13b18b778f629883e964188f53847c55d3f136c972ba28225677e9e6280f8"
+  },
+  {
+   "path": "Fonts/OTF/Rajdhani-Medium.otf",
+   "size": 27772,
+   "sha256": "65524971db41cf0eaae0fe50dd66125510c3999667e205d25fb7c789a5ca24d5"
+  },
+  {
+   "path": "Fonts/OTF/Rajdhani-Regular.otf",
+   "size": 27512,
+   "sha256": "3295b4831d57fd8dd8bb3e4254920800e85f4dfbe18dc8335b96bcfcf56e1405"
+  },
+  {
+   "path": "Fonts/OTF/Rajdhani-Light.otf",
+   "size": 21388,
+   "sha256": "ea00f669081e73b5a65ed36a60a3d07473670178552fdb5b15947926da6d0473"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Variable.eot",
+   "size": 82940,
+   "sha256": "448c5b741b87c402550061bf7581d88f6362a75c3d08b7e9fd5123e954d177ce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Variable.woff2",
+   "size": 27908,
+   "sha256": "28986c6e90248aaefdcedc59ca0de4f83fa3cd56c9fac9f540ca7b758bb31cd1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Variable.woff",
+   "size": 19600,
+   "sha256": "a50e74aed46bd0cb9264dd800277bbdf1937973742cdfa821249844f6d40f31b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Variable.ttf",
+   "size": 82708,
+   "sha256": "4eeb4c8d4f96a8fd29f2b05fa2d05b860be23e75709c38786de5b2d7f3fe356e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Bold.eot",
+   "size": 26500,
+   "sha256": "19c354a5a065288140203aaefc564fbe87886bc11be8cd43c81774112742cdba"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Bold.woff2",
+   "size": 17892,
+   "sha256": "911e5d630c1f007106e018a90e78497eed29ecc9296ab853f4f522bc52ec8364"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Bold.woff",
+   "size": 19900,
+   "sha256": "da476e01c73ca28ef3b67f571d5ec7510d33583bac88c1b79faf2c95df78d25a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Bold.ttf",
+   "size": 47060,
+   "sha256": "f4fe145a5a05526320029b990e68085962d8c4199b9190d72d489c763d43de91"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-SemiBold.eot",
+   "size": 28988,
+   "sha256": "c6468b53345834ee379ab326391fc34b21a59687ddf2945f22262e77ce0c004c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-SemiBold.woff2",
+   "size": 19196,
+   "sha256": "526b7ca637d37f89b48e27b9f83367540560a5bffd4ff5b26bbe9cd708378853"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-SemiBold.woff",
+   "size": 21292,
+   "sha256": "86e5c33ff835bdac0995cbda58421c0a4e08e146a034a6e0a734e014c9b09e38"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-SemiBold.ttf",
+   "size": 45840,
+   "sha256": "1c3bcba89f09b847b1c3739b70f7de332d683c6bce45ee10a843a7c1622def0b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Medium.eot",
+   "size": 27972,
+   "sha256": "5be0838b365a0b9c66b1e3b747d58e3a2e7d254b5401071bed4036c7c4fa742b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Medium.woff2",
+   "size": 18468,
+   "sha256": "9046f3efb724e850cb6385e07a58071a7f19aefd7bd3f41d919087ca39ff0911"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Medium.woff",
+   "size": 20620,
+   "sha256": "679981c6d72f074590e747d1fca4c21af3061d3c09552fec6b18b2f7038d9785"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Medium.ttf",
+   "size": 45596,
+   "sha256": "b99e322e8b20525a4782348c0192aead2be66ac2dc374797f4916c0d8c88f32f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Regular.eot",
+   "size": 27700,
+   "sha256": "22dde84760c26712f8b9f1f985be783bd98c9035f639584f44ecb9bcd95e0ce4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Regular.woff2",
+   "size": 17916,
+   "sha256": "2af2df4080173ff8d30bacaeb7b1526291c7ae1a29285ec555af4b8c029883d4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Regular.woff",
+   "size": 20000,
+   "sha256": "324aac0c3d6e0c550927e8ec6c0f910912ae1be0fe53500c8df1a2ee3632abd4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Regular.ttf",
+   "size": 46428,
+   "sha256": "48d1d0b6f7bc9e93a1f7cf9d833f11b04dbd04393192807b852fb05a3ae15ac4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Light.eot",
+   "size": 21584,
+   "sha256": "55a2dbfa4238ae2e7a903d4a93003cc6b2929906169e2672490b8b2216494d11"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Light.woff2",
+   "size": 14344,
+   "sha256": "90f7d6f7ced44f224f8a0c69960869273f367bdbcf84147739844519f265c163"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Light.woff",
+   "size": 16424,
+   "sha256": "0ede4c65754dbd39d99e3ed16f4b2f9b2d00bcbf838db239168818552d4d5a1f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Rajdhani-Light.ttf",
+   "size": 46776,
+   "sha256": "a5a6afcf84a03029651fbf8a298da9df1a5476323f67e0a041d1fead8a85c31e"
+  },
+  {
+   "path": "Fonts/WEB/css/rajdhani.css",
+   "size": 2288,
+   "sha256": "e57a60b636d6c7d84d2db812205233a315ba1fe4654cff21405226282bc5fa06"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 801,
+   "sha256": "302ae87a627e63dd9171ea31c88b9d4f7817a38a7b96aec64c413136366a0b19"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4210,
+   "sha256": "9fb8bac20d65b6be3a71e7b5ad6a351845cdc3a79e2731cc9ef78bcd26582b27"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/rajdhani/"
+}

@@ -1,0 +1,730 @@
+{
+ "slug": "public-sans",
+ "name": "Public Sans",
+ "category": "Sans",
+ "version": "2.001",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Pablo Impallari",
+  "Rodrigo Fuenzalida",
+  "Dan Williams",
+  "USWDS"
+ ],
+ "publisher": null,
+ "tags": [
+  "Headlines",
+  "Reading",
+  "Clean",
+  "Logos"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 420.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BCHX2XZJ6IIWLTW6R7NXAQB5UZMYPVL2/TX2PTBGEDEBNLHBLOPUW3GI54TZLND2H/R543QBUVTDW62I4UFRDXFB4NVV7C6VX4"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/OLWQ6FZPKY65C6WXMF67PEOX3KUWX7FJ/7D7PCEMIJ5E7DWB436Q3PUZ6K5ULSI7O/FTEV7O66IIJBASTJ5TDET5SESEETBLZB"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/H5FDUMPM3L2CWT3RFLAGPG44CLYJKJBL/66N2M2JYQU5MISLJOXKWJU3N6ZVI4QIZ/26JCBEVSSSLZNDABFFWB76KEPIN36ULR"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DPWXMYQ2LZMAOCMW6W4H6OQKKNAPECGF/647YNFEZNQAEB22N6Q2WCEKRGLUKVVXS/SATXGYK5ZMAD6IHQ7U4N4ZSHD3EQL4UT"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SINPXVRAI7YFAK5CKBM46QWDCQHVNQEX/JKOD3TJFQEHLCQFBREA3OXVMC2XTGURO/FZMBQ7EYNIUXZZ76WPXYG6AQIQ5TZEJV"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7CZDSSX3ZFNFG4HH5GL4JN5JMJM3NZWS/PEISV6MC2EXAUWSXSBOPGJP4PTU5E3Q4/6VKLQ2FJPND7YWEBOX6X7RR6GTDVMZZR"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SJMDNDWFQFKF6P2C3BSVXDX5DH2LMTPD/NCL5LNG7O6EG4WSTAFHJJDW3NISNEXFB/RFZLLA6NQUFAWMX5HJLUYJOAQDM2HW6L"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/U6ZMI3D2MZOJ4GV5WNTMXJH72WJUBQWC/D4PYNIIW45YLBBN4A6HOJUB64NJXE74J/OVIDXH6HUTN3LFEX2SQ6MMG5U6756W4B"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6F623VDCXKIQWJDOOR7MUU7C355VFFY6/WWG3CY5KG34AQBVN2OUAUHXNRTL47AVA/GDKOTCZ4SQDPR75LBVP7JSLM3MDN6HE6"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KKQNFIBQ6YQRMMH2WPW5TOFSZGN5X6SU/4U5A6CYXUDE2EJ7Y4YTQB2CODRX4D4TY/F64OLKV3NFI24JV45YGRFK6BZAYYPSJK"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KEZHVBA7K5W2AK35YD2Q332ZH6JJYKPI/YSSJL3FZ55BIRNOPQ7IG2MVJBJEXVSQ4/4QGWO2XSJ47NHK4SEA7ZMAX2NY3M6FUV"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2M6XQP44RACFWMCIXQD5AZ3IQNM227L7/BVJIS3P5UV7YPUBE4AIOBVVSFX5S3JIK/OAK7VMJV4TSK7IAG757DLJGUX2HECNAS"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/C4UT54A5XYGOEXZXAWM5XZNSNM3VVMLH/3U7UJWG6VPA6HDJ62L5CSBBRUCTTHG3I/HUT36TIUMR6VZ6YKKXYTFW2QSMCKUXF4"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/H673OO44KIPRWRJUINRKMQPCFSJTNUSH/G44VN5JKR3DTCVOX4W5SA7MGM2LZ5V74/AF7QMSQHT2YNC4QTYQB4VKJEKY6V6BB7"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/3CKWAA3MRNUK5OOPIAMQKVKK66VZFQEF/JRBPYUZXGLKSE5KMXSEE66BC5NWZLBAF/3SVABTHPVZJJ5PINZM2MQ2WUC7L5PT63"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WTJ3TRJIU57PYPV4374RZY5IM6QFVNGC/J2KBBC6L3BNDXNSGIO4OX4DKFEPAPB4N/7AN4GZTHRFNJCIB5M7OQYXPLML34ZQHV"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZQ7KTDTVB2N2NSX5XWPPB5VLDVNUMJCF/AQMTPLRHTA3BS5R6ASCMR4NA2P2QUHZ7/A7JFTCD2AYEJ42QSKUNFUCCWESJSA5Q5"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QLPLLUELSOKSUGJ3WTN62YX5HDBHG4WR/USIMCGUSG5HLZHV7ZJEH2WIT3ARRE5US/LPBJ7QEWWYBJVUP5PVUI5SUHKE3RTUXC"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/AB3W4RTJDTV2YGSHJ3RYQNITFFFTVTHJ/HMR5BYPT5TY2T3WCBIBJNUHOZ7BZTM5T/JCGGIZDCUA7N5MMORGBTNWUTQEZEM2D3"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/CIOFVNUNQ25ZVSRO2BJ2KPYSLVYPADEU/E6N3RLPR32HEJCLKIVS7NK7OEJ57GRAM/WBYFEMRYP7HCU3WGHPKUICPJDPNBRWXR"
+  }
+ ],
+ "description": "<div>Public Sans is a strong, neutral typeface for interfaces, text, and headings.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=public-sans@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/public-sans",
+ "page_url": "https://www.fontshare.com/fonts/public-sans",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/public-sans/",
+ "zip_size": 3993169,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/PublicSans-VariableItalic.ttf",
+   "size": 107940,
+   "sha256": "6ce292b05aa8c66bc644bedff834b4d0ddee9af75c55f98dcb28faa32a81056f"
+  },
+  {
+   "path": "Fonts/TTF/PublicSans-Variable.ttf",
+   "size": 103316,
+   "sha256": "d75a7dc1a27eb9e336d5b33f55489d2ecb5621bf694d5c43b2415bce2ca830a8"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-BlackItalic.otf",
+   "size": 53692,
+   "sha256": "3a937a81b2428995e46dd4236c8034a1d1ca278844e248776c1544f1316c69d9"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Black.otf",
+   "size": 51436,
+   "sha256": "042afefb346a59a999e337f5d49b7515e488c7143144d0ff384b8b4305996895"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-ExtraBoldItalic.otf",
+   "size": 60852,
+   "sha256": "11c1fbd19ed16a1b5becf079b333c0c98110a8deb5b4d274b2751a012d630aec"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-ExtraBold.otf",
+   "size": 57648,
+   "sha256": "735a6538a8db7244e268e65a4db5ca80da7b5a93f2b4bc0efabd507bbeb97d7d"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-BoldItalic.otf",
+   "size": 60792,
+   "sha256": "73c2f5bace9bff5c4492e3e152ced13e37b4b0f26aa742b99b2626c4641890c8"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Bold.otf",
+   "size": 56540,
+   "sha256": "ecc6d33b958f2966c57bc6aaae3741781b82e6a9f77e09b15c284d6827e2ce6e"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-SemiBoldItalic.otf",
+   "size": 61608,
+   "sha256": "af855dbebadca64fc67634ec99316281adbfb847c6621ac054cc5f5f35ea8291"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-SemiBold.otf",
+   "size": 57416,
+   "sha256": "57af521ce5bc5a3495293f83051765c32d45d04696218bf0cff2ac66a65ba849"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-MediumItalic.otf",
+   "size": 60392,
+   "sha256": "7013aeb2939fea633aa6f3025024c2d7fee00115f808d521ff6865b17c33b0a8"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Medium.otf",
+   "size": 56788,
+   "sha256": "dd903e97179c1e8293a30f2a50474819cac10ab18579aa5f1b63cb72f23a50dc"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Italic.otf",
+   "size": 61164,
+   "sha256": "e761eaaf5d8b01bfb935ed5d6b683aeb3108baa6c2cc33812e24746084cf3227"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Regular.otf",
+   "size": 57616,
+   "sha256": "89cca4915bd88489323ad0d0107f7cd1dc81164416584f3c3c6da00e187cd581"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-LightItalic.otf",
+   "size": 59012,
+   "sha256": "43df957ce2937993c9a70b1776785fbbaf6e7e66eeee709977d1f41a66b44f68"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Light.otf",
+   "size": 55988,
+   "sha256": "3fa52c906e42ff286602357696ad96117cadaa623b0a35553c84c1b58d182b94"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-ExtraLightItalic.otf",
+   "size": 61648,
+   "sha256": "595d3b8b88657479d2c2a04da13712b12254804b68e577bde166b6be9772ba43"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-ExtraLight.otf",
+   "size": 56940,
+   "sha256": "17805637390c379c3162478cfce85ae37f573475b9c181f438b545d1ff3ee333"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-ThinItalic.otf",
+   "size": 54292,
+   "sha256": "216f042c62222c0430208e836ce899f1deec582f704df7de1be7597a9f5af975"
+  },
+  {
+   "path": "Fonts/OTF/PublicSans-Thin.otf",
+   "size": 51908,
+   "sha256": "87b9ae41e02b8c7fbf9463eeae1cc972135c757751796b48ccabb2d0f98ea42c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-VariableItalic.eot",
+   "size": 108156,
+   "sha256": "e8f733d5a0e70539fc979303dd5c1c8c99d6e644bed8254c3352171872924b58"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-VariableItalic.woff2",
+   "size": 44916,
+   "sha256": "f9ecbf929530aaa8984408ae5939ce818bef874e8ee9f5b23f811dabf49161d3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-VariableItalic.woff",
+   "size": 35776,
+   "sha256": "b716664020f1d7595bd0aa84c7c96304c48112e91691cebd5f0d0d55e771f88a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-VariableItalic.ttf",
+   "size": 107940,
+   "sha256": "6ce292b05aa8c66bc644bedff834b4d0ddee9af75c55f98dcb28faa32a81056f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Variable.eot",
+   "size": 103520,
+   "sha256": "d966ff449bf94dd9eb50a6bceb1ef352b48ca45c0587a928aa44e4948b2bff1a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Variable.woff2",
+   "size": 41944,
+   "sha256": "5b51cd397718e82956721fa3da846367c4bfdf2ed502ed1fd03d07a4e74b9cb3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Variable.woff",
+   "size": 33976,
+   "sha256": "04941e71850c65bfc5350e7fa84d5728d9586e9d21405fcde55a2a4e153371ed"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Variable.ttf",
+   "size": 103316,
+   "sha256": "d75a7dc1a27eb9e336d5b33f55489d2ecb5621bf694d5c43b2415bce2ca830a8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BlackItalic.eot",
+   "size": 53912,
+   "sha256": "a6560e9e61a6c51613adc580160909fd3e8e82499c221a878d02dc80d505843c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BlackItalic.woff2",
+   "size": 28332,
+   "sha256": "a455345f5b2ffa607605af4f71332e496dc06e4f815ade631c2d805ecdf34703"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BlackItalic.woff",
+   "size": 35092,
+   "sha256": "56ffc018be904c5681118d5f2ccdada4c4dd5cbd58e62edd077385496f7153d4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BlackItalic.ttf",
+   "size": 105496,
+   "sha256": "39ac3cf14fbf5a3eaa24afc815447edf6c364a668587921ec5f438eaa179fd0f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Black.eot",
+   "size": 51644,
+   "sha256": "5b56a3da6422476ab2cc3874b216ad079564cbfdd0a2a8e3631a8f4476f72227"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Black.woff2",
+   "size": 26216,
+   "sha256": "fe0d5fcdd17d7a3e8241cd1d358f8959f8d0e66dc0b881cd11bbbc8c56b52c51"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Black.woff",
+   "size": 33360,
+   "sha256": "7a592041239c9b18ec0dbae873cebaa4b115aba984b82c7a16490ecbae6c650e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Black.ttf",
+   "size": 100648,
+   "sha256": "952c5eb8ab9cde156dc1492db5cb70d3982018299e38cc3587588aa912c8b84d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBoldItalic.eot",
+   "size": 61088,
+   "sha256": "ac21eb1419d3f4b9f62e6c54b7b63eeeec143e89da0f710b8461ed5baa7be081"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBoldItalic.woff2",
+   "size": 32804,
+   "sha256": "34dcd1c863075d554776cd3b802633602930821879e639089d511e68d3a3af51"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBoldItalic.woff",
+   "size": 40204,
+   "sha256": "0671a3667e795fdad3780bf7316355e74bf23c17eaa5fc6e4c70a87f7e05d144"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBoldItalic.ttf",
+   "size": 106436,
+   "sha256": "f3ef50d7fcde6c5421a92ef24c804ae727c0253350b5caf9636a29e4ce453326"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBold.eot",
+   "size": 57872,
+   "sha256": "6a12cd8bf4c2aa38b9f8c7e17c5081bd99afcad3377f344d1a13dc35eeecb41a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBold.woff2",
+   "size": 29660,
+   "sha256": "0730958b2ffca38ccebe7de4bf5457755ed058ff623c14934693d7c0a9e48351"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBold.woff",
+   "size": 37704,
+   "sha256": "6d894637bc69d2205e3a4cd29f988cb06c2de82c37bb59c402cbccc9cda334d4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraBold.ttf",
+   "size": 102112,
+   "sha256": "fb9caa1521a789a292d4cf6f496fd56366af149b7a4cebd7ed547b2f43268609"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BoldItalic.eot",
+   "size": 61008,
+   "sha256": "e5a28ac4bb4bc7ae04bdcc23f4bb755c396764535aee2d9a3637e48d4857cb3f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BoldItalic.woff2",
+   "size": 32584,
+   "sha256": "f17593b2bffb30fa72b1e9454ea91442b8a8f37d18d6685c3ada4831e273ae64"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BoldItalic.woff",
+   "size": 40228,
+   "sha256": "3bdb7e5ca5d25c2e7e70d66ec76b00730ed982b08cfe722dcec0c57eb37372bb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-BoldItalic.ttf",
+   "size": 104968,
+   "sha256": "21d3396e30abbaeb6e740eb167bd064f29e66b7bbe6850349de3b55ced4cc731"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Bold.eot",
+   "size": 56728,
+   "sha256": "b15d6224ea2748cb78b416bb306c11aa24fcedb45beacf3ff3b1919426437c13"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Bold.woff2",
+   "size": 29444,
+   "sha256": "9df2fd0dd07aca58c005d7340dad628934eca14edfd92b0408ce852f80dee13d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Bold.woff",
+   "size": 37480,
+   "sha256": "b3d32f8f20d38d4235de43a3d15f7fa12e1efc8684b42c08a8478fe26c1c5a48"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Bold.ttf",
+   "size": 101064,
+   "sha256": "01b7ea1f9dfd3d766f521acf2d023c64b67c35fd0be01a14f919e89c1783774b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBoldItalic.eot",
+   "size": 61840,
+   "sha256": "6b83f063065f301ab94f910361a457752835824de08c34282202295236025109"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBoldItalic.woff2",
+   "size": 32660,
+   "sha256": "55973f7b0e39ad25fd8f23fbb20be96c08957e656131bd548bced7be4dcc678b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBoldItalic.woff",
+   "size": 40360,
+   "sha256": "3533e318c3b003cf240467138e41e400b5325b63845d3a600c2601629cb1ba75"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBoldItalic.ttf",
+   "size": 104232,
+   "sha256": "c7f3d8fc70c1263bedc5a9534c1e5a4a57d6fca67df5a74625ae85b73655a1e8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBold.eot",
+   "size": 57636,
+   "sha256": "1f6ed8ccd540088896ff6ecfefe9aae9273a37efd4477440c7c357da4c12c2df"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBold.woff2",
+   "size": 29596,
+   "sha256": "87a7471483f4a7d838d6b6f76beaa48f74ef8e828461785e662d79daf5538c74"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBold.woff",
+   "size": 37816,
+   "sha256": "6e01df255f4b544851b662942686aa9c9f8fc2bae0ff8479ef47818affdbf4ab"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-SemiBold.ttf",
+   "size": 100508,
+   "sha256": "7a63be75493e924280df0cc5e7c123be38c2e89289d662bf45b697fedd81987e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-MediumItalic.eot",
+   "size": 60616,
+   "sha256": "c8dbaf171eb20bd4e4fa3bfa839f1e1b3d61d94c7a93e3531bf8a2a70e20db6e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-MediumItalic.woff2",
+   "size": 32356,
+   "sha256": "992764d90794f83aaab6971de27be592febd5cb5c868ba1f07a52150ba288361"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-MediumItalic.woff",
+   "size": 40192,
+   "sha256": "747d4f2c9ee8eafce500d01f81943923dd34103c1024e5821caf3ccb046410f0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-MediumItalic.ttf",
+   "size": 103956,
+   "sha256": "22116e9e2ef88188c7abcf66f0e58b97bf67722ebf0ca1fd63817a40e5cf7ca6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Medium.eot",
+   "size": 57000,
+   "sha256": "c7180dfd3d947f62f6f4d382a183d166eb7d74fbdccecc9b98d138e362a9eac8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Medium.woff2",
+   "size": 29440,
+   "sha256": "4bc48470bb2e2cff8e6b0929c6bfe75e1d7a435e62f541619eac8694cbb449cb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Medium.woff",
+   "size": 37556,
+   "sha256": "5751011fc3dde5d0c221af0acb103d369b07066880fa98a8fe36a26366b0499e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Medium.ttf",
+   "size": 99888,
+   "sha256": "ef961ead8ca4770ccdb0cc8d7edff6c4fffd1b789620fda90e1f9b178e22295e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Italic.eot",
+   "size": 61360,
+   "sha256": "ba0c3e3b80da3750197dbae28529b82fbbc17d3c3996de2fdf1537aca8ea079c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Italic.woff2",
+   "size": 32752,
+   "sha256": "e82d778640234aa39647a9e29510c25d73231597d7b2c126316902034f16bf4b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Italic.woff",
+   "size": 40368,
+   "sha256": "aa4910ab9db36bddb5bbce671a90d138b5f103729a9c4996fe3dba22934ae9d6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Italic.ttf",
+   "size": 103664,
+   "sha256": "1bf65716d0be5c694b91cc450dbfc91e49d371239cf294c12bf7fb5aff86e1da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Regular.eot",
+   "size": 57816,
+   "sha256": "3f886476b0f647b631f8347c974a4002930335b6d0ac19cc00c6cb6f2545d30f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Regular.woff2",
+   "size": 29632,
+   "sha256": "9ca959f2939ebb6d0c08a8c5d362134d32de7784e55dd43703b3315c63a37a5f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Regular.woff",
+   "size": 37792,
+   "sha256": "373453295488941ab8b4d00994fa40ec593f96658b2d5424e9dfd93c9ed13e1b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Regular.ttf",
+   "size": 99788,
+   "sha256": "c9de581cac45ff278d41e14f0b9f5552ae4f00a77a67a6be1be663d6003628d0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-LightItalic.eot",
+   "size": 59232,
+   "sha256": "b89dc9203f7bd6520f6c18d77362bb7bd69b3d487409d002e6d9faa571562727"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-LightItalic.woff2",
+   "size": 31716,
+   "sha256": "bb7a2a0b85fe51757271090d40b56d97403fc0a29f7497aeb9b1fed3e4bca4e5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-LightItalic.woff",
+   "size": 39644,
+   "sha256": "7cfc1bd29ca5f1b7033e774a1a4cc6e881103497a2deb44acbd671bab4705320"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-LightItalic.ttf",
+   "size": 104612,
+   "sha256": "84a9d183c2d940de93c98bb2bd58a40f25a60307dbed23a7e4129750352ba7df"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Light.eot",
+   "size": 56196,
+   "sha256": "da651983a3da9a99e1c9777914c42a8585595949648849786ed60f85406cf90e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Light.woff2",
+   "size": 28916,
+   "sha256": "7ddadf31bd97485b82c67765e852f2ddf6413fc34852e442f79cd2a78e8a52a9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Light.woff",
+   "size": 36980,
+   "sha256": "744a4832db8a097650abf19b13cbbfeba3f01618fde5fbe83891ee90eaf25315"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Light.ttf",
+   "size": 99856,
+   "sha256": "fa5131be9d9daa287e2286b76d86881d430a3f790abe06f066514f1ef1f4ab6e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLightItalic.eot",
+   "size": 61888,
+   "sha256": "7ef7416bdbfce03b174fdce8c3823710ead8fe0756733897cf841307f249d7ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLightItalic.woff2",
+   "size": 32584,
+   "sha256": "75246ae7f326ad713cc373e2483cc5a67d1f5e3221a2fd3e27c046c4501b1d0f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLightItalic.woff",
+   "size": 40340,
+   "sha256": "8998e3352db458e7270fd5b634406fc29d667c382280fead35bfc7cb0fa0745c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLightItalic.ttf",
+   "size": 104700,
+   "sha256": "38fad2c93c728e86fdc35787ec2b43ca3f73e64541115da1e1bc2a375aa6406d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLight.eot",
+   "size": 57168,
+   "sha256": "abb7a61b8f0e4c858d3868d424223721a6fe76b061f1f5ba4556b35136e70d47"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLight.woff2",
+   "size": 29660,
+   "sha256": "4c6697e87eae1596c5de56233a8fe0599095b11f5804a1d408362f5400e5560c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLight.woff",
+   "size": 37836,
+   "sha256": "ae2e616f1132b18430a26ac80ac930782c1a6e45ceb3c2deddd1ca12c0f3e135"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ExtraLight.ttf",
+   "size": 100196,
+   "sha256": "f43afb678c222fde45ca2fba64c93dd9ef9a7289b053ee17a196ed7920a2bbb8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ThinItalic.eot",
+   "size": 54508,
+   "sha256": "29b8b30481ae38cbe961433a64256455cb4e2ba8d3f79f6e21d302c699dfa4a6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ThinItalic.woff2",
+   "size": 28296,
+   "sha256": "ed93d7168a790234a20411ee769870244f1123b0da0538d8c5028e3f9ffe0093"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ThinItalic.woff",
+   "size": 35504,
+   "sha256": "2091781e6ff37890e4d052ca69c07ba85256dc4c4e1bbec1a1fe4592388b95d3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-ThinItalic.ttf",
+   "size": 104052,
+   "sha256": "4e3cd59d348c4fdfdea78d76c00d5220e9f228b4b4a2874339047dba904a4631"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Thin.eot",
+   "size": 52112,
+   "sha256": "381c127ce65f07651441a0d17f52cd9887ae0cce276da1e9a8fc520facea5630"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Thin.woff2",
+   "size": 26604,
+   "sha256": "4643097a43593f7df94dd558161b23facf608bdc178f5466fee864503f221b03"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Thin.woff",
+   "size": 34072,
+   "sha256": "d060ae54a0cf58dadcf87af64dd267329f6efa345323d4555764826125bbb347"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PublicSans-Thin.ttf",
+   "size": 99852,
+   "sha256": "6f03955bed19bee09edc45b58423f79e5a2fa66e74103748e702428ebc5f4870"
+  },
+  {
+   "path": "Fonts/WEB/css/public-sans.css",
+   "size": 7477,
+   "sha256": "b2ded652b3589d15c471b0c7c0fbe11a9bc6ea8436a29b16b56c52041de4c8f0"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1339,
+   "sha256": "74cb58359713006da843ea54e4e2f4d603bb600682797da431745ed089910fe1"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4240,
+   "sha256": "3bd82940df55310f6d8d8444b5c32dd3bd826a91b45de8c49d7c2581d9b0dfa9"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/public-sans/"
+}

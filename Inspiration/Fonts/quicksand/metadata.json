@@ -1,0 +1,265 @@
+{
+ "slug": "quicksand",
+ "name": "Quicksand",
+ "category": "Sans",
+ "version": "3.004",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Andrew Paglinawan"
+ ],
+ "publisher": null,
+ "tags": [
+  "Headlines",
+  "Branding",
+  "Fashion",
+  "Poster"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 500.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2LC7RKAFBKXOZ23SU52BTMOTNXWPGF42/OY3FCV3A54H6JKJ32KF2JJ3TVBSNWGOJ/LMA5Z4Z4AS7KJPH3WUYE6LJ5BO5H2GEO"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WU5OG2GSPINGGM3H4OYTA3X6KAGKBE73/562UDHJ54ELTED64HZCI73O7SLOPKYWI/QERYRXWWKF2PFJC4W77VI22OBVHWX3AN"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QC5OFCRYAHBMZHRLIIU45N62WI6ZBEN5/OI42VSRCFEX355ZZEYTLHHM57N7YCI5P/MVH72LSEZWMSCRJ44KJGHTCWVLPDHZP3"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/COUJ7CJB7LOCHBU4J22MCI6KFIGFHN3S/UMVF6KJREBPYBSP3DVGBO4QF2NVEVZST/56RXVFY33TTE3DGRGWACKHITBVACOTB4"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/P7QWZTESTWCXKHLCEKK2U7KFAUDHILAR/EYHZLELF37GOBRYPDSZCVDTZXAG3CXMB/RJNZ7OVQ2KGPV7DIFWD6QAYSZME3RCOR"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/BBVAX7OTPFRMIOLSO4PZPCHLTHP6Y7WU/OHTPBEHELQD5DF5CULWIKWORPQITPVMM/4IKW5BCXU3R7VT3W3VIHM7G3RQQNRSEB"
+  }
+ ],
+ "description": "<div>Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=quicksand@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/quicksand",
+ "page_url": "https://www.fontshare.com/fonts/quicksand",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/quicksand/",
+ "zip_size": 1397619,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Quicksand-Variable.ttf",
+   "size": 118068,
+   "sha256": "1232a53ac2a6968d2e387d203de8b9dcd0b97e4b7659633624e1c8b14a6eb44b"
+  },
+  {
+   "path": "Fonts/OTF/Quicksand-Bold.otf",
+   "size": 58844,
+   "sha256": "f6d04cef4a35d5847c1d782a9814c904219be6c2e7cd0b4eeda107b84502a1f9"
+  },
+  {
+   "path": "Fonts/OTF/Quicksand-SemiBold.otf",
+   "size": 62356,
+   "sha256": "15e769b88994649a25efe9dc3b2fb193c6e8559231ac3c6a57ca6d39a4a845c4"
+  },
+  {
+   "path": "Fonts/OTF/Quicksand-Medium.otf",
+   "size": 60872,
+   "sha256": "5a0b3d9f15c5e03f4c819c040fe2ded995b1c5187b0555de712abc348a09a1d8"
+  },
+  {
+   "path": "Fonts/OTF/Quicksand-Regular.otf",
+   "size": 62876,
+   "sha256": "bef11dd38a4a54e304619da8a4ffd2d6395d840a47e7c25c700b0a2db1de38b7"
+  },
+  {
+   "path": "Fonts/OTF/Quicksand-Light.otf",
+   "size": 59212,
+   "sha256": "45f05363ca4e4c275e051495a8e45151eb56395980f40ac394849ca7d67f223b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Variable.eot",
+   "size": 118304,
+   "sha256": "b1ee594ddc6378f4d31e8cf3262088aff30735562f8c1f21fc7aaba17a7def31"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Variable.woff2",
+   "size": 49792,
+   "sha256": "d83c9749f19bd74923678a60dfa4003aa3881807b816693fddb511db35c171b1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Variable.woff",
+   "size": 38724,
+   "sha256": "3bdc921f969ee8a94cbaa1b1dbd283627bc497a19fa53306c3d56a802d3de038"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Variable.ttf",
+   "size": 118068,
+   "sha256": "1232a53ac2a6968d2e387d203de8b9dcd0b97e4b7659633624e1c8b14a6eb44b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Bold.eot",
+   "size": 59024,
+   "sha256": "ec4b662758834010410a3c5762039c322f3f15ac2dffd04f050e6254d274f924"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Bold.woff2",
+   "size": 32100,
+   "sha256": "27181e0cd6fad4db9c0f37c12cefb658121490d1ff2d3db33b07a66ab8cb3a8d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Bold.woff",
+   "size": 38772,
+   "sha256": "d5e54994fde0a10b4ff99e39b12b1eacd834ba938e6304dc51d4d13caac68a0b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Bold.ttf",
+   "size": 139672,
+   "sha256": "e64adee9ff7a49581103e1aa71c4111e298ca6626eac2cbe175f01bba3d81af4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-SemiBold.eot",
+   "size": 62568,
+   "sha256": "531c7bd57fc6655381900b36166d7bf2d73dbe09a223ce78a105f8ab0aadaffb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-SemiBold.woff2",
+   "size": 34392,
+   "sha256": "43f38340bc97ecec3753d68944e3e1d4adbbc2f95214986bfbe49d333f63773c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-SemiBold.woff",
+   "size": 41440,
+   "sha256": "ee389b98f67770d9760d593c645ec86bc41e021f203e2f0c428e4c7a2591549f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-SemiBold.ttf",
+   "size": 140060,
+   "sha256": "8190b0c17baf46dbc3a3b5e129626aff1659380245b5ef230a1e5fd13942d48d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Medium.eot",
+   "size": 61076,
+   "sha256": "e6a257b48237e18257ba40b47a2b65c56c685eea8d6f005fe6c7ec7c0df7a504"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Medium.woff2",
+   "size": 34048,
+   "sha256": "7464e4d3cd35a848e23e71409c0b0bc6e4624bf1096775bb9cfb1936f21b36db"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Medium.woff",
+   "size": 40984,
+   "sha256": "916e41469d5f599805c349134a3e86a9f08c7c5f7e78c84d0cb13ff665c50c85"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Medium.ttf",
+   "size": 137496,
+   "sha256": "bccf641450c4e158fa6c64b3be07447d8fd9f15e55868156b9568aef85797092"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Regular.eot",
+   "size": 63068,
+   "sha256": "19012025a96cd8a1ef268cb1430b38da49a9cacb9398297dd0d2baa591639648"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Regular.woff2",
+   "size": 34308,
+   "sha256": "32bc852d4936b12d5051cfe9c10599f08a23112d11a141b3b96d954babc51cc3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Regular.woff",
+   "size": 41204,
+   "sha256": "2fde9d3e90788ce20b9dc5c72e69fb21aef4e02539277d34f70c4e4125997111"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Regular.ttf",
+   "size": 138008,
+   "sha256": "25fc5394801f32ae8d3a3bb85d6cd50bd66f1f7bfbb9f0644850b0b07e5ccd24"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Light.eot",
+   "size": 59412,
+   "sha256": "d1bd0a06fe026711c5770b4fe1b82b202fba9acf6472ba3fdd36251658538294"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Light.woff2",
+   "size": 32288,
+   "sha256": "f46d2ff138f913858071cdb79e835b3311c7e6491d5151966b8c97c259f067c9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Light.woff",
+   "size": 38892,
+   "sha256": "071606897c73ed533ec547f3087db0c2576751dc006adfbf5fe6ecabc3d3a2fd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Quicksand-Light.ttf",
+   "size": 136732,
+   "sha256": "5572ab0d930d82b651dafa3845dabaf0fbbe097c12b6d2515b7dac52ca1ff495"
+  },
+  {
+   "path": "Fonts/WEB/css/quicksand.css",
+   "size": 2298,
+   "sha256": "5069d2d8a9a2ea6120c129939c906211dae81fe3cd900d5affce2657198d7c54"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 812,
+   "sha256": "c57cb767bae8f8cdfd56d5508b1442da20958f6901f5c1de2865426dd9cd9dec"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4223,
+   "sha256": "b11f145fa1db7659cd8e26cb79fd2aa4db87198bd20cfacb58247b8d100c2ba1"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/quicksand/"
+}
