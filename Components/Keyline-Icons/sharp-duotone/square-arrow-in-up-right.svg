@@ -1,0 +1,5 @@
+<!-- SquareArrowInUpRight (sharp-duotone) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M14 17L21 17L21 3L7 3L7 10" stroke-opacity="0.4"/>
+  <path d="M2.7071 21.2929L10.8536 13.1464M2 13L11 13L11 22"/>
+</svg>
