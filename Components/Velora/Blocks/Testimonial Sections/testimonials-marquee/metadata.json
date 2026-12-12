@@ -1,0 +1,23 @@
+{
+ "slug": "testimonials-marquee",
+ "name": "Testimonial marquee",
+ "category": "Testimonial Sections",
+ "type": "block",
+ "description": "Two rows of review cards scrolling in opposite directions, with faded edges and pause on hover or focus.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "avatar",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/marquee.json"
+ ],
+ "files": [
+  "testimonials-marquee.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/testimonial-sections#testimonials-marquee",
+ "registry": "https://velora.colorlib.com/r/testimonials-marquee.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "particle-text",
+  "name": "ParticleText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Text assembles from drifting particles that scatter and reform on demand.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ParticleText-TS-TW",
+  "files": [
+    "ParticleText/ParticleText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ParticleText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/particle-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

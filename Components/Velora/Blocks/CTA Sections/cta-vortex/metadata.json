@@ -1,0 +1,22 @@
+{
+ "slug": "cta-vortex",
+ "name": "Vortex CTA band",
+ "category": "CTA Sections",
+ "type": "block",
+ "description": "Dark rounded call-to-action band over a brand-tinted particle vortex, with two actions and fine print.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/vortex.json"
+ ],
+ "files": [
+  "cta-vortex.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/cta-sections#cta-vortex",
+ "registry": "https://velora.colorlib.com/r/cta-vortex.json",
+ "license": "MIT",
+ "example": "composed"
+}

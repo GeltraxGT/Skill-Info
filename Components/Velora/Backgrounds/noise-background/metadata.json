@@ -1,0 +1,19 @@
+{
+ "slug": "noise-background",
+ "name": "Noise Background",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Drifting brand-gradient blobs under a static film-grain overlay; wraps its content.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "noise-background.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/noise-background",
+ "registry": "https://velora.colorlib.com/r/noise-background.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.8 KB"
+}

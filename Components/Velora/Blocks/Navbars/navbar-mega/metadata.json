@@ -1,0 +1,24 @@
+{
+ "slug": "navbar-mega",
+ "name": "Mega menu navbar",
+ "category": "Navbars",
+ "type": "block",
+ "description": "Top bar with a keyboard-accessible Product mega menu, search, sign-in and a slide-over mobile menu.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "accordion",
+  "button",
+  "dropdown-menu",
+  "sheet"
+ ],
+ "files": [
+  "navbar-mega.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/navbars#navbar-mega",
+ "registry": "https://velora.colorlib.com/r/navbar-mega.json",
+ "license": "MIT",
+ "example": "composed"
+}

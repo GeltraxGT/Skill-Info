@@ -1,0 +1,24 @@
+{
+  "slug": "text-cursor",
+  "name": "TextCursor",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "TextCursor-TS-TW",
+  "files": [
+    "TextCursor/TextCursor.tsx"
+  ],
+  "source": "https://reactbits.dev/r/TextCursor-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/text-cursor",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

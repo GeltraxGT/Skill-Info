@@ -1,0 +1,26 @@
+{
+ "slug": "hero-split-phone",
+ "name": "Phone split hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "App launch hero with an email capture on the left and an app screen in an iPhone frame.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "input",
+  "label",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/iphone-mockup.json",
+  "https://velora.colorlib.com/r/ripple.json"
+ ],
+ "files": [
+  "hero-split-phone.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-split-phone",
+ "registry": "https://velora.colorlib.com/r/hero-split-phone.json",
+ "license": "MIT",
+ "example": "composed"
+}

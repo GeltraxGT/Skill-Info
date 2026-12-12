@@ -1,0 +1,19 @@
+{
+ "slug": "theme-toggler",
+ "name": "Theme Toggler",
+ "category": "Buttons",
+ "type": "component",
+ "description": "Wipes the new theme in as a circle using View Transitions.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "theme-toggler.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/theme-toggler",
+ "registry": "https://velora.colorlib.com/r/theme-toggler.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

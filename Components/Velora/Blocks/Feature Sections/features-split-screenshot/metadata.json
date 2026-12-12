@@ -1,0 +1,24 @@
+{
+ "slug": "features-split-screenshot",
+ "name": "Alternating screenshot rows",
+ "category": "Feature Sections",
+ "type": "block",
+ "description": "Two alternating rows of copy with a checklist beside a browser-framed dashboard mock, sides swapped.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/browser-mockup.json"
+ ],
+ "files": [
+  "features-split-screenshot.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/feature-sections#features-split-screenshot",
+ "registry": "https://velora.colorlib.com/r/features-split-screenshot.json",
+ "license": "MIT",
+ "example": "composed"
+}

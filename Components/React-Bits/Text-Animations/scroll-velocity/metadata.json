@@ -1,0 +1,26 @@
+{
+  "slug": "scroll-velocity",
+  "name": "ScrollVelocity",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Text marquee animatio - speed and distortion scale with user's scroll velocity.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ScrollVelocity-TS-TW",
+  "files": [
+    "ScrollVelocity/ScrollVelocity.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ScrollVelocity-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/scroll-velocity",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

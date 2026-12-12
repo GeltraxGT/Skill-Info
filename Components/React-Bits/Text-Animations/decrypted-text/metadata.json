@@ -1,0 +1,26 @@
+{
+  "slug": "decrypted-text",
+  "name": "DecryptedText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Hacker-style decryption cycling random glyphs until resolving to real text.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "DecryptedText-TS-TW",
+  "files": [
+    "DecryptedText/DecryptedText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/DecryptedText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/decrypted-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

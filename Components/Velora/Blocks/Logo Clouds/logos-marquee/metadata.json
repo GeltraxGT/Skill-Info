@@ -1,0 +1,19 @@
+{
+ "slug": "logos-marquee",
+ "name": "Logo marquee",
+ "category": "Logo Clouds",
+ "type": "block",
+ "description": "A “Trusted by” line over a scrolling strip of grayscale logos that take their colour on hover.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/marquee.json"
+ ],
+ "files": [
+  "logos-marquee.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/logo-clouds#logos-marquee",
+ "registry": "https://velora.colorlib.com/r/logos-marquee.json",
+ "license": "MIT",
+ "example": "composed"
+}

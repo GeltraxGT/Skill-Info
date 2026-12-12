@@ -1,0 +1,24 @@
+{
+  "slug": "tech-text",
+  "name": "TechText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A wordmark whose letters turn into dashed vector paths under the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "TechText-TS-TW",
+  "files": [
+    "TechText/TechText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/TechText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/tech-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "masked-heading",
+  "name": "MaskedHeading",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A headline with a drifting colour mesh or image showing through, revealed word by word.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "MaskedHeading-TS-TW",
+  "files": [
+    "MaskedHeading/MaskedHeading.tsx"
+  ],
+  "source": "https://reactbits.dev/r/MaskedHeading-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/masked-heading",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

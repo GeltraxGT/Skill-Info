@@ -1,0 +1,21 @@
+{
+ "slug": "magnetic-button",
+ "name": "Magnetic Button",
+ "category": "Buttons",
+ "type": "component",
+ "description": "Leans toward the cursor and springs back on leave.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "magnetic-button.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/magnetic-button",
+ "registry": "https://velora.colorlib.com/r/magnetic-button.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB"
+}

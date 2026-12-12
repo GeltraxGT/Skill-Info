@@ -1,0 +1,19 @@
+{
+ "slug": "wavy-background",
+ "name": "Wavy Background",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Blurred, translucent ribbons of brand colour flowing sideways on a canvas.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "wavy-background.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/wavy-background",
+ "registry": "https://velora.colorlib.com/r/wavy-background.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.8 KB"
+}

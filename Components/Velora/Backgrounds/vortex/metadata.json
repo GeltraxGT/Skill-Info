@@ -1,0 +1,19 @@
+{
+ "slug": "vortex",
+ "name": "Vortex",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Brand-tinted particles spiralling into the centre, leaving soft fading trails.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "vortex.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/vortex",
+ "registry": "https://velora.colorlib.com/r/vortex.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.8 KB"
+}

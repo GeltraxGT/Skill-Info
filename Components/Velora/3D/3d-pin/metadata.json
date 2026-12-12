@@ -1,0 +1,19 @@
+{
+ "slug": "3d-pin",
+ "name": "3D Pin",
+ "category": "3D",
+ "type": "component",
+ "description": "Card that tilts back as a glowing pin rises with a label chip and rippling rings.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "3d-pin.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/3d-pin",
+ "registry": "https://velora.colorlib.com/r/3d-pin.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.9 KB"
+}

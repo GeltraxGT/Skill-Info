@@ -1,0 +1,26 @@
+{
+  "slug": "falling-text",
+  "name": "FallingText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "dependencies": [
+    "matter-js@^0.20.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FallingText-TS-TW",
+  "files": [
+    "FallingText/FallingText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FallingText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/falling-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

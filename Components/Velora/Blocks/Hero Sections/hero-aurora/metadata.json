@@ -1,0 +1,26 @@
+{
+ "slug": "hero-aurora",
+ "name": "Aurora hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Centered hero with a drifting aurora, dotted backdrop, announcement pill and staggered copy.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/animated-gradient-text.json",
+  "https://velora.colorlib.com/r/aurora-background.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/grid-pattern.json",
+  "https://velora.colorlib.com/r/shimmer-button.json"
+ ],
+ "files": [
+  "hero-aurora.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-aurora",
+ "registry": "https://velora.colorlib.com/r/hero-aurora.json",
+ "license": "MIT",
+ "example": "composed"
+}

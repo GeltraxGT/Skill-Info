@@ -1,0 +1,19 @@
+{
+ "slug": "stateful-button",
+ "name": "Stateful Button",
+ "category": "Buttons",
+ "type": "component",
+ "description": "Button that morphs through loading, success and error states while a Promise settles.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "stateful-button.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/stateful-button",
+ "registry": "https://velora.colorlib.com/r/stateful-button.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.0 KB"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "dotted-glow-background",
+ "name": "Dotted Glow Background",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Canvas dot grid where drifting glows brighten dots and tint them toward the brand.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "dotted-glow-background.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/dotted-glow-background",
+ "registry": "https://velora.colorlib.com/r/dotted-glow-background.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "2.4 KB"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "animated-list",
+ "name": "Animated List",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Looping feed that springs each item in, newest on top.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-list.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-list",
+ "registry": "https://velora.colorlib.com/r/animated-list.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.1 KB"
+}

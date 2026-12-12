@@ -1,0 +1,25 @@
+{
+ "slug": "hero-grid-minimal",
+ "name": "Developer tool hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Minimal hero on a retro grid with a typed headline accent, an install terminal and two CTAs.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/retro-grid.json",
+  "https://velora.colorlib.com/r/terminal.json",
+  "https://velora.colorlib.com/r/typewriter.json"
+ ],
+ "files": [
+  "hero-grid-minimal.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-grid-minimal",
+ "registry": "https://velora.colorlib.com/r/hero-grid-minimal.json",
+ "license": "MIT",
+ "example": "composed"
+}

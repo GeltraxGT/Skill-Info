@@ -1,0 +1,21 @@
+{
+ "slug": "bento-grid",
+ "name": "Bento Grid",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Feature bento with hover-reveal CTAs and rich backgrounds.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "bento-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/bento-grid",
+ "registry": "https://velora.colorlib.com/r/bento-grid.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB"
+}

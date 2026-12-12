@@ -1,0 +1,24 @@
+{
+ "slug": "features-steps",
+ "name": "Numbered steps",
+ "category": "Feature Sections",
+ "type": "block",
+ "description": "How-it-works section with four numbered steps on a gradient connector line, each with a small UI visual.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/avatar-circles.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/number-ticker.json"
+ ],
+ "files": [
+  "features-steps.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/feature-sections#features-steps",
+ "registry": "https://velora.colorlib.com/r/features-steps.json",
+ "license": "MIT",
+ "example": "composed"
+}

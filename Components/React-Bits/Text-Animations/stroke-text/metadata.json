@@ -1,0 +1,26 @@
+{
+  "slug": "stroke-text",
+  "name": "StrokeText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Outlined letterforms draw themselves on, then flood with fill.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "StrokeText-TS-TW",
+  "files": [
+    "StrokeText/StrokeText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/StrokeText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/stroke-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

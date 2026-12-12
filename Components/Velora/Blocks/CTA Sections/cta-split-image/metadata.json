@@ -1,0 +1,24 @@
+{
+ "slug": "cta-split-image",
+ "name": "Split CTA with product visual",
+ "category": "CTA Sections",
+ "type": "block",
+ "description": "Two-column CTA card with a benefit list and a dashboard mock-up, traced by an animated border beam.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/grid-pattern.json",
+  "https://velora.colorlib.com/r/meteors.json"
+ ],
+ "files": [
+  "cta-split-image.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/cta-sections#cta-split-image",
+ "registry": "https://velora.colorlib.com/r/cta-split-image.json",
+ "license": "MIT",
+ "example": "composed"
+}

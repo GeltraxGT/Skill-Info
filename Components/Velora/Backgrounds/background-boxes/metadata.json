@@ -1,0 +1,19 @@
+{
+ "slug": "background-boxes",
+ "name": "Background Boxes",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "An isometric grid whose cells light up in brand tints under the pointer.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "background-boxes.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/background-boxes",
+ "registry": "https://velora.colorlib.com/r/background-boxes.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "features-bento",
+ "name": "Bento feature grid",
+ "category": "Feature Sections",
+ "type": "block",
+ "description": "Five-card bento grid with live visuals: integration beams, orbiting icons, a chart, a tag marquee and a globe.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/animated-beam.json",
+  "https://velora.colorlib.com/r/bento-grid.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/globe.json",
+  "https://velora.colorlib.com/r/marquee.json",
+  "https://velora.colorlib.com/r/number-ticker.json",
+  "https://velora.colorlib.com/r/orbiting-circles.json"
+ ],
+ "files": [
+  "features-bento.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/feature-sections#features-bento",
+ "registry": "https://velora.colorlib.com/r/features-bento.json",
+ "license": "MIT",
+ "example": "composed"
+}

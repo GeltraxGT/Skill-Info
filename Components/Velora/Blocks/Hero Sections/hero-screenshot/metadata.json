@@ -1,0 +1,25 @@
+{
+ "slug": "hero-screenshot",
+ "name": "Product screenshot hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Centered headline above a dashboard in a browser frame with a border beam and a logo row.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/browser-mockup.json",
+  "https://velora.colorlib.com/r/logo-cloud.json"
+ ],
+ "files": [
+  "hero-screenshot.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-screenshot",
+ "registry": "https://velora.colorlib.com/r/hero-screenshot.json",
+ "license": "MIT",
+ "example": "composed"
+}

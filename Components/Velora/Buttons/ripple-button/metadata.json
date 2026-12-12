@@ -1,0 +1,36 @@
+{
+ "slug": "ripple-button",
+ "name": "Ripple Button",
+ "category": "Buttons",
+ "type": "component",
+ "description": "Expands a ripple from the exact point you pressed.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "ripple-button.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/ripple-button",
+ "registry": "https://velora.colorlib.com/r/ripple-button.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB",
+ "cssVars": {
+  "theme": {
+   "animate-ripple": "ripple 600ms ease-out forwards"
+  }
+ },
+ "css": {
+  "@keyframes ripple": {
+   "from": {
+    "transform": "scale(0)",
+    "opacity": "0.35"
+   },
+   "to": {
+    "transform": "scale(1)",
+    "opacity": "0"
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "hero-globe",
+ "name": "Globe split hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Split hero with copy, CTAs and live stats beside an interactive dotted globe with arcs.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/globe.json",
+  "https://velora.colorlib.com/r/number-ticker.json"
+ ],
+ "files": [
+  "hero-globe.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-globe",
+ "registry": "https://velora.colorlib.com/r/hero-globe.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "confetti",
+ "name": "Confetti",
+ "category": "Buttons",
+ "type": "component",
+ "description": "Dependency-free confetti burst, fired from anywhere.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "confetti.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/confetti",
+ "registry": "https://velora.colorlib.com/r/confetti.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.6 KB"
+}

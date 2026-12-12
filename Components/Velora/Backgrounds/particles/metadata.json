@@ -1,0 +1,19 @@
+{
+ "slug": "particles",
+ "name": "Particles",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Drifting, twinkling particle field on a lightweight canvas.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "particles.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/particles",
+ "registry": "https://velora.colorlib.com/r/particles.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.4 KB"
+}

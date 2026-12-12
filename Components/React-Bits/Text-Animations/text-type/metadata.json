@@ -1,0 +1,26 @@
+{
+  "slug": "text-type",
+  "name": "TextType",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Typewriter effect with blinking cursor and adjustable typing cadence.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "TextType-TS-TW",
+  "files": [
+    "TextType/TextType.tsx"
+  ],
+  "source": "https://reactbits.dev/r/TextType-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/text-type",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

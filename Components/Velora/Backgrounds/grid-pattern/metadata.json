@@ -1,0 +1,19 @@
+{
+ "slug": "grid-pattern",
+ "name": "Grid & Dot Pattern",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "SVG grid and dot backdrops with maskable depth.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "grid-pattern.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/grid-pattern",
+ "registry": "https://velora.colorlib.com/r/grid-pattern.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.8 KB"
+}

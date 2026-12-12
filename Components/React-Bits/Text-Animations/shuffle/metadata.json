@@ -1,0 +1,27 @@
+{
+  "slug": "shuffle",
+  "name": "Shuffle",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Animated text reveal where characters shuffle before settling.",
+  "dependencies": [
+    "gsap@^3.13.0",
+    "@gsap/react@^2.1.2"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Shuffle-TS-TW",
+  "files": [
+    "Shuffle/Shuffle.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Shuffle-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/shuffle",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

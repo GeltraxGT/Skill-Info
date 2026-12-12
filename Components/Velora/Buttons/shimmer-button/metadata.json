@@ -1,0 +1,34 @@
+{
+ "slug": "shimmer-button",
+ "name": "Shimmer Button",
+ "category": "Buttons",
+ "type": "component",
+ "description": "CTA button with a continuous light sweep.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "shimmer-button.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/shimmer-button",
+ "registry": "https://velora.colorlib.com/r/shimmer-button.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.6 KB",
+ "cssVars": {
+  "theme": {
+   "animate-shimmer": "shimmer 2.5s linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes shimmer": {
+   "from": {
+    "background-position": "200% 0"
+   },
+   "to": {
+    "background-position": "-200% 0"
+   }
+  }
+ }
+}

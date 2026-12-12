@@ -1,0 +1,27 @@
+{
+ "slug": "pricing-single-plan",
+ "name": "Single plan pricing",
+ "category": "Pricing Sections",
+ "type": "block",
+ "description": "One all-inclusive plan card beside a benefit list and short reassurance answers.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "badge",
+  "button",
+  "https://velora.colorlib.com/r/avatar-circles.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/glowing-effect.json",
+  "https://velora.colorlib.com/r/grid-pattern.json",
+  "https://velora.colorlib.com/r/spotlight-card.json"
+ ],
+ "files": [
+  "pricing-single-plan.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/pricing-sections#pricing-single-plan",
+ "registry": "https://velora.colorlib.com/r/pricing-single-plan.json",
+ "license": "MIT",
+ "example": "composed"
+}

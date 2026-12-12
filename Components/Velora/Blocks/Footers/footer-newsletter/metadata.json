@@ -1,0 +1,23 @@
+{
+ "slug": "footer-newsletter",
+ "name": "Newsletter footer",
+ "category": "Footers",
+ "type": "block",
+ "description": "Footer with a newsletter sign-up row, link columns and a live “All systems normal” status badge.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "input",
+  "label",
+  "https://velora.colorlib.com/r/stateful-button.json"
+ ],
+ "files": [
+  "footer-newsletter.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/footers#footer-newsletter",
+ "registry": "https://velora.colorlib.com/r/footer-newsletter.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "features-icon-grid",
+ "name": "Icon feature grid",
+ "category": "Feature Sections",
+ "type": "block",
+ "description": "Heading and six icon feature cards in a three-column grid, each border lit by a cursor-following glow.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/glowing-effect.json"
+ ],
+ "files": [
+  "features-icon-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/feature-sections#features-icon-grid",
+ "registry": "https://velora.colorlib.com/r/features-icon-grid.json",
+ "license": "MIT",
+ "example": "composed"
+}

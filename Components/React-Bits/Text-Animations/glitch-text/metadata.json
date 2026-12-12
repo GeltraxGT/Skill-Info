@@ -1,0 +1,24 @@
+{
+  "slug": "glitch-text",
+  "name": "GlitchText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "RGB split and distortion glitch effect with jitter effects.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GlitchText-TS-TW",
+  "files": [
+    "GlitchText/GlitchText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GlitchText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/glitch-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

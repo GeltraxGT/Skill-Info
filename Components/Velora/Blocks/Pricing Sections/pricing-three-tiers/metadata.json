@@ -1,0 +1,26 @@
+{
+ "slug": "pricing-three-tiers",
+ "name": "Three-tier pricing",
+ "category": "Pricing Sections",
+ "type": "block",
+ "description": "Three plan cards with a monthly/yearly switch, a savings badge and a highlighted middle plan.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "badge",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/grid-pattern.json",
+  "https://velora.colorlib.com/r/number-ticker.json"
+ ],
+ "files": [
+  "pricing-three-tiers.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/pricing-sections#pricing-three-tiers",
+ "registry": "https://velora.colorlib.com/r/pricing-three-tiers.json",
+ "license": "MIT",
+ "example": "composed"
+}

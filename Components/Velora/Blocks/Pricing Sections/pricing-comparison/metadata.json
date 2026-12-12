@@ -1,0 +1,24 @@
+{
+ "slug": "pricing-comparison",
+ "name": "Pricing comparison table",
+ "category": "Pricing Sections",
+ "type": "block",
+ "description": "Grouped feature comparison table with a sticky plan header, and per-plan tabs on mobile.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "badge",
+  "button",
+  "tabs",
+  "https://velora.colorlib.com/r/blur-fade.json"
+ ],
+ "files": [
+  "pricing-comparison.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/pricing-sections#pricing-comparison",
+ "registry": "https://velora.colorlib.com/r/pricing-comparison.json",
+ "license": "MIT",
+ "example": "composed"
+}

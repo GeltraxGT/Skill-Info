@@ -1,0 +1,50 @@
+{
+ "slug": "moving-border",
+ "name": "Moving Border",
+ "category": "Buttons",
+ "type": "component",
+ "description": "A light laps the button's border via offset-path.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "moving-border.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/moving-border",
+ "registry": "https://velora.colorlib.com/r/moving-border.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.0 KB",
+ "cssVars": {
+  "theme": {
+   "color-brand": "var(--brand)",
+   "color-brand-from": "var(--brand-from)",
+   "color-brand-via": "var(--brand-via)",
+   "color-brand-to": "var(--brand-to)",
+   "animate-moving-border": "moving-border var(--mb-duration, 4s) linear infinite"
+  },
+  "light": {
+   "brand": "oklch(0.546 0.245 263)",
+   "brand-from": "oklch(0.546 0.245 263)",
+   "brand-via": "oklch(0.623 0.214 260)",
+   "brand-to": "oklch(0.685 0.169 237)"
+  },
+  "dark": {
+   "brand": "oklch(0.623 0.214 260)",
+   "brand-from": "oklch(0.623 0.214 260)",
+   "brand-via": "oklch(0.707 0.165 255)",
+   "brand-to": "oklch(0.746 0.16 233)"
+  }
+ },
+ "css": {
+  "@keyframes moving-border": {
+   "from": {
+    "offset-distance": "0%"
+   },
+   "to": {
+    "offset-distance": "100%"
+   }
+  }
+ }
+}

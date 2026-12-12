@@ -1,0 +1,25 @@
+{
+ "slug": "testimonials-featured",
+ "name": "Featured testimonial",
+ "category": "Testimonial Sections",
+ "type": "block",
+ "description": "One rotating quote with crossfading portraits, framed by a beam card over a row of counting stats.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/animated-testimonials.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/border-beam.json",
+  "https://velora.colorlib.com/r/grid-pattern.json",
+  "https://velora.colorlib.com/r/number-ticker.json"
+ ],
+ "files": [
+  "testimonials-featured.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/testimonial-sections#testimonials-featured",
+ "registry": "https://velora.colorlib.com/r/testimonials-featured.json",
+ "license": "MIT",
+ "example": "composed"
+}

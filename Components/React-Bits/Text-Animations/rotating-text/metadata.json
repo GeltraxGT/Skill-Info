@@ -1,0 +1,26 @@
+{
+  "slug": "rotating-text",
+  "name": "RotatingText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Cycles through multiple phrases with 3D rotate / flip transitions.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "RotatingText-TS-TW",
+  "files": [
+    "RotatingText/RotatingText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/RotatingText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/rotating-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

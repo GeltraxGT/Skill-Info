@@ -1,0 +1,25 @@
+{
+ "slug": "faq-accordion",
+ "name": "Centered FAQ accordion",
+ "category": "FAQ Sections",
+ "type": "block",
+ "description": "Centered heading over an accordion of eight questions, closed by a contact row.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "accordion",
+  "button",
+  "https://velora.colorlib.com/r/avatar-circles.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/grid-pattern.json"
+ ],
+ "files": [
+  "faq-accordion.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/faq-sections#faq-accordion",
+ "registry": "https://velora.colorlib.com/r/faq-accordion.json",
+ "license": "MIT",
+ "example": "composed"
+}

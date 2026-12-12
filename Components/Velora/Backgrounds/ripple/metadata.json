@@ -1,0 +1,52 @@
+{
+ "slug": "ripple",
+ "name": "Ripple",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Concentric rings pulsing outward — calm 'listening' backdrop.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "ripple.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/ripple",
+ "registry": "https://velora.colorlib.com/r/ripple.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.6 KB",
+ "cssVars": {
+  "theme": {
+   "color-brand": "var(--brand)",
+   "color-brand-from": "var(--brand-from)",
+   "color-brand-via": "var(--brand-via)",
+   "color-brand-to": "var(--brand-to)",
+   "animate-ripple-ring": "ripple-ring 3s ease-out infinite"
+  },
+  "light": {
+   "brand": "oklch(0.546 0.245 263)",
+   "brand-from": "oklch(0.546 0.245 263)",
+   "brand-via": "oklch(0.623 0.214 260)",
+   "brand-to": "oklch(0.685 0.169 237)"
+  },
+  "dark": {
+   "brand": "oklch(0.623 0.214 260)",
+   "brand-from": "oklch(0.623 0.214 260)",
+   "brand-via": "oklch(0.707 0.165 255)",
+   "brand-to": "oklch(0.746 0.16 233)"
+  }
+ },
+ "css": {
+  "@keyframes ripple-ring": {
+   "from": {
+    "transform": "scale(0.6)",
+    "opacity": "0.5"
+   },
+   "to": {
+    "transform": "scale(2.2)",
+    "opacity": "0"
+   }
+  }
+ }
+}

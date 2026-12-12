@@ -1,0 +1,22 @@
+{
+ "slug": "features-tabs",
+ "name": "Tabbed product tour",
+ "category": "Feature Sections",
+ "type": "block",
+ "description": "Product tour with animated tabs; each tab pairs short copy and a checklist with a Tailwind-built app mock.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/animated-tabs.json",
+  "https://velora.colorlib.com/r/blur-fade.json"
+ ],
+ "files": [
+  "features-tabs.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/feature-sections#features-tabs",
+ "registry": "https://velora.colorlib.com/r/features-tabs.json",
+ "license": "MIT",
+ "example": "composed"
+}

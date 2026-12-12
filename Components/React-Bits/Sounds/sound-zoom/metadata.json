@@ -1,0 +1,24 @@
+{
+  "slug": "sound-zoom",
+  "name": "SoundZoom",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A punchy zoom-in with a tonal rise and a landing.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundZoom-TS",
+  "files": [
+    "zoom.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundZoom-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "animated-tooltip",
+ "name": "Animated Tooltip",
+ "category": "Cards & Layout",
+ "type": "component",
+ "description": "Avatar row with springy name tooltips on hover.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "animated-tooltip.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/animated-tooltip",
+ "registry": "https://velora.colorlib.com/r/animated-tooltip.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.2 KB"
+}

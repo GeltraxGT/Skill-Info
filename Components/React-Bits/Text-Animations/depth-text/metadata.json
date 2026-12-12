@@ -1,0 +1,24 @@
+{
+  "slug": "depth-text",
+  "name": "DepthText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Layered extruded type with parallax that shifts against the pointer.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "DepthText-TS-TW",
+  "files": [
+    "DepthText/DepthText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/DepthText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/depth-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

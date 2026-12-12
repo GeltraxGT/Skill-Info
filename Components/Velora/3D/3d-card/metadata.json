@@ -1,0 +1,21 @@
+{
+ "slug": "3d-card",
+ "name": "3D Card",
+ "category": "3D",
+ "type": "component",
+ "description": "Perspective card that turns toward the pointer while its layers lift to different depths.",
+ "dependencies": [
+  "motion"
+ ],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "3d-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/3d-card",
+ "registry": "https://velora.colorlib.com/r/3d-card.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "1.6 KB"
+}

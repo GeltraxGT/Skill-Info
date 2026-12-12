@@ -1,0 +1,24 @@
+{
+  "slug": "split-flap-text",
+  "name": "SplitFlapText",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Mechanical split-flap departure board that clacks through to each new phrase.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SplitFlapText-TS-TW",
+  "files": [
+    "SplitFlapText/SplitFlapText.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SplitFlapText-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/split-flap-text",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

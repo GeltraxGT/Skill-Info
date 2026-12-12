@@ -1,0 +1,24 @@
+{
+  "slug": "curved-loop",
+  "name": "CurvedLoop",
+  "category": "Text-Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Flowing looping text path along a customizable curve with drag interaction.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "CurvedLoop-TS-TW",
+  "files": [
+    "CurvedLoop/CurvedLoop.tsx"
+  ],
+  "source": "https://reactbits.dev/r/CurvedLoop-TS-TW.json",
+  "docs": "https://www.reactbits.dev/text-animations/curved-loop",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

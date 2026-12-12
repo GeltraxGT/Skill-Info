@@ -1,0 +1,19 @@
+{
+ "slug": "shooting-stars",
+ "name": "Shooting Stars",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "A twinkling star field with brand-tinted streaks shooting across at random.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "shooting-stars.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/shooting-stars",
+ "registry": "https://velora.colorlib.com/r/shooting-stars.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "3.0 KB"
+}

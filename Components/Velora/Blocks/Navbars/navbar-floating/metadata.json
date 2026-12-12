@@ -1,0 +1,22 @@
+{
+ "slug": "navbar-floating",
+ "name": "Floating pill navbar",
+ "category": "Navbars",
+ "type": "block",
+ "description": "Full-width navbar that shrinks into a blurred floating pill on scroll, with a CTA and mobile menu.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/resizable-navbar.json"
+ ],
+ "files": [
+  "navbar-floating.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/navbars#navbar-floating",
+ "registry": "https://velora.colorlib.com/r/navbar-floating.json",
+ "license": "MIT",
+ "example": "composed"
+}

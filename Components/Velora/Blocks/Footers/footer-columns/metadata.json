@@ -1,0 +1,19 @@
+{
+ "slug": "footer-columns",
+ "name": "Link columns footer",
+ "category": "Footers",
+ "type": "block",
+ "description": "Footer with logo, tagline and social links, four link columns and a copyright bar with legal links.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils",
+  "badge"
+ ],
+ "files": [
+  "footer-columns.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/footers#footer-columns",
+ "registry": "https://velora.colorlib.com/r/footer-columns.json",
+ "license": "MIT",
+ "example": "composed"
+}

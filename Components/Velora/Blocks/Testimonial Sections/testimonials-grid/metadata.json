@@ -1,0 +1,25 @@
+{
+ "slug": "testimonials-grid",
+ "name": "Testimonial grid",
+ "category": "Testimonial Sections",
+ "type": "block",
+ "description": "Masonry wall of social posts and quote cards, led by a wide case-study quote with a headline metric.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "avatar",
+  "button",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/text-highlighter.json",
+  "https://velora.colorlib.com/r/tweet-card.json"
+ ],
+ "files": [
+  "testimonials-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/testimonial-sections#testimonials-grid",
+ "registry": "https://velora.colorlib.com/r/testimonials-grid.json",
+ "license": "MIT",
+ "example": "composed"
+}

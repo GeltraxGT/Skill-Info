@@ -1,0 +1,23 @@
+{
+ "slug": "faq-two-column",
+ "name": "Two-column FAQ",
+ "category": "FAQ Sections",
+ "type": "block",
+ "description": "Sticky intro and contact card on the left, an accordion of questions on the right.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "accordion",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/spotlight-card.json"
+ ],
+ "files": [
+  "faq-two-column.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/faq-sections#faq-two-column",
+ "registry": "https://velora.colorlib.com/r/faq-two-column.json",
+ "license": "MIT",
+ "example": "composed"
+}

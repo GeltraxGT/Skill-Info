@@ -1,0 +1,39 @@
+{
+ "slug": "meteors",
+ "name": "Meteors",
+ "category": "Backgrounds",
+ "type": "component",
+ "description": "Falling meteor streaks for dark hero and CTA sections.",
+ "dependencies": [],
+ "registryDependencies": [
+  "utils"
+ ],
+ "files": [
+  "meteors.tsx"
+ ],
+ "source": "https://velora.colorlib.com/components/meteors",
+ "registry": "https://velora.colorlib.com/r/meteors.json",
+ "license": "MIT",
+ "example": "upstream",
+ "gzip_size": "0.7 KB",
+ "cssVars": {
+  "theme": {
+   "animate-meteor": "meteor 5s linear infinite"
+  }
+ },
+ "css": {
+  "@keyframes meteor": {
+   "0%": {
+    "transform": "rotate(var(--meteor-angle, 215deg)) translateX(0)",
+    "opacity": "1"
+   },
+   "70%": {
+    "opacity": "1"
+   },
+   "100%": {
+    "transform": "rotate(var(--meteor-angle, 215deg)) translateX(-600px)",
+    "opacity": "0"
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "auth-login-split",
+ "name": "Split login page",
+ "category": "Login & Sign-up",
+ "type": "block",
+ "description": "Login form with password reveal, remember-me and social sign-in beside an aurora testimonial panel.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "input",
+  "label",
+  "https://velora.colorlib.com/r/aurora-background.json",
+  "https://velora.colorlib.com/r/grid-pattern.json"
+ ],
+ "files": [
+  "auth-login-split.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/auth-sections#auth-login-split",
+ "registry": "https://velora.colorlib.com/r/auth-login-split.json",
+ "license": "MIT",
+ "example": "composed"
+}

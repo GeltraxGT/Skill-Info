@@ -1,0 +1,22 @@
+{
+ "slug": "logos-grid",
+ "name": "Logo grid",
+ "category": "Logo Clouds",
+ "type": "block",
+ "description": "Bordered grid of customer logos with a cursor spotlight per cell, beside a heading and stories link.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/spotlight-card.json"
+ ],
+ "files": [
+  "logos-grid.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/logo-clouds#logos-grid",
+ "registry": "https://velora.colorlib.com/r/logos-grid.json",
+ "license": "MIT",
+ "example": "composed"
+}

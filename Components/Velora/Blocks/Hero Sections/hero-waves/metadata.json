@@ -1,0 +1,26 @@
+{
+ "slug": "hero-waves",
+ "name": "Wavy hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Bold centered hero over flowing waves, with a rotating headline word and avatar social proof.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "https://velora.colorlib.com/r/avatar-circles.json",
+  "https://velora.colorlib.com/r/blur-fade.json",
+  "https://velora.colorlib.com/r/flip-words.json",
+  "https://velora.colorlib.com/r/shimmer-button.json",
+  "https://velora.colorlib.com/r/wavy-background.json"
+ ],
+ "files": [
+  "hero-waves.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/hero-sections#hero-waves",
+ "registry": "https://velora.colorlib.com/r/hero-waves.json",
+ "license": "MIT",
+ "example": "composed"
+}

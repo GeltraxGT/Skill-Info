@@ -1,0 +1,25 @@
+{
+ "slug": "auth-signup-card",
+ "name": "Sign-up card",
+ "category": "Login & Sign-up",
+ "type": "block",
+ "description": "Centered sign-up card over a grid and light beams, with live password rules, terms and social sign-up.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "registryDependencies": [
+  "utils",
+  "button",
+  "input",
+  "label",
+  "https://velora.colorlib.com/r/background-beams.json",
+  "https://velora.colorlib.com/r/grid-pattern.json"
+ ],
+ "files": [
+  "auth-signup-card.tsx"
+ ],
+ "source": "https://velora.colorlib.com/blocks/auth-sections#auth-signup-card",
+ "registry": "https://velora.colorlib.com/r/auth-signup-card.json",
+ "license": "MIT",
+ "example": "composed"
+}
