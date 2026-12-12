@@ -1,0 +1,33 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "text": "Email address"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    text: z.string().describe(\"The label text content\"),\n    htmlFor: z\n      .string()\n      .optional()\n      .describe(\"The id of the form element this label is associated with\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [],
+  "description": "A label for form controls with disabled and invalid state styling.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Label({ className, ...props }: React.ComponentProps<\"label\">) {\n  return (\n    <label\n      data-slot=\"label\"\n      className={cn(\n        \"gap-2 text-sm leading-none font-medium group-data-[disabled=true]:status-disabled peer-disabled:status-disabled group-data-[invalid]:text-destructive flex items-center select-none\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Label };\n\nexport type LabelProps = React.ComponentProps<typeof Label>;\n",
+      "path": "ui/label.tsx",
+      "target": "components/proto/label.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "label",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

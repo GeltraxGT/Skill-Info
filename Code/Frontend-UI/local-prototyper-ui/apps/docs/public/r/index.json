@@ -1,0 +1,1081 @@
+[
+  {
+    "category": "Layout",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A vertically stacked set of collapsible content panels built on Base UI.",
+    "examples": [
+      "accordion-demo",
+      "accordion-disabled"
+    ],
+    "name": "accordion",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "A callout for important messages with status variants.",
+    "examples": [
+      "alert-demo",
+      "alert-destructive",
+      "alert-success",
+      "alert-warning"
+    ],
+    "name": "alert",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A modal dialog for important confirmations that blocks interaction built on Base UI.",
+    "examples": [
+      "alert-dialog-demo",
+      "alert-dialog-destructive"
+    ],
+    "name": "alert-dialog",
+    "registryDependencies": [
+      "utils",
+      "button"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A text input with suggestions that allows free-form input built on Base UI.",
+    "examples": [
+      "autocomplete-demo",
+      "autocomplete-disabled",
+      "autocomplete-modes",
+      "autocomplete-sections",
+      "autocomplete-trigger"
+    ],
+    "name": "autocomplete",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Data Display",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "An avatar with image, fallback, and badge support built on Base UI.",
+    "examples": [
+      "avatar-demo",
+      "avatar-fallback"
+    ],
+    "name": "avatar",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Data Display",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "A small status indicator with color variants.",
+    "examples": [
+      "badge-demo",
+      "badge-destructive",
+      "badge-outline",
+      "badge-secondary",
+      "badge-success",
+      "badge-warning"
+    ],
+    "name": "badge",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Navigation",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "description": "A navigation trail showing the current page location.",
+    "examples": [
+      "breadcrumb-demo",
+      "breadcrumb-ellipsis"
+    ],
+    "name": "breadcrumb",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Actions",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A button with gradient variants built on Base UI.",
+    "examples": [
+      "button-demo",
+      "button-destructive",
+      "button-destructive-soft",
+      "button-ghost",
+      "button-icon",
+      "button-link",
+      "button-loading",
+      "button-outline",
+      "button-press",
+      "button-primary-soft",
+      "button-secondary",
+      "button-success",
+      "button-warning",
+      "button-with-icon"
+    ],
+    "name": "button",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "A versatile card container with variant styles for grouping related content.",
+    "examples": [
+      "card-demo",
+      "card-elevated",
+      "card-interactive",
+      "card-with-form"
+    ],
+    "name": "card",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A checkbox with label and validation support built on Base UI.",
+    "examples": [
+      "checkbox-demo",
+      "checkbox-disabled",
+      "checkbox-indeterminate",
+      "checkbox-readonly",
+      "checkbox-validation"
+    ],
+    "name": "checkbox",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A group of checkboxes with shared state and select-all support built on Base UI.",
+    "examples": [
+      "checkbox-group-controlled",
+      "checkbox-group-demo",
+      "checkbox-group-disabled",
+      "checkbox-group-parent"
+    ],
+    "name": "checkbox-group",
+    "registryDependencies": [
+      "utils",
+      "checkbox"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A collapsible content section with animated open/close built on Base UI.",
+    "examples": [
+      "collapsible-demo",
+      "collapsible-disabled"
+    ],
+    "name": "collapsible",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "An OKLCH-native color picker with area, sliders, swatches, and eye dropper.",
+    "examples": [
+      "color-picker-alpha",
+      "color-picker-demo",
+      "color-picker-disabled",
+      "color-picker-form",
+      "color-picker-inline",
+      "color-picker-swatches"
+    ],
+    "name": "color-picker",
+    "registryDependencies": [
+      "utils",
+      "color-utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "",
+    "dependencies": [],
+    "description": "OKLCH-native color conversion, parsing, formatting, and gamut mapping utilities.",
+    "name": "color-utils",
+    "registryDependencies": [],
+    "type": "registry:lib"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [],
+    "description": "A responsive column grid with configurable count, gap, and collapse breakpoint.",
+    "examples": [
+      "columns-asymmetric",
+      "columns-demo",
+      "columns-responsive",
+      "columns-two"
+    ],
+    "name": "columns",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "An autocomplete input with filtering and selection built on Base UI.",
+    "examples": [
+      "combobox-content",
+      "combobox-demo",
+      "combobox-description",
+      "combobox-disabled",
+      "combobox-disabled-items",
+      "combobox-filtering",
+      "combobox-links",
+      "combobox-multiple",
+      "combobox-sections",
+      "combobox-text-slots",
+      "combobox-validation"
+    ],
+    "name": "combobox",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A command palette with search, groups, and keyboard navigation built on Base UI.",
+    "examples": [
+      "command-palette-demo"
+    ],
+    "name": "command-palette",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [],
+    "description": "A content constraint wrapper with max-width and padding options.",
+    "examples": [
+      "container-demo",
+      "container-narrow"
+    ],
+    "name": "container",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A right-click context menu with submenus built on Base UI.",
+    "examples": [
+      "context-menu-demo"
+    ],
+    "name": "context-menu",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "description": "A modal dialog with sheet variant built on Base UI.",
+    "examples": [
+      "dialog-alert-demo",
+      "dialog-demo",
+      "dialog-popover",
+      "dialog-sheet"
+    ],
+    "name": "dialog",
+    "registryDependencies": [
+      "utils",
+      "button"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A drawer panel that slides in from any edge built on Base UI.",
+    "examples": [
+      "drawer-demo",
+      "drawer-sides"
+    ],
+    "name": "drawer",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "Form field wrapper with label, description, and error message.",
+    "examples": [
+      "field-demo",
+      "field-error",
+      "field-fieldset",
+      "field-group",
+      "field-horizontal",
+      "field-required",
+      "field-with-checkbox",
+      "field-with-select"
+    ],
+    "name": "field",
+    "registryDependencies": [
+      "utils",
+      "label",
+      "separator"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A fieldset with accessible legend for grouping related form controls.",
+    "examples": [
+      "fieldset-demo",
+      "fieldset-disabled",
+      "fieldset-with-fields"
+    ],
+    "name": "fieldset",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A form with consolidated error handling built on Base UI.",
+    "examples": [
+      "form-demo",
+      "form-server-errors",
+      "form-validation-modes"
+    ],
+    "name": "form",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "react-hook-form"
+    ],
+    "description": "A react-hook-form helper that wires Field, label, description, and error to a Controller in one component.",
+    "examples": [
+      "form-field-all-inputs",
+      "form-field-demo",
+      "form-field-dynamic",
+      "form-field-multi-step",
+      "form-field-validation"
+    ],
+    "name": "form-field",
+    "registryDependencies": [
+      "utils",
+      "field"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A text input field with validation styling built on Base UI.",
+    "examples": [
+      "input-demo"
+    ],
+    "name": "input",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "A composable input group with addons, buttons, and text built on Base UI.",
+    "examples": [
+      "input-group-demo"
+    ],
+    "name": "input-group",
+    "registryDependencies": [
+      "utils",
+      "button",
+      "input",
+      "textarea"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [],
+    "description": "A label for form controls with disabled and invalid state styling.",
+    "examples": [
+      "label-demo",
+      "label-with-input"
+    ],
+    "name": "label",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A dropdown menu with submenus and selection built on Base UI.",
+    "examples": [
+      "menu-content",
+      "menu-demo",
+      "menu-disabled-items",
+      "menu-disabled-keys",
+      "menu-links",
+      "menu-long-press",
+      "menu-reusable",
+      "menu-sections",
+      "menu-sections-dynamic",
+      "menu-selection-multiple",
+      "menu-selection-single",
+      "menu-separators",
+      "menu-sub-menu",
+      "menu-sub-menu-dynamic",
+      "menu-text-slots"
+    ],
+    "name": "menu",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A horizontal menu bar with dropdown menus built on Base UI.",
+    "examples": [
+      "menubar-demo"
+    ],
+    "name": "menubar",
+    "registryDependencies": [
+      "utils",
+      "menu"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A meter displaying a value within a known range.",
+    "examples": [
+      "meter-custom-format",
+      "meter-demo",
+      "meter-reusable",
+      "meter-value-format"
+    ],
+    "name": "meter",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Navigation",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "description": "A horizontal navigation menu with dropdown content panels built on Base UI.",
+    "examples": [
+      "navigation-menu-demo"
+    ],
+    "name": "navigation-menu",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A number input with increment/decrement controls built on Base UI.",
+    "examples": [
+      "number-field-currency",
+      "number-field-demo",
+      "number-field-description",
+      "number-field-disabled",
+      "number-field-formatting",
+      "number-field-percentages",
+      "number-field-readonly",
+      "number-field-reusable",
+      "number-field-step-values",
+      "number-field-units",
+      "number-field-validation",
+      "number-field-validation-error"
+    ],
+    "name": "number-field",
+    "registryDependencies": [
+      "utils",
+      "field"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A popup anchored to a trigger element built on Base UI.",
+    "examples": [
+      "popover-container-padding",
+      "popover-cross-offset",
+      "popover-demo",
+      "popover-flipping",
+      "popover-offset",
+      "popover-position"
+    ],
+    "name": "popover",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A hover card that shows a preview on pointer hover built on Base UI.",
+    "examples": [
+      "preview-card-demo"
+    ],
+    "name": "preview-card",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A progress bar showing completion status.",
+    "examples": [
+      "progress-custom-format",
+      "progress-demo",
+      "progress-reusable",
+      "progress-value-format"
+    ],
+    "name": "progress",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "",
+    "dependencies": [],
+    "description": "Prototyper UI OKLCH design tokens, shadows, easing, and CSS utilities.",
+    "name": "prototyper-tokens",
+    "registryDependencies": [],
+    "type": "registry:style"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A group of radio buttons built on Base UI.",
+    "examples": [
+      "radio-group-demo",
+      "radio-group-description",
+      "radio-group-disabled",
+      "radio-group-disabled-individual",
+      "radio-group-orientation",
+      "radio-group-readonly",
+      "radio-group-reusable",
+      "radio-group-validation"
+    ],
+    "name": "radio-group",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "react-resizable-panels",
+      "lucide-react"
+    ],
+    "description": "Resizable split panels with drag handles for flexible layouts.",
+    "examples": [
+      "resizable-panel-demo"
+    ],
+    "name": "resizable-panel",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [],
+    "description": "A horizontal flex layout with gap, alignment, and justify options.",
+    "examples": [
+      "row-between",
+      "row-centered",
+      "row-demo",
+      "row-wrap"
+    ],
+    "name": "row",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A scroll area with custom styled scrollbars built on Base UI.",
+    "examples": [
+      "scroll-area-demo"
+    ],
+    "name": "scroll-area",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "A full-bleed page section with constrained inner content and background variants.",
+    "examples": [
+      "section-demo",
+      "section-narrow",
+      "section-primary"
+    ],
+    "name": "section",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Actions",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A segmented control for switching between options built on Base UI.",
+    "examples": [
+      "segmented-control-demo",
+      "segmented-control-small"
+    ],
+    "name": "segmented-control",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A dropdown select input built on Base UI.",
+    "examples": [
+      "select-content",
+      "select-demo",
+      "select-description",
+      "select-disabled",
+      "select-disabled-items",
+      "select-links",
+      "select-reusable",
+      "select-sections",
+      "select-sections-dynamic",
+      "select-text-slots",
+      "select-validation"
+    ],
+    "name": "select",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Layout",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A horizontal or vertical separator built on Base UI.",
+    "examples": [
+      "separator-demo"
+    ],
+    "name": "separator",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [],
+    "description": "An animated pulse placeholder for loading states.",
+    "examples": [
+      "skeleton-card",
+      "skeleton-demo"
+    ],
+    "name": "skeleton",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A slider input for selecting values within a range.",
+    "examples": [
+      "slider-demo",
+      "slider-disabled",
+      "slider-step-values",
+      "slider-values",
+      "slider-vertical"
+    ],
+    "name": "slider",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "description": "An SVG loading spinner with size variants.",
+    "examples": [
+      "spinner-button",
+      "spinner-demo",
+      "spinner-sizes"
+    ],
+    "name": "spinner",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A toggle switch with size variants built on Base UI.",
+    "examples": [
+      "switch-demo",
+      "switch-disabled",
+      "switch-label-left",
+      "switch-readonly",
+      "switch-sizes",
+      "switch-with-icon"
+    ],
+    "name": "switch",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Navigation",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "Tabbed content panels built on Base UI.",
+    "examples": [
+      "tabs-demo",
+      "tabs-disabled",
+      "tabs-disabled-dynamic",
+      "tabs-disabled-items",
+      "tabs-dynamic",
+      "tabs-focus",
+      "tabs-line",
+      "tabs-settings",
+      "tabs-vertical",
+      "tabs-with-icons"
+    ],
+    "name": "tabs",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A text input with label and validation built on Base UI.",
+    "examples": [
+      "text-field-demo",
+      "text-field-description",
+      "text-field-disabled",
+      "text-field-multiline",
+      "text-field-readonly",
+      "text-field-reusable",
+      "text-field-validation"
+    ],
+    "name": "text-field",
+    "registryDependencies": [
+      "utils",
+      "field"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Forms",
+    "dependencies": [],
+    "description": "A multi-line text input with validation styling.",
+    "examples": [
+      "textarea-demo"
+    ],
+    "name": "textarea",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Feedback",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A toast notification system with stacking, swipe-to-dismiss, and actions built on Base UI.",
+    "examples": [
+      "toast-action",
+      "toast-demo",
+      "toast-promise",
+      "toast-variants"
+    ],
+    "name": "toast",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Actions",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A two-state toggle button built on Base UI.",
+    "examples": [
+      "toggle-demo",
+      "toggle-disabled",
+      "toggle-lg",
+      "toggle-outline",
+      "toggle-sm",
+      "toggle-with-text"
+    ],
+    "name": "toggle",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Actions",
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority"
+    ],
+    "description": "A group of toggle buttons with single or multiple selection built on Base UI.",
+    "examples": [
+      "toggle-group-demo",
+      "toggle-group-disabled",
+      "toggle-group-lg",
+      "toggle-group-multiple",
+      "toggle-group-outline",
+      "toggle-group-sm",
+      "toggle-group-vertical"
+    ],
+    "name": "toggle-group",
+    "registryDependencies": [
+      "utils",
+      "toggle"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Actions",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A toolbar container with keyboard navigation built on Base UI.",
+    "examples": [
+      "toolbar-demo",
+      "toolbar-vertical"
+    ],
+    "name": "toolbar",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Overlays",
+    "dependencies": [
+      "@base-ui/react"
+    ],
+    "description": "A tooltip that appears on hover built on Base UI.",
+    "examples": [
+      "tooltip-cross-offset",
+      "tooltip-demo",
+      "tooltip-disabled",
+      "tooltip-offset",
+      "tooltip-position"
+    ],
+    "name": "tooltip",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "Data Display",
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react"
+    ],
+    "description": "A hierarchical tree view with collapsible nodes built on Base UI.",
+    "examples": [
+      "tree-view-demo"
+    ],
+    "name": "tree-view",
+    "registryDependencies": [
+      "utils"
+    ],
+    "type": "registry:ui"
+  },
+  {
+    "category": "",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "description": "Utility functions for class name merging (clsx + tailwind-merge).",
+    "name": "utils",
+    "registryDependencies": [],
+    "type": "registry:lib"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "open",
+      "close"
+    ],
+    "example": {
+      "align": "center",
+      "side": "bottom",
+      "trigger": "Open popover"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    trigger: z.string().describe(\"Text displayed on the trigger button\"),\n    side: z\n      .enum([\"top\", \"bottom\", \"left\", \"right\"])\n      .optional()\n      .describe(\"Side of the trigger where the content appears\"),\n    align: z\n      .enum([\"start\", \"center\", \"end\"])\n      .optional()\n      .describe(\"Alignment of the content relative to the trigger\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Overlays",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A popup anchored to a trigger element built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { Popover as PopoverPrimitive } from \"@base-ui/react/popover\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Popover({ ...props }: PopoverPrimitive.Root.Props) {\n  return <PopoverPrimitive.Root data-slot=\"popover\" {...props} />;\n}\n\nfunction PopoverTrigger({ ...props }: PopoverPrimitive.Trigger.Props) {\n  return <PopoverPrimitive.Trigger data-slot=\"popover-trigger\" {...props} />;\n}\n\nfunction PopoverContent({\n  className,\n  align = \"center\",\n  alignOffset = 0,\n  side = \"bottom\",\n  sideOffset = 4,\n  ...props\n}: PopoverPrimitive.Popup.Props &\n  Pick<\n    PopoverPrimitive.Positioner.Props,\n    \"align\" | \"alignOffset\" | \"side\" | \"sideOffset\"\n  >) {\n  return (\n    <PopoverPrimitive.Portal>\n      <PopoverPrimitive.Positioner\n        align={align}\n        alignOffset={alignOffset}\n        side={side}\n        sideOffset={sideOffset}\n        className=\"isolate z-50\"\n      >\n        <PopoverPrimitive.Popup\n          data-slot=\"popover-content\"\n          className={cn(\n            \"min-w-[8rem] origin-(--transform-origin) rounded-xl bg-overlay text-sm text-overlay-foreground shadow-overlay outline-none\",\n            \"data-open:animate-in data-open:duration-150 data-open:[animation-timing-function:var(--ease-out-fluid)] data-closed:animate-out data-closed:duration-100 data-closed:[animation-timing-function:var(--ease-in-quart)] data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-open:zoom-in-95\",\n            \"data-[side=bottom]:slide-in-from-top-1 data-[side=left]:slide-in-from-right-1 data-[side=right]:slide-in-from-left-1 data-[side=top]:slide-in-from-bottom-1\",\n            \"data-entering:will-change-[opacity,transform] data-exiting:will-change-[opacity,transform]\",\n            \"motion-reduce:animate-none motion-reduce:transition-none\",\n            className,\n          )}\n          {...props}\n        />\n      </PopoverPrimitive.Positioner>\n    </PopoverPrimitive.Portal>\n  );\n}\n\nfunction PopoverHeader({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"popover-header\"\n      className={cn(\"flex flex-col gap-1 text-sm\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction PopoverTitle({ className, ...props }: PopoverPrimitive.Title.Props) {\n  return (\n    <PopoverPrimitive.Title\n      data-slot=\"popover-title\"\n      className={cn(\"font-semibold\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction PopoverDescription({\n  className,\n  ...props\n}: PopoverPrimitive.Description.Props) {\n  return (\n    <PopoverPrimitive.Description\n      data-slot=\"popover-description\"\n      className={cn(\"text-sm text-muted-foreground\", className)}\n      {...props}\n    />\n  );\n}\n\nexport {\n  Popover,\n  PopoverContent,\n  PopoverDescription,\n  PopoverHeader,\n  PopoverTitle,\n  PopoverTrigger,\n};\n\nexport type PopoverProps = React.ComponentProps<typeof Popover>;\nexport type PopoverContentProps = React.ComponentProps<typeof PopoverContent>;\nexport type PopoverTriggerProps = React.ComponentProps<typeof PopoverTrigger>;\n",
+      "path": "ui/popover.tsx",
+      "target": "components/proto/popover.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "popover",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

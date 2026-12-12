@@ -1,0 +1,36 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "label": "Loading",
+      "size": "md"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    size: z.enum([\"sm\", \"md\", \"lg\"]).optional(),\n    label: z.string().optional(),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Feedback",
+  "dependencies": [
+    "class-variance-authority"
+  ],
+  "description": "An SVG loading spinner with size variants.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst spinnerVariants = cva(\n  \"animate-spin motion-reduce:animate-none text-muted-foreground\",\n  {\n    variants: {\n      size: {\n        sm: \"size-4\",\n        md: \"size-6\",\n        lg: \"size-8\",\n      },\n    },\n    defaultVariants: {\n      size: \"md\",\n    },\n  },\n);\n\nfunction Spinner({\n  className,\n  size,\n  ...props\n}: React.ComponentProps<\"svg\"> & VariantProps<typeof spinnerVariants>) {\n  return (\n    <svg\n      data-slot=\"spinner\"\n      xmlns=\"http://www.w3.org/2000/svg\"\n      fill=\"none\"\n      viewBox=\"0 0 24 24\"\n      className={cn(spinnerVariants({ size }), className)}\n      {...props}\n    >\n      <circle\n        className=\"opacity-25\"\n        cx=\"12\"\n        cy=\"12\"\n        r=\"10\"\n        stroke=\"currentColor\"\n        strokeWidth=\"4\"\n      />\n      <path\n        className=\"opacity-75\"\n        fill=\"currentColor\"\n        d=\"M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z\"\n      />\n    </svg>\n  );\n}\n\nexport { Spinner, spinnerVariants };\n\nexport type SpinnerProps = React.ComponentProps<typeof Spinner>;\n",
+      "path": "ui/spinner.tsx",
+      "target": "components/proto/spinner.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "spinner",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

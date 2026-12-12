@@ -1,0 +1,35 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "submit"
+    ],
+    "example": {},
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({})"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A form with consolidated error handling built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Form as FormPrimitive } from \"@base-ui/react/form\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Form({ className, ...props }: FormPrimitive.Props) {\n  return (\n    <FormPrimitive\n      data-slot=\"form\"\n      className={cn(\"flex flex-col gap-6\", className)}\n      {...props}\n    />\n  );\n}\n\nexport { Form };\n\nexport type FormProps = React.ComponentProps<typeof Form>;\n",
+      "path": "ui/form.tsx",
+      "target": "components/proto/form.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "form",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

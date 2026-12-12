@@ -1,0 +1,39 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "description": "Get started with your dashboard",
+      "title": "Welcome",
+      "variant": "default"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    title: z.string().optional().describe(\"Card header title\"),\n    description: z.string().optional().describe(\"Card header description\"),\n    variant: z\n      .enum([\"default\", \"secondary\", \"tertiary\", \"elevated\", \"transparent\"])\n      .optional()\n      .describe(\n        \"Visual style variant controlling background, border, and shadow\",\n      ),\n    interactive: z\n      .boolean()\n      .optional()\n      .describe(\"When true, adds hover lift and press effects\"),\n    className: z.string().optional().describe(\"Additional CSS classes\"),\n  })"
+    },
+    "slots": [
+      "content"
+    ]
+  },
+  "category": "Layout",
+  "dependencies": [
+    "class-variance-authority"
+  ],
+  "description": "A versatile card container with variant styles for grouping related content.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst cardVariants = cva(\n  [\n    \"relative flex flex-col gap-3 overflow-hidden rounded-xl p-4\",\n    \"text-foreground\",\n    \"transition-[transform,box-shadow,border-color] duration-200 ease-out-fluid motion-reduce:transition-none\",\n  ],\n  {\n    variants: {\n      variant: {\n        default: \"bg-surface shadow-surface\",\n        secondary: \"bg-surface-secondary shadow-surface\",\n        tertiary: \"bg-surface-tertiary shadow-surface\",\n        elevated: \"bg-surface shadow-overlay\",\n        transparent: \"bg-transparent shadow-none\",\n      },\n      interactive: {\n        true: \"cursor-pointer hover-only:hover:-translate-y-0.5 hover-only:hover:shadow-overlay motion-safe:active:scale-[0.99]\",\n      },\n    },\n    defaultVariants: { variant: \"default\" },\n  },\n);\n\nfunction Card({\n  className,\n  variant,\n  interactive,\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof cardVariants>) {\n  return (\n    <div\n      data-slot=\"card\"\n      className={cn(cardVariants({ variant, interactive }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction CardHeader({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"card-header\"\n      className={cn(\"flex flex-col\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction CardTitle({ className, ...props }: React.ComponentProps<\"h3\">) {\n  return (\n    <h3\n      data-slot=\"card-title\"\n      className={cn(\"text-sm font-medium\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction CardDescription({ className, ...props }: React.ComponentProps<\"p\">) {\n  return (\n    <p\n      data-slot=\"card-description\"\n      className={cn(\"text-sm text-muted-foreground\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction CardContent({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"card-content\"\n      className={cn(\"flex flex-1 flex-col gap-1\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction CardFooter({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"card-footer\"\n      className={cn(\"flex items-center gap-2\", className)}\n      {...props}\n    />\n  );\n}\n\nexport {\n  Card,\n  CardHeader,\n  CardTitle,\n  CardDescription,\n  CardContent,\n  CardFooter,\n  cardVariants,\n};\n\nexport type CardProps = React.ComponentProps<typeof Card>;\nexport type CardHeaderProps = React.ComponentProps<typeof CardHeader>;\nexport type CardTitleProps = React.ComponentProps<typeof CardTitle>;\nexport type CardContentProps = React.ComponentProps<typeof CardContent>;\nexport type CardFooterProps = React.ComponentProps<typeof CardFooter>;\n",
+      "path": "ui/card.tsx",
+      "target": "components/proto/card.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "card",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

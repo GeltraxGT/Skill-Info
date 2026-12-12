@@ -1,0 +1,34 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "height": "1rem",
+      "width": "100%"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    width: z.string().optional(),\n    height: z.string().optional(),\n    rounded: z.boolean().optional(),\n    className: z.string().optional(),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Feedback",
+  "dependencies": [],
+  "description": "An animated pulse placeholder for loading states.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Skeleton({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"skeleton\"\n      className={cn(\n        \"animate-pulse motion-reduce:animate-none rounded-md bg-muted\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Skeleton };\n\nexport type SkeletonProps = React.ComponentProps<typeof Skeleton>;\n",
+      "path": "ui/skeleton.tsx",
+      "target": "components/proto/skeleton.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "skeleton",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

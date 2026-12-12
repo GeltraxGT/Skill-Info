@@ -1,0 +1,35 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "legend": "Personal Information"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    legend: z\n      .string()\n      .optional()\n      .describe(\"Legend text displayed at the top of the fieldset\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the fieldset and all its children are disabled\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A fieldset with accessible legend for grouping related form controls.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Fieldset as FieldsetPrimitive } from \"@base-ui/react/fieldset\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Fieldset({ className, ...props }: FieldsetPrimitive.Root.Props) {\n  return (\n    <FieldsetPrimitive.Root\n      data-slot=\"fieldset\"\n      className={cn(\n        \"flex flex-col gap-6 has-[>[data-slot=checkbox-group]]:gap-3 has-[>[data-slot=radio-group]]:gap-3\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction FieldsetLegend({\n  className,\n  variant = \"legend\",\n  ...props\n}: FieldsetPrimitive.Legend.Props & { variant?: \"legend\" | \"label\" }) {\n  return (\n    <FieldsetPrimitive.Legend\n      data-slot=\"fieldset-legend\"\n      data-variant={variant}\n      className={cn(\n        \"mb-3 font-medium text-foreground data-[variant=label]:text-sm data-[variant=legend]:text-base\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Fieldset, FieldsetLegend };\n\nexport type FieldsetProps = React.ComponentProps<typeof Fieldset>;\nexport type FieldsetLegendProps = React.ComponentProps<typeof FieldsetLegend>;\n",
+      "path": "ui/fieldset.tsx",
+      "target": "components/proto/fieldset.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "fieldset",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

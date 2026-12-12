@@ -1,0 +1,42 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change",
+      "focus",
+      "blur",
+      "submit"
+    ],
+    "example": {
+      "label": "Name",
+      "placeholder": "Enter your name…",
+      "type": "text"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the input\"),\n    name: z.string().optional().describe(\"Field name for form submission\"),\n    placeholder: z.string().optional().describe(\"Placeholder text\"),\n    type: z\n      .enum([\"text\", \"email\", \"password\", \"number\", \"search\", \"tel\", \"url\"])\n      .optional()\n      .describe(\"Input type\"),\n    disabled: z.boolean().optional().describe(\"Whether the input is disabled\"),\n    readOnly: z.boolean().optional().describe(\"Whether the input is read-only\"),\n    value: z.string().optional().describe(\"Controlled input value\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A text input field with validation styling built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { Input as InputPrimitive } from \"@base-ui/react/input\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Input({ className, type, ...props }: React.ComponentProps<\"input\">) {\n  return (\n    <InputPrimitive\n      type={type}\n      data-slot=\"input\"\n      className={cn(\n        \"border-field-border bg-field-background h-9 rounded-md border px-3 py-1 text-base shadow-field md:text-sm placeholder:text-muted-foreground w-full min-w-0 outline-none\",\n        \"file:h-7 file:text-sm file:font-medium file:text-foreground file:inline-flex file:border-0 file:bg-transparent\",\n        \"hover-only:hover:border-field-border-hover\",\n        \"focus-visible:border-field-border-focus focus-visible:focus-field-ring\",\n        \"aria-invalid:border-field-border-invalid aria-invalid:ring-1 aria-invalid:ring-destructive/30 aria-invalid:focus-visible:invalid-field-ring aria-invalid:focus-visible:ring-0\",\n        \"disabled:status-disabled\",\n        \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Input };\n\nexport type InputProps = React.ComponentProps<typeof Input>;\n",
+      "path": "ui/input.tsx",
+      "target": "components/proto/input.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "input",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

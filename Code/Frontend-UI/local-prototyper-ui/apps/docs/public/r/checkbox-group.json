@@ -1,0 +1,55 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "label": "Interests",
+      "options": [
+        {
+          "label": "Design",
+          "value": "design"
+        },
+        {
+          "label": "Development",
+          "value": "dev"
+        },
+        {
+          "label": "Marketing",
+          "value": "marketing"
+        }
+      ],
+      "value": [
+        "design"
+      ]
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z\n      .string()\n      .optional()\n      .describe(\"Label displayed above the checkbox group\"),\n    options: z\n      .array(\n        z.object({\n          label: z.string(),\n          value: z.string(),\n        }),\n      )\n      .describe(\"Checkbox options to display\"),\n    value: z.array(z.string()).optional().describe(\"Currently selected values\"),\n    orientation: z\n      .enum([\"vertical\", \"horizontal\"])\n      .optional()\n      .describe(\"Layout orientation of the checkboxes\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the checkbox group is disabled\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A group of checkboxes with shared state and select-all support built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { CheckboxGroup as CheckboxGroupPrimitive } from \"@base-ui/react/checkbox-group\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction CheckboxGroup({ className, ...props }: CheckboxGroupPrimitive.Props) {\n  return (\n    <CheckboxGroupPrimitive\n      data-slot=\"checkbox-group\"\n      className={cn(\n        \"flex flex-col gap-2\",\n        \"data-[orientation=horizontal]:flex-row data-[orientation=horizontal]:gap-4\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { CheckboxGroup };\n\nexport type CheckboxGroupProps = React.ComponentProps<typeof CheckboxGroup>;\n",
+      "path": "ui/checkbox-group.tsx",
+      "target": "components/proto/checkbox-group.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "checkbox-group",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json",
+    "https://prototyper-ui.com/r/checkbox.json"
+  ],
+  "type": "registry:ui"
+}

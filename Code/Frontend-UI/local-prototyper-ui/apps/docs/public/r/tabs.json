@@ -1,0 +1,51 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "tabs": [
+        {
+          "label": "Account",
+          "value": "account"
+        },
+        {
+          "label": "Settings",
+          "value": "settings"
+        },
+        {
+          "label": "Billing",
+          "value": "billing"
+        }
+      ],
+      "value": "account"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    tabs: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Tab button label\"),\n          value: z.string().describe(\"Tab identifier value\"),\n        }),\n      )\n      .describe(\"Tab definitions\"),\n    value: z.string().optional().describe(\"Active tab value (bindable)\"),\n    variant: z\n      .enum([\"default\", \"line\"])\n      .optional()\n      .describe(\"Visual style variant\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Navigation",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "Tabbed content panels built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Tabs as TabsPrimitive } from \"@base-ui/react/tabs\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Tabs({\n  className,\n  orientation = \"horizontal\",\n  ...props\n}: TabsPrimitive.Root.Props) {\n  return (\n    <TabsPrimitive.Root\n      data-slot=\"tabs\"\n      data-orientation={orientation}\n      className={cn(\n        \"gap-2 group/tabs flex data-horizontal:flex-col\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nconst tabsListVariants = cva(\n  \"rounded-lg p-[3px] group-data-horizontal/tabs:h-9 data-[variant=line]:rounded-none group/tabs-list text-muted-foreground inline-flex w-fit items-center justify-center group-data-vertical/tabs:h-fit group-data-vertical/tabs:flex-col\",\n  {\n    variants: {\n      variant: {\n        default: \"bg-surface-secondary\",\n        line: \"gap-1 bg-transparent group-data-horizontal/tabs:border-b group-data-vertical/tabs:border-r border-border p-0\",\n      },\n    },\n    defaultVariants: {\n      variant: \"default\",\n    },\n  },\n);\n\nfunction TabsList({\n  className,\n  variant = \"default\",\n  ...props\n}: TabsPrimitive.List.Props & VariantProps<typeof tabsListVariants>) {\n  return (\n    <TabsPrimitive.List\n      data-slot=\"tabs-list\"\n      data-variant={variant}\n      className={cn(tabsListVariants({ variant }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction TabsTrigger({ className, ...props }: TabsPrimitive.Tab.Props) {\n  return (\n    <TabsPrimitive.Tab\n      data-slot=\"tabs-trigger\"\n      className={cn(\n        \"no-highlight gap-1.5 rounded-md border border-transparent px-2 py-1 text-sm font-medium group-data-[variant=default]/tabs-list:data-active:shadow-surface group-data-[variant=line]/tabs-list:data-active:shadow-none [&_svg:not([class*='size-'])]:size-4 focus-visible:focus-ring text-foreground/60 hover-only:hover:text-foreground dark:text-muted-foreground dark:hover-only:hover:text-foreground relative inline-flex h-[calc(100%-1px)] flex-1 items-center justify-center whitespace-nowrap transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth motion-reduce:transition-none motion-safe:active:scale-[0.98] group-data-vertical/tabs:w-full group-data-vertical/tabs:justify-start disabled:status-disabled aria-disabled:status-disabled [&_svg]:pointer-events-none [&_svg]:shrink-0\",\n        \"group-data-[variant=line]/tabs-list:rounded-none group-data-[variant=line]/tabs-list:h-full group-data-[variant=line]/tabs-list:bg-transparent group-data-[variant=line]/tabs-list:data-active:bg-transparent group-data-[variant=line]/tabs-list:text-muted-foreground group-data-[variant=line]/tabs-list:data-active:text-foreground group-data-[variant=line]/tabs-list:border-transparent group-data-horizontal/tabs:group-data-[variant=line]/tabs-list:border-b-2 group-data-horizontal/tabs:group-data-[variant=line]/tabs-list:data-active:border-b-primary group-data-vertical/tabs:group-data-[variant=line]/tabs-list:border-r-2 group-data-vertical/tabs:group-data-[variant=line]/tabs-list:data-active:border-r-primary group-data-horizontal/tabs:group-data-[variant=line]/tabs-list:-mb-px group-data-vertical/tabs:group-data-[variant=line]/tabs-list:-mr-px\",\n        \"data-active:bg-surface data-active:text-foreground data-active:border-field-border\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction TabsContent({ className, ...props }: TabsPrimitive.Panel.Props) {\n  return (\n    <TabsPrimitive.Panel\n      data-slot=\"tabs-content\"\n      className={cn(\"text-sm flex-1 outline-none\", className)}\n      {...props}\n    />\n  );\n}\n\nexport { Tabs, TabsList, TabsTrigger, TabsContent, tabsListVariants };\n\nexport type TabsProps = React.ComponentProps<typeof Tabs>;\nexport type TabsListProps = React.ComponentProps<typeof TabsList>;\nexport type TabsTriggerProps = React.ComponentProps<typeof TabsTrigger>;\nexport type TabsContentProps = React.ComponentProps<typeof TabsContent>;\n",
+      "path": "ui/tabs.tsx",
+      "target": "components/proto/tabs.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "tabs",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

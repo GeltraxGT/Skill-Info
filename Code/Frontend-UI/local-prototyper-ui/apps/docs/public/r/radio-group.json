@@ -1,0 +1,52 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "label": "Select a plan",
+      "options": [
+        {
+          "label": "Free",
+          "value": "free"
+        },
+        {
+          "label": "Pro",
+          "value": "pro"
+        },
+        {
+          "label": "Enterprise",
+          "value": "enterprise"
+        }
+      ],
+      "value": "free"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label for the radio group fieldset\"),\n    options: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Display label for the option\"),\n          value: z.string().describe(\"Value of the option\"),\n        }),\n      )\n      .describe(\"Available radio options\"),\n    value: z\n      .string()\n      .optional()\n      .describe(\"Currently selected value (bindable)\"),\n    orientation: z\n      .enum([\"vertical\", \"horizontal\"])\n      .optional()\n      .describe(\"Layout direction of the radio buttons\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the radio group is disabled\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A group of radio buttons built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Radio as RadioPrimitive } from \"@base-ui/react/radio\";\nimport { RadioGroup as RadioGroupPrimitive } from \"@base-ui/react/radio-group\";\nimport { cn } from \"@/lib/utils\";\n\nfunction RadioGroup({ className, ...props }: RadioGroupPrimitive.Props) {\n  return (\n    <RadioGroupPrimitive\n      data-slot=\"radio-group\"\n      className={cn(\n        \"flex flex-col gap-2\",\n        \"data-[orientation=horizontal]:flex-row data-[orientation=horizontal]:gap-4\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction RadioGroupItem({ className, ...props }: RadioPrimitive.Root.Props) {\n  return (\n    <RadioPrimitive.Root\n      data-slot=\"radio-group-item\"\n      className={cn(\n        \"group relative flex aspect-square size-4 shrink-0 cursor-pointer items-center justify-center rounded-full border border-field-border bg-field-background text-primary shadow-field select-none no-highlight\",\n        \"data-checked:bg-primary data-checked:text-primary-foreground data-checked:border-transparent\",\n        /* Hover */\n        \"hover-only:hover:border-field-border-hover\",\n        /* Focus Visible */\n        \"focus-visible:focus-ring\",\n        /* Disabled */\n        \"data-disabled:status-disabled\",\n        /* Invalid */\n        \"data-[invalid]:border-field-border-invalid\",\n        \"data-[invalid]:data-checked:bg-destructive data-[invalid]:data-checked:border-transparent\",\n        /* Press */\n        \"motion-safe:active:scale-[0.95]\",\n        /* Transition */\n        \"transition-[color,background-color,border-color,box-shadow,opacity,transform] duration-150 ease-smooth\",\n        /* Motion Reduce */\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    >\n      <RadioPrimitive.Indicator\n        data-slot=\"radio-group-indicator\"\n        aria-hidden=\"true\"\n        className=\"absolute inset-0 flex items-center justify-center\"\n        keepMounted\n      >\n        <span className=\"size-2 scale-0 rounded-full bg-primary-foreground transition-transform duration-150 ease-out-fluid group-data-checked:scale-100 motion-reduce:transition-none\" />\n      </RadioPrimitive.Indicator>\n    </RadioPrimitive.Root>\n  );\n}\n\nexport { RadioGroup, RadioGroupItem };\n\nexport type RadioGroupProps = React.ComponentProps<typeof RadioGroup>;\nexport type RadioGroupItemProps = React.ComponentProps<typeof RadioGroupItem>;\n",
+      "path": "ui/radio-group.tsx",
+      "target": "components/proto/radio-group.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "radio-group",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

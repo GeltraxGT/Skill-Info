@@ -1,0 +1,38 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "color": "default",
+      "label": "Upload progress",
+      "size": "md",
+      "value": 65
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    value: z.number().min(0).max(100).describe(\"Progress value from 0 to 100\"),\n    label: z\n      .string()\n      .optional()\n      .describe(\"Label displayed above the progress bar\"),\n    color: z\n      .enum([\"default\", \"success\", \"warning\", \"destructive\", \"info\"])\n      .optional()\n      .describe(\"Color variant of the progress fill\"),\n    size: z\n      .enum([\"sm\", \"md\", \"lg\", \"xl\"])\n      .optional()\n      .describe(\"Height of the progress bar\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Feedback",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A progress bar showing completion status.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Progress as ProgressPrimitive } from \"@base-ui/react/progress\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst progressTrackVariants = cva(\n  \"relative w-full overflow-hidden rounded-full\",\n  {\n    variants: {\n      color: {\n        default: \"bg-primary/20\",\n        success: \"bg-success/20\",\n        warning: \"bg-warning/20\",\n        destructive: \"bg-destructive/20\",\n        info: \"bg-info/20\",\n      },\n      size: {\n        sm: \"h-1\",\n        md: \"h-2\",\n        lg: \"h-3\",\n        xl: \"h-4\",\n      },\n    },\n    defaultVariants: {\n      color: \"default\",\n      size: \"md\",\n    },\n  },\n);\n\nconst progressIndicatorVariants = cva(\n  \"h-full rounded-full transition-[width,background-color] duration-250 ease-smooth motion-reduce:transition-none data-[indeterminate]:w-full data-[indeterminate]:[transform-origin:left] data-[indeterminate]:animate-progress-indeterminate motion-reduce:animate-none\",\n  {\n    variants: {\n      color: {\n        default: \"bg-primary data-[complete]:bg-success\",\n        success: \"bg-success data-[complete]:bg-success\",\n        warning: \"bg-warning data-[complete]:bg-success\",\n        destructive: \"bg-destructive data-[complete]:bg-success\",\n        info: \"bg-info data-[complete]:bg-success\",\n      },\n    },\n    defaultVariants: {\n      color: \"default\",\n    },\n  },\n);\n\nfunction Progress({\n  className,\n  children,\n  value,\n  color,\n  size,\n  ...props\n}: ProgressPrimitive.Root.Props &\n  VariantProps<typeof progressIndicatorVariants> &\n  VariantProps<typeof progressTrackVariants>) {\n  return (\n    <ProgressPrimitive.Root\n      value={value}\n      data-slot=\"progress\"\n      className={cn(\"relative w-full\", className)}\n      {...props}\n    >\n      {children}\n      <ProgressTrack color={color} size={size}>\n        <ProgressIndicator color={color} />\n      </ProgressTrack>\n    </ProgressPrimitive.Root>\n  );\n}\n\nfunction ProgressTrack({\n  className,\n  color,\n  size,\n  ...props\n}: ProgressPrimitive.Track.Props & VariantProps<typeof progressTrackVariants>) {\n  return (\n    <ProgressPrimitive.Track\n      className={cn(progressTrackVariants({ color, size }), className)}\n      data-slot=\"progress-track\"\n      {...props}\n    />\n  );\n}\n\nfunction ProgressIndicator({\n  className,\n  color,\n  ...props\n}: ProgressPrimitive.Indicator.Props &\n  VariantProps<typeof progressIndicatorVariants>) {\n  return (\n    <ProgressPrimitive.Indicator\n      data-slot=\"progress-indicator\"\n      className={cn(progressIndicatorVariants({ color }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction ProgressLabel({ className, ...props }: ProgressPrimitive.Label.Props) {\n  return (\n    <ProgressPrimitive.Label\n      className={cn(\"text-sm font-medium leading-none\", className)}\n      data-slot=\"progress-label\"\n      {...props}\n    />\n  );\n}\n\nfunction ProgressValue({ className, ...props }: ProgressPrimitive.Value.Props) {\n  return (\n    <ProgressPrimitive.Value\n      className={cn(\"text-sm tabular-nums text-muted-foreground\", className)}\n      data-slot=\"progress-value\"\n      {...props}\n    />\n  );\n}\n\nexport {\n  Progress,\n  ProgressTrack,\n  ProgressIndicator,\n  ProgressLabel,\n  ProgressValue,\n  progressIndicatorVariants,\n  progressTrackVariants,\n};\n\nexport type ProgressProps = React.ComponentProps<typeof Progress>;\nexport type ProgressTrackProps = React.ComponentProps<typeof ProgressTrack>;\nexport type ProgressIndicatorProps = React.ComponentProps<\n  typeof ProgressIndicator\n>;\n",
+      "path": "ui/progress.tsx",
+      "target": "components/proto/progress.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "progress",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

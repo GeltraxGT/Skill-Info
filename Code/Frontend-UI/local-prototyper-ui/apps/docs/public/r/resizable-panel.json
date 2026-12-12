@@ -1,0 +1,46 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "direction": "horizontal",
+      "panels": [
+        {
+          "defaultSize": 35,
+          "minSize": 20
+        },
+        {
+          "defaultSize": 65,
+          "minSize": 30
+        }
+      ]
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    direction: z.enum([\"horizontal\", \"vertical\"]).optional(),\n    panels: z.array(\n      z.object({\n        defaultSize: z.number(),\n        minSize: z.number().optional(),\n        maxSize: z.number().optional(),\n      }),\n    ),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Layout",
+  "dependencies": [
+    "react-resizable-panels",
+    "lucide-react"
+  ],
+  "description": "Resizable split panels with drag handles for flexible layouts.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { GripVertical } from \"lucide-react\";\nimport {\n  Group,\n  Panel,\n  Separator,\n  type GroupProps,\n  type PanelProps,\n  type SeparatorProps,\n} from \"react-resizable-panels\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction ResizablePanelGroup({\n  className,\n  orientation = \"horizontal\",\n  ...props\n}: GroupProps) {\n  return (\n    <Group\n      data-slot=\"resizable-panel-group\"\n      className={cn(\n        \"flex size-full\",\n        orientation === \"vertical\" && \"flex-col\",\n        className,\n      )}\n      orientation={orientation}\n      {...props}\n    />\n  );\n}\n\nfunction ResizablePanel({ className, ...props }: PanelProps) {\n  return (\n    <Panel data-slot=\"resizable-panel\" className={cn(className)} {...props} />\n  );\n}\n\nfunction ResizableHandle({\n  withHandle,\n  className,\n  ...props\n}: SeparatorProps & {\n  withHandle?: boolean;\n}) {\n  return (\n    <Separator\n      data-slot=\"resizable-handle\"\n      className={cn(\n        \"bg-border relative flex w-px items-center justify-center\",\n        \"after:absolute after:inset-y-0 after:-left-1 after:-right-1\",\n        \"hover-only:hover:bg-primary/20\",\n        \"focus-visible:focus-ring focus-visible:outline-1\",\n        \"transition-colors duration-150 ease-smooth motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    >\n      {withHandle && (\n        <div className=\"z-10 flex h-4 w-3 items-center justify-center rounded-sm border border-border bg-surface-secondary\">\n          <GripVertical className=\"size-2.5 text-muted-foreground\" />\n        </div>\n      )}\n    </Separator>\n  );\n}\n\nexport { ResizablePanelGroup, ResizablePanel, ResizableHandle };\n\nexport type ResizablePanelGroupProps = React.ComponentProps<\n  typeof ResizablePanelGroup\n>;\nexport type ResizablePanelProps = React.ComponentProps<typeof ResizablePanel>;\nexport type ResizableHandleProps = React.ComponentProps<typeof ResizableHandle>;\n",
+      "path": "ui/resizable-panel.tsx",
+      "target": "components/proto/resizable-panel.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "resizable-panel",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

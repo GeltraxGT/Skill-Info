@@ -1,0 +1,41 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "toggle"
+    ],
+    "example": {
+      "label": "Bold",
+      "pressed": false,
+      "size": "default",
+      "variant": "default"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().describe(\"Text label for the toggle button\"),\n    pressed: z.boolean().optional().describe(\"Whether the toggle is pressed\"),\n    variant: z\n      .enum([\"default\", \"outline\"])\n      .optional()\n      .describe(\"Visual variant of the toggle\"),\n    size: z\n      .enum([\"default\", \"sm\", \"lg\"])\n      .optional()\n      .describe(\"Size of the toggle button\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Actions",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "description": "A two-state toggle button built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Toggle as TogglePrimitive } from \"@base-ui/react/toggle\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst toggleVariants = cva(\n  [\n    \"inline-flex items-center justify-center rounded-md text-sm font-medium transform-gpu transition-[color,background-color,border-color,box-shadow,opacity,transform] duration-150 ease-smooth\",\n    \"motion-safe:active:scale-[0.97]\",\n    \"motion-reduce:transition-none\",\n    \"no-highlight\",\n    \"focus-visible:focus-ring\",\n    \"disabled:status-disabled\",\n    \"hover-only:bg-muted hover-only:text-muted-foreground\",\n    \"aria-pressed:bg-primary-soft aria-pressed:text-primary\",\n    \"hover-only:aria-pressed:bg-primary-soft-hover hover-only:aria-pressed:text-primary\",\n    \"[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0\",\n    \"group/toggle\",\n  ],\n  {\n    variants: {\n      variant: {\n        default: \"bg-transparent\",\n        outline:\n          \"border border-field-border bg-transparent shadow-field hover-only:bg-accent hover-only:text-accent-foreground aria-pressed:shadow-none aria-pressed:border-transparent\",\n      },\n      size: {\n        default: \"h-9 px-3\",\n        sm: \"h-8 px-2\",\n        lg: \"h-10 px-3\",\n      },\n    },\n    defaultVariants: {\n      variant: \"default\",\n      size: \"default\",\n    },\n  },\n);\n\nfunction Toggle({\n  className,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}: TogglePrimitive.Props & VariantProps<typeof toggleVariants>) {\n  return (\n    <TogglePrimitive\n      data-slot=\"toggle\"\n      className={cn(toggleVariants({ variant, size, className }))}\n      {...props}\n    />\n  );\n}\n\nexport { Toggle, toggleVariants };\n\nexport type ToggleProps = React.ComponentProps<typeof Toggle>;\n",
+      "path": "ui/toggle.tsx",
+      "target": "components/proto/toggle.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "toggle",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

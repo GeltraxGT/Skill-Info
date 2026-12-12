@@ -1,0 +1,39 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change",
+      "blur",
+      "focus"
+    ],
+    "example": {
+      "label": "Message",
+      "placeholder": "Type your message…",
+      "rows": 3
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the textarea\"),\n    placeholder: z.string().optional().describe(\"Placeholder text\"),\n    value: z.string().optional().describe(\"Controlled textarea value\"),\n    rows: z.number().optional().describe(\"Number of visible text rows\"),\n    disabled: z\n      .boolean()\n      .optional()\n      .describe(\"Whether the textarea is disabled\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [],
+  "description": "A multi-line text input with validation styling.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Textarea({ className, ...props }: React.ComponentProps<\"textarea\">) {\n  return (\n    <textarea\n      data-slot=\"textarea\"\n      className={cn(\n        \"border-field-border bg-field-background rounded-md border px-3 py-2 text-base shadow-field md:text-sm placeholder:text-muted-foreground flex field-sizing-content min-h-16 w-full outline-none\",\n        \"hover-only:hover:border-field-border-hover\",\n        \"focus-visible:border-field-border-focus focus-visible:focus-field-ring\",\n        \"aria-invalid:border-field-border-invalid aria-invalid:ring-1 aria-invalid:ring-destructive/30 aria-invalid:focus-visible:invalid-field-ring aria-invalid:focus-visible:ring-0\",\n        \"disabled:status-disabled\",\n        \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Textarea };\n\nexport type TextareaProps = React.ComponentProps<typeof Textarea>;\n",
+      "path": "ui/textarea.tsx",
+      "target": "components/proto/textarea.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "textarea",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

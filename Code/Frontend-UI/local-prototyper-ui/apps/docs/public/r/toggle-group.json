@@ -1,0 +1,56 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "items": [
+        {
+          "label": "Bold",
+          "value": "bold"
+        },
+        {
+          "label": "Italic",
+          "value": "italic"
+        },
+        {
+          "label": "Underline",
+          "value": "underline"
+        }
+      ],
+      "type": "multiple",
+      "value": [
+        "bold"
+      ]
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Button label text\"),\n          value: z.string().describe(\"Unique identifier for the toggle item\"),\n        }),\n      )\n      .describe(\"Toggle items\"),\n    value: z\n      .union([z.string(), z.array(z.string())])\n      .optional()\n      .describe(\"Active value(s) — string for single, array for multiple\"),\n    type: z.enum([\"single\", \"multiple\"]).optional().describe(\"Selection mode\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Actions",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "description": "A group of toggle buttons with single or multiple selection built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { Toggle as TogglePrimitive } from \"@base-ui/react/toggle\";\nimport { ToggleGroup as ToggleGroupPrimitive } from \"@base-ui/react/toggle-group\";\nimport { type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\nimport { toggleVariants } from \"@/components/proto/toggle\";\n\nconst ToggleGroupContext = React.createContext<\n  VariantProps<typeof toggleVariants> & {\n    spacing?: number;\n    orientation?: \"horizontal\" | \"vertical\";\n  }\n>({\n  size: \"default\",\n  variant: \"default\",\n  spacing: 0,\n  orientation: \"horizontal\",\n});\n\nfunction ToggleGroup({\n  className,\n  variant,\n  size,\n  spacing = 0,\n  orientation = \"horizontal\",\n  children,\n  ...props\n}: ToggleGroupPrimitive.Props &\n  VariantProps<typeof toggleVariants> & {\n    spacing?: number;\n    orientation?: \"horizontal\" | \"vertical\";\n  }) {\n  return (\n    <ToggleGroupPrimitive\n      data-slot=\"toggle-group\"\n      data-variant={variant}\n      data-size={size}\n      data-spacing={spacing}\n      data-orientation={orientation}\n      style={{ \"--gap\": spacing } as React.CSSProperties}\n      className={cn(\n        /* Base */\n        \"group/toggle-group flex w-fit flex-row items-center rounded-md data-vertical:flex-col data-vertical:items-stretch\",\n        /* Spaced: gap from CSS var */\n        \"gap-[--spacing(var(--gap))]\",\n        /* Flush (spacing=0): container treatment à la Base UI */\n        \"data-[spacing=0]:gap-px data-[spacing=0]:p-0.5 data-[spacing=0]:bg-surface-secondary\",\n        /* Flush + outline: add border & shadow to container */\n        \"data-[spacing=0]:data-[variant=outline]:border data-[spacing=0]:data-[variant=outline]:border-field-border data-[spacing=0]:data-[variant=outline]:shadow-field\",\n        className,\n      )}\n      {...props}\n    >\n      <ToggleGroupContext.Provider\n        value={{ variant, size, spacing, orientation }}\n      >\n        {children}\n      </ToggleGroupContext.Provider>\n    </ToggleGroupPrimitive>\n  );\n}\n\nfunction ToggleGroupItem({\n  className,\n  children,\n  variant = \"default\",\n  size = \"default\",\n  ...props\n}: TogglePrimitive.Props & VariantProps<typeof toggleVariants>) {\n  const context = React.useContext(ToggleGroupContext);\n\n  return (\n    <TogglePrimitive\n      data-slot=\"toggle-group-item\"\n      data-variant={context.variant || variant}\n      data-size={context.size || size}\n      data-spacing={context.spacing}\n      className={cn(\n        /* Flush (spacing=0): strip item chrome, small inner radius */\n        \"group-data-[spacing=0]/toggle-group:rounded-sm group-data-[spacing=0]/toggle-group:border-0 group-data-[spacing=0]/toggle-group:shadow-none group-data-[spacing=0]/toggle-group:px-2\",\n        /* Flush: disable press scale (items are tightly packed) */\n        \"group-data-[spacing=0]/toggle-group:motion-safe:active:!scale-100\",\n        \"shrink-0 focus:z-10 focus-visible:z-10\",\n        toggleVariants({\n          variant: context.variant || variant,\n          size: context.size || size,\n        }),\n        className,\n      )}\n      {...props}\n    >\n      {children}\n    </TogglePrimitive>\n  );\n}\n\nexport { ToggleGroup, ToggleGroupItem };\n\nexport type ToggleGroupProps = React.ComponentProps<typeof ToggleGroup>;\nexport type ToggleGroupItemProps = React.ComponentProps<typeof ToggleGroupItem>;\n",
+      "path": "ui/toggle-group.tsx",
+      "target": "components/proto/toggle-group.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "toggle-group",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json",
+    "https://prototyper-ui.com/r/toggle.json"
+  ],
+  "type": "registry:ui"
+}

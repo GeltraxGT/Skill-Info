@@ -1,0 +1,38 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "color": "warning",
+      "label": "Storage",
+      "max": 100,
+      "value": 75
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    value: z.number().describe(\"Current meter value\"),\n    min: z.number().optional().describe(\"Minimum value (default 0)\"),\n    max: z.number().optional().describe(\"Maximum value (default 100)\"),\n    label: z.string().optional().describe(\"Label displayed above the meter\"),\n    color: z\n      .enum([\"default\", \"success\", \"warning\", \"destructive\", \"info\"])\n      .optional()\n      .describe(\"Color variant of the meter fill\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Feedback",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A meter displaying a value within a known range.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Meter as MeterPrimitive } from \"@base-ui/react/meter\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst meterTrackVariants = cva(\"relative w-full overflow-hidden rounded-full\", {\n  variants: {\n    color: {\n      default: \"bg-primary/20\",\n      success: \"bg-success/20\",\n      warning: \"bg-warning/20\",\n      destructive: \"bg-destructive/20\",\n      info: \"bg-info/20\",\n    },\n    size: {\n      sm: \"h-1\",\n      md: \"h-2\",\n      lg: \"h-3\",\n      xl: \"h-4\",\n    },\n  },\n  defaultVariants: {\n    color: \"default\",\n    size: \"md\",\n  },\n});\n\nconst meterIndicatorVariants = cva(\n  \"h-full rounded-full transition-[width,background-color] duration-250 ease-smooth motion-reduce:transition-none\",\n  {\n    variants: {\n      color: {\n        default: \"bg-primary\",\n        success: \"bg-success\",\n        warning: \"bg-warning\",\n        destructive: \"bg-destructive\",\n        info: \"bg-info\",\n      },\n    },\n    defaultVariants: {\n      color: \"default\",\n    },\n  },\n);\n\nfunction Meter({ className, ...props }: MeterPrimitive.Root.Props) {\n  return (\n    <MeterPrimitive.Root\n      data-slot=\"meter\"\n      className={cn(\"relative w-full\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction MeterTrack({\n  className,\n  color,\n  size,\n  ...props\n}: MeterPrimitive.Track.Props & VariantProps<typeof meterTrackVariants>) {\n  return (\n    <MeterPrimitive.Track\n      data-slot=\"meter-track\"\n      className={cn(meterTrackVariants({ color, size }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction MeterIndicator({\n  className,\n  color,\n  ...props\n}: MeterPrimitive.Indicator.Props &\n  VariantProps<typeof meterIndicatorVariants>) {\n  return (\n    <MeterPrimitive.Indicator\n      data-slot=\"meter-indicator\"\n      className={cn(meterIndicatorVariants({ color }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction MeterLabel({ className, ...props }: MeterPrimitive.Label.Props) {\n  return (\n    <MeterPrimitive.Label\n      data-slot=\"meter-label\"\n      className={cn(\"text-sm font-medium leading-none\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction MeterValue({ className, ...props }: MeterPrimitive.Value.Props) {\n  return (\n    <MeterPrimitive.Value\n      data-slot=\"meter-value\"\n      className={cn(\"text-sm tabular-nums text-muted-foreground\", className)}\n      {...props}\n    />\n  );\n}\n\nexport {\n  Meter,\n  MeterTrack,\n  MeterIndicator,\n  MeterLabel,\n  MeterValue,\n  meterIndicatorVariants,\n  meterTrackVariants,\n};\n\nexport type MeterProps = React.ComponentProps<typeof Meter>;\nexport type MeterTrackProps = React.ComponentProps<typeof MeterTrack>;\nexport type MeterIndicatorProps = React.ComponentProps<typeof MeterIndicator>;\n",
+      "path": "ui/meter.tsx",
+      "target": "components/proto/meter.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "meter",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

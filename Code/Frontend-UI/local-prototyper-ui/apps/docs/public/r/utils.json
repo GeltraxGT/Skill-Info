@@ -1,0 +1,22 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "category": "",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "description": "Utility functions for class name merging (clsx + tailwind-merge).",
+  "devDependencies": [],
+  "files": [
+    {
+      "content": "import { clsx, type ClassValue } from \"clsx\";\nimport { twMerge } from \"tailwind-merge\";\n\nexport function cn(...inputs: ClassValue[]) {\n  return twMerge(clsx(inputs));\n}\n",
+      "path": "lib/utils.ts",
+      "target": "lib/utils.ts",
+      "type": "registry:lib"
+    }
+  ],
+  "name": "utils",
+  "registryDependencies": [],
+  "type": "registry:lib"
+}

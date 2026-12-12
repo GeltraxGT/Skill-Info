@@ -1,0 +1,43 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "open",
+      "close"
+    ],
+    "example": {
+      "openPath": "/drawerOpen",
+      "side": "bottom",
+      "title": "Settings"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    title: z.string().optional().describe(\"Drawer heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    side: z\n      .enum([\"top\", \"bottom\", \"left\", \"right\"])\n      .optional()\n      .describe(\"Edge from which the drawer slides in (defaults to 'bottom')\"),\n    openPath: z\n      .string()\n      .describe(\"State path (JSON Pointer) for the open/close boolean\"),\n  })"
+    },
+    "slots": [
+      "content"
+    ]
+  },
+  "category": "Overlays",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "description": "A drawer panel that slides in from any edge built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { Drawer as DrawerPrimitive } from \"@base-ui/react/drawer\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Drawer({ ...props }: DrawerPrimitive.Root.Props) {\n  return <DrawerPrimitive.Root data-slot=\"drawer\" {...props} />;\n}\n\nfunction DrawerTrigger({ ...props }: DrawerPrimitive.Trigger.Props) {\n  return <DrawerPrimitive.Trigger data-slot=\"drawer-trigger\" {...props} />;\n}\n\nfunction DrawerPortal({ ...props }: DrawerPrimitive.Portal.Props) {\n  return <DrawerPrimitive.Portal data-slot=\"drawer-portal\" {...props} />;\n}\n\nfunction DrawerClose({ ...props }: DrawerPrimitive.Close.Props) {\n  return <DrawerPrimitive.Close data-slot=\"drawer-close\" {...props} />;\n}\n\nfunction DrawerOverlay({\n  className,\n  ...props\n}: DrawerPrimitive.Backdrop.Props) {\n  return (\n    <DrawerPrimitive.Backdrop\n      data-slot=\"drawer-overlay\"\n      className={cn(\n        \"bg-overlay-backdrop supports-backdrop-filter:backdrop-blur-xs fixed inset-0 z-50 transition-opacity duration-200 data-ending-style:opacity-0 data-starting-style:opacity-0 motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nconst drawerVariants = cva(\n  [\n    \"bg-overlay text-overlay-foreground shadow-overlay flex h-auto flex-col text-sm fixed z-50 outline-none\",\n    \"transition-transform duration-250 ease-out-fluid\",\n    \"motion-reduce:transition-none\",\n  ],\n  {\n    variants: {\n      direction: {\n        bottom: \"inset-x-0 bottom-0 mt-24 max-h-[80vh] rounded-t-xl border-t\",\n        top: \"inset-x-0 top-0 mb-24 max-h-[80vh] rounded-b-xl border-b\",\n        left: \"inset-y-0 left-0 w-3/4 rounded-r-xl border-r sm:max-w-sm\",\n        right: \"inset-y-0 right-0 w-3/4 rounded-l-xl border-l sm:max-w-sm\",\n      },\n    },\n    defaultVariants: {\n      direction: \"bottom\",\n    },\n  },\n);\n\nfunction DrawerContent({\n  className,\n  children,\n  direction = \"bottom\",\n  ...props\n}: DrawerPrimitive.Popup.Props &\n  VariantProps<typeof drawerVariants> & {\n    direction?: \"top\" | \"bottom\" | \"left\" | \"right\";\n  }) {\n  return (\n    <DrawerPortal>\n      <DrawerOverlay />\n      <DrawerPrimitive.Popup\n        data-slot=\"drawer-content\"\n        data-drawer-direction={direction}\n        className={cn(drawerVariants({ direction }), className)}\n        {...props}\n      >\n        {direction === \"bottom\" && (\n          <div className=\"bg-surface-tertiary mx-auto mt-4 h-1.5 w-[100px] shrink-0 rounded-full\" />\n        )}\n        <DrawerPrimitive.Content>{children}</DrawerPrimitive.Content>\n      </DrawerPrimitive.Popup>\n    </DrawerPortal>\n  );\n}\n\nfunction DrawerHeader({\n  className,\n  direction,\n  ...props\n}: React.ComponentProps<\"div\"> & { direction?: string }) {\n  return (\n    <div\n      data-slot=\"drawer-header\"\n      className={cn(\n        \"flex flex-col gap-0.5 p-4 md:gap-1.5\",\n        (direction === \"bottom\" || direction === \"top\") &&\n          \"text-center md:text-left\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction DrawerFooter({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"drawer-footer\"\n      className={cn(\"mt-auto flex flex-col gap-2 p-4\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction DrawerTitle({ className, ...props }: DrawerPrimitive.Title.Props) {\n  return (\n    <DrawerPrimitive.Title\n      data-slot=\"drawer-title\"\n      className={cn(\"text-foreground font-medium\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction DrawerDescription({\n  className,\n  ...props\n}: DrawerPrimitive.Description.Props) {\n  return (\n    <DrawerPrimitive.Description\n      data-slot=\"drawer-description\"\n      className={cn(\"text-muted-foreground text-sm\", className)}\n      {...props}\n    />\n  );\n}\n\nexport {\n  Drawer,\n  DrawerPortal,\n  DrawerOverlay,\n  DrawerTrigger,\n  DrawerClose,\n  DrawerContent,\n  DrawerHeader,\n  DrawerFooter,\n  DrawerTitle,\n  DrawerDescription,\n  drawerVariants,\n};\n\nexport type DrawerProps = React.ComponentProps<typeof Drawer>;\nexport type DrawerContentProps = React.ComponentProps<typeof DrawerContent>;\nexport type DrawerTriggerProps = React.ComponentProps<typeof DrawerTrigger>;\nexport type DrawerHeaderProps = React.ComponentProps<typeof DrawerHeader>;\nexport type DrawerFooterProps = React.ComponentProps<typeof DrawerFooter>;\nexport type DrawerTitleProps = React.ComponentProps<typeof DrawerTitle>;\n",
+      "path": "ui/drawer.tsx",
+      "target": "components/proto/drawer.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "drawer",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

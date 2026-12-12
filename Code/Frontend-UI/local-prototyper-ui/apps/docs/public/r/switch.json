@@ -1,0 +1,40 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "checked": false,
+      "label": "Enable notifications",
+      "size": "md"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed next to the switch\"),\n    checked: z.boolean().optional().describe(\"Whether the switch is on\"),\n    disabled: z.boolean().optional().describe(\"Whether the switch is disabled\"),\n    size: z.enum([\"sm\", \"md\", \"lg\"]).optional().describe(\"Switch size variant\"),\n    checks: z\n      .array(\n        z.object({\n          validator: z.string(),\n          message: z.string(),\n          args: z.record(z.string(), z.unknown()).optional(),\n        }),\n      )\n      .nullable()\n      .describe(\"Validation checks\"),\n    validateOn: z\n      .enum([\"change\", \"blur\", \"submit\"])\n      .nullable()\n      .describe(\"When to validate\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "description": "A toggle switch with size variants built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport React from \"react\";\nimport { Switch as SwitchPrimitive } from \"@base-ui/react/switch\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\n/* ---------------------------------------------------------------------------\n * Internal context — passes size from Switch root to sub-components\n * -------------------------------------------------------------------------*/\n\ntype SwitchSize = \"sm\" | \"md\" | \"lg\";\n\ntype SwitchContextValue = { size: SwitchSize };\n\nconst SwitchCtx = React.createContext<SwitchContextValue>({ size: \"md\" });\n\n/* ---------------------------------------------------------------------------\n * CVA — track sizing variants\n * -------------------------------------------------------------------------*/\n\nconst switchVariants = cva(\n  [\n    \"peer inline-flex shrink-0 cursor-pointer items-center overflow-hidden rounded-full\",\n    \"bg-surface-tertiary\",\n    \"group-data-checked:bg-primary\",\n    \"hover-only:group-hover:group-data-unchecked:bg-accent-hover\",\n    \"hover-only:group-hover:group-data-checked:bg-primary-hover\",\n    \"group-focus-visible:focus-ring\",\n    \"group-data-readonly:cursor-default\",\n    \"motion-safe:active:scale-[0.97]\",\n    \"transition-[color,background-color,box-shadow,opacity] duration-250 ease-smooth\",\n    \"motion-reduce:transition-none\",\n    \"shadow-field\",\n  ],\n  {\n    variants: {\n      size: {\n        sm: \"h-[18px] w-8\",\n        md: \"h-[22px] w-10\",\n        lg: \"h-[26px] w-12\",\n      },\n    },\n    defaultVariants: { size: \"md\" },\n  },\n);\n\n/* ---------------------------------------------------------------------------\n * Switch (Root)\n * -------------------------------------------------------------------------*/\n\nfunction Switch({\n  className,\n  children,\n  size = \"md\",\n  ...props\n}: SwitchPrimitive.Root.Props & { size?: SwitchSize }) {\n  return (\n    <SwitchCtx value={{ size }}>\n      <SwitchPrimitive.Root\n        data-slot=\"switch\"\n        className={cn(\n          \"group inline-flex items-center gap-2 select-none no-highlight\",\n          \"text-sm font-medium leading-none\",\n          \"data-disabled:status-disabled\",\n          className,\n        )}\n        {...props}\n      >\n        {children}\n      </SwitchPrimitive.Root>\n    </SwitchCtx>\n  );\n}\n\n/* ---------------------------------------------------------------------------\n * SwitchTrack\n * -------------------------------------------------------------------------*/\n\nfunction SwitchTrack({\n  className,\n  size: sizeProp,\n  children,\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof switchVariants>) {\n  const { size: ctxSize } = React.useContext(SwitchCtx);\n  const size = sizeProp ?? ctxSize;\n\n  return (\n    <div\n      data-slot=\"switch-track\"\n      className={cn(switchVariants({ size }), className)}\n      {...props}\n    >\n      {children}\n    </div>\n  );\n}\n\n/* ---------------------------------------------------------------------------\n * SwitchThumb\n *\n * Rounded rectangle (pill) thumb, wider than tall for a premium feel.\n * Positioned via margin-inline-start for RTL support.\n *\n * Size dimensions:\n *   sm: 14×20px (h-3.5 w-5)  — checked ms-[10px]\n *   md: 18×24px (h-[18px] w-6) — checked ms-[14px]\n *   lg: 22×28px (h-[22px] w-7) — checked ms-[18px]\n * -------------------------------------------------------------------------*/\n\nconst thumbSizeClasses: Record<SwitchSize, string> = {\n  sm: \"h-3.5 w-5 ms-0.5 group-data-checked:ms-[10px]\",\n  md: \"h-[18px] w-6 ms-0.5 group-data-checked:ms-[14px]\",\n  lg: \"h-[22px] w-7 ms-0.5 group-data-checked:ms-[18px]\",\n};\n\nfunction SwitchThumb({\n  className,\n  children,\n  ...props\n}: SwitchPrimitive.Thumb.Props) {\n  const { size } = React.useContext(SwitchCtx);\n\n  return (\n    <SwitchPrimitive.Thumb\n      data-slot=\"switch-thumb\"\n      className={cn(\n        \"pointer-events-none block rounded-full bg-background shadow-field\",\n        thumbSizeClasses[size],\n        /* Transition */\n        \"transition-[margin-inline-start,background-color] duration-250 ease-out-fluid\",\n        /* Motion Reduce */\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    >\n      {children}\n    </SwitchPrimitive.Thumb>\n  );\n}\n\n/* ---------------------------------------------------------------------------\n * SwitchIcon — presentational wrapper for icons inside the thumb\n * -------------------------------------------------------------------------*/\n\nconst iconSizeClasses: Record<SwitchSize, string> = {\n  sm: \"[&_svg]:size-2.5\",\n  md: \"[&_svg]:size-3\",\n  lg: \"[&_svg]:size-3.5\",\n};\n\nfunction SwitchIcon({ className, ...props }: React.ComponentProps<\"span\">) {\n  const { size } = React.useContext(SwitchCtx);\n\n  return (\n    <span\n      data-slot=\"switch-icon\"\n      aria-hidden=\"true\"\n      className={cn(\n        \"flex items-center justify-center size-full\",\n        iconSizeClasses[size],\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Switch, SwitchTrack, SwitchThumb, SwitchIcon, switchVariants };\n\nexport type SwitchProps = React.ComponentProps<typeof Switch>;\nexport type SwitchTrackProps = React.ComponentProps<typeof SwitchTrack>;\nexport type SwitchThumbProps = React.ComponentProps<typeof SwitchThumb>;\n",
+      "path": "ui/switch.tsx",
+      "target": "components/proto/switch.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "switch",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

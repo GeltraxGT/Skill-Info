@@ -1,0 +1,54 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "action"
+    ],
+    "example": {
+      "items": [
+        {
+          "label": "Bold",
+          "value": "bold"
+        },
+        {
+          "label": "Italic",
+          "value": "italic"
+        },
+        {
+          "label": "",
+          "type": "separator"
+        },
+        {
+          "label": "Link",
+          "value": "link"
+        }
+      ]
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Button label or separator\"),\n          value: z\n            .string()\n            .optional()\n            .describe(\"Action value emitted on click\"),\n          type: z\n            .enum([\"button\", \"separator\"])\n            .optional()\n            .describe(\"Item type\"),\n          variant: z\n            .enum([\"default\", \"outline\", \"ghost\"])\n            .optional()\n            .describe(\"Button visual variant\"),\n          disabled: z\n            .boolean()\n            .optional()\n            .describe(\"Whether the button is disabled\"),\n        }),\n      )\n      .describe(\"Toolbar items\"),\n    orientation: z\n      .enum([\"horizontal\", \"vertical\"])\n      .optional()\n      .describe(\"Layout direction of the toolbar\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Actions",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A toolbar container with keyboard navigation built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Toolbar as ToolbarPrimitive } from \"@base-ui/react/toolbar\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Toolbar({ className, ...props }: ToolbarPrimitive.Root.Props) {\n  return (\n    <ToolbarPrimitive.Root\n      data-slot=\"toolbar\"\n      className={cn(\n        \"flex gap-2\",\n        \"data-[orientation=vertical]:flex-col\",\n        \"data-disabled:status-disabled\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction ToolbarButton({ className, ...props }: ToolbarPrimitive.Button.Props) {\n  return (\n    <ToolbarPrimitive.Button\n      data-slot=\"toolbar-button\"\n      className={cn(\n        \"inline-flex items-center justify-center rounded-md text-sm font-medium transform-gpu transition-[color,background-color,border-color,box-shadow,opacity,transform] duration-150 ease-smooth\",\n        \"motion-safe:active:scale-[0.97] motion-safe:active:bg-muted\",\n        \"motion-reduce:transition-none\",\n        \"no-highlight\",\n        \"focus-visible:focus-ring focus-visible:z-10\",\n        \"disabled:status-disabled\",\n        \"hover-only:hover:bg-accent hover-only:hover:text-accent-foreground\",\n        \"h-9 px-3\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction ToolbarLink({ className, ...props }: ToolbarPrimitive.Link.Props) {\n  return (\n    <ToolbarPrimitive.Link\n      data-slot=\"toolbar-link\"\n      className={cn(\n        \"inline-flex items-center justify-center rounded-md text-sm font-medium transform-gpu transition-[color,background-color,border-color,box-shadow,opacity,transform] duration-150 ease-smooth\",\n        \"motion-safe:active:scale-[0.97] motion-safe:active:bg-muted\",\n        \"motion-reduce:transition-none\",\n        \"no-highlight\",\n        \"focus-visible:focus-ring focus-visible:z-10\",\n        \"hover-only:hover:bg-accent hover-only:hover:text-accent-foreground\",\n        \"h-9 px-3\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction ToolbarGroup({ className, ...props }: ToolbarPrimitive.Group.Props) {\n  return (\n    <ToolbarPrimitive.Group\n      data-slot=\"toolbar-group\"\n      className={cn(\n        \"flex items-center\",\n        \"[&>*]:rounded-none [&>*:first-child]:rounded-s-md [&>*:last-child]:rounded-e-md\",\n        \"[&>*]:focus-within:z-10\",\n        \"data-disabled:status-disabled\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction ToolbarSeparator({\n  className,\n  orientation = \"vertical\",\n  ...props\n}: ToolbarPrimitive.Separator.Props) {\n  return (\n    <ToolbarPrimitive.Separator\n      data-slot=\"toolbar-separator\"\n      orientation={orientation}\n      className={cn(\n        \"shrink-0 bg-border-light\",\n        orientation === \"horizontal\"\n          ? \"h-[1px] w-full\"\n          : \"h-5 self-center w-[1px]\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction ToolbarInput({ className, ...props }: ToolbarPrimitive.Input.Props) {\n  return (\n    <ToolbarPrimitive.Input\n      data-slot=\"toolbar-input\"\n      className={cn(\n        \"flex h-9 w-full rounded-md border border-field-border bg-field-background px-3 py-1 text-sm shadow-field transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n        \"motion-reduce:transition-none\",\n        \"file:border-0 file:bg-transparent file:text-sm file:font-medium\",\n        \"placeholder:text-muted-foreground\",\n        \"hover-only:border-field-border-hover\",\n        \"focus-visible:focus-field-ring\",\n        \"disabled:status-disabled\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport {\n  Toolbar,\n  ToolbarButton,\n  ToolbarLink,\n  ToolbarGroup,\n  ToolbarSeparator,\n  ToolbarInput,\n};\n\nexport type ToolbarProps = React.ComponentProps<typeof Toolbar>;\nexport type ToolbarButtonProps = React.ComponentProps<typeof ToolbarButton>;\n",
+      "path": "ui/toolbar.tsx",
+      "target": "components/proto/toolbar.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "toolbar",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "toggle"
+    ],
+    "example": {
+      "open": false,
+      "title": "Show details"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    title: z.string().describe(\"Text displayed on the trigger button\"),\n    open: z.boolean().optional().describe(\"Whether the content is visible\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Layout",
+  "dependencies": [
+    "@base-ui/react"
+  ],
+  "description": "A collapsible content section with animated open/close built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Collapsible as CollapsiblePrimitive } from \"@base-ui/react/collapsible\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Collapsible({ className, ...props }: CollapsiblePrimitive.Root.Props) {\n  return (\n    <CollapsiblePrimitive.Root\n      data-slot=\"collapsible\"\n      className={cn(className)}\n      {...props}\n    />\n  );\n}\n\nfunction CollapsibleTrigger({\n  className,\n  ...props\n}: CollapsiblePrimitive.Trigger.Props) {\n  return (\n    <CollapsiblePrimitive.Trigger\n      data-slot=\"collapsible-trigger\"\n      className={cn(\"focus-visible:focus-ring no-highlight\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction CollapsibleContent({\n  className,\n  ...props\n}: CollapsiblePrimitive.Panel.Props) {\n  return (\n    <CollapsiblePrimitive.Panel\n      data-slot=\"collapsible-content\"\n      className={cn(\n        \"overflow-hidden\",\n        \"h-(--collapsible-panel-height) data-ending-style:h-0 data-starting-style:h-0\",\n        \"transition-[height,opacity] duration-200 ease-smooth\",\n        \"data-ending-style:opacity-0 data-starting-style:opacity-0\",\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nexport { Collapsible, CollapsibleTrigger, CollapsibleContent };\n\nexport type CollapsibleProps = React.ComponentProps<typeof Collapsible>;\nexport type CollapsibleTriggerProps = React.ComponentProps<\n  typeof CollapsibleTrigger\n>;\nexport type CollapsibleContentProps = React.ComponentProps<\n  typeof CollapsibleContent\n>;\n",
+      "path": "ui/collapsible.tsx",
+      "target": "components/proto/collapsible.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "collapsible",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

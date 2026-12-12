@@ -1,0 +1,43 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "label": "Quantity",
+      "max": 99,
+      "min": 0,
+      "step": 1,
+      "value": 1
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional().describe(\"Label displayed above the input\"),\n    value: z.number().optional().describe(\"Controlled numeric value\"),\n    min: z.number().optional().describe(\"Minimum allowed value\"),\n    max: z.number().optional().describe(\"Maximum allowed value\"),\n    step: z.number().optional().describe(\"Step increment for buttons\"),\n    disabled: z.boolean().optional().describe(\"Whether the field is disabled\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+  ],
+  "description": "A number input with increment/decrement controls built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { NumberField as NumberFieldPrimitive } from \"@base-ui/react/number-field\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\nimport { ChevronDownIcon, ChevronUpIcon } from \"lucide-react\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction NumberField({ className, ...props }: NumberFieldPrimitive.Root.Props) {\n  return (\n    <NumberFieldPrimitive.Root\n      data-slot=\"number-field\"\n      className={cn(\"group flex flex-col gap-2\", className)}\n      {...props}\n    />\n  );\n}\n\nconst numberFieldGroupVariants = cva(\n  [\n    \"border-field-border bg-field-background rounded-md border shadow-field focus-within:focus-field-ring relative flex w-full items-center overflow-hidden\",\n    \"hover-only:hover:border-field-border-hover focus-within:border-field-border-hover\",\n    \"data-invalid:border-field-border-invalid data-invalid:focus-within:invalid-field-ring\",\n    \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n    \"motion-reduce:transition-none\",\n    \"data-disabled:status-disabled\",\n  ],\n  {\n    variants: {\n      size: {\n        sm: \"h-8\",\n        default: \"h-9\",\n        lg: \"h-10\",\n      },\n    },\n    defaultVariants: {\n      size: \"default\",\n    },\n  },\n);\n\nfunction NumberFieldGroup({\n  className,\n  size,\n  ...props\n}: NumberFieldPrimitive.Group.Props &\n  VariantProps<typeof numberFieldGroupVariants>) {\n  return (\n    <NumberFieldPrimitive.Group\n      data-slot=\"number-field-group\"\n      className={cn(numberFieldGroupVariants({ size }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction NumberFieldInput({\n  className,\n  ...props\n}: NumberFieldPrimitive.Input.Props) {\n  return (\n    <NumberFieldPrimitive.Input\n      data-slot=\"number-field-input\"\n      className={cn(\n        \"tabular-nums w-fit min-w-0 flex-1 bg-transparent pr-10 pl-2.5 py-1 text-base outline-none md:text-sm placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction NumberFieldIncrement({\n  className,\n  children,\n  ...props\n}: NumberFieldPrimitive.Increment.Props) {\n  return (\n    <NumberFieldPrimitive.Increment\n      data-slot=\"number-field-increment\"\n      className={cn(\n        \"no-highlight flex h-1/2 min-w-8 items-center justify-center rounded-none text-muted-foreground\",\n        \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n        \"hover-only:hover:bg-surface-secondary hover-only:hover:text-accent-foreground\",\n        \"focus-visible:focus-field-ring\",\n        \"data-disabled:status-disabled\",\n        \"motion-reduce:transition-none\",\n        \"motion-safe:active:scale-[0.95] active:bg-foreground/10\",\n        className,\n      )}\n      {...props}\n    >\n      {children ?? <ChevronUpIcon aria-hidden className=\"size-4\" />}\n    </NumberFieldPrimitive.Increment>\n  );\n}\n\nfunction NumberFieldDecrement({\n  className,\n  children,\n  ...props\n}: NumberFieldPrimitive.Decrement.Props) {\n  return (\n    <NumberFieldPrimitive.Decrement\n      data-slot=\"number-field-decrement\"\n      className={cn(\n        \"no-highlight flex h-1/2 min-w-8 items-center justify-center rounded-none text-muted-foreground\",\n        \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n        \"hover-only:hover:bg-surface-secondary hover-only:hover:text-accent-foreground\",\n        \"focus-visible:focus-field-ring\",\n        \"data-disabled:status-disabled\",\n        \"motion-reduce:transition-none\",\n        \"motion-safe:active:scale-[0.95] active:bg-foreground/10\",\n        className,\n      )}\n      {...props}\n    >\n      {children ?? <ChevronDownIcon aria-hidden className=\"size-4\" />}\n    </NumberFieldPrimitive.Decrement>\n  );\n}\n\nfunction NumberFieldSteppers({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"number-field-steppers\"\n      className={cn(\n        \"absolute right-0 flex h-full flex-col border-l border-field-border\",\n        className,\n      )}\n      {...props}\n    >\n      <NumberFieldIncrement />\n      <div className=\"border-b border-field-border/50\" />\n      <NumberFieldDecrement />\n    </div>\n  );\n}\n\nfunction NumberFieldScrubArea({\n  className,\n  ...props\n}: NumberFieldPrimitive.ScrubArea.Props) {\n  return (\n    <NumberFieldPrimitive.ScrubArea\n      data-slot=\"number-field-scrub-area\"\n      className={cn(\"cursor-ew-resize touch-none\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction NumberFieldScrubAreaCursor({\n  className,\n  ...props\n}: NumberFieldPrimitive.ScrubAreaCursor.Props) {\n  return (\n    <NumberFieldPrimitive.ScrubAreaCursor\n      data-slot=\"number-field-scrub-area-cursor\"\n      className={cn(\"pointer-events-none\", className)}\n      {...props}\n    />\n  );\n}\n\nexport {\n  NumberField,\n  NumberFieldGroup,\n  numberFieldGroupVariants,\n  NumberFieldInput,\n  NumberFieldIncrement,\n  NumberFieldDecrement,\n  NumberFieldSteppers,\n  NumberFieldScrubArea,\n  NumberFieldScrubAreaCursor,\n};\n\nexport type NumberFieldProps = React.ComponentProps<typeof NumberField>;\nexport type NumberFieldGroupProps = React.ComponentProps<\n  typeof NumberFieldGroup\n>;\nexport type NumberFieldInputProps = React.ComponentProps<\n  typeof NumberFieldInput\n>;\n",
+      "path": "ui/number-field.tsx",
+      "target": "components/proto/number-field.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "number-field",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json",
+    "https://prototyper-ui.com/r/field.json"
+  ],
+  "type": "registry:ui"
+}

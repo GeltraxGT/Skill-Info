@@ -1,0 +1,52 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change"
+    ],
+    "example": {
+      "items": [
+        {
+          "label": "Day",
+          "value": "day"
+        },
+        {
+          "label": "Week",
+          "value": "week"
+        },
+        {
+          "label": "Month",
+          "value": "month"
+        }
+      ],
+      "value": "week"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          label: z.string().describe(\"Display text for the segment\"),\n          value: z.string().describe(\"Value of the segment\"),\n        }),\n      )\n      .describe(\"List of segment options\"),\n    value: z.string().optional().describe(\"Currently selected segment value\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Actions",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "description": "A segmented control for switching between options built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Radio as RadioPrimitive } from \"@base-ui/react/radio\";\nimport { RadioGroup as RadioGroupPrimitive } from \"@base-ui/react/radio-group\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\nimport { cn } from \"@/lib/utils\";\n\nconst segmentedControlVariants = cva(\n  \"inline-flex items-center rounded-full bg-surface-secondary p-1\",\n  {\n    variants: {\n      size: {\n        sm: \"h-8 text-xs\",\n        md: \"h-9 text-sm\",\n      },\n    },\n    defaultVariants: {\n      size: \"md\",\n    },\n  },\n);\n\nfunction SegmentedControl({\n  className,\n  size,\n  ...props\n}: RadioGroupPrimitive.Props & VariantProps<typeof segmentedControlVariants>) {\n  return (\n    <RadioGroupPrimitive\n      data-slot=\"segmented-control\"\n      className={cn(segmentedControlVariants({ size }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction SegmentedControlItem({\n  className,\n  children,\n  ...props\n}: RadioPrimitive.Root.Props) {\n  return (\n    <RadioPrimitive.Root\n      data-slot=\"segmented-control-item\"\n      className={cn(\n        \"group relative inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-full px-3 py-1 font-medium select-none no-highlight\",\n        \"text-muted-foreground\",\n        \"data-checked:bg-surface data-checked:text-foreground data-checked:shadow-surface\",\n        /* Hover */\n        \"hover-only:hover:text-foreground\",\n        /* Focus Visible */\n        \"focus-visible:focus-ring\",\n        /* Press */\n        \"motion-safe:active:scale-[0.97]\",\n        /* Transition */\n        \"transition-[color,background-color,box-shadow,opacity,transform] duration-150 ease-smooth\",\n        /* Motion Reduce */\n        \"motion-reduce:transition-none\",\n        className,\n      )}\n      {...props}\n    >\n      <RadioPrimitive.Indicator\n        data-slot=\"segmented-control-indicator\"\n        className=\"flex items-center justify-center\"\n        keepMounted\n      >\n        <span className=\"size-1.5 scale-0 rounded-full bg-current transition-transform duration-150 ease-out-fluid group-data-checked:scale-100 motion-reduce:transition-none\" />\n      </RadioPrimitive.Indicator>\n      {children}\n    </RadioPrimitive.Root>\n  );\n}\n\nexport { SegmentedControl, SegmentedControlItem, segmentedControlVariants };\n\nexport type SegmentedControlProps = React.ComponentProps<\n  typeof SegmentedControl\n>;\nexport type SegmentedControlItemProps = React.ComponentProps<\n  typeof SegmentedControlItem\n>;\n",
+      "path": "ui/segmented-control.tsx",
+      "target": "components/proto/segmented-control.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "segmented-control",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}
