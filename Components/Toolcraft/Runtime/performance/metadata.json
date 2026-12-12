@@ -1,0 +1,29 @@
+{
+ "slug": "performance",
+ "name": "Performance",
+ "category": "Runtime",
+ "description": "Toolcraft runtime module: Performance (5 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+ "dependencies": [
+  "vitest"
+ ],
+ "internal_imports": [
+  "./profile-catalog",
+  "./profile-catalog-manifest.mjs"
+ ],
+ "exports": [],
+ "files": [
+  "index.ts",
+  "profile-catalog-manifest.d.mts",
+  "profile-catalog-manifest.mjs",
+  "profile-catalog.test.ts",
+  "profile-catalog.ts"
+ ],
+ "files_count": 5,
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/runtime/performance",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}
