@@ -1,0 +1,595 @@
+{
+ "slug": "plus-jakarta-sans",
+ "name": "Plus Jakarta Sans",
+ "category": "Sans",
+ "version": "2.006",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Tokotype"
+ ],
+ "publisher": null,
+ "tags": [
+  "Screen",
+  "Banners",
+  "Apps",
+  "General"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 800.0,
+   "range_default": 260.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/J3XWV3DUVCCQB7BKUB2VDS6VCIIWCCEF/DCPZAVOKJTAENJKS2GA2H4B7NWTM7KNU/WAELH3RWQXMU6HVDFNUDVBT4TJUNAKEU"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4RJPDQB7ENR7HMWYINAZL6WFIELCCWGZ/C7Y6KA4HALHLK6GKM26OXQM4DM5CDOMO/RMXHNY2RJULWLJWR7ABKZMUZ7YS4YY6U"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/SAN5R64FWIVFORP4WVC3CUWKVFW5RHIK/UD55RA7DUWTH5XPZW4EHUQM55A336HJM/S4O37S64HMSIEYH2NGDT3USGGWAVV4BT"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NAXD52YSGGWHG2O3UYDOQMBTGH2T3GOJ/KJR2KBNMDZGEDUM4DAXX6JZXDONO3HYI/YHCPJQLRTHA5M27N4NKCG62G36AMZWR3"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TX2N2Q6ZO2LBO34H72H5RVJTBQFGU4GV/ZICVNTLTT4V7CCIJPWNY363N6LIP2AET/OUUAK2X2MEGEKC6ULA4CFSBY4PE5EGPV"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UCVXDNZGT5A6V6IG4FWRDHOLGWGQQV4M/TH4CJJ2LCTVPQVYTQSEXOUCHE4FDIZON/LPCI46BISLFAK3QOD4U4IAMRBITTSFAP"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/3U7D2WJULAFN5UCDE2DSKFPDTJNUSRPY/XTZGHUDFURQVBRVTOPX7XHP5YBIQJL2U/FVNNCZHGTHUOM3RCJDOO45QMBIJISVEG"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UABF25CCX23LBLOOMOCUSPFEXYUNKOIQ/NGF5IU7BZUA2FUOVWECHGUFSHNEIX4YK/QDINYT7WQXBD2IDFQGGJ74DWIUFHOOZD"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZLH2B3SFZRQ3US4ZUYG2367OYUMTVTGK/RSOPFK2EORTGBCOBZRY42GDLXFFB4IQW/JZ35FM4UJSKC7X2PM65RH75Q5KLE552S"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DG3FNZZAXTT6HZWYCQT3SK2X2XDKA6XH/KWXXWQ4T72VNT2BQDELHDOCDISYUBIWM/XMNYCZFXUH3EYMLHCQEDXUTZTCNGZHL5"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/AJVGEOXGB2ALQKAZEK2LDOLCVBCMCOIT/LDEP4R7SNNABDEG433DCQGM2A7YCBHLU/OWABOLGBAKFVLPZ756IYS6EKYKU54K3I"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/57U2OK2BISA74Z4RT4CRD5GR4O3PNVPY/K4TDAPUNBYK24HOCNW4JIOTEXSAE2BEF/GV5XODI2YD2DJA5RVTMJOSDHYESL7IYT"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XYQDC7JAGGEKCBFTJWJFLWLJYO67C7XN/RVU7P55XKD46CPRWMPRMGQG2XS5IZ3EH/RJHIBK2KTTRF4HQSD33LZE5P3HZAYGJ2"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XU3SIPSTILVUEE57N33LI57RHN4LESB2/NYZOFSLOXP2NLUPPPC3HSJFYFAYFD5WF/MRD5H7VGACV27ZK3D773YPWKUWZ5UTUZ"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/U2HFRBAHB5SL53RHFEF22BIJZSJRHR2Y/LFPV5QZIFT7V5OMDNHDQPJYOQAHFUE4W/CLVUG765RK3TA3ESG2NBCJJGWFQVIBTA"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/QZRCKFY3YNTSI7ZJRBICCIGOZTP4A7XJ/N5R3WNWTF5UMZX6H7KNBVR5N5PJZCKKX/TJFEEESODHVFXP2MHRXMD2MGSHGGFUZG"
+  }
+ ],
+ "description": "<div>Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of…",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=plus-jakarta-sans@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/plus-jakarta-sans",
+ "page_url": "https://www.fontshare.com/fonts/plus-jakarta-sans",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/plus-jakarta-sans/",
+ "zip_size": 4376119,
+ "formats": {
+  "css": 1,
+  "eot": 16,
+  "md": 1,
+  "otf": 14,
+  "ttf": 18,
+  "txt": 1,
+  "woff": 16,
+  "woff2": 16
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/PlusJakartaSans-VariableItalic.ttf",
+   "size": 184212,
+   "sha256": "422c593fd0e26bf7aecf9b6d3996e76467894249cdc9c2f4ba9453b1c49d8f03"
+  },
+  {
+   "path": "Fonts/TTF/PlusJakartaSans-Variable.ttf",
+   "size": 178660,
+   "sha256": "917ee5a81ce762d0756c0541b169cfd592154f718db73e5c167945fb04670f29"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-ExtraBoldItalic.otf",
+   "size": 85512,
+   "sha256": "53086a1deff676aa9cb2b317fce35564bc3d88dbaaf6243a769e1cf4ac19356c"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-ExtraBold.otf",
+   "size": 82624,
+   "sha256": "ad2e6efd4bbc5b03241695433bbe83cc168d8af536b80f46e3f45dec43e206b3"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-BoldItalic.otf",
+   "size": 86840,
+   "sha256": "0da122a8a4fbd5fc41c59ed459c66f3af894363a46434f30d2e9f73acaf2d8a1"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-Bold.otf",
+   "size": 83740,
+   "sha256": "d87e01b08d5ecd3132f77025a3922fad4e0bffa8f8f218800c5103e8f126fb4b"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-SemiBoldItalic.otf",
+   "size": 86116,
+   "sha256": "ab7a9b79957e13b9a8fb57b0f3688cf936974df6df1ed32ea664facaa0f8662c"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-SemiBold.otf",
+   "size": 83252,
+   "sha256": "95f68319ed57fcc3df73f681045348b12a7da35eb1fceb591aa0d545eac93743"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-MediumItalic.otf",
+   "size": 86228,
+   "sha256": "3f3d8f882ba7523d01fe55ad377db0aadca088744c8e4b8663f322bb565df335"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-Medium.otf",
+   "size": 83792,
+   "sha256": "62299424f0cb0addb3351a437963730d67686a45b7ba7e1ccb5bd3449dcb9a55"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-Italic.otf",
+   "size": 84700,
+   "sha256": "a9c1d963a06f484a9470ba28b6ae1d0270a93c4e0458c2a95c5f84ad34502764"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-Regular.otf",
+   "size": 82800,
+   "sha256": "bb25d8b38c18ef8d9f6fa5df7d1d83bd9c13a50fc9d0e9c68be5ef1a33765569"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-LightItalic.otf",
+   "size": 86744,
+   "sha256": "b11add008c4ce1b7a8c8d65a74a87303475f2cb3bab2b47af3c569d79be976b9"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-Light.otf",
+   "size": 83656,
+   "sha256": "00df6922a15a9c5d11a08e66fceb761cca8670d26f47a0d4a8301a2a4ffe2a71"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-ExtraLightItalic.otf",
+   "size": 85180,
+   "sha256": "01943466a1d252c7f46611f0ca6e88fee85958a3221abd6c4500551fc94f498e"
+  },
+  {
+   "path": "Fonts/OTF/PlusJakartaSans-ExtraLight.otf",
+   "size": 82080,
+   "sha256": "c8c242dd2d125762c572da5b96d1107f220dc08d45a8ea370dc7ad249bc72d6a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-VariableItalic.eot",
+   "size": 184432,
+   "sha256": "f867922ea50ca3f28c8fe1b3fa4fc988536d017dd6381d0ba5055d36286907c6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-VariableItalic.woff2",
+   "size": 65764,
+   "sha256": "3d4c25ffa927b0409ebe1016d3353136a380cb9821d8a083e250f5e6a52e8321"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-VariableItalic.woff",
+   "size": 53648,
+   "sha256": "70f45f55398a8364fa33257e7fdaae0d722d57ac74594db632ac37a874e912b2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-VariableItalic.ttf",
+   "size": 184212,
+   "sha256": "422c593fd0e26bf7aecf9b6d3996e76467894249cdc9c2f4ba9453b1c49d8f03"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Variable.eot",
+   "size": 178884,
+   "sha256": "ad46c6119cb9f19c1708b4fe57b1d18500536a10ff830ef08184e9e28b55431c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Variable.woff2",
+   "size": 60324,
+   "sha256": "621107663fb937378047c43cf2cd4478a3d08ad9210cc91e56a6ae2b04676950"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Variable.woff",
+   "size": 51728,
+   "sha256": "e53eba7a7c3a3c160e811496d6d27ad69b87c3b4c70f7b76ff22c76fff1b527a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Variable.ttf",
+   "size": 178660,
+   "sha256": "917ee5a81ce762d0756c0541b169cfd592154f718db73e5c167945fb04670f29"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBoldItalic.eot",
+   "size": 85772,
+   "sha256": "acb62aab95411e901bb242c2750dc61d0faabd752304c679f2ffde5fd72d8d26"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBoldItalic.woff2",
+   "size": 38568,
+   "sha256": "2e0e66338d81674498f6f3ac56eed3ed9abc55aeaf4d3b04f52f6b3eafa15d2c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBoldItalic.woff",
+   "size": 54272,
+   "sha256": "fd23fa403207f867f12ca031c3c0b335697a00e091d8e5411c4b9a92364a42ca"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBoldItalic.ttf",
+   "size": 175940,
+   "sha256": "5f606ce6642b4177beccedee9c3aeb90e9852f05a50f27579795398ee791f132"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBold.eot",
+   "size": 82872,
+   "sha256": "41166d289b85da00943645e86244c88b44331df29c79679bd693ad89bd03e732"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBold.woff2",
+   "size": 36232,
+   "sha256": "103ea8700e4aa2e7deec1d3f2fd40c03973402e3db7bca4c18e2c550fd148e71"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBold.woff",
+   "size": 52404,
+   "sha256": "cd45326d6ca3144620b241611682f132d9d84030e5142bf7aa0081b853e1f26c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraBold.ttf",
+   "size": 168608,
+   "sha256": "aaf065aad936879031bcd0c7685fb7f8adec499678269302ec9d64934230b66b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-BoldItalic.eot",
+   "size": 87080,
+   "sha256": "337b51a641bf26ff2d7861ab565575a17b124229e00ee86bbccb729c627d6bfb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-BoldItalic.woff2",
+   "size": 39516,
+   "sha256": "6ce8aefcee630fafdabcdb268404b17d65f263e5be72d819bffc220fb7662038"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-BoldItalic.woff",
+   "size": 55576,
+   "sha256": "7e93d46abe0b6b66c35ed50b572490d694aa0f1f8e6c6fcb13dee7ccddb9af7a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-BoldItalic.ttf",
+   "size": 176572,
+   "sha256": "096a13bc0bea986988d35e32f7fa36a8be38722113cd1e108b13b193ea48766d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Bold.eot",
+   "size": 83952,
+   "sha256": "8e364cb892813b5b128b5543e8e95f81a41810a6a0dac86c4b42a73bf8e1a035"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Bold.woff2",
+   "size": 37172,
+   "sha256": "eb1a44f1e5a61d068d4d021aceeeada01f45d618f9a4816ee781e9c1d6c843b0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Bold.woff",
+   "size": 53332,
+   "sha256": "40185e497e7d28675f3f71c3a659662d45ce195aebb01d6106d018342b55afd0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Bold.ttf",
+   "size": 169432,
+   "sha256": "14e48b9b8f9607b78d218389d20772b0c8b543750985520c34a0791b1ddb0edb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBoldItalic.eot",
+   "size": 86372,
+   "sha256": "4645c8f8d88140b63039639df60278bdbbba3ccb622f974f74a672521d05d23c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBoldItalic.woff2",
+   "size": 39160,
+   "sha256": "0d7f8e98d27766525eb40c0693a0cf9270197ddd00cd834f70ef11752f7e2818"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBoldItalic.woff",
+   "size": 55320,
+   "sha256": "5b876bd31a2254d78591c5a08af6083649a40c8fbe3d16e76b34d3a2315609f4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBoldItalic.ttf",
+   "size": 177792,
+   "sha256": "0c9ffde0a2290fe85025a2d99b2012ace72baf39a3eb9624a22642f14ce108e3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBold.eot",
+   "size": 83496,
+   "sha256": "ac8193df1b5162a9f3d5bcbe82dad8f837a9fa1a59f4e0145f4c09c98a90f2d8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBold.woff2",
+   "size": 37128,
+   "sha256": "c5177093850ec32a9f6e8a585e5a4c83e912c2401cf00299afdac7324ae7100a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBold.woff",
+   "size": 53044,
+   "sha256": "e3f4be532df22f93771065ca6937d959b87c936483e1328584b883a3ea51e09b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-SemiBold.ttf",
+   "size": 169640,
+   "sha256": "ca7c360640b6d2af5a86cd305625688b457b838a59fa0af9e199cae9ffdfdd80"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-MediumItalic.eot",
+   "size": 86476,
+   "sha256": "745a383f861f1bf1c2b7635c45592f95c38d2976487b56b1f76886223f0e9780"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-MediumItalic.woff2",
+   "size": 39408,
+   "sha256": "ee775a3405db6a210f94297438e08e294e1d911353f30475155d049696d6a9fd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-MediumItalic.woff",
+   "size": 55424,
+   "sha256": "ea5d36f9cef2a9ae5042b6df5332cd0fd7a9490016419f92075fec24a4404555"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-MediumItalic.ttf",
+   "size": 177964,
+   "sha256": "1168d3096aab3bfc3a4b90ccd7e22345e450bccc90627aa06d41e386817dfa90"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Medium.eot",
+   "size": 84028,
+   "sha256": "b9d6a429cd01997508c5d4d70e331e4bddb3125d1839d5c340bd462f348a35a3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Medium.woff2",
+   "size": 37252,
+   "sha256": "78e3869a6bd79cd21cf50ccc0e0823aa3173edecd97f8c1b5bf362a40f8e2352"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Medium.woff",
+   "size": 53228,
+   "sha256": "ae822101772a38f12648d741adc8c1d1218693ecb599e4d87b79a7f895b88624"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Medium.ttf",
+   "size": 169728,
+   "sha256": "cd9c3e5a049b9116bdf4640c73806b39cb210c87f83d52a174f0f3479584e82d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Italic.eot",
+   "size": 84920,
+   "sha256": "d6eec2a784a0b953ce8ac59d2983975b4bcc763dcec9526bbb090601b07c0624"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Italic.woff2",
+   "size": 38672,
+   "sha256": "7d59db23e0a47d62431c9e61f7d02f3d98bb0596bc6dd6fc66167f92484f4143"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Italic.woff",
+   "size": 54132,
+   "sha256": "1bf6c1f909d6ada8684d67cf843d47bcd04aea5ea21b0f6144760892656c28c7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Italic.ttf",
+   "size": 178356,
+   "sha256": "77cfe5bcb6094afd0fc3322c3af3a4f8a6efa2a4f33252b6585d89d55e2989db"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Regular.eot",
+   "size": 83024,
+   "sha256": "4a6730594c23632240ab24e8842d910ac30aa10c5c7f4b2e4a6b8c4536499ab0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Regular.woff2",
+   "size": 36236,
+   "sha256": "9602cef9ec3ed5484ab705f05d0d9e27a097c6c20636a2bddea361ad95191713"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Regular.woff",
+   "size": 52056,
+   "sha256": "84b1fd8fb78ff277243e331a06050f2fa37e7686700b154a210251bcd7f15f5e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Regular.ttf",
+   "size": 170548,
+   "sha256": "31a258a18df0aea23d2de79a967d3aade4231cd27e5cbf2d864fd37da4c9f897"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-LightItalic.eot",
+   "size": 86988,
+   "sha256": "678bb1c7a6d5da500e0ce2b24531da7d4ba3dbb600cd09520c86e94bb8fa0646"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-LightItalic.woff2",
+   "size": 39920,
+   "sha256": "d9e7dd74ec58e0791bcb4e307e796b6f708d75bf97b5345925540460f53022f3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-LightItalic.woff",
+   "size": 55380,
+   "sha256": "10dfa205e882b1c3f5207133fce98f8b0fe0f0167841237837a542b63d84daf8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-LightItalic.ttf",
+   "size": 179144,
+   "sha256": "323331470b830a97b21962673a6026a0f37b7310d5951a1c014e9a4d23257a7b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Light.eot",
+   "size": 83888,
+   "sha256": "fa1386d6be609a27b9715da03709aebdf37e8d25a28c36d655291320c3700512"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Light.woff2",
+   "size": 36840,
+   "sha256": "6cccb94d5c476f9b49e97e794809948e570a86bc8db742de39bc69cf57fc5e15"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Light.woff",
+   "size": 52960,
+   "sha256": "e8e7ede5ec84c4bb6573cf95cfaeab3ad8868a2a6d9f92a741a38aa9c4ab0354"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-Light.ttf",
+   "size": 171220,
+   "sha256": "5991ae3c107e9bd11a6b9006aa7201def189ca63771bf3864a21682ba70e501d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLightItalic.eot",
+   "size": 85444,
+   "sha256": "179e12cf8690070d2dd09959adfb729f53d56832d372e6961c2d250238c9b37a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLightItalic.woff2",
+   "size": 38172,
+   "sha256": "3f1cd70dd24cde48eb73c8ce8201e77d4c371adee52a2d5983a0c7f286d1cf9b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLightItalic.woff",
+   "size": 54060,
+   "sha256": "c74b13f41a60b9d16d40b4e70a3361a2ea63a39e71a32f7b75a92a39502f9bb9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLightItalic.ttf",
+   "size": 179540,
+   "sha256": "f233be979131ab2b3ef2802833d134d434782cde86fb31d8bd5c2bf13e8ece30"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLight.eot",
+   "size": 82332,
+   "sha256": "439414b9f93c8e48210762757726c4da8364bf022e75a4bed5f0cb51dea9d731"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLight.woff2",
+   "size": 35988,
+   "sha256": "0c117a8680df8e4c48d765667c596e49f72b002e0737c177649ef20080c605e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLight.woff",
+   "size": 52084,
+   "sha256": "c458ef32ca65b181ca9b40d5804b588aa4ab8ddd56e40545cf880173bcdd5329"
+  },
+  {
+   "path": "Fonts/WEB/fonts/PlusJakartaSans-ExtraLight.ttf",
+   "size": 170300,
+   "sha256": "03e44f64b067ed1ef25eebe6fec282ec2302f78b223935a52d2a85a7ca63b27a"
+  },
+  {
+   "path": "Fonts/WEB/css/plus-jakarta-sans.css",
+   "size": 6515,
+   "sha256": "c53ba97d535b0a8359914fee509bfea27631cb171080740149c1d0f284702720"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1315,
+   "sha256": "ecac35c37a840c51c4277cd6d0d4091322ff00c4480b309bf3ccc07427a32b64"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4205,
+   "sha256": "d65a0cee3803e29878ee59d5da5cb2fbb1f1c188601389944caa134c20a2f592"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/plus-jakarta-sans/"
+}
