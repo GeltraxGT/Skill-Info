@@ -1,0 +1,55 @@
+{
+ "slug": "boarding-pass",
+ "name": "Boarding Pass",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A boarding pass you tear to board: the ticket turns into particles that fold into a plane and take off.",
+ "dependencies": [
+  "motion",
+  "three"
+ ],
+ "files": [
+  "BoardingPass.tsx",
+  "boarding-pass-tear.tsx",
+  "boarding-pass-layout.ts",
+  "boarding-pass-flight.ts",
+  "boarding-pass-sound.ts",
+  "boarding-pass.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/BoardingPass.tsx",
+   "target": "components/pinui/BoardingPass.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/boarding-pass-tear.tsx",
+   "target": "components/pinui/boarding-pass-tear.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/boarding-pass-layout.ts",
+   "target": "components/pinui/boarding-pass-layout.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/boarding-pass-flight.ts",
+   "target": "components/pinui/boarding-pass-flight.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/boarding-pass-sound.ts",
+   "target": "components/pinui/boarding-pass-sound.ts",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/boarding-pass.css",
+   "target": "components/pinui/boarding-pass.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/boarding-pass",
+ "registry": "https://www.pinui.xyz/r/boarding-pass.json",
+ "license": "MIT",
+ "example": "composed"
+}

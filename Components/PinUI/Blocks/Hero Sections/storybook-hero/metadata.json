@@ -1,0 +1,34 @@
+{
+ "slug": "storybook-hero",
+ "name": "Storybook Hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Hero Section block. A parchment hero with a glowing cottage in an arch.",
+ "dependencies": [],
+ "files": [
+  "StorybookHero.tsx",
+  "storybook-hero.css",
+  "logo.svg"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/StorybookHero.tsx",
+   "target": "components/blocx/StorybookHero.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/storybook-hero.css",
+   "target": "components/blocx/storybook-hero.css",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/storybook-hero/logo.svg",
+   "target": "public/blocx/storybook-hero/logo.svg",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/storybook-hero",
+ "registry": "https://www.pinui.xyz/r/blocx/storybook-hero.json",
+ "license": "MIT",
+ "example": "composed"
+}

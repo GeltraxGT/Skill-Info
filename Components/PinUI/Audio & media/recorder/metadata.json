@@ -1,0 +1,30 @@
+{
+ "slug": "recorder",
+ "name": "Recorder",
+ "category": "Audio & media",
+ "type": "component",
+ "description": "A voice recorder with a waveform that scrolls under the playhead.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "Recorder.tsx",
+  "recorder.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/Recorder.tsx",
+   "target": "components/pinui/Recorder.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/recorder.css",
+   "target": "components/pinui/recorder.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/recorder",
+ "registry": "https://www.pinui.xyz/r/recorder.json",
+ "license": "MIT",
+ "example": "composed"
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "balance-card",
+ "name": "Balance Card",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A counting balance, a liquid currency selector and a drawer that settles.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "BalanceCard.tsx",
+  "balance-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/BalanceCard.tsx",
+   "target": "components/pinui/BalanceCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/balance-card.css",
+   "target": "components/pinui/balance-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/balance-card",
+ "registry": "https://www.pinui.xyz/r/balance-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

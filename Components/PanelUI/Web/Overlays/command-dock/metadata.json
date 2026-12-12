@@ -1,0 +1,43 @@
+{
+ "slug": "command-dock",
+ "name": "Command Dock",
+ "category": "Overlays",
+ "platform": "Web",
+ "description": "A small button that opens into a field, with the answer arriving under it a row at a time.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "CommandDock",
+  "CommandDockInput",
+  "CommandDockInputProps",
+  "CommandDockPanel",
+  "CommandDockPanelProps",
+  "CommandDockProps",
+  "CommandDockResults",
+  "CommandDockResultsProps",
+  "CommandDockRow",
+  "CommandDockRowMeta",
+  "CommandDockRowMetaProps",
+  "CommandDockRowProps",
+  "CommandDockRowTitle",
+  "CommandDockRowTitleProps",
+  "CommandDockStatus",
+  "CommandDockStatusProps",
+  "CommandDockTrigger",
+  "CommandDockTriggerProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/command-dock/index.tsx",
+ "source_path": "packages/web/src/components/command-dock/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/command-dock",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

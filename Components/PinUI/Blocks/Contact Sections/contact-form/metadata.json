@@ -1,0 +1,30 @@
+{
+ "slug": "contact-form",
+ "name": "Contact Form",
+ "category": "Contact Sections",
+ "type": "block",
+ "description": "Contact block. Black tiles, a reaching hand and a real form.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "ContactForm.tsx",
+  "contact-form.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/ContactForm.tsx",
+   "target": "components/blocx/ContactForm.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/contact-form.css",
+   "target": "components/blocx/contact-form.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/contact-form",
+ "registry": "https://www.pinui.xyz/r/blocx/contact-form.json",
+ "license": "MIT",
+ "example": "composed"
+}

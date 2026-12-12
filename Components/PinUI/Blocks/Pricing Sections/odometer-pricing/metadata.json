@@ -1,0 +1,30 @@
+{
+ "slug": "odometer-pricing",
+ "name": "Odometer Pricing",
+ "category": "Pricing Sections",
+ "type": "block",
+ "description": "Pricing block. Prices roll like an odometer on billing.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "OdometerPricing.tsx",
+  "odometer-pricing.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/OdometerPricing.tsx",
+   "target": "components/blocx/OdometerPricing.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/odometer-pricing.css",
+   "target": "components/blocx/odometer-pricing.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/odometer-pricing",
+ "registry": "https://www.pinui.xyz/r/blocx/odometer-pricing.json",
+ "license": "MIT",
+ "example": "composed"
+}

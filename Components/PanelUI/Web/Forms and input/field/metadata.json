@@ -1,0 +1,35 @@
+{
+ "slug": "field",
+ "name": "Field",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "A form control with its label, a line of help and its error, wired to each other.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../label"
+ ],
+ "exports": [
+  "Field",
+  "FieldDescription",
+  "FieldDescriptionProps",
+  "FieldError",
+  "FieldErrorProps",
+  "FieldLabel",
+  "FieldLabelProps",
+  "FieldProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/field/index.tsx",
+ "source_path": "packages/web/src/components/field/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/field",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

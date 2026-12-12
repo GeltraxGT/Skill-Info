@@ -1,0 +1,40 @@
+{
+ "slug": "radio-group",
+ "name": "Radio Group",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "One choice from a short list, with every option visible and the arrow keys moving between them.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Radio",
+  "RadioCard",
+  "RadioCardAppearance",
+  "RadioCardProps",
+  "RadioColor",
+  "RadioGroup",
+  "RadioGroupCard",
+  "RadioGroupCardAside",
+  "RadioGroupCardBody",
+  "RadioGroupCardDescription",
+  "RadioGroupCardTitle",
+  "RadioGroupItem",
+  "RadioGroupProps",
+  "RadioProps",
+  "RadioSize"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/radio-group/index.tsx",
+ "source_path": "packages/web/src/components/radio-group/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/radio-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

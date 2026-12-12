@@ -1,0 +1,56 @@
+{
+ "slug": "timeline",
+ "name": "Timeline",
+ "category": "Media and motion",
+ "platform": "Web",
+ "description": "Time laid out left to right: tracks of clips under a ruler, with a playhead.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../slider"
+ ],
+ "exports": [
+  "Timeline",
+  "TimelineClip",
+  "TimelineClipLabel",
+  "TimelineClipLabelProps",
+  "TimelineClipProps",
+  "TimelineClipVariant",
+  "TimelineColor",
+  "TimelineHeader",
+  "TimelineHeaderProps",
+  "TimelinePlayhead",
+  "TimelinePlayheadProps",
+  "TimelineProps",
+  "TimelineRuler",
+  "TimelineRulerProps",
+  "TimelineTime",
+  "TimelineTimeProps",
+  "TimelineTrack",
+  "TimelineTrackProps",
+  "TimelineTrackSize",
+  "TimelineViewport",
+  "TimelineViewportProps",
+  "TimelineWaveform",
+  "TimelineWaveformProps",
+  "TimelineZoom",
+  "TimelineZoomProps",
+  "formatTime",
+  "rulerStep",
+  "timelineVariants",
+  "useTimeline"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/timeline/index.tsx",
+ "source_path": "packages/web/src/components/timeline/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/timeline",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

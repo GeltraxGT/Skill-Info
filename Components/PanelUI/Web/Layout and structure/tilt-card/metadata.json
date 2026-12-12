@@ -1,0 +1,34 @@
+{
+ "slug": "tilt-card",
+ "name": "Tilt Card",
+ "category": "Layout and structure",
+ "platform": "Web",
+ "description": "A card that leans towards the pointer, with layers inside it that move by their depth.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "TiltCard",
+  "TiltCardColor",
+  "TiltCardDescription",
+  "TiltCardDescriptionProps",
+  "TiltCardLayer",
+  "TiltCardLayerProps",
+  "TiltCardProps",
+  "TiltCardTitle",
+  "TiltCardTitleProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/tilt-card/index.tsx",
+ "source_path": "packages/web/src/components/tilt-card/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/tilt-card",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

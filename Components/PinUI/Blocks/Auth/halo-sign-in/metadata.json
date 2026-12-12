@@ -1,0 +1,30 @@
+{
+ "slug": "halo-sign-in",
+ "name": "Halo Sign In",
+ "category": "Auth",
+ "type": "block",
+ "description": "Auth block. A soft card in a tray, its mark in turning dots.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "HaloSignIn.tsx",
+  "halo-sign-in.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/HaloSignIn.tsx",
+   "target": "components/blocx/HaloSignIn.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/halo-sign-in.css",
+   "target": "components/blocx/halo-sign-in.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/halo-sign-in",
+ "registry": "https://www.pinui.xyz/r/blocx/halo-sign-in.json",
+ "license": "MIT",
+ "example": "composed"
+}

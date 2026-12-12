@@ -1,0 +1,36 @@
+{
+ "slug": "tabs",
+ "name": "Tabs",
+ "category": "Navigation",
+ "platform": "Web",
+ "description": "A few views of one thing, one at a time, chosen from a row of tabs whose marker slides to the one chosen.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Tabs",
+  "TabsBadge",
+  "TabsBadgeProps",
+  "TabsContent",
+  "TabsContentProps",
+  "TabsList",
+  "TabsListProps",
+  "TabsProps",
+  "TabsTrigger",
+  "TabsTriggerProps",
+  "TabsVariant"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/tabs/index.tsx",
+ "source_path": "packages/web/src/components/tabs/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/tabs",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

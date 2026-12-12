@@ -1,0 +1,30 @@
+{
+ "slug": "pixelkit-sign-in",
+ "name": "Pixelkit Sign In",
+ "category": "Auth",
+ "type": "block",
+ "description": "Auth block. A lime tile, three providers and a magic link.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "PixelkitSignIn.tsx",
+  "pixelkit-sign-in.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/PixelkitSignIn.tsx",
+   "target": "components/blocx/PixelkitSignIn.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/pixelkit-sign-in.css",
+   "target": "components/blocx/pixelkit-sign-in.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/pixelkit-sign-in",
+ "registry": "https://www.pinui.xyz/r/blocx/pixelkit-sign-in.json",
+ "license": "MIT",
+ "example": "composed"
+}

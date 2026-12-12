@@ -1,0 +1,46 @@
+{
+ "slug": "steps",
+ "name": "Steps",
+ "category": "Navigation",
+ "platform": "Web",
+ "description": "A flow that moves one stop at a time, its numbered stops joined by a line that fills as far as you have got.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../spinner",
+  "./steps-state"
+ ],
+ "exports": [
+  "Steps",
+  "StepsDescription",
+  "StepsDescriptionProps",
+  "StepsIndicator",
+  "StepsIndicatorProps",
+  "StepsItem",
+  "StepsItemProps",
+  "StepsProps",
+  "StepsSeparator",
+  "StepsSeparatorProps",
+  "StepsTitle",
+  "StepsTitleProps",
+  "StepsTrigger",
+  "StepsTriggerProps",
+  "deriveStepState",
+  "stepAnnouncement",
+  "stepsVariants"
+ ],
+ "files": [
+  "index.tsx",
+  "steps-state.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/steps/index.tsx",
+ "source_path": "packages/web/src/components/steps/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/steps",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

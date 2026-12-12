@@ -1,0 +1,33 @@
+{
+ "slug": "label",
+ "name": "Label",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "The name of a field, with its required mark, a hint and an action on one line.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Label",
+  "LabelAction",
+  "LabelActionProps",
+  "LabelHint",
+  "LabelHintProps",
+  "LabelProps",
+  "LabelText",
+  "LabelTextProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/label/index.tsx",
+ "source_path": "packages/web/src/components/label/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/label",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "share",
+ "name": "Share",
+ "category": "Overlays",
+ "platform": "Web",
+ "description": "Invite people by email, choose what they can do, and copy the link.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Share",
+  "ShareAccess",
+  "ShareAccessProps",
+  "ShareContent",
+  "ShareContentProps",
+  "ShareCopyLink",
+  "ShareCopyLinkProps",
+  "ShareFace",
+  "ShareFooter",
+  "ShareFooterProps",
+  "ShareInvitation",
+  "ShareInvite",
+  "ShareInviteProps",
+  "SharePeople",
+  "SharePeopleProps",
+  "SharePerson",
+  "SharePersonProps",
+  "ShareProps",
+  "ShareRole",
+  "ShareRoleSelect",
+  "ShareRoleSelectProps",
+  "ShareSend",
+  "ShareSendProps",
+  "ShareTrigger",
+  "ShareTriggerProps",
+  "isEmail"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/share/index.tsx",
+ "source_path": "packages/web/src/components/share/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/share",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

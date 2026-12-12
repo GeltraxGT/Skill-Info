@@ -1,0 +1,43 @@
+{
+ "slug": "caremetric-footer",
+ "name": "CareMetric Footer",
+ "category": "Footer Sections",
+ "type": "block",
+ "description": "Footer block. Green link columns over a giant, bleeding mark.",
+ "dependencies": [
+  "geist",
+  "motion"
+ ],
+ "files": [
+  "CaremetricFooter.tsx",
+  "caremetric-footer.css",
+  "caremetric-mark.ts",
+  "logo.svg"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/CaremetricFooter.tsx",
+   "target": "components/blocx/CaremetricFooter.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/caremetric-footer.css",
+   "target": "components/blocx/caremetric-footer.css",
+   "type": "registry:file"
+  },
+  {
+   "path": "components/blocx/caremetric-mark.ts",
+   "target": "components/blocx/caremetric-mark.ts",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/caremetric-footer/logo.svg",
+   "target": "public/blocx/caremetric-footer/logo.svg",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/caremetric-footer",
+ "registry": "https://www.pinui.xyz/r/blocx/caremetric-footer.json",
+ "license": "MIT",
+ "example": "composed"
+}

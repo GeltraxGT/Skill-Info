@@ -1,0 +1,36 @@
+{
+ "slug": "tap-menu",
+ "name": "Tap Menu",
+ "category": "Overlays",
+ "platform": "Web",
+ "description": "A button that opens a few actions as cards over a blurred screen.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "TapMenu",
+  "TapMenuContent",
+  "TapMenuContentProps",
+  "TapMenuHeading",
+  "TapMenuHeadingProps",
+  "TapMenuItem",
+  "TapMenuItemProps",
+  "TapMenuProps",
+  "TapMenuTrigger",
+  "TapMenuTriggerProps",
+  "TapMenuVariant"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/tap-menu/index.tsx",
+ "source_path": "packages/web/src/components/tap-menu/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/tap-menu",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

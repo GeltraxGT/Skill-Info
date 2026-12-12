@@ -1,0 +1,39 @@
+{
+ "slug": "scroll-area",
+ "name": "Scroll Area",
+ "category": "Layout and structure",
+ "platform": "Web",
+ "description": "A box that scrolls, with a thin scrollbar laid over its content in place of the browser's own.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ScrollArea",
+  "ScrollAreaContent",
+  "ScrollAreaContentProps",
+  "ScrollAreaCorner",
+  "ScrollAreaCornerProps",
+  "ScrollAreaOrientation",
+  "ScrollAreaProps",
+  "ScrollAreaRoot",
+  "ScrollAreaRootProps",
+  "ScrollAreaScrollbar",
+  "ScrollAreaScrollbarProps",
+  "ScrollAreaViewport",
+  "ScrollAreaViewportProps",
+  "scrollAreaVariants"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/scroll-area/index.tsx",
+ "source_path": "packages/web/src/components/scroll-area/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/scroll-area",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

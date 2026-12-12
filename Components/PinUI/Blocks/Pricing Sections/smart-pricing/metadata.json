@@ -1,0 +1,60 @@
+{
+ "slug": "smart-pricing",
+ "name": "Smart Pricing",
+ "category": "Pricing Sections",
+ "type": "block",
+ "description": "Pricing block. Lime plans with a yearly switch and rolling prices.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SmartPricing.tsx",
+  "smart-pricing.css",
+  "dot-popular.svg",
+  "knob.svg",
+  "union-basic.svg",
+  "union-growth.svg",
+  "union-scale.svg"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/SmartPricing.tsx",
+   "target": "components/blocx/SmartPricing.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/smart-pricing.css",
+   "target": "components/blocx/smart-pricing.css",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/smart-pricing/dot-popular.svg",
+   "target": "public/blocx/smart-pricing/dot-popular.svg",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/smart-pricing/knob.svg",
+   "target": "public/blocx/smart-pricing/knob.svg",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/smart-pricing/union-basic.svg",
+   "target": "public/blocx/smart-pricing/union-basic.svg",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/smart-pricing/union-growth.svg",
+   "target": "public/blocx/smart-pricing/union-growth.svg",
+   "type": "registry:file"
+  },
+  {
+   "path": "public/blocx/smart-pricing/union-scale.svg",
+   "target": "public/blocx/smart-pricing/union-scale.svg",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/smart-pricing",
+ "registry": "https://www.pinui.xyz/r/blocx/smart-pricing.json",
+ "license": "MIT",
+ "example": "composed"
+}

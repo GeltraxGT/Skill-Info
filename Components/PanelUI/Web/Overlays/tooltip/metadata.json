@@ -1,0 +1,41 @@
+{
+ "slug": "tooltip",
+ "name": "Tooltip",
+ "category": "Overlays",
+ "platform": "Web",
+ "description": "A short hint about a control while it is hovered or focused: a pill, a card, its keys or a status.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Tooltip",
+  "TooltipContent",
+  "TooltipContentProps",
+  "TooltipDescription",
+  "TooltipDescriptionProps",
+  "TooltipProps",
+  "TooltipProvider",
+  "TooltipProviderProps",
+  "TooltipShortcut",
+  "TooltipShortcutProps",
+  "TooltipTitle",
+  "TooltipTitleProps",
+  "TooltipTone",
+  "TooltipTrigger",
+  "TooltipTriggerProps",
+  "TooltipVariant"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/tooltip/index.tsx",
+ "source_path": "packages/web/src/components/tooltip/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/tooltip",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

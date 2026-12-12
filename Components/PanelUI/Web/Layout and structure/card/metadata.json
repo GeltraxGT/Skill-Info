@@ -1,0 +1,41 @@
+{
+ "slug": "card",
+ "name": "Card",
+ "category": "Layout and structure",
+ "platform": "Web",
+ "description": "A surface that holds one thing, with a heading, an action beside it and a footer.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Card",
+  "CardAction",
+  "CardActionProps",
+  "CardContent",
+  "CardContentProps",
+  "CardDescription",
+  "CardDescriptionProps",
+  "CardFooter",
+  "CardFooterProps",
+  "CardHeader",
+  "CardHeaderProps",
+  "CardMeta",
+  "CardMetaProps",
+  "CardProps",
+  "CardTitle",
+  "CardTitleProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/card/index.tsx",
+ "source_path": "packages/web/src/components/card/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/card",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

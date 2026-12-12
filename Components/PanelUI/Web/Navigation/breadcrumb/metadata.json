@@ -1,0 +1,43 @@
+{
+ "slug": "breadcrumb",
+ "name": "Breadcrumb",
+ "category": "Navigation",
+ "platform": "Web",
+ "description": "The trail of links back up a hierarchy to the page you are on, with the middle folded away when the path runs long.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./collapse"
+ ],
+ "exports": [
+  "Breadcrumb",
+  "BreadcrumbEllipsis",
+  "BreadcrumbEllipsisProps",
+  "BreadcrumbItem",
+  "BreadcrumbItemProps",
+  "BreadcrumbLink",
+  "BreadcrumbLinkProps",
+  "BreadcrumbList",
+  "BreadcrumbListProps",
+  "BreadcrumbPage",
+  "BreadcrumbPageProps",
+  "BreadcrumbProps",
+  "BreadcrumbSeparator",
+  "BreadcrumbSeparatorProps",
+  "BreadcrumbSize"
+ ],
+ "files": [
+  "collapse.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/breadcrumb/index.tsx",
+ "source_path": "packages/web/src/components/breadcrumb/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/breadcrumb",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

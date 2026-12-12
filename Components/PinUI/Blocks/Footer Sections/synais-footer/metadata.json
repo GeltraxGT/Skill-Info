@@ -1,0 +1,30 @@
+{
+ "slug": "synais-footer",
+ "name": "Synais Footer",
+ "category": "Footer Sections",
+ "type": "block",
+ "description": "Footer block. Dark link columns over a giant cream wordmark.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "SynaisFooter.tsx",
+  "synais-footer.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/SynaisFooter.tsx",
+   "target": "components/blocx/SynaisFooter.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/synais-footer.css",
+   "target": "components/blocx/synais-footer.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/synais-footer",
+ "registry": "https://www.pinui.xyz/r/blocx/synais-footer.json",
+ "license": "MIT",
+ "example": "composed"
+}

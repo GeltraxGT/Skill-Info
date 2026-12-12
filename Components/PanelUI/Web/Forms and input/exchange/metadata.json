@@ -1,0 +1,50 @@
+{
+ "slug": "exchange",
+ "name": "Exchange",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "An amount in one currency and what it comes to in another, in two cards that swap places with one press.",
+ "dependencies": [
+  " ? ",
+  " label=",
+  " | ",
+  ",\n    });\n    setTurns((count) => count + 1);\n    requestAnimationFrame(animateSwap);\n  }, [commit, animateSwap]);\n\n  const choose = useCallback(\n    (side: ExchangeSide, code: string) => {\n      const current = latest.current.value;\n      const other: ExchangeSide = side === ",
+  ",\n  }));\n  const controlled = valueProp !== undefined;\n  const value: Required<ExchangeValue> = controlled ? { side: ",
+  ", ...valueProp } : inner;\n\n  const latest = useRef({ value, controlled, onValueChange });\n  latest.current = { value, controlled, onValueChange };\n  const commit = useCallback((next: Required<ExchangeValue>) => {\n    if (!latest.current.controlled) setInner(next);\n    latest.current.onValueChange?.(next);\n  }, []);\n\n  const byCode = useMemo(() => new Map(currencies.map((currency) => [currency.code, currency])), [currencies]);\n\n  const convertWith = useCallback(\n    (amount: number, from: string, to: string) => {\n      if (from === to) return amount;\n      if (convert) return convert(amount, from, to);\n      const a = rates?.[from];\n      const b = rates?.[to];\n      return a && b ? (amount ",
+  ";\n      ",
+  ";\n    const result: Record<ExchangeSide, number | null> = {\n      from: null,\n      to: null,\n    };\n    result[value.side] = value.amount;\n    if (value.amount !== null) {\n      const worked = convertWith(value.amount, value[value.side], value[other]);\n      result[other] = Number.isFinite(worked) ? roundTo(worked, decimalsOf(byCode.get(value[other]))) : null;\n    }\n    return result;\n  }, [value, convertWith, byCode]);\n\n  const rate = useMemo(() => {\n    const forward = convertWith(1, value.from, value.to);\n    const back = convertWith(1, value.to, value.from);\n    return {\n      from: Number.isFinite(forward) ? forward : null,\n      to: Number.isFinite(back) ? back : null,\n    };\n  }, [value.from, value.to, convertWith]);\n\n  const [picking, setPickingState] = useState<ExchangeSide | null>(null);\n  const [turns, setTurns] = useState(0);\n  const cards = useRef<Record<ExchangeSide, HTMLElement | null>>({\n    from: null,\n    to: null,\n  });\n  const pills = useRef<Record<ExchangeSide, HTMLButtonElement | null>>({\n    from: null,\n    to: null,\n  });\n\n  const setPicking = useCallback((side: ExchangeSide | null) => {\n    setPickingState((current) => {\n      ",
+  "]);\n  const decimals = decimalsOf(currency);\n  const labelId = useId();\n\n  ",
+  "tailwind-variants",
+  "}<"
+ ],
+ "internal_imports": [
+  "../scroll-area",
+  "./parse"
+ ],
+ "exports": [
+  "Exchange",
+  "ExchangeColor",
+  "ExchangeCurrency",
+  "ExchangeField",
+  "ExchangeFieldProps",
+  "ExchangeProps",
+  "ExchangeSide",
+  "ExchangeSwap",
+  "ExchangeSwapProps",
+  "ExchangeValue",
+  "exchangeVariants",
+  "parseAmount"
+ ],
+ "files": [
+  "index.tsx",
+  "parse.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/exchange/index.tsx",
+ "source_path": "packages/web/src/components/exchange/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/exchange",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

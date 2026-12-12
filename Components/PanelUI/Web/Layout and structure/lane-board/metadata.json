@@ -1,0 +1,45 @@
+{
+ "slug": "lane-board",
+ "name": "Lane Board",
+ "category": "Layout and structure",
+ "platform": "Web",
+ "description": "Lanes of cards that can be dragged within a lane and from one lane to another.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "LaneBoard",
+  "LaneBoardAvatar",
+  "LaneBoardAvatarProps",
+  "LaneBoardCard",
+  "LaneBoardCode",
+  "LaneBoardCodeProps",
+  "LaneBoardColor",
+  "LaneBoardLane",
+  "LaneBoardMeta",
+  "LaneBoardMetaProps",
+  "LaneBoardMove",
+  "LaneBoardProps",
+  "LaneBoardRow",
+  "LaneBoardRowProps",
+  "LaneBoardSteps",
+  "LaneBoardStepsProps",
+  "LaneBoardTag",
+  "LaneBoardTagProps",
+  "LaneBoardTitle",
+  "LaneBoardTitleProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/lane-board/index.tsx",
+ "source_path": "packages/web/src/components/lane-board/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/lane-board",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

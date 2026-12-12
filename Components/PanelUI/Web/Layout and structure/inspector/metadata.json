@@ -1,0 +1,48 @@
+{
+ "slug": "inspector",
+ "name": "Inspector",
+ "category": "Layout and structure",
+ "platform": "Web",
+ "description": "The settings panel beside an editor's canvas: a rail of icons, each opening a page of titled sections.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Inspector",
+  "InspectorPage",
+  "InspectorPageProps",
+  "InspectorPanel",
+  "InspectorPanelProps",
+  "InspectorProps",
+  "InspectorRail",
+  "InspectorRailProps",
+  "InspectorRailSeparator",
+  "InspectorRailSeparatorProps",
+  "InspectorSection",
+  "InspectorSectionAction",
+  "InspectorSectionActionProps",
+  "InspectorSectionContent",
+  "InspectorSectionContentProps",
+  "InspectorSectionProps",
+  "InspectorSectionTitle",
+  "InspectorSectionTitleProps",
+  "InspectorSeparator",
+  "InspectorSeparatorProps",
+  "InspectorTab",
+  "InspectorTabProps",
+  "inspectorVariants"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/inspector/index.tsx",
+ "source_path": "packages/web/src/components/inspector/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/inspector",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

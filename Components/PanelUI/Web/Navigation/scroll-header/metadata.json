@@ -1,0 +1,45 @@
+{
+ "slug": "scroll-header",
+ "name": "Scroll Header",
+ "category": "Navigation",
+ "platform": "Web",
+ "description": "A page title with room around it that hands over to a compact sticky bar as the reader scrolls.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../lib/cn",
+  "./scroll-header-math"
+ ],
+ "exports": [
+  "ScrollHeader",
+  "ScrollHeaderActions",
+  "ScrollHeaderActionsProps",
+  "ScrollHeaderBar",
+  "ScrollHeaderBarProps",
+  "ScrollHeaderCover",
+  "ScrollHeaderCoverProps",
+  "ScrollHeaderDescription",
+  "ScrollHeaderDescriptionProps",
+  "ScrollHeaderLarge",
+  "ScrollHeaderLargeProps",
+  "ScrollHeaderProps",
+  "ScrollHeaderScrollSource",
+  "ScrollHeaderSurface",
+  "ScrollHeaderTitle",
+  "ScrollHeaderTitleProps"
+ ],
+ "files": [
+  "index.tsx",
+  "scroll-header-math.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/scroll-header/index.tsx",
+ "source_path": "packages/web/src/components/scroll-header/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/scroll-header",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

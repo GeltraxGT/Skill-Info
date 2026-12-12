@@ -1,0 +1,44 @@
+{
+ "slug": "luna-hero",
+ "name": "Luna Hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Hero Section block. Pixel storefront hero with a floating mega menu.",
+ "dependencies": [
+  "@base-ui/react",
+  "@phosphor-icons/react",
+  "motion"
+ ],
+ "files": [
+  "LunaHero.tsx",
+  "LunaNavbar.tsx",
+  "luna-catalog.ts",
+  "luna-hero.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/LunaHero.tsx",
+   "target": "components/blocx/LunaHero.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/LunaNavbar.tsx",
+   "target": "components/blocx/LunaNavbar.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/luna-catalog.ts",
+   "target": "components/blocx/luna-catalog.ts",
+   "type": "registry:file"
+  },
+  {
+   "path": "components/blocx/luna-hero.css",
+   "target": "components/blocx/luna-hero.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/luna-hero",
+ "registry": "https://www.pinui.xyz/r/blocx/luna-hero.json",
+ "license": "MIT",
+ "example": "composed"
+}

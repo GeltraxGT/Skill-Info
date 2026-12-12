@@ -1,0 +1,31 @@
+{
+ "slug": "partylabs-hero",
+ "name": "iPartyLabs Hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Hero Section block. A headline floating in a field of party photos.",
+ "dependencies": [
+  "geist",
+  "motion"
+ ],
+ "files": [
+  "PartylabsHero.tsx",
+  "partylabs-hero.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/PartylabsHero.tsx",
+   "target": "components/blocx/PartylabsHero.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/partylabs-hero.css",
+   "target": "components/blocx/partylabs-hero.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/partylabs-hero",
+ "registry": "https://www.pinui.xyz/r/blocx/partylabs-hero.json",
+ "license": "MIT",
+ "example": "composed"
+}

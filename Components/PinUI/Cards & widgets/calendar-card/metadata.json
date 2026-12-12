@@ -1,0 +1,30 @@
+{
+ "slug": "calendar-card",
+ "name": "Calendar",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A month card where the selected day glides from date to date.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "CalendarCard.tsx",
+  "calendar-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/CalendarCard.tsx",
+   "target": "components/pinui/CalendarCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/calendar-card.css",
+   "target": "components/pinui/calendar-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/calendar-card",
+ "registry": "https://www.pinui.xyz/r/calendar-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

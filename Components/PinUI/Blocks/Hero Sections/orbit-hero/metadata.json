@@ -1,0 +1,37 @@
+{
+ "slug": "orbit-hero",
+ "name": "Orbit Hero",
+ "category": "Hero Sections",
+ "type": "block",
+ "description": "Hero Section block. Space hero with a live, turning WebGL Earth.",
+ "dependencies": [
+  "geist",
+  "motion"
+ ],
+ "files": [
+  "OrbitHero.tsx",
+  "orbit-hero.css",
+  "orbit-globe.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/blocx/OrbitHero.tsx",
+   "target": "components/blocx/OrbitHero.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/blocx/orbit-hero.css",
+   "target": "components/blocx/orbit-hero.css",
+   "type": "registry:file"
+  },
+  {
+   "path": "components/blocx/orbit-globe.ts",
+   "target": "components/blocx/orbit-globe.ts",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/blocx/orbit-hero",
+ "registry": "https://www.pinui.xyz/r/blocx/orbit-hero.json",
+ "license": "MIT",
+ "example": "composed"
+}

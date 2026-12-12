@@ -1,0 +1,30 @@
+{
+ "slug": "cart-card",
+ "name": "Add To Cart",
+ "category": "Cards & widgets",
+ "type": "component",
+ "description": "A product card that is only a photo until you open it.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "CartCard.tsx",
+  "cart-card.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/CartCard.tsx",
+   "target": "components/pinui/CartCard.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/cart-card.css",
+   "target": "components/pinui/cart-card.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/cart-card",
+ "registry": "https://www.pinui.xyz/r/cart-card.json",
+ "license": "MIT",
+ "example": "composed"
+}

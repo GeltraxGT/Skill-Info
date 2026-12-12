@@ -1,0 +1,30 @@
+{
+ "slug": "liquid-voice",
+ "name": "Liquid Voice",
+ "category": "Audio & media",
+ "type": "component",
+ "description": "A voice-input pill of real liquid glass that stretches into a recorder.",
+ "dependencies": [
+  "motion"
+ ],
+ "files": [
+  "LiquidVoice.tsx",
+  "liquid-voice.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "components/pinui/LiquidVoice.tsx",
+   "target": "components/pinui/LiquidVoice.tsx",
+   "type": "registry:component"
+  },
+  {
+   "path": "components/pinui/liquid-voice.css",
+   "target": "components/pinui/liquid-voice.css",
+   "type": "registry:file"
+  }
+ ],
+ "source": "https://pinui.xyz/components/liquid-voice",
+ "registry": "https://www.pinui.xyz/r/liquid-voice.json",
+ "license": "MIT",
+ "example": "composed"
+}
