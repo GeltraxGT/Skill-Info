@@ -1,0 +1,70 @@
+{
+ "slug": "drawer",
+ "name": "Drawer",
+ "category": "Overlays",
+ "description": "A panel that slides in from the edge of the screen with swipe gestures, snap points, and nested drawer support.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "DrawerCreateHandle",
+  "Drawer",
+  "DrawerPortal",
+  "DrawerTrigger",
+  "DrawerClose",
+  "DrawerSwipeArea",
+  "DrawerBackdrop",
+  "DrawerViewport",
+  "DrawerPopup",
+  "DrawerHeader",
+  "DrawerFooter",
+  "DrawerTitle",
+  "DrawerDescription",
+  "DrawerPanel",
+  "DrawerBar",
+  "DrawerContent",
+  "DrawerMenu",
+  "DrawerMenuItem",
+  "DrawerMenuSeparator",
+  "DrawerMenuGroup",
+  "DrawerMenuGroupLabel",
+  "DrawerMenuTrigger",
+  "DrawerMenuCheckboxItem",
+  "DrawerMenuRadioGroup",
+  "DrawerMenuRadioItem",
+  "DrawerPrimitive"
+ ],
+ "files": [
+  "drawer.tsx"
+ ],
+ "examples": [
+  "p-drawer-1.tsx",
+  "p-drawer-10.tsx",
+  "p-drawer-11.tsx",
+  "p-drawer-12.tsx",
+  "p-drawer-13.tsx",
+  "p-drawer-14.tsx",
+  "p-drawer-15.tsx",
+  "p-drawer-2.tsx",
+  "p-drawer-3.tsx",
+  "p-drawer-4.tsx",
+  "p-drawer-5.tsx",
+  "p-drawer-6.tsx",
+  "p-drawer-7.tsx",
+  "p-drawer-8.tsx",
+  "p-drawer-9.tsx"
+ ],
+ "examples_count": 15,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/drawer.tsx",
+ "source_path": "packages/ui/src/components/drawer.tsx",
+ "install_command": "npx shadcn@latest add @coss/drawer",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

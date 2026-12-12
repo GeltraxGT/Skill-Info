@@ -1,0 +1,29 @@
+{
+ "slug": "separator",
+ "name": "Separator",
+ "category": "Layout",
+ "description": "A separator element accessible to screen readers.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Separator",
+  "SeparatorPrimitive"
+ ],
+ "files": [
+  "separator.tsx"
+ ],
+ "examples": [
+  "p-separator-1.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/separator.tsx",
+ "source_path": "packages/ui/src/components/separator.tsx",
+ "install_command": "npx shadcn@latest add @coss/separator",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

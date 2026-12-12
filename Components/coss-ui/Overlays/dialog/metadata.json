@@ -1,0 +1,51 @@
+{
+ "slug": "dialog",
+ "name": "Dialog",
+ "category": "Overlays",
+ "description": "A popup that opens on top of the entire page.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "DialogCreateHandle",
+  "Dialog",
+  "DialogPortal",
+  "DialogTrigger",
+  "DialogClose",
+  "DialogBackdrop",
+  "DialogViewport",
+  "DialogPopup",
+  "DialogHeader",
+  "DialogFooter",
+  "DialogTitle",
+  "DialogDescription",
+  "DialogPanel",
+  "DialogPrimitive",
+  "DialogOverlay",
+  "DialogContent"
+ ],
+ "files": [
+  "dialog.tsx"
+ ],
+ "examples": [
+  "p-dialog-1.tsx",
+  "p-dialog-2.tsx",
+  "p-dialog-3.tsx",
+  "p-dialog-4.tsx",
+  "p-dialog-5.tsx",
+  "p-dialog-6.tsx"
+ ],
+ "examples_count": 6,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/dialog.tsx",
+ "source_path": "packages/ui/src/components/dialog.tsx",
+ "install_command": "npx shadcn@latest add @coss/dialog",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

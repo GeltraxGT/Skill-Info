@@ -1,0 +1,37 @@
+{
+ "slug": "accordion",
+ "name": "Accordion",
+ "category": "Layout",
+ "description": "A set of collapsible panels with headings and content.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Accordion",
+  "AccordionItem",
+  "AccordionTrigger",
+  "AccordionPanel",
+  "AccordionPrimitive",
+  "AccordionContent"
+ ],
+ "files": [
+  "accordion.tsx"
+ ],
+ "examples": [
+  "p-accordion-1.tsx",
+  "p-accordion-2.tsx",
+  "p-accordion-3.tsx",
+  "p-accordion-4.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/accordion.tsx",
+ "source_path": "packages/ui/src/components/accordion.tsx",
+ "install_command": "npx shadcn@latest add @coss/accordion",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

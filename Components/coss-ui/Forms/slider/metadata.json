@@ -1,0 +1,52 @@
+{
+ "slug": "slider",
+ "name": "Slider",
+ "category": "Forms",
+ "description": "An input where the user selects a value from within a given range.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Slider",
+  "SliderValue",
+  "SliderPrimitive"
+ ],
+ "files": [
+  "slider.tsx"
+ ],
+ "examples": [
+  "p-slider-1.tsx",
+  "p-slider-10.tsx",
+  "p-slider-11.tsx",
+  "p-slider-12.tsx",
+  "p-slider-13.tsx",
+  "p-slider-14.tsx",
+  "p-slider-15.tsx",
+  "p-slider-16.tsx",
+  "p-slider-17.tsx",
+  "p-slider-18.tsx",
+  "p-slider-19.tsx",
+  "p-slider-2.tsx",
+  "p-slider-20.tsx",
+  "p-slider-21.tsx",
+  "p-slider-22.tsx",
+  "p-slider-23.tsx",
+  "p-slider-3.tsx",
+  "p-slider-4.tsx",
+  "p-slider-5.tsx",
+  "p-slider-6.tsx",
+  "p-slider-7.tsx",
+  "p-slider-8.tsx",
+  "p-slider-9.tsx"
+ ],
+ "examples_count": 23,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/slider.tsx",
+ "source_path": "packages/ui/src/components/slider.tsx",
+ "install_command": "npx shadcn@latest add @coss/slider",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

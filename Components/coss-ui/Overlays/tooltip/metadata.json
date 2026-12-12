@@ -1,0 +1,37 @@
+{
+ "slug": "tooltip",
+ "name": "Tooltip",
+ "category": "Overlays",
+ "description": "A popup that appears when an element is hovered or focused, showing a hint for sighted users.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "TooltipCreateHandle",
+  "TooltipProvider",
+  "Tooltip",
+  "TooltipTrigger",
+  "TooltipPopup",
+  "TooltipPrimitive",
+  "TooltipContent"
+ ],
+ "files": [
+  "tooltip.tsx"
+ ],
+ "examples": [
+  "p-tooltip-1.tsx",
+  "p-tooltip-2.tsx",
+  "p-tooltip-3.tsx",
+  "p-tooltip-4.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/tooltip.tsx",
+ "source_path": "packages/ui/src/components/tooltip.tsx",
+ "install_command": "npx shadcn@latest add @coss/tooltip",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

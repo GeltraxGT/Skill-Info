@@ -1,0 +1,43 @@
+{
+ "slug": "toggle-group",
+ "name": "Toggle Group",
+ "category": "Forms",
+ "description": "Provides a shared state to a series of toggle buttons.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/separator",
+  "@coss/ui/components/toggle",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ToggleGroupContext",
+  "ToggleGroup",
+  "ToggleGroupItem",
+  "ToggleGroupSeparator",
+  "ToggleGroupPrimitive"
+ ],
+ "files": [
+  "toggle-group.tsx"
+ ],
+ "examples": [
+  "p-toggle-group-1.tsx",
+  "p-toggle-group-2.tsx",
+  "p-toggle-group-3.tsx",
+  "p-toggle-group-4.tsx",
+  "p-toggle-group-5.tsx",
+  "p-toggle-group-6.tsx",
+  "p-toggle-group-7.tsx",
+  "p-toggle-group-8.tsx",
+  "p-toggle-group-9.tsx"
+ ],
+ "examples_count": 9,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toggle-group.tsx",
+ "source_path": "packages/ui/src/components/toggle-group.tsx",
+ "install_command": "npx shadcn@latest add @coss/toggle-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

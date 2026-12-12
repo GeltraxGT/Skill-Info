@@ -1,0 +1,44 @@
+{
+ "slug": "textarea",
+ "name": "Textarea",
+ "category": "Forms",
+ "description": "A native textarea element.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "TextareaProps",
+  "Textarea",
+  "FieldPrimitive"
+ ],
+ "files": [
+  "textarea.tsx"
+ ],
+ "examples": [
+  "p-textarea-1.tsx",
+  "p-textarea-10.tsx",
+  "p-textarea-11.tsx",
+  "p-textarea-12.tsx",
+  "p-textarea-13.tsx",
+  "p-textarea-14.tsx",
+  "p-textarea-15.tsx",
+  "p-textarea-2.tsx",
+  "p-textarea-3.tsx",
+  "p-textarea-4.tsx",
+  "p-textarea-5.tsx",
+  "p-textarea-6.tsx",
+  "p-textarea-7.tsx",
+  "p-textarea-8.tsx",
+  "p-textarea-9.tsx"
+ ],
+ "examples_count": 15,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/textarea.tsx",
+ "source_path": "packages/ui/src/components/textarea.tsx",
+ "install_command": "npx shadcn@latest add @coss/textarea",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

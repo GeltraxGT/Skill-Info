@@ -1,0 +1,43 @@
+{
+ "slug": "alert-dialog",
+ "name": "Alert Dialog",
+ "category": "Overlays",
+ "description": "A dialog that requires user response to proceed.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "AlertDialogCreateHandle",
+  "AlertDialog",
+  "AlertDialogPortal",
+  "AlertDialogTrigger",
+  "AlertDialogBackdrop",
+  "AlertDialogViewport",
+  "AlertDialogPopup",
+  "AlertDialogHeader",
+  "AlertDialogFooter",
+  "AlertDialogTitle",
+  "AlertDialogDescription",
+  "AlertDialogClose",
+  "AlertDialogPrimitive",
+  "AlertDialogOverlay",
+  "AlertDialogContent"
+ ],
+ "files": [
+  "alert-dialog.tsx"
+ ],
+ "examples": [
+  "p-alert-dialog-1.tsx",
+  "p-alert-dialog-2.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/alert-dialog.tsx",
+ "source_path": "packages/ui/src/components/alert-dialog.tsx",
+ "install_command": "npx shadcn@latest add @coss/alert-dialog",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

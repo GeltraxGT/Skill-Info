@@ -1,0 +1,47 @@
+{
+ "slug": "sheet",
+ "name": "Sheet",
+ "category": "Overlays",
+ "description": "A flyout that opens from the side of the screen, based on the dialog component.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Sheet",
+  "SheetPortal",
+  "SheetTrigger",
+  "SheetClose",
+  "SheetBackdrop",
+  "SheetViewport",
+  "SheetPopup",
+  "SheetHeader",
+  "SheetFooter",
+  "SheetTitle",
+  "SheetDescription",
+  "SheetPanel",
+  "SheetPrimitive",
+  "SheetOverlay",
+  "SheetContent"
+ ],
+ "files": [
+  "sheet.tsx"
+ ],
+ "examples": [
+  "p-sheet-1.tsx",
+  "p-sheet-2.tsx",
+  "p-sheet-3.tsx"
+ ],
+ "examples_count": 3,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/sheet.tsx",
+ "source_path": "packages/ui/src/components/sheet.tsx",
+ "install_command": "npx shadcn@latest add @coss/sheet",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

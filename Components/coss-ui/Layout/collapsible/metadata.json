@@ -1,0 +1,32 @@
+{
+ "slug": "collapsible",
+ "name": "Collapsible",
+ "category": "Layout",
+ "description": "A collapsible panel controlled by a button trigger.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Collapsible",
+  "CollapsibleTrigger",
+  "CollapsiblePanel",
+  "CollapsiblePrimitive",
+  "CollapsibleContent"
+ ],
+ "files": [
+  "collapsible.tsx"
+ ],
+ "examples": [
+  "p-collapsible-1.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/collapsible.tsx",
+ "source_path": "packages/ui/src/components/collapsible.tsx",
+ "install_command": "npx shadcn@latest add @coss/collapsible",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

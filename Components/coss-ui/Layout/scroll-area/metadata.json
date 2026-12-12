@@ -1,0 +1,34 @@
+{
+ "slug": "scroll-area",
+ "name": "Scroll Area",
+ "category": "Layout",
+ "description": "A native scroll container with custom scrollbars.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ScrollArea",
+  "ScrollBar",
+  "ScrollAreaPrimitive"
+ ],
+ "files": [
+  "scroll-area.tsx"
+ ],
+ "examples": [
+  "p-scroll-area-1.tsx",
+  "p-scroll-area-2.tsx",
+  "p-scroll-area-3.tsx",
+  "p-scroll-area-4.tsx",
+  "p-scroll-area-5.tsx"
+ ],
+ "examples_count": 5,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/scroll-area.tsx",
+ "source_path": "packages/ui/src/components/scroll-area.tsx",
+ "install_command": "npx shadcn@latest add @coss/scroll-area",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

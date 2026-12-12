@@ -1,0 +1,41 @@
+{
+ "slug": "breadcrumb",
+ "name": "Breadcrumb",
+ "category": "Navigation",
+ "description": "Displays the path to the current resource using a hierarchy of links.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Breadcrumb",
+  "BreadcrumbList",
+  "BreadcrumbItem",
+  "BreadcrumbLink",
+  "BreadcrumbPage",
+  "BreadcrumbSeparator",
+  "BreadcrumbEllipsis"
+ ],
+ "files": [
+  "breadcrumb.tsx"
+ ],
+ "examples": [
+  "p-breadcrumb-1.tsx",
+  "p-breadcrumb-2.tsx",
+  "p-breadcrumb-3.tsx",
+  "p-breadcrumb-4.tsx",
+  "p-breadcrumb-5.tsx",
+  "p-breadcrumb-6.tsx",
+  "p-breadcrumb-7.tsx"
+ ],
+ "examples_count": 7,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/breadcrumb.tsx",
+ "source_path": "packages/ui/src/components/breadcrumb.tsx",
+ "install_command": "npx shadcn@latest add @coss/breadcrumb",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "tabs",
+ "name": "Tabs",
+ "category": "Navigation",
+ "description": "A component for toggling between related panels on the same page.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/segmented-control",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Tabs",
+  "TabsList",
+  "TabsTab",
+  "TabsPanel",
+  "TabsPrimitive",
+  "TabsTrigger",
+  "TabsContent",
+  "TabsSize",
+  "TabsVariant"
+ ],
+ "files": [
+  "tabs.tsx"
+ ],
+ "examples": [
+  "p-tabs-1.tsx",
+  "p-tabs-10.tsx",
+  "p-tabs-11.tsx",
+  "p-tabs-12.tsx",
+  "p-tabs-13.tsx",
+  "p-tabs-14.tsx",
+  "p-tabs-15.tsx",
+  "p-tabs-2.tsx",
+  "p-tabs-3.tsx",
+  "p-tabs-4.tsx",
+  "p-tabs-5.tsx",
+  "p-tabs-6.tsx",
+  "p-tabs-7.tsx",
+  "p-tabs-8.tsx",
+  "p-tabs-9.tsx"
+ ],
+ "examples_count": 15,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/tabs.tsx",
+ "source_path": "packages/ui/src/components/tabs.tsx",
+ "install_command": "npx shadcn@latest add @coss/tabs",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

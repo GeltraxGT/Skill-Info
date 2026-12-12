@@ -1,0 +1,38 @@
+{
+ "slug": "toggle",
+ "name": "Toggle",
+ "category": "Forms",
+ "description": "A two-state button that can be toggled on or off.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "toggleVariants",
+  "Toggle",
+  "TogglePrimitive"
+ ],
+ "files": [
+  "toggle.tsx"
+ ],
+ "examples": [
+  "p-toggle-1.tsx",
+  "p-toggle-2.tsx",
+  "p-toggle-3.tsx",
+  "p-toggle-4.tsx",
+  "p-toggle-5.tsx",
+  "p-toggle-6.tsx",
+  "p-toggle-7.tsx",
+  "p-toggle-8.tsx"
+ ],
+ "examples_count": 8,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toggle.tsx",
+ "source_path": "packages/ui/src/components/toggle.tsx",
+ "install_command": "npx shadcn@latest add @coss/toggle",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "menu",
+ "name": "Menu",
+ "category": "Overlays",
+ "description": "A list of actions in a dropdown, enhanced with keyboard navigation.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "MenuCreateHandle",
+  "Menu",
+  "MenuPortal",
+  "MenuTrigger",
+  "MenuPopup",
+  "MenuGroup",
+  "MenuItem",
+  "MenuLinkItem",
+  "MenuCheckboxItem",
+  "MenuRadioGroup",
+  "MenuRadioItem",
+  "MenuGroupLabel",
+  "MenuSeparator",
+  "MenuShortcut",
+  "MenuSub",
+  "MenuSubTrigger",
+  "MenuSubPopup",
+  "MenuPrimitive",
+  "DropdownMenuCreateHandle",
+  "DropdownMenu",
+  "DropdownMenuPortal",
+  "DropdownMenuTrigger",
+  "DropdownMenuContent",
+  "DropdownMenuGroup",
+  "DropdownMenuItem",
+  "DropdownMenuCheckboxItem",
+  "DropdownMenuRadioGroup",
+  "DropdownMenuRadioItem",
+  "DropdownMenuLabel",
+  "DropdownMenuSeparator",
+  "DropdownMenuShortcut",
+  "DropdownMenuSub",
+  "DropdownMenuSubTrigger",
+  "DropdownMenuSubContent"
+ ],
+ "files": [
+  "menu.tsx"
+ ],
+ "examples": [
+  "p-menu-1.tsx",
+  "p-menu-2.tsx",
+  "p-menu-3.tsx",
+  "p-menu-4.tsx",
+  "p-menu-5.tsx",
+  "p-menu-6.tsx",
+  "p-menu-7.tsx",
+  "p-menu-8.tsx",
+  "p-menu-9.tsx"
+ ],
+ "examples_count": 9,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/menu.tsx",
+ "source_path": "packages/ui/src/components/menu.tsx",
+ "install_command": "npx shadcn@latest add @coss/menu",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

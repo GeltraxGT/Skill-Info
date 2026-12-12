@@ -1,0 +1,61 @@
+{
+ "slug": "sidebar",
+ "name": "Sidebar",
+ "category": "Navigation",
+ "description": "A composable, collapsible app sidebar with provider, header, content groups, menus and a mobile sheet variant.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/components/input",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/components/separator",
+  "@coss/ui/components/sheet",
+  "@coss/ui/components/skeleton",
+  "@coss/ui/components/tooltip",
+  "@coss/ui/hooks/use-media-query",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "SidebarContextProps",
+  "SidebarContext",
+  "useSidebar",
+  "SidebarProvider",
+  "Sidebar",
+  "SidebarTrigger",
+  "SidebarRail",
+  "SidebarInset",
+  "SidebarInput",
+  "SidebarHeader",
+  "SidebarFooter",
+  "SidebarSeparator",
+  "SidebarContent",
+  "SidebarGroup",
+  "SidebarGroupLabel",
+  "SidebarGroupAction",
+  "SidebarGroupContent",
+  "SidebarMenu",
+  "SidebarMenuItem",
+  "SidebarMenuButton",
+  "SidebarMenuAction",
+  "SidebarMenuBadge",
+  "SidebarMenuSkeleton",
+  "SidebarMenuSub",
+  "SidebarMenuSubItem",
+  "SidebarMenuSubButton"
+ ],
+ "files": [
+  "sidebar.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/sidebar.tsx",
+ "source_path": "packages/ui/src/components/sidebar.tsx",
+ "install_command": "npx shadcn@latest add @coss/sidebar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

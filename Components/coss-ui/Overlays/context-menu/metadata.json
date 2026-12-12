@@ -1,0 +1,52 @@
+{
+ "slug": "context-menu",
+ "name": "Context Menu",
+ "category": "Overlays",
+ "description": "A menu that appears at the pointer on right click or long press.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ContextMenu",
+  "ContextMenuPortal",
+  "ContextMenuTrigger",
+  "ContextMenuPopup",
+  "ContextMenuGroup",
+  "ContextMenuItem",
+  "ContextMenuLinkItem",
+  "ContextMenuCheckboxItem",
+  "ContextMenuRadioGroup",
+  "ContextMenuRadioItem",
+  "ContextMenuGroupLabel",
+  "ContextMenuSeparator",
+  "ContextMenuShortcut",
+  "ContextMenuSub",
+  "ContextMenuSubTrigger",
+  "ContextMenuSubPopup",
+  "ContextMenuPrimitive"
+ ],
+ "files": [
+  "context-menu.tsx"
+ ],
+ "examples": [
+  "p-context-menu-1.tsx",
+  "p-context-menu-2.tsx",
+  "p-context-menu-3.tsx",
+  "p-context-menu-4.tsx",
+  "p-context-menu-5.tsx",
+  "p-context-menu-6.tsx",
+  "p-context-menu-7.tsx",
+  "p-context-menu-8.tsx"
+ ],
+ "examples_count": 8,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/context-menu.tsx",
+ "source_path": "packages/ui/src/components/context-menu.tsx",
+ "install_command": "npx shadcn@latest add @coss/context-menu",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}
