@@ -1,0 +1,48 @@
+{
+  "name": "prototyper-ui",
+  "description": "Composable, design-first React component library built on Base UI primitives",
+  "homepage": "https://prototyper-ui.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PrototyperAI/prototyper-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PrototyperAI/prototyper-ui/issues"
+  },
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "clean": "turbo clean && rm -rf node_modules",
+    "registry:build": "turbo registry:build"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "prettier-plugin-tailwindcss": "^0.6.11",
+    "turbo": "^2.3.3"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "pnpm": {
+    "overrides": {
+      "fast-uri": "3.1.2",
+      "next": "16.2.6",
+      "path-to-regexp": "8.4.2",
+      "picomatch": "4.0.4",
+      "postcss": "8.5.14",
+      "uuid": "11.1.1",
+      "vite": "7.3.3"
+    },
+    "packageExtensions": {
+      "@hookform/resolvers": {
+        "peerDependencies": {
+          "zod": "*"
+        }
+      }
+    }
+  }
+}

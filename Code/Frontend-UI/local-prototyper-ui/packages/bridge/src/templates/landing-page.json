@@ -1,0 +1,384 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": [
+        "hero-section",
+        "logo-section",
+        "stats-section",
+        "features-section",
+        "how-it-works-section",
+        "pricing-section",
+        "cta-section",
+        "footer-section"
+      ]
+    },
+
+    "hero-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["hero-stack"]
+    },
+    "hero-stack": {
+      "type": "Stack",
+      "props": { "gap": 6, "align": "center" },
+      "children": ["hero-badge", "hero-heading", "hero-text", "hero-buttons"]
+    },
+    "hero-badge": {
+      "type": "Badge",
+      "props": { "variant": "secondary", "text": "Now in public beta" }
+    },
+    "hero-heading": {
+      "type": "Heading",
+      "props": {
+        "level": 1,
+        "text": "Build beautiful interfaces at lightning speed"
+      }
+    },
+    "hero-text": {
+      "type": "Text",
+      "props": {
+        "content": "The modern design system that helps teams ship polished products faster. Composable components, real-time collaboration, and AI-powered workflows.",
+        "variant": "muted"
+      }
+    },
+    "hero-buttons": {
+      "type": "Row",
+      "props": { "gap": 3, "justify": "center" },
+      "children": ["hero-cta-primary", "hero-cta-secondary"]
+    },
+    "hero-cta-primary": {
+      "type": "Button",
+      "props": { "label": "Get Started Free", "size": "lg" }
+    },
+    "hero-cta-secondary": {
+      "type": "Button",
+      "props": { "label": "View Demo", "variant": "outline", "size": "lg" }
+    },
+
+    "logo-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "lg" },
+      "children": ["logo-stack"]
+    },
+    "logo-stack": {
+      "type": "Stack",
+      "props": { "gap": 4, "align": "center" },
+      "children": ["logo-text", "logo-row"]
+    },
+    "logo-text": {
+      "type": "Text",
+      "props": {
+        "content": "Trusted by innovative teams worldwide",
+        "variant": "muted"
+      }
+    },
+    "logo-row": {
+      "type": "Row",
+      "props": { "gap": 8, "justify": "center", "wrap": true },
+      "children": ["logo-1", "logo-2", "logo-3", "logo-4", "logo-5"]
+    },
+    "logo-1": {
+      "type": "Text",
+      "props": { "content": "Acme Corp", "variant": "muted" }
+    },
+    "logo-2": {
+      "type": "Text",
+      "props": { "content": "Globex", "variant": "muted" }
+    },
+    "logo-3": {
+      "type": "Text",
+      "props": { "content": "Initech", "variant": "muted" }
+    },
+    "logo-4": {
+      "type": "Text",
+      "props": { "content": "Umbrella", "variant": "muted" }
+    },
+    "logo-5": {
+      "type": "Text",
+      "props": { "content": "Stark Inc", "variant": "muted" }
+    },
+
+    "stats-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "lg" },
+      "children": ["stats-grid"]
+    },
+    "stats-grid": {
+      "type": "Columns",
+      "props": { "count": 3, "collapse": "md" },
+      "children": ["stat-1", "stat-2", "stat-3"]
+    },
+    "stat-1": {
+      "type": "Stack",
+      "props": { "gap": 1, "align": "center" },
+      "children": ["stat-1-num", "stat-1-label"]
+    },
+    "stat-1-num": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "10,000+" }
+    },
+    "stat-1-label": {
+      "type": "Text",
+      "props": { "content": "Active users", "variant": "muted" }
+    },
+    "stat-2": {
+      "type": "Stack",
+      "props": { "gap": 1, "align": "center" },
+      "children": ["stat-2-num", "stat-2-label"]
+    },
+    "stat-2-num": { "type": "Heading", "props": { "level": 2, "text": "50+" } },
+    "stat-2-label": {
+      "type": "Text",
+      "props": { "content": "Components", "variant": "muted" }
+    },
+    "stat-3": {
+      "type": "Stack",
+      "props": { "gap": 1, "align": "center" },
+      "children": ["stat-3-num", "stat-3-label"]
+    },
+    "stat-3-num": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "99.9%" }
+    },
+    "stat-3-label": {
+      "type": "Text",
+      "props": { "content": "Uptime", "variant": "muted" }
+    },
+
+    "features-section": {
+      "type": "Section",
+      "props": { "background": "surface-secondary", "padding": "xl" },
+      "children": ["features-stack"]
+    },
+    "features-stack": {
+      "type": "Stack",
+      "props": { "gap": 8 },
+      "children": ["features-header", "features-grid"]
+    },
+    "features-header": {
+      "type": "Stack",
+      "props": { "gap": 2, "align": "center" },
+      "children": ["features-heading", "features-text"]
+    },
+    "features-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Everything you need" }
+    },
+    "features-text": {
+      "type": "Text",
+      "props": {
+        "content": "A complete toolkit for building modern interfaces",
+        "variant": "muted"
+      }
+    },
+    "features-grid": {
+      "type": "Columns",
+      "props": { "count": 3, "collapse": "md" },
+      "children": [
+        "feature-1",
+        "feature-2",
+        "feature-3",
+        "feature-4",
+        "feature-5",
+        "feature-6"
+      ]
+    },
+    "feature-1": {
+      "type": "Card",
+      "props": {
+        "icon": "zap",
+        "title": "Lightning Fast",
+        "description": "Optimized for performance with zero runtime overhead."
+      }
+    },
+    "feature-2": {
+      "type": "Card",
+      "props": {
+        "icon": "paintbrush",
+        "title": "Fully Themeable",
+        "description": "Customize every aspect with design tokens and CSS variables."
+      }
+    },
+    "feature-3": {
+      "type": "Card",
+      "props": {
+        "icon": "blocks",
+        "title": "Composable",
+        "description": "Mix and match components to build any interface."
+      }
+    },
+    "feature-4": {
+      "type": "Card",
+      "props": {
+        "icon": "accessibility",
+        "title": "Accessible",
+        "description": "WCAG 2.1 compliant with keyboard navigation and screen reader support."
+      }
+    },
+    "feature-5": {
+      "type": "Card",
+      "props": {
+        "icon": "sparkles",
+        "title": "AI-Ready",
+        "description": "Built for AI workflows with structured specs and MCP tools."
+      }
+    },
+    "feature-6": {
+      "type": "Card",
+      "props": {
+        "icon": "moon",
+        "title": "Dark Mode",
+        "description": "Beautiful light and dark themes out of the box."
+      }
+    },
+
+    "how-it-works-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["hiw-stack"]
+    },
+    "hiw-stack": {
+      "type": "Stack",
+      "props": { "gap": 8 },
+      "children": ["hiw-heading", "hiw-grid"]
+    },
+    "hiw-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "How it works" }
+    },
+    "hiw-grid": {
+      "type": "Columns",
+      "props": { "count": 3, "collapse": "md" },
+      "children": ["step-1", "step-2", "step-3"]
+    },
+    "step-1": {
+      "type": "Card",
+      "props": {
+        "icon": "download",
+        "title": "1. Install",
+        "description": "Add components to your project with a single command."
+      }
+    },
+    "step-2": {
+      "type": "Card",
+      "props": {
+        "icon": "settings",
+        "title": "2. Customize",
+        "description": "Adjust themes, variants, and tokens to match your brand."
+      }
+    },
+    "step-3": {
+      "type": "Card",
+      "props": {
+        "icon": "rocket",
+        "title": "3. Ship",
+        "description": "Deploy polished interfaces your users will love."
+      }
+    },
+
+    "pricing-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "xl" },
+      "children": ["pricing-stack"]
+    },
+    "pricing-stack": {
+      "type": "Stack",
+      "props": { "gap": 8 },
+      "children": ["pricing-heading", "pricing-grid"]
+    },
+    "pricing-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Simple pricing" }
+    },
+    "pricing-grid": {
+      "type": "Columns",
+      "props": { "count": 3, "collapse": "md" },
+      "children": ["price-free", "price-pro", "price-enterprise"]
+    },
+    "price-free": {
+      "type": "Card",
+      "props": {
+        "title": "Free",
+        "description": "For personal projects and experimentation. Includes all components and community support."
+      }
+    },
+    "price-pro": {
+      "type": "Card",
+      "props": {
+        "title": "Pro — $19/mo",
+        "description": "For professional teams. Priority support, premium templates, and advanced theming."
+      }
+    },
+    "price-enterprise": {
+      "type": "Card",
+      "props": {
+        "title": "Enterprise",
+        "description": "Custom deployment, SLA, dedicated support, and SSO. Contact us for pricing."
+      }
+    },
+
+    "cta-section": {
+      "type": "Section",
+      "props": { "background": "surface-secondary", "padding": "xl" },
+      "children": ["cta-stack"]
+    },
+    "cta-stack": {
+      "type": "Stack",
+      "props": { "gap": 4, "align": "center" },
+      "children": ["cta-heading", "cta-text", "cta-button"]
+    },
+    "cta-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Ready to get started?" }
+    },
+    "cta-text": {
+      "type": "Text",
+      "props": {
+        "content": "Join thousands of developers building better interfaces.",
+        "variant": "muted"
+      }
+    },
+    "cta-button": {
+      "type": "Button",
+      "props": { "label": "Start Building", "size": "lg" }
+    },
+
+    "footer-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "lg" },
+      "children": ["footer-row"]
+    },
+    "footer-row": {
+      "type": "Row",
+      "props": { "justify": "between", "wrap": true, "gap": 4 },
+      "children": ["footer-brand", "footer-links"]
+    },
+    "footer-brand": {
+      "type": "Text",
+      "props": {
+        "content": "\u00a9 2026 Prototyper. All rights reserved.",
+        "variant": "small"
+      }
+    },
+    "footer-links": {
+      "type": "Row",
+      "props": { "gap": 4 },
+      "children": ["footer-link-1", "footer-link-2", "footer-link-3"]
+    },
+    "footer-link-1": {
+      "type": "Text",
+      "props": { "content": "Privacy", "variant": "small" }
+    },
+    "footer-link-2": {
+      "type": "Text",
+      "props": { "content": "Terms", "variant": "small" }
+    },
+    "footer-link-3": {
+      "type": "Text",
+      "props": { "content": "Contact", "variant": "small" }
+    }
+  }
+}

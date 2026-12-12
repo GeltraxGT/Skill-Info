@@ -1,0 +1,28 @@
+"use client";
+
+export {
+  Combobox,
+  ComboboxCollection,
+  ComboboxInput,
+  ComboboxChipsInput,
+  ComboboxContent,
+  ComboboxList,
+  ComboboxItem,
+  ComboboxEmpty,
+  ComboboxGroup,
+  ComboboxGroupLabel,
+  ComboboxLabel,
+  ComboboxSeparator,
+  ComboboxTrigger,
+  ComboboxClear,
+  ComboboxValue,
+  ComboboxIcon,
+  ComboboxChips,
+  ComboboxChip,
+  ComboboxChipRemove,
+  ComboboxStatus,
+  ComboboxArrow,
+  ComboboxBackdrop,
+  useComboboxAnchor,
+  useComboboxFilter,
+} from "@prototyperco/ui/components/combobox";

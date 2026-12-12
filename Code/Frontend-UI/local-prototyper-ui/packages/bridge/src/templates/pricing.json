@@ -1,0 +1,261 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": ["header-section", "plans-section", "faq-section"]
+    },
+
+    "header-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["header-stack"]
+    },
+    "header-stack": {
+      "type": "Stack",
+      "props": { "gap": 4, "align": "center" },
+      "children": ["header-heading", "header-text", "header-toggle"]
+    },
+    "header-heading": {
+      "type": "Heading",
+      "props": { "level": 1, "text": "Simple, transparent pricing" }
+    },
+    "header-text": {
+      "type": "Text",
+      "props": {
+        "content": "Choose the plan that's right for your team. All plans include a 14-day free trial.",
+        "variant": "muted"
+      }
+    },
+    "header-toggle": {
+      "type": "SegmentedControl",
+      "props": {
+        "items": [
+          { "label": "Monthly", "value": "monthly" },
+          { "label": "Annual (save 20%)", "value": "annual" }
+        ],
+        "value": "monthly"
+      }
+    },
+
+    "plans-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "lg" },
+      "children": ["plans-grid"]
+    },
+    "plans-grid": {
+      "type": "Columns",
+      "props": { "count": 3, "collapse": "md" },
+      "children": ["plan-starter", "plan-pro", "plan-enterprise"]
+    },
+
+    "plan-starter": {
+      "type": "Card",
+      "props": { "title": "Starter" },
+      "children": ["starter-stack"]
+    },
+    "starter-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "starter-price",
+        "starter-desc",
+        "starter-sep",
+        "starter-features",
+        "starter-cta"
+      ]
+    },
+    "starter-price": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "$0" }
+    },
+    "starter-desc": {
+      "type": "Text",
+      "props": {
+        "content": "Perfect for personal projects and experimentation.",
+        "variant": "muted"
+      }
+    },
+    "starter-sep": { "type": "Separator", "props": {} },
+    "starter-features": {
+      "type": "Stack",
+      "props": { "gap": 2 },
+      "children": ["sf-1", "sf-2", "sf-3", "sf-4"]
+    },
+    "sf-1": {
+      "type": "Text",
+      "props": { "content": "All 50+ components", "variant": "small" }
+    },
+    "sf-2": {
+      "type": "Text",
+      "props": { "content": "Community support", "variant": "small" }
+    },
+    "sf-3": {
+      "type": "Text",
+      "props": { "content": "1 project", "variant": "small" }
+    },
+    "sf-4": {
+      "type": "Text",
+      "props": { "content": "Basic theming", "variant": "small" }
+    },
+    "starter-cta": {
+      "type": "Button",
+      "props": { "label": "Get Started", "variant": "outline" }
+    },
+
+    "plan-pro": {
+      "type": "Card",
+      "props": { "title": "Pro" },
+      "children": ["pro-stack"]
+    },
+    "pro-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "pro-badge",
+        "pro-price",
+        "pro-desc",
+        "pro-sep",
+        "pro-features",
+        "pro-cta"
+      ]
+    },
+    "pro-badge": {
+      "type": "Badge",
+      "props": { "text": "Most Popular", "variant": "default" }
+    },
+    "pro-price": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "$19/mo" }
+    },
+    "pro-desc": {
+      "type": "Text",
+      "props": {
+        "content": "For professional teams building production apps.",
+        "variant": "muted"
+      }
+    },
+    "pro-sep": { "type": "Separator", "props": {} },
+    "pro-features": {
+      "type": "Stack",
+      "props": { "gap": 2 },
+      "children": ["pf-1", "pf-2", "pf-3", "pf-4", "pf-5", "pf-6"]
+    },
+    "pf-1": {
+      "type": "Text",
+      "props": { "content": "Everything in Starter", "variant": "small" }
+    },
+    "pf-2": {
+      "type": "Text",
+      "props": { "content": "Priority support", "variant": "small" }
+    },
+    "pf-3": {
+      "type": "Text",
+      "props": { "content": "Unlimited projects", "variant": "small" }
+    },
+    "pf-4": {
+      "type": "Text",
+      "props": { "content": "Advanced theming", "variant": "small" }
+    },
+    "pf-5": {
+      "type": "Text",
+      "props": { "content": "Premium templates", "variant": "small" }
+    },
+    "pf-6": {
+      "type": "Text",
+      "props": { "content": "AI design tools", "variant": "small" }
+    },
+    "pro-cta": { "type": "Button", "props": { "label": "Start Free Trial" } },
+
+    "plan-enterprise": {
+      "type": "Card",
+      "props": { "title": "Enterprise" },
+      "children": ["enterprise-stack"]
+    },
+    "enterprise-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "enterprise-price",
+        "enterprise-desc",
+        "enterprise-sep",
+        "enterprise-features",
+        "enterprise-cta"
+      ]
+    },
+    "enterprise-price": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Custom" }
+    },
+    "enterprise-desc": {
+      "type": "Text",
+      "props": {
+        "content": "For organizations with advanced security and compliance needs.",
+        "variant": "muted"
+      }
+    },
+    "enterprise-sep": { "type": "Separator", "props": {} },
+    "enterprise-features": {
+      "type": "Stack",
+      "props": { "gap": 2 },
+      "children": ["ef-1", "ef-2", "ef-3", "ef-4", "ef-5"]
+    },
+    "ef-1": {
+      "type": "Text",
+      "props": { "content": "Everything in Pro", "variant": "small" }
+    },
+    "ef-2": {
+      "type": "Text",
+      "props": { "content": "SSO & SAML", "variant": "small" }
+    },
+    "ef-3": {
+      "type": "Text",
+      "props": { "content": "Dedicated support", "variant": "small" }
+    },
+    "ef-4": {
+      "type": "Text",
+      "props": { "content": "Custom SLA", "variant": "small" }
+    },
+    "ef-5": {
+      "type": "Text",
+      "props": { "content": "On-premise deployment", "variant": "small" }
+    },
+    "enterprise-cta": {
+      "type": "Button",
+      "props": { "label": "Contact Sales", "variant": "outline" }
+    },
+
+    "faq-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "xl" },
+      "children": ["faq-stack"]
+    },
+    "faq-stack": {
+      "type": "Stack",
+      "props": { "gap": 6, "align": "center" },
+      "children": ["faq-heading", "faq-accordion"]
+    },
+    "faq-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Frequently Asked Questions" }
+    },
+    "faq-accordion": {
+      "type": "Accordion",
+      "props": {
+        "type": "single",
+        "collapsible": true,
+        "items": [
+          { "title": "Can I switch plans at any time?", "value": "switch" },
+          {
+            "title": "What payment methods do you accept?",
+            "value": "payment"
+          },
+          { "title": "Is there a free trial?", "value": "trial" },
+          { "title": "What happens when my trial ends?", "value": "trial-end" },
+          { "title": "Do you offer refunds?", "value": "refund" }
+        ]
+      }
+    }
+  }
+}

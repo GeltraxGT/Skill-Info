@@ -1,0 +1,49 @@
+{
+  "name": "@prototyperco/bridge-client",
+  "version": "0.5.6",
+  "description": "Zero-dependency HTTP client SDK for the Prototyper Live Canvas server",
+  "license": "MIT",
+  "author": "Protochase, Inc.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PrototyperAI/prototyper-ui.git",
+    "directory": "packages/bridge-client"
+  },
+  "homepage": "https://prototyper-ui.com",
+  "bugs": {
+    "url": "https://github.com/PrototyperAI/prototyper-ui/issues"
+  },
+  "keywords": [
+    "prototyper",
+    "bridge-client",
+    "sdk"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

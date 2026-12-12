@@ -1,0 +1,94 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["login-card"]
+    },
+    "login-card": {
+      "type": "Card",
+      "props": { "className": "max-w-sm mx-auto" },
+      "children": ["login-stack"]
+    },
+    "login-stack": {
+      "type": "Stack",
+      "props": { "gap": 5 },
+      "children": [
+        "login-header",
+        "login-form",
+        "login-separator",
+        "login-social",
+        "login-footer"
+      ]
+    },
+    "login-header": {
+      "type": "Stack",
+      "props": { "gap": 1, "align": "center" },
+      "children": ["login-heading", "login-subtitle"]
+    },
+    "login-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Welcome back" }
+    },
+    "login-subtitle": {
+      "type": "Text",
+      "props": {
+        "content": "Sign in to your account to continue",
+        "variant": "muted"
+      }
+    },
+    "login-form": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "login-email",
+        "login-password",
+        "login-forgot",
+        "login-submit"
+      ]
+    },
+    "login-email": {
+      "type": "Input",
+      "props": {
+        "label": "Email",
+        "placeholder": "name@example.com",
+        "type": "email"
+      }
+    },
+    "login-password": {
+      "type": "Input",
+      "props": {
+        "label": "Password",
+        "placeholder": "Enter your password",
+        "type": "password"
+      }
+    },
+    "login-forgot": {
+      "type": "Text",
+      "props": { "content": "Forgot your password?", "variant": "muted" }
+    },
+    "login-submit": { "type": "Button", "props": { "label": "Sign In" } },
+    "login-separator": { "type": "Separator", "props": {} },
+    "login-social": {
+      "type": "Stack",
+      "props": { "gap": 2 },
+      "children": ["login-google", "login-github"]
+    },
+    "login-google": {
+      "type": "Button",
+      "props": { "label": "Continue with Google", "variant": "outline" }
+    },
+    "login-github": {
+      "type": "Button",
+      "props": { "label": "Continue with GitHub", "variant": "outline" }
+    },
+    "login-footer": {
+      "type": "Text",
+      "props": {
+        "content": "Don't have an account? Sign up",
+        "variant": "muted"
+      }
+    }
+  }
+}

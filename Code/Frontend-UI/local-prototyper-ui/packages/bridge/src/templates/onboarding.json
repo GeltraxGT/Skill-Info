@@ -1,0 +1,144 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": ["progress-section", "content-section", "nav-section"]
+    },
+
+    "progress-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "md" },
+      "children": ["progress-stack"]
+    },
+    "progress-stack": {
+      "type": "Stack",
+      "props": { "gap": 2 },
+      "children": ["progress-row", "progress-bar"]
+    },
+    "progress-row": {
+      "type": "Row",
+      "props": { "justify": "between" },
+      "children": ["progress-label", "progress-step"]
+    },
+    "progress-label": {
+      "type": "Text",
+      "props": { "content": "Account Setup", "variant": "small" }
+    },
+    "progress-step": {
+      "type": "Text",
+      "props": { "content": "Step 2 of 4", "variant": "muted" }
+    },
+    "progress-bar": { "type": "Progress", "props": { "value": 50 } },
+
+    "content-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["content-card"]
+    },
+    "content-card": {
+      "type": "Card",
+      "props": { "className": "max-w-lg mx-auto" },
+      "children": ["form-stack"]
+    },
+    "form-stack": {
+      "type": "Stack",
+      "props": { "gap": 5 },
+      "children": ["form-header", "form-fields", "form-preferences"]
+    },
+    "form-header": {
+      "type": "Stack",
+      "props": { "gap": 1 },
+      "children": ["form-heading", "form-desc"]
+    },
+    "form-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Tell us about yourself" }
+    },
+    "form-desc": {
+      "type": "Text",
+      "props": {
+        "content": "This helps us personalize your experience.",
+        "variant": "muted"
+      }
+    },
+    "form-fields": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "field-name",
+        "field-company",
+        "field-role",
+        "field-team-size"
+      ]
+    },
+    "field-name": {
+      "type": "Input",
+      "props": { "label": "Full Name", "placeholder": "Your name" }
+    },
+    "field-company": {
+      "type": "Input",
+      "props": { "label": "Company", "placeholder": "Where do you work?" }
+    },
+    "field-role": {
+      "type": "Select",
+      "props": {
+        "label": "Your Role",
+        "placeholder": "Select your role",
+        "options": [
+          { "label": "Designer", "value": "designer" },
+          { "label": "Developer", "value": "developer" },
+          { "label": "Product Manager", "value": "pm" },
+          { "label": "Founder", "value": "founder" },
+          { "label": "Other", "value": "other" }
+        ]
+      }
+    },
+    "field-team-size": {
+      "type": "RadioGroup",
+      "props": {
+        "label": "Team Size",
+        "options": [
+          { "label": "Just me", "value": "1" },
+          { "label": "2-10", "value": "small" },
+          { "label": "11-50", "value": "medium" },
+          { "label": "50+", "value": "large" }
+        ]
+      }
+    },
+    "form-preferences": {
+      "type": "Stack",
+      "props": { "gap": 3 },
+      "children": ["pref-heading", "pref-updates", "pref-tips"]
+    },
+    "pref-heading": {
+      "type": "Text",
+      "props": { "content": "Communication preferences", "variant": "small" }
+    },
+    "pref-updates": {
+      "type": "Checkbox",
+      "props": { "label": "Send me product updates and announcements" }
+    },
+    "pref-tips": {
+      "type": "Checkbox",
+      "props": { "label": "Send me tips and best practices", "checked": true }
+    },
+
+    "nav-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "md" },
+      "children": ["nav-row"]
+    },
+    "nav-row": {
+      "type": "Row",
+      "props": { "justify": "between" },
+      "children": ["nav-back", "nav-next"]
+    },
+    "nav-back": {
+      "type": "Button",
+      "props": { "label": "Back", "variant": "outline" }
+    },
+    "nav-next": { "type": "Button", "props": { "label": "Continue" } }
+  }
+}

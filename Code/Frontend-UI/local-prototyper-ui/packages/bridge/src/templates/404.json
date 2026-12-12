@@ -1,0 +1,47 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["center-stack"]
+    },
+    "center-stack": {
+      "type": "Stack",
+      "props": { "gap": 4, "align": "center" },
+      "children": [
+        "error-icon",
+        "error-code",
+        "error-heading",
+        "error-text",
+        "error-buttons"
+      ]
+    },
+    "error-icon": {
+      "type": "Icon",
+      "props": { "name": "search-x", "size": 48 }
+    },
+    "error-code": { "type": "Heading", "props": { "level": 1, "text": "404" } },
+    "error-heading": {
+      "type": "Heading",
+      "props": { "level": 3, "text": "Page not found" }
+    },
+    "error-text": {
+      "type": "Text",
+      "props": {
+        "content": "The page you're looking for doesn't exist or has been moved. Let's get you back on track.",
+        "variant": "muted"
+      }
+    },
+    "error-buttons": {
+      "type": "Row",
+      "props": { "gap": 3, "justify": "center" },
+      "children": ["error-home", "error-back"]
+    },
+    "error-home": { "type": "Button", "props": { "label": "Go Home" } },
+    "error-back": {
+      "type": "Button",
+      "props": { "label": "Go Back", "variant": "outline" }
+    }
+  }
+}

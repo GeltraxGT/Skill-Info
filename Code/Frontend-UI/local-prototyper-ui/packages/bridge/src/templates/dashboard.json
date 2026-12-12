@@ -1,0 +1,294 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": [
+        "header-section",
+        "kpi-section",
+        "content-section",
+        "team-section"
+      ]
+    },
+
+    "header-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "md" },
+      "children": ["header-row"]
+    },
+    "header-row": {
+      "type": "Row",
+      "props": { "justify": "between", "gap": 4 },
+      "children": ["header-left", "header-right"]
+    },
+    "header-left": {
+      "type": "Stack",
+      "props": { "gap": 1 },
+      "children": ["header-title", "header-subtitle"]
+    },
+    "header-title": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Dashboard" }
+    },
+    "header-subtitle": {
+      "type": "Text",
+      "props": {
+        "content": "Welcome back, here's what's happening today.",
+        "variant": "muted"
+      }
+    },
+    "header-right": {
+      "type": "Row",
+      "props": { "gap": 2 },
+      "children": ["header-btn-export", "header-btn-add"]
+    },
+    "header-btn-export": {
+      "type": "Button",
+      "props": { "label": "Export", "variant": "outline", "size": "sm" }
+    },
+    "header-btn-add": {
+      "type": "Button",
+      "props": { "label": "Add Widget", "size": "sm" }
+    },
+
+    "kpi-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "md" },
+      "children": ["kpi-grid"]
+    },
+    "kpi-grid": {
+      "type": "Columns",
+      "props": { "count": 4, "collapse": "md" },
+      "children": ["kpi-revenue", "kpi-users", "kpi-orders", "kpi-conversion"]
+    },
+    "kpi-revenue": {
+      "type": "Card",
+      "props": {
+        "icon": "dollar-sign",
+        "title": "$45,231",
+        "description": "Total Revenue \u2014 +20.1% from last month"
+      }
+    },
+    "kpi-users": {
+      "type": "Card",
+      "props": {
+        "icon": "users",
+        "title": "2,350",
+        "description": "Active Users \u2014 +180 this week"
+      }
+    },
+    "kpi-orders": {
+      "type": "Card",
+      "props": {
+        "icon": "shopping-cart",
+        "title": "1,247",
+        "description": "Orders \u2014 +12.5% from last month"
+      }
+    },
+    "kpi-conversion": {
+      "type": "Card",
+      "props": {
+        "icon": "trending-up",
+        "title": "3.2%",
+        "description": "Conversion Rate \u2014 +0.3% from last month"
+      }
+    },
+
+    "content-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "md" },
+      "children": ["content-cols"]
+    },
+    "content-cols": {
+      "type": "Columns",
+      "props": { "count": 2, "collapse": "md" },
+      "children": ["revenue-card", "activity-card"]
+    },
+    "revenue-card": {
+      "type": "Card",
+      "props": { "title": "Revenue Overview" },
+      "children": ["revenue-stack"]
+    },
+    "revenue-stack": {
+      "type": "Stack",
+      "props": { "gap": 3 },
+      "children": [
+        "revenue-tabs",
+        "rev-bar-1",
+        "rev-bar-2",
+        "rev-bar-3",
+        "rev-bar-4",
+        "rev-bar-5"
+      ]
+    },
+    "revenue-tabs": {
+      "type": "Tabs",
+      "props": {
+        "tabs": [
+          { "label": "Weekly", "value": "weekly" },
+          { "label": "Monthly", "value": "monthly" },
+          { "label": "Yearly", "value": "yearly" }
+        ],
+        "value": "monthly"
+      }
+    },
+    "rev-bar-1": {
+      "type": "Progress",
+      "props": { "value": 85, "label": "Product Sales" }
+    },
+    "rev-bar-2": {
+      "type": "Progress",
+      "props": { "value": 62, "label": "Subscriptions" }
+    },
+    "rev-bar-3": {
+      "type": "Progress",
+      "props": { "value": 45, "label": "Services" }
+    },
+    "rev-bar-4": {
+      "type": "Progress",
+      "props": { "value": 30, "label": "Licensing" }
+    },
+    "rev-bar-5": {
+      "type": "Progress",
+      "props": { "value": 18, "label": "Other" }
+    },
+
+    "activity-card": {
+      "type": "Card",
+      "props": { "title": "Recent Activity" },
+      "children": ["activity-stack"]
+    },
+    "activity-stack": {
+      "type": "Stack",
+      "props": { "gap": 3 },
+      "children": [
+        "activity-1",
+        "activity-sep-1",
+        "activity-2",
+        "activity-sep-2",
+        "activity-3",
+        "activity-sep-3",
+        "activity-4",
+        "activity-sep-4",
+        "activity-5"
+      ]
+    },
+    "activity-1": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["activity-1-avatar", "activity-1-text"]
+    },
+    "activity-1-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "JD", "size": "sm" }
+    },
+    "activity-1-text": {
+      "type": "Text",
+      "props": {
+        "content": "Jane Doe created a new project",
+        "variant": "small"
+      }
+    },
+    "activity-sep-1": { "type": "Separator", "props": {} },
+    "activity-2": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["activity-2-avatar", "activity-2-text"]
+    },
+    "activity-2-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "AS", "size": "sm" }
+    },
+    "activity-2-text": {
+      "type": "Text",
+      "props": {
+        "content": "Alex Smith deployed to production",
+        "variant": "small"
+      }
+    },
+    "activity-sep-2": { "type": "Separator", "props": {} },
+    "activity-3": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["activity-3-avatar", "activity-3-text"]
+    },
+    "activity-3-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "MR", "size": "sm" }
+    },
+    "activity-3-text": {
+      "type": "Text",
+      "props": {
+        "content": "Maria Rodriguez updated settings",
+        "variant": "small"
+      }
+    },
+    "activity-sep-3": { "type": "Separator", "props": {} },
+    "activity-4": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["activity-4-avatar", "activity-4-text"]
+    },
+    "activity-4-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "TW", "size": "sm" }
+    },
+    "activity-4-text": {
+      "type": "Text",
+      "props": {
+        "content": "Tom Wilson merged pull request #42",
+        "variant": "small"
+      }
+    },
+    "activity-sep-4": { "type": "Separator", "props": {} },
+    "activity-5": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["activity-5-avatar", "activity-5-text"]
+    },
+    "activity-5-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "LK", "size": "sm" }
+    },
+    "activity-5-text": {
+      "type": "Text",
+      "props": {
+        "content": "Lisa Kim added new team member",
+        "variant": "small"
+      }
+    },
+
+    "team-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "md" },
+      "children": ["team-card"]
+    },
+    "team-card": {
+      "type": "Card",
+      "props": { "title": "Quick Actions" },
+      "children": ["quick-actions-row"]
+    },
+    "quick-actions-row": {
+      "type": "Row",
+      "props": { "gap": 3, "wrap": true },
+      "children": ["qa-invite", "qa-report", "qa-settings", "qa-help"]
+    },
+    "qa-invite": {
+      "type": "Button",
+      "props": { "label": "Invite Team", "variant": "outline" }
+    },
+    "qa-report": {
+      "type": "Button",
+      "props": { "label": "Generate Report", "variant": "outline" }
+    },
+    "qa-settings": {
+      "type": "Button",
+      "props": { "label": "Settings", "variant": "outline" }
+    },
+    "qa-help": {
+      "type": "Button",
+      "props": { "label": "Help Center", "variant": "outline" }
+    }
+  }
+}

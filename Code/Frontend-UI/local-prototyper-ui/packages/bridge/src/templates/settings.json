@@ -1,0 +1,214 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": [
+        "header-section",
+        "profile-section",
+        "notifications-section",
+        "appearance-section",
+        "danger-section"
+      ]
+    },
+
+    "header-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "md" },
+      "children": ["header-stack"]
+    },
+    "header-stack": {
+      "type": "Stack",
+      "props": { "gap": 1 },
+      "children": ["header-heading", "header-text"]
+    },
+    "header-heading": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Settings" }
+    },
+    "header-text": {
+      "type": "Text",
+      "props": {
+        "content": "Manage your account settings and preferences.",
+        "variant": "muted"
+      }
+    },
+
+    "profile-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "lg" },
+      "children": ["profile-card"]
+    },
+    "profile-card": {
+      "type": "Card",
+      "props": { "title": "Profile" },
+      "children": ["profile-stack"]
+    },
+    "profile-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "profile-avatar-row",
+        "profile-name",
+        "profile-email",
+        "profile-bio",
+        "profile-save"
+      ]
+    },
+    "profile-avatar-row": {
+      "type": "Row",
+      "props": { "gap": 4 },
+      "children": ["profile-avatar", "profile-upload-btn"]
+    },
+    "profile-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "JD", "size": "lg" }
+    },
+    "profile-upload-btn": {
+      "type": "Button",
+      "props": { "label": "Change Avatar", "variant": "outline", "size": "sm" }
+    },
+    "profile-name": {
+      "type": "Input",
+      "props": { "label": "Full Name", "placeholder": "John Doe" }
+    },
+    "profile-email": {
+      "type": "Input",
+      "props": { "label": "Email", "placeholder": "john@example.com" }
+    },
+    "profile-bio": {
+      "type": "Textarea",
+      "props": { "label": "Bio", "placeholder": "Tell us about yourself..." }
+    },
+    "profile-save": { "type": "Button", "props": { "label": "Save Changes" } },
+
+    "notifications-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "lg" },
+      "children": ["notifications-card"]
+    },
+    "notifications-card": {
+      "type": "Card",
+      "props": { "title": "Notifications" },
+      "children": ["notif-stack"]
+    },
+    "notif-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "notif-email",
+        "notif-push",
+        "notif-marketing",
+        "notif-updates"
+      ]
+    },
+    "notif-email": {
+      "type": "Switch",
+      "props": { "label": "Email Notifications", "checked": true }
+    },
+    "notif-push": {
+      "type": "Switch",
+      "props": { "label": "Push Notifications", "checked": true }
+    },
+    "notif-marketing": {
+      "type": "Switch",
+      "props": { "label": "Marketing Emails" }
+    },
+    "notif-updates": {
+      "type": "Switch",
+      "props": { "label": "Weekly Digest" }
+    },
+
+    "appearance-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "lg" },
+      "children": ["appearance-card"]
+    },
+    "appearance-card": {
+      "type": "Card",
+      "props": { "title": "Appearance" },
+      "children": ["appearance-stack"]
+    },
+    "appearance-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": [
+        "appearance-theme",
+        "appearance-font-size",
+        "appearance-language"
+      ]
+    },
+    "appearance-theme": {
+      "type": "Tabs",
+      "props": {
+        "tabs": [
+          { "label": "Light", "value": "light" },
+          { "label": "Dark", "value": "dark" },
+          { "label": "System", "value": "system" }
+        ],
+        "value": "system"
+      }
+    },
+    "appearance-font-size": {
+      "type": "Slider",
+      "props": {
+        "label": "Font Size",
+        "min": 12,
+        "max": 24,
+        "value": 16,
+        "step": 1
+      }
+    },
+    "appearance-language": {
+      "type": "Select",
+      "props": {
+        "label": "Language",
+        "placeholder": "Select language",
+        "options": [
+          { "label": "English", "value": "en" },
+          { "label": "Spanish", "value": "es" },
+          { "label": "French", "value": "fr" },
+          { "label": "German", "value": "de" }
+        ]
+      }
+    },
+
+    "danger-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "lg" },
+      "children": ["danger-card"]
+    },
+    "danger-card": {
+      "type": "Card",
+      "props": { "title": "Danger Zone" },
+      "children": ["danger-stack"]
+    },
+    "danger-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": ["danger-alert", "danger-buttons"]
+    },
+    "danger-alert": {
+      "type": "Alert",
+      "props": {
+        "variant": "destructive",
+        "title": "Warning",
+        "description": "These actions are irreversible. Please proceed with caution."
+      }
+    },
+    "danger-buttons": {
+      "type": "Row",
+      "props": { "gap": 3 },
+      "children": ["danger-export", "danger-delete"]
+    },
+    "danger-export": {
+      "type": "Button",
+      "props": { "label": "Export Data", "variant": "outline" }
+    },
+    "danger-delete": {
+      "type": "Button",
+      "props": { "label": "Delete Account", "variant": "destructive" }
+    }
+  }
+}

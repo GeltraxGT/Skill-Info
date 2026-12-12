@@ -1,0 +1,155 @@
+{
+  "root": "page",
+  "elements": {
+    "page": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": ["hero-section", "content-section", "related-section"]
+    },
+
+    "hero-section": {
+      "type": "Section",
+      "props": { "background": "surface", "padding": "xl" },
+      "children": ["hero-stack"]
+    },
+    "hero-stack": {
+      "type": "Stack",
+      "props": { "gap": 4, "align": "center" },
+      "children": ["hero-badge", "hero-title", "hero-subtitle", "hero-author"]
+    },
+    "hero-badge": {
+      "type": "Badge",
+      "props": { "text": "Engineering", "variant": "secondary" }
+    },
+    "hero-title": {
+      "type": "Heading",
+      "props": { "level": 1, "text": "Building a Design System That Scales" }
+    },
+    "hero-subtitle": {
+      "type": "Text",
+      "props": {
+        "content": "How we built a component library that serves 50+ teams and handles millions of renders per day.",
+        "variant": "muted"
+      }
+    },
+    "hero-author": {
+      "type": "Row",
+      "props": { "gap": 3, "justify": "center" },
+      "children": ["author-avatar", "author-info"]
+    },
+    "author-avatar": {
+      "type": "Avatar",
+      "props": { "fallback": "SR", "size": "sm" }
+    },
+    "author-info": {
+      "type": "Stack",
+      "props": { "gap": 0 },
+      "children": ["author-name", "author-date"]
+    },
+    "author-name": {
+      "type": "Text",
+      "props": { "content": "Sarah Rodriguez", "variant": "small" }
+    },
+    "author-date": {
+      "type": "Text",
+      "props": {
+        "content": "March 15, 2026 \u00b7 8 min read",
+        "variant": "muted"
+      }
+    },
+
+    "content-section": {
+      "type": "Section",
+      "props": { "background": "none", "padding": "xl" },
+      "children": ["content-stack"]
+    },
+    "content-stack": {
+      "type": "Stack",
+      "props": { "gap": 5 },
+      "children": [
+        "para-1",
+        "heading-2",
+        "para-2",
+        "para-3",
+        "heading-3",
+        "para-4",
+        "para-5"
+      ]
+    },
+    "para-1": {
+      "type": "Text",
+      "props": {
+        "content": "When we started building our design system three years ago, we had no idea it would grow to support over 50 teams across the organization. What began as a small collection of shared React components has evolved into a comprehensive platform that handles theming, accessibility, and real-time collaboration."
+      }
+    },
+    "heading-2": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "The Problem" }
+    },
+    "para-2": {
+      "type": "Text",
+      "props": {
+        "content": "Every team was building their own components from scratch. Button styles varied across products, forms behaved differently, and onboarding new developers meant teaching them each team's unique patterns. We needed a unified approach."
+      }
+    },
+    "para-3": {
+      "type": "Text",
+      "props": {
+        "content": "The challenge wasn't just technical \u2014 it was organizational. We needed buy-in from designers, product managers, and engineers across dozens of teams, each with their own priorities and timelines."
+      }
+    },
+    "heading-3": {
+      "type": "Heading",
+      "props": { "level": 2, "text": "Our Approach" }
+    },
+    "para-4": {
+      "type": "Text",
+      "props": {
+        "content": "We adopted a composable architecture using headless UI primitives. This gave teams the flexibility to customize appearance while maintaining consistent behavior and accessibility. The copy-paste distribution model means teams own their code and can adapt components to their specific needs."
+      }
+    },
+    "para-5": {
+      "type": "Text",
+      "props": {
+        "content": "The key insight was that design tokens \u2014 not components \u2014 should be the primary unit of consistency. When teams share the same color palette, spacing scale, and typography, their interfaces naturally feel cohesive even when the specific component implementations differ."
+      }
+    },
+
+    "related-section": {
+      "type": "Section",
+      "props": { "background": "surface-secondary", "padding": "lg" },
+      "children": ["related-stack"]
+    },
+    "related-stack": {
+      "type": "Stack",
+      "props": { "gap": 4 },
+      "children": ["related-heading", "related-sep", "related-grid"]
+    },
+    "related-heading": {
+      "type": "Heading",
+      "props": { "level": 3, "text": "Related Posts" }
+    },
+    "related-sep": { "type": "Separator", "props": {} },
+    "related-grid": {
+      "type": "Columns",
+      "props": { "count": 2, "collapse": "md" },
+      "children": ["related-1", "related-2"]
+    },
+    "related-1": {
+      "type": "Card",
+      "props": {
+        "icon": "palette",
+        "title": "Designing with Tokens",
+        "description": "A deep dive into our OKLCH-based color system and how it enables accessible theming."
+      }
+    },
+    "related-2": {
+      "type": "Card",
+      "props": {
+        "icon": "code",
+        "title": "Component API Patterns",
+        "description": "Lessons learned from building composable, forward-compatible component interfaces."
+      }
+    }
+  }
+}
