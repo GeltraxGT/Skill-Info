@@ -1,0 +1,24 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/SKILL.md
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/references/recovered-068f0fe3a6950ce1.md
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/references/recovered-692c9cbbd809e54d.md
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/references/recovered-c4f1040f06ee9ba2.md
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/references/recovered-d2b6acabe1279299.md
+  - inventory revision 67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: No change in task outcomes and zero adoption attempts of the retired name over the window; nothing that referenced real guidance breaks.
+    window_days: 14
+  rationale: 'The recovered-skill-notes entry holds no guidance: its SKILL.md is the boilerplate stub and its references/ folder contains only stale self-improvement run projections (six files, each recording ''No skill/tool surface changed in this run''). Nothing useful is lost by retiring it; it leaves active discovery and stays on disk.'
+  review_after: 2026-10-29T08:45:52.429976+00:00
+  reviewed_at: 2026-10-15T08:45:52.429976+00:00
+  run_id: sirun_0ba21e3b45e7405f88c60c27970a8520

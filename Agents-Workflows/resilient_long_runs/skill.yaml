@@ -1,0 +1,22 @@
+name: resilient_long_runs
+title: Resilient Long Runs
+description: Run long background work in checkpointed, resumable passes that survive VM replacements, hangs, and restarts. Use for any job that runs longer than a few minutes or in the background.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-c7323e47-7ded-45e8-ab83-56f4f85e5e80
+  - /home/hatch/workspace/custom-skills/resilient_long_runs/SKILL.md
+  - inventory revision 728ca8b74b25aeb859debe1f84a86ba026e89717d731376f56cd1375438b70ee
+  - message:assistant-msg-7d89a639-0000-0000-0000-000000000000
+  measurement:
+    proxy_metric_id: background_terminal_failure_rate
+    success_criterion: Over 30 days, background runs that perform an external push, upload, or post verify the remote state before reporting success, with zero false-success reports of the Uniminute screen 3 class and a terminal failure rate at or below the pre-install baseline.
+    window_days: 30
+  needs_review: false
+  rationale: 'The Uniminute screen 3 push was reported as running and then corrected the next morning: screen 3 never landed on GitHub, remote main was still 552e24f, no newer commit existed, no push process was running, and the push log was gone, while local HEAD 720bc20 was clean and tests re-ran green (message:assistant-msg-c7323e47-7ded-45e8-ab83-56f4f85e5e80). The current resilient_long_runs skill teaches checkpointing, checking artifacts before rerunning, and sizing timeouts, but it never requires verifying an external side effect against its remote source before reporting success. A local commit, a started background process, or a log line was treated as proof a push landed. This update adds that verification step to the Check before you rerun section and reformats the skill to the current template without changing its other methods. The 46 terminal tool failures in this window carry no detail or transcripts that map to a different skill gap, cron runs show 0 failures, and the deterministic handoff-suppression candidates are objective-loop policy outside managed documents. local_prototyper_ui and local_skills already carry the motion_design hand-off fix on disk, and local_pstack and local_apple_design_skill were read in full and are substantive and sound, so they are kept as-is.'
+  review_after: 2027-01-03T09:33:09.217056+00:00
+  reviewed_at: 2026-12-04T09:33:09.217056+00:00
+  run_id: sirun_7e95e260faa54af49b9c8bf52b2d45a1
