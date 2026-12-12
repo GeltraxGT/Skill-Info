@@ -1,0 +1,331 @@
+{
+ "slug": "manrope",
+ "name": "Manrope",
+ "category": "Sans",
+ "version": "4.505",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Mikhail Sharanda"
+ ],
+ "publisher": null,
+ "tags": [
+  "Logos",
+  "Websites",
+  "Banners",
+  "Apps"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 800.0,
+   "range_default": 440.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6FMCFO2OGKF5WEBTIRAJRSX344NSB736/HZD2F4FXWIBN6J5L4FH2BPMJMYBTC2VH/RWPFVZ7H4RWAMIX3HY4ESC4JLMABLYP3"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/R46SR2KWPHAT6QKQ5J22GMKGX57ZRVAR/Z5WLPW3IGEZJHN5HBLPCBJIK6QBBSHX6/2W7RU2QRQHEAEGUDZDHBPHR6WI27JNIQ"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2TYFCBHUANEXS6QGR5EQDUNAFH6LSWM3/AYNOU3VEA4LRTDNKJQUFNVNUTYSGOUOP/UXO4O7K2G3HI3D2VKD7UXVJVJD26P4BQ"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BNWG6MUI4RTC6WEND2VPDH4MHMIVU3XZ/R5YXY5FMVG6PXU36GNEEA24MIPMEPGSM/CIM4KQCLZSMMLWPVH25IDDSTY4ENPHEY"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6U2SGH566NSNERG6RGEV3DSNEK7DL2RF/JRDYRKMSAW2H35IWEQIPL67HAJQ35MG5/JNU3GNMUBPWW6V6JTED3S27XL5HN7NM5"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NGBUP45ES3F7RD5XGKPEDJ6QEPO4TMOK/EXDVWJ2EDDVVV65UENMX33EDDYBX6OF7/6P4FPMFQH7CCC7RZ4UU4NKSGJ2RLF7V5"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7EWHG4AMROQSXDCQTDPGBVASATB7CED2/TJSQTK5FHJ2MYKML5IXF2G6YTGFJLTYL/K4ZMLVLHYIFVTTTWGVOTVGOFUUX7NVGI"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/6KNUAYMK3PTPQA22366IWF5JUVT35NZ3/E4CLT6PE4W64IV56BHAWFRZFLHPZIXFF/DEPNXL2T77QGX4DXZAN3G53TXHO2JEFP"
+  }
+ ],
+ "description": "<div>Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.<br><a href=\"http://manropefont.com/\">http://manropefont.com/</a><br><br></div><div>Manrope is licensed under the SIL Open Font License.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=manrope@1,200,300,400,500,600,700,800&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/manrope",
+ "page_url": "https://www.fontshare.com/fonts/manrope",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/manrope/",
+ "zip_size": 1917174,
+ "formats": {
+  "css": 1,
+  "eot": 8,
+  "md": 1,
+  "otf": 7,
+  "ttf": 9,
+  "txt": 1,
+  "woff": 8,
+  "woff2": 8
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Manrope-Variable.ttf",
+   "size": 195440,
+   "sha256": "226969f8a20c8000469e1e3b76eedd5f96f3b7811ce08bc67f042006605fa94c"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-ExtraBold.otf",
+   "size": 61996,
+   "sha256": "5b701ca84383df392c293ad2ba2b8b8b43eecd37aecfb7ab2f381443b8e0e5ca"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-Bold.otf",
+   "size": 65460,
+   "sha256": "c7ddc2030fd2987441a5b27fe9f3d3f1d58d7f92c1027f29f0d0d7910017d472"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-SemiBold.otf",
+   "size": 73100,
+   "sha256": "6344ed3acb63cac31addb759f6bb7794c1ecce3d5079439fc06385ac23e6151f"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-Medium.otf",
+   "size": 63632,
+   "sha256": "133db35becc2eadd2ef08280d69ef3800cf95b4955052502687caec5960fd247"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-Regular.otf",
+   "size": 72192,
+   "sha256": "d14246d7823afb440fdbb3c4eb783bc0cb7eeff13ec491bf7e5d7df0b7675330"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-Light.otf",
+   "size": 71736,
+   "sha256": "aec5c12b71019ded8e91642778d45ca0b4c01759ffb365a615b7023a2f53220f"
+  },
+  {
+   "path": "Fonts/OTF/Manrope-ExtraLight.otf",
+   "size": 61672,
+   "sha256": "153a04764ddb29d044306f5342b42df504e301f55f5102ac808b8be30210ec78"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Variable.eot",
+   "size": 195668,
+   "sha256": "147de171f123f887e9611292487668fd0c89be4beaf4233d71feafcd51cb488c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Variable.woff2",
+   "size": 55308,
+   "sha256": "5ae62fba7155c2ffe94b9f9d107727a30d6bc67401c82f34114100ba95c4bc93"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Variable.woff",
+   "size": 45108,
+   "sha256": "c321d46e279adaf8761986a405679c6e2ae67bbc7ff88dde135f2aa9f6b4e0cf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Variable.ttf",
+   "size": 195440,
+   "sha256": "226969f8a20c8000469e1e3b76eedd5f96f3b7811ce08bc67f042006605fa94c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraBold.eot",
+   "size": 62204,
+   "sha256": "c5aba2c1d5588138ae22d5d0b75b3c6e6e0a7c1ad75da89230dd6503c12f3888"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraBold.woff2",
+   "size": 32100,
+   "sha256": "14b29d495c760e514017762e577f587271848dd04cf24481c1993189b8b4e9df"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraBold.woff",
+   "size": 38664,
+   "sha256": "87d903998046f4cf2fdfa1d1922d59477760e8b54e529abbb7ea6a4dfc294014"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraBold.ttf",
+   "size": 130224,
+   "sha256": "e1bd1bb06d0c3abc8cb3f67dc212e8990ebaea0fa596d660e3430390f17f09e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Bold.eot",
+   "size": 65632,
+   "sha256": "97f6f9d195c7c5dd185e99da9a4249123354de0705e2efab46328531ab6b9fea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Bold.woff2",
+   "size": 34700,
+   "sha256": "8e2d555def814be8a38d3ad6e20788ac29c1269bca7a52bf7ad642db6e7e7bac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Bold.woff",
+   "size": 41084,
+   "sha256": "e63a818743e9afddd10a3915c96d7db7ffcb064d9ed181aa32aa91a628c5a525"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Bold.ttf",
+   "size": 128968,
+   "sha256": "95150446dac89cbada0bc468590d107f1c7de02c3978e90931955cdc4513e229"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-SemiBold.eot",
+   "size": 73326,
+   "sha256": "13246428adb5bf598e3e69764167297e6c42149f81de855aa46da30ed43b8fa3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-SemiBold.woff2",
+   "size": 40016,
+   "sha256": "d613d26474d698e408ed141cdb29fc83a411c4090fa9c9c8b0fea60dcf287d89"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-SemiBold.woff",
+   "size": 45516,
+   "sha256": "b93832a56085575cd24b72f4c37454a9689b6a81475a2a73ab82acb133c7c030"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-SemiBold.ttf",
+   "size": 120188,
+   "sha256": "bc2d2e84b91e887a20215467b84bd2091fe05ac0c6695e87c09297c313cb95de"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Medium.eot",
+   "size": 63828,
+   "sha256": "022baa460832db0c54aa2f62b5222e599634ff77969ff022e6db72a9c2eb4d06"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Medium.woff2",
+   "size": 33236,
+   "sha256": "5d4c24c4cb3195edf25cad9e1ffcc8e2c0d2321edfa09e730a80eb1858679d13"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Medium.woff",
+   "size": 39692,
+   "sha256": "54becaf6017e035d2b8b1e5965191ac68e61d4386b1734102255077744382af7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Medium.ttf",
+   "size": 128644,
+   "sha256": "0c71d9bfc2a9d085e1efc28e334d18f0233a5ba6c3b17adc9aa82afecb22d5fe"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Regular.eot",
+   "size": 72398,
+   "sha256": "eb94012c3597b04b0374bbf991f61a396956c2f5b1697355de9e87659f3fc6fa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Regular.woff2",
+   "size": 39712,
+   "sha256": "7872689e81538e1adc361c614a5e8c20a8b7165a65a91d45e5f410d743c25b4e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Regular.woff",
+   "size": 45264,
+   "sha256": "bb2e7cc900dd96ce41213a71e9c48bd5ef924cc7495e5d3374603dfccd249904"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Regular.ttf",
+   "size": 120372,
+   "sha256": "98f3830d6ebdd2f569053a6edce57471be037adda12a4f268f11bb58488336c8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Light.eot",
+   "size": 71950,
+   "sha256": "8af9da095c03de7237c600a0d0cc346d6c8b7a52f22c6cef6a1be80c4cae2048"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Light.woff2",
+   "size": 39672,
+   "sha256": "23e9033ebf39b25045aaf21057a5d6b46cd0c87641e82d64bfc16fce97a0c329"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Light.woff",
+   "size": 44916,
+   "sha256": "d7f28028ffebc548cb5db8f35f63ab534d9efdd0b23add041fcf38135fc26de5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-Light.ttf",
+   "size": 120420,
+   "sha256": "8375e6b4df7bac998dba4e3485d3c84281022ce44f99a6d899ea58fb6401f9d0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraLight.eot",
+   "size": 61884,
+   "sha256": "a380e9269ddb168bb7684ba5990a52e3d1856e6e8d96a4649799df58e5d16be3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraLight.woff2",
+   "size": 32064,
+   "sha256": "18cac0c14b18d307c45fafbe337c07c8f32180cc395593677d6b955597b145ae"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraLight.woff",
+   "size": 38168,
+   "sha256": "ef678e08ef586b6beb2088fb65af79b758c6c25ae73149a8e97be451885b1ef9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Manrope-ExtraLight.ttf",
+   "size": 129248,
+   "sha256": "824865f0ddc13afda9d0509672b6e39c923c0f974ba8026b971204e5f1e8d573"
+  },
+  {
+   "path": "Fonts/WEB/css/manrope.css",
+   "size": 2892,
+   "sha256": "729a92b45e1a6b9190c1c8e568c21111c311bf40e1e4d1624535a4adc1addcc9"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 855,
+   "sha256": "4983ee8bd7b169aa50c3e8a6c10692ef172a0ab4941ffc410c169538bebb93c8"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4205,
+   "sha256": "cd0d7f582184eb5f265b6b9bbe2b84c80458d97cb4b13ee45a91c2da4d12204a"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/manrope/"
+}
