@@ -18,7 +18,11 @@ files, and symlinks, and it secret-scans copied text files, excluding and
 reporting any file with a real-looking secret (values are never printed).
 
 Idempotent: re-running cleans only the generated category directories and
-rebuilds them. docs/, notes/ and scripts/ are never deleted.
+rebuilds them. docs/, notes/, scripts/ and Components/ are never deleted.
+Components/ holds the Motion Brew component library (pulled by
+scripts/pull-motion-brew.py into docs/components-manifest.json); when that
+manifest exists, know.md and README.md include its Components section and
+counts, so regeneration never drops them.
 
 Usage: python3 scripts/build-library.py [--dry-run]
 """
@@ -743,9 +747,27 @@ def main():
     os.makedirs(os.path.join(OUT, "docs"), exist_ok=True)
     with open(os.path.join(OUT, "docs/manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
-    write_know(entries, system, summary)
-    write_readme(entries, summary)
+    components = load_components()
+    if components:
+        print(f"components: {components['total']} from "
+              "docs/components-manifest.json")
+    write_know(entries, system, summary, components)
+    write_readme(entries, summary, components)
     print("wrote docs/manifest.json, know.md, README.md")
+
+
+def load_components():
+    """Motion Brew components manifest, if the pull script has run."""
+    path = os.path.join(OUT, "docs", "components-manifest.json")
+    if not os.path.exists(path):
+        return None
+    try:
+        data = json.load(open(path))
+    except (OSError, ValueError):
+        return None
+    if not data.get("components"):
+        return None
+    return data
 
 
 def fmt_size(n):
@@ -756,7 +778,7 @@ def fmt_size(n):
     return f"{n} B"
 
 
-def write_know(entries, system, summary):
+def write_know(entries, system, summary, components=None):
     by_cat = defaultdict(list)
     for e in entries:
         by_cat[e["category"]].append(e)
@@ -811,6 +833,12 @@ def write_know(entries, system, summary):
         out.append(f"| [{cat}](#{cat.lower().replace('/', '').replace(' ', '-')}) "
                    f"| {summary['categories'][cat]} | {blurb[cat]} |")
     out.append("")
+    if components:
+        out.append(
+            f"Plus **{components['total']} Motion Brew React components** "
+            "under `Components/` (Cards, Forms, Navigation, Buttons, "
+            "Charts, Text, Galleries, Backgrounds, Feedback), listed in "
+            "the Components section near the end of this file.\n")
     out.append(
         "Cross-tags under a skill name list other categories it also fits; "
         "the folder shown is its one primary home. *Source* is where the "
@@ -865,6 +893,48 @@ def write_know(entries, system, summary):
                         + ", ".join(sorted(set(e["nested"]))[:12]))
             out.append(src + "\n")
 
+    if components:
+        comp_cats = components.get("categories", {})
+        out.append(f"## Components: Motion Brew "
+                   f"({components['total']} components)\n")
+        out.append(
+            "Animated React components from "
+            "[Motion Brew](https://motion-brew.com), pulled "
+            f"{components.get('fetched', '')} through its public MCP server "
+            "and arranged under `Components/` by category. Each component "
+            "is one self-contained `.tsx` file (animated icons and the "
+            "`cn()` helper inside) with a README (props, usage, packages) "
+            "and `metadata.json` beside it. Needs React 18 or 19 and "
+            "Tailwind CSS v4, plus the npm packages listed per component. "
+            "MIT License, © Md Eftakher; see "
+            "`Components/LICENSE-Motion-Brew.md` and the index in "
+            "`Components/README.md`. Refresh with "
+            "`python3 scripts/pull-motion-brew.py`.\n")
+        out.append("| Category | Components |")
+        out.append("|---|---:|")
+        for cat, count in comp_cats.items():
+            out.append(f"| Components/{cat} | {count} |")
+        out.append("")
+        by_comp_cat = defaultdict(list)
+        for comp in components["components"]:
+            by_comp_cat[comp["category"]].append(comp)
+        for cat in comp_cats:
+            items = sorted(by_comp_cat.get(cat, []),
+                           key=lambda c: c["slug"])
+            out.append(f"### Components/{cat} ({len(items)} components)\n")
+            out.append("| Component | Path | Engine | Dependencies | "
+                       "What it does |")
+            out.append("|---|---|---|---|---|")
+            for comp in items:
+                blurb = clean_md(comp.get("blurb") or
+                                 comp.get("description", ""), 300)
+                blurb = blurb.replace("|", "\\|")
+                deps = ", ".join(comp.get("npm_packages", [])) or "—"
+                out.append(
+                    f"| {comp['name']} | `{comp['path']}/` | "
+                    f"{comp.get('engine', '')} | {deps} | {blurb} |")
+            out.append("")
+
     out.append("## Appendix: Muse system skills (not in this repo)\n")
     out.append(
         f"These {len(system)} skills are built into Muse and are listed "
@@ -879,7 +949,7 @@ def write_know(entries, system, summary):
         fh.write("\n".join(out))
 
 
-def write_readme(entries, summary):
+def write_readme(entries, summary, components=None):
     by_cat = Counter(e["category"] for e in entries)
     lines = []
     lines.append("# Skill-Info\n")
@@ -891,6 +961,15 @@ def write_readme(entries, summary):
         "the ECC reference collection, deduped to one canonical copy per "
         "skill. Each skill folder is self-contained: copy it into your "
         "agent's skills directory and it works as-is.\n")
+    if components:
+        comp_cats = components.get("categories", {})
+        cat_line = ", ".join(f"{c} {n}" for c, n in comp_cats.items())
+        lines.append(
+            f"Plus **{components['total']} animated React components** "
+            "from [Motion Brew](https://motion-brew.com) under "
+            f"`Components/` ({cat_line}), each one self-contained `.tsx` "
+            "file with props, usage and packages in its README. Index: "
+            "[Components/README.md](Components/README.md).\n")
     lines.append("📖 **[know.md](know.md)** describes every skill: what it "
                  "does, how it works, what it contains, and where it came "
                  "from. Machine-readable inventory: "
@@ -903,7 +982,7 @@ def write_readme(entries, summary):
         "# just the folders you want (sparse checkout)\n"
         "git clone --filter=blob:none --sparse https://github.com/GeltraxGT/Skill-Info.git\n"
         "cd Skill-Info\n"
-        "git sparse-checkout set Code/Frontend-UI Video Animations\n"
+        "git sparse-checkout set Code/Frontend-UI Video Animations Components\n"
         "```\n\n"
         "Or use GitHub's *Code → Download ZIP* for the whole library.\n")
     lines.append("## Structure\n")
@@ -929,8 +1008,16 @@ def write_readme(entries, summary):
         if lines[i].startswith("└──"):
             lines[i] = "├──" + lines[i][3:]
             break
-    lines.append("├── know.md          every skill explained")
-    lines.append("├── docs/manifest.json")
+    if components:
+        comp_cats = components.get("categories", {})
+        lines.append(f"├── Components/     Motion Brew React components "
+                     f"({components['total']})")
+        comp_items = list(comp_cats.items())
+        for idx, (cat, count) in enumerate(comp_items):
+            branch = "└──" if idx == len(comp_items) - 1 else "├──"
+            lines.append(f"│   {branch} {cat}/  ({count} components)")
+    lines.append("├── know.md          every skill + component explained")
+    lines.append("├── docs/manifest.json + docs/components-manifest.json")
     lines.append("└── scripts/         build + push tooling")
     lines.append("```\n")
     lines.append("## Notes\n")
@@ -947,6 +1034,13 @@ def write_readme(entries, summary):
         "- Regenerate the library with `python3 scripts/build-library.py` "
         "(categorization overrides live in "
         "`scripts/category-overrides.json`).\n")
+    if components:
+        lines.append(
+            "- **Motion Brew components** are MIT licensed "
+            "(© Md Eftakher); see `Components/LICENSE-Motion-Brew.md`. "
+            "They need React 18 or 19 and Tailwind CSS v4. Refresh them "
+            "with `python3 scripts/pull-motion-brew.py`, then re-run "
+            "`python3 scripts/build-library.py`.\n")
     with open(os.path.join(OUT, "README.md"), "w") as fh:
         fh.write("\n".join(lines))
 
