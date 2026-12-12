@@ -1,0 +1,20 @@
+{
+ "slug": "pill-tabs",
+ "name": "PillTabs",
+ "category": "Navigation",
+ "path": "Components/Motion-Brew/Navigation/pill-tabs",
+ "blurb": "Tabs on a tinted track with a white pill that slides to the active tab.",
+ "description": "Tabs on a tinted track with a white pill that slides to the active tab. It moves like a rubber band: the leading edge darts ahead, the trailing edge holds back and then follows on a looser spring, so the pill stretches long and thins, then settles with just a hint of give. A horizontal motion blur, scaled by its speed, smears it mid-travel and clears at rest. The rounded ends never distort, because the pill is two caps and a flat middle that scales.",
+ "trigger": "press. It is an ARIA tab list: Arrow keys, Home and End move between tabs with roving focus. Reduced motion jumps the pill with no stretch or blur.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/pill-tabs",
+ "fetched": "2026-12-12",
+ "source_bytes": 10107,
+ "license": "MIT (Md Eftakher)"
+}

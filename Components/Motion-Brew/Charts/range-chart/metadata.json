@@ -1,0 +1,21 @@
+{
+ "slug": "range-chart",
+ "name": "RangeChart",
+ "category": "Charts",
+ "path": "Components/Motion-Brew/Charts/range-chart",
+ "blurb": "A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line.",
+ "description": "A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line. A 7D, 15D or 30D switch picks how many days to show; the bars slim down or widen to fit and grow back in, and the labels change from weekdays to dates. When the card scrolls into view it rises and the pills grow out from the average one after another. Hover a day and its pills widen with white dots at their ends while the other days fade; the big range in the header rolls to that day like an odometer, the caption names it, and the Lowest, Average and Peak tiles roll to match. Move away and it all rolls back. The Full stats button slides its arrow through on hover.",
+ "trigger": "hover (plus press, keys and in view). Each day is a labelled button, so Tab and the Left and Right keys step through them, and the header is announced politely. Reduced motion keeps the states without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/range-chart",
+ "fetched": "2026-12-12",
+ "source_bytes": 20529,
+ "license": "MIT (Md Eftakher)"
+}

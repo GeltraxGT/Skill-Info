@@ -1,0 +1,20 @@
+{
+ "slug": "sidebar-nav",
+ "name": "SidebarNav",
+ "category": "Navigation",
+ "path": "Components/Motion-Brew/Navigation/sidebar-nav",
+ "blurb": "A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only.",
+ "description": "A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only. The card glides to its new width while the icons hold still on their own line: labels blur out on the way in and come back one after another on the way out, section titles shrink to short hairlines, and count badges become dots on their icons. On the slim rail one dark tooltip slides from row to row under the pointer. The fold button glides from the end of the brand row to just under the logo, so it stays in reach on the slim rail, and the logo's pinwheel turns a quarter when you point at it. A soft gray pill glides to the chosen page while a lighter one follows the pointer, and every icon plays its own animation as its row is hovered. Groups open into a threaded list where a short ink tick slides to the chosen child.",
+ "trigger": "press and hover (plus keys and in view). Rows are buttons with `aria-current=\"page\"`, groups use `aria-expanded`, the fold button reports its state, and the arrow keys move through the rows. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/sidebar-nav",
+ "fetched": "2026-12-12",
+ "source_bytes": 111128,
+ "license": "MIT (Md Eftakher)"
+}

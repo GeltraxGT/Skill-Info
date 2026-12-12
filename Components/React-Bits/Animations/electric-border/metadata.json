@@ -1,0 +1,24 @@
+{
+  "slug": "electric-border",
+  "name": "ElectricBorder",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Wraps any element in crackling strands of current that surge near the cursor and leap off in sparks.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ElectricBorder-TS-TW",
+  "files": [
+    "ElectricBorder/ElectricBorder.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ElectricBorder-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/electric-border",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

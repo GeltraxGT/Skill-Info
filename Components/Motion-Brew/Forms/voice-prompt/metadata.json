@@ -1,0 +1,22 @@
+{
+ "slug": "voice-prompt",
+ "name": "VoicePrompt",
+ "category": "Forms",
+ "path": "Components/Motion-Brew/Forms/voice-prompt",
+ "blurb": "A composer for an AI assistant that you can talk to.",
+ "description": "A composer for an AI assistant that you can talk to. At rest a low tide of colour breathes along the bottom of the card. Press the mic and the card opens up while the tide rises: a soft glow that deepens from a lit crest to a dark core, with slow noise swirling through it and a thin light along the crest. The crest is shaped by your voice: a wide lobe swells with low tones, twin lobes with the middle and a fine ripple with the highs. Loud moments overdrive it: rows shear, strips tear and the colour channels split apart, like a signal pushed too hard. With microphone access it follows your real voice; without it, a made-up voice drives it. The words it hears arrive one by one at the top of the card, each sharpening out of a blur, in a two line window that works like a teleprompter: as you keep talking the text glides up and the oldest line fades away through the top. A faint shimmer runs round the card's outline in the glow colours. Press the mic again (now a check) to keep them, ready to send, or the cross to throw them away. A mode picker opens upward with a sliding highlight, and the send button wakes once there is text.",
+ "trigger": "press. Every control is a labelled button, Escape cancels listening, Enter sends and Shift and Enter make a new line. The heard words are announced politely. Reduced motion keeps every state but holds the glow still.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/voice-prompt",
+ "fetched": "2026-12-12",
+ "source_bytes": 60448,
+ "license": "MIT (Md Eftakher)"
+}

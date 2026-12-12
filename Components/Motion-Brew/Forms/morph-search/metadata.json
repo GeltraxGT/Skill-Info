@@ -1,0 +1,21 @@
+{
+ "slug": "morph-search",
+ "name": "MorphSearch",
+ "category": "Forms",
+ "path": "Components/Motion-Brew/Forms/morph-search",
+ "blurb": "A search pill that turns into a white card on focus.",
+ "description": "A search pill that turns into a white card on focus. Each typed letter rises out of a light blur while the real input stays underneath, so the caret, selection and paste behave normally. Matches grow the card and cascade in, re-flowing smoothly as the list narrows, with the matched part of each title marked by a soft highlighter tint. A query with no matches gets a small head-shake and a friendly empty state: a puzzled face that tilts its head while a question mark pops up beside it, a hint, and a Clear search button.",
+ "trigger": "focus, then type. It is an ARIA combobox: Arrow keys move a sliding highlight, Enter picks, Escape clears and then closes, and the result count is announced. Reduced motion drops the letter and list motion.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/morph-search",
+ "fetched": "2026-12-12",
+ "source_bytes": 25021,
+ "license": "MIT (Md Eftakher)"
+}

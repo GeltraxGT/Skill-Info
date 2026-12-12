@@ -1,0 +1,23 @@
+{
+ "slug": "payment-form",
+ "name": "PaymentForm",
+ "category": "Forms",
+ "path": "Components/Motion-Brew/Forms/payment-form",
+ "blurb": "A white card for adding a payment card.",
+ "description": "A white card for adding a payment card. Every field is a soft gray pill with a label that floats up on focus, and one ink focus ring glides from field to field as you move through the form; each field's icon gives the same quick pop and tilt when it takes focus. The card number groups itself as you type and the card network logo rolls in when the number is recognised. The expiry adds its own slash. Valid fields draw a light check; a field left wrong shakes once and rolls in a hint. A spring switch saves the card. The button stays muted until the form is complete, its lock shackle snapping shut when it is ready; a press runs a spinner, then the button turns green and draws a check. Then the whole card becomes a confirmation in the style of VerifyFlow: the green seal spins in, draws its check and bursts sparks, a pill shows the card's logo, last four and expiry, and Add another and Continue sit side by side. When the card scrolls into view, the title, fields, switch and button rise out of a soft blur one after another; Add another blurs the confirmation away and plays the same rise back into a fresh form with the cursor in the number field.",
+ "trigger": "type (plus focus and press). Fields use the standard card autocomplete names, errors are tied to their inputs, results are announced in a polite live region, and reduced motion swaps the movement for fades. Card numbers are checked for length and the Luhn checksum; real payments still need your provider's own validation.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/payment-form",
+ "fetched": "2026-12-12",
+ "source_bytes": 39925,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "glare-hover",
+  "name": "GlareHover",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A glossy light streak that sweeps across any element in the direction the cursor moves.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GlareHover-TS-TW",
+  "files": [
+    "GlareHover/GlareHover.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GlareHover-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/glare-hover",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

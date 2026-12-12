@@ -1,0 +1,21 @@
+{
+ "slug": "project-index",
+ "name": "ProjectIndex",
+ "category": "Galleries",
+ "path": "Components/Motion-Brew/Galleries/project-index",
+ "blurb": "An editorial project index: a numbered list of projects beside a large image panel.",
+ "description": "An editorial project index: a numbered list of projects beside a large image panel. Hover or select a project to bring its photograph into focus through a WebGL transition (Pixel, Grain, Gradient or Mirror), then open it with a single press. The active row gets a gliding highlight and an arrow that springs in, the panel's caption and title roll to match, and the photo leans gently with the pointer. Autoplay can cycle through the list.",
+ "trigger": "hover or press (plus keys, in view and an optional timeline). Arrow keys move through the list. Reduced motion swaps the photos with a quick fade, and without WebGL it cross fades plain images.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/project-index",
+ "fetched": "2026-12-12",
+ "source_bytes": 32464,
+ "license": "MIT (Md Eftakher)"
+}

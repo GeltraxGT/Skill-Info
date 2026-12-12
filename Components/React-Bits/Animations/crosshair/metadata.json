@@ -1,0 +1,24 @@
+{
+  "slug": "crosshair",
+  "name": "Crosshair",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Crosshair cursor with live coordinates that locks onto links and buttons and measures them.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Crosshair-TS-TW",
+  "files": [
+    "Crosshair/Crosshair.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Crosshair-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/crosshair",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

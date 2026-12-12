@@ -1,0 +1,20 @@
+{
+ "slug": "backspace-text",
+ "name": "BackspaceText",
+ "category": "Text",
+ "path": "Components/Motion-Brew/Text/backspace-text",
+ "blurb": "Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret.",
+ "description": "Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret. New letters pop in with a tiny rise.",
+ "trigger": "timeline, looping. Screen readers get the full list once. Reduced motion shows the first word, still.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/backspace-text",
+ "fetched": "2026-12-12",
+ "source_bytes": 3939,
+ "license": "MIT (Md Eftakher)"
+}

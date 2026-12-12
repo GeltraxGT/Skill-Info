@@ -1,0 +1,20 @@
+{
+ "slug": "liquid-tabs",
+ "name": "LiquidTabs",
+ "category": "Navigation",
+ "path": "Components/Motion-Brew/Navigation/liquid-tabs",
+ "blurb": "Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece.",
+ "description": "Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece. Choose another tab and the bump flows there like liquid: its leading edge shoots ahead on a quick spring while the trailing edge follows on a slower one, so the shape stretches into a long blob, its top sags and its curves widen, then it snaps back into a round tab under the new icon, whose animated icon plays. The content slides in from the side you moved toward through a blur while the panel eases to the new height. The demo is a profile settings screen: a profile with an avatar and a status picker, notification switches, security with your signed in devices that you can sign out, and usage with a rolling number and growing bars.",
+ "trigger": "press (plus hover, keys and in view). A real `role=\"tablist\"` with roving focus: the arrow keys, Home and End move between tabs, and the panel is labelled by its tab. Reduced motion jumps the bump and swaps content without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/liquid-tabs",
+ "fetched": "2026-12-12",
+ "source_bytes": 52646,
+ "license": "MIT (Md Eftakher)"
+}

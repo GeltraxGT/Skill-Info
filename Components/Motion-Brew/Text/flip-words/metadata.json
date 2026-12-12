@@ -1,0 +1,20 @@
+{
+ "slug": "flip-words",
+ "name": "FlipWords",
+ "category": "Text",
+ "path": "Components/Motion-Brew/Text/flip-words",
+ "blurb": "One word in a sentence flips to the next on a loop.",
+ "description": "One word in a sentence flips to the next on a loop. The outgoing word tips away while the incoming one flips up letter by letter in 3D, and the sentence reflows smoothly as the width changes.",
+ "trigger": "timeline, looping. Screen readers hear the whole list once. Reduced motion swaps words without motion.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/flip-words",
+ "fetched": "2026-12-12",
+ "source_bytes": 3781,
+ "license": "MIT (Md Eftakher)"
+}

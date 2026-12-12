@@ -1,0 +1,21 @@
+{
+ "slug": "calendar-agenda",
+ "name": "CalendarAgenda",
+ "category": "Charts",
+ "path": "Components/Motion-Brew/Charts/calendar-agenda",
+ "blurb": "A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar.",
+ "description": "A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar. Swipe a row left to mark it done: the row slides off a green Done waiting underneath; tap it or swipe far, and the title is struck through while confetti rises from across the row and floats up out of the card. Swiping a done row left offers Undo. Swipe a row right to delete it: the row slides off a red Delete underneath, and the rows below slide up to close the gap. Picking another day slides the selection pill across and swaps the list with a soft blur, and the header counts what is left.",
+ "trigger": "drag (plus press and keys). Rows are real list items: Enter or Space marks done, Delete or Backspace removes, and every change is announced politely. Reduced motion keeps every action but skips the travel and the confetti.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/calendar-agenda",
+ "fetched": "2026-12-12",
+ "source_bytes": 52410,
+ "license": "MIT (Md Eftakher)"
+}

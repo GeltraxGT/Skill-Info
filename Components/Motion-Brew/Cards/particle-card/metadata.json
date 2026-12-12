@@ -1,0 +1,21 @@
+{
+ "slug": "particle-card",
+ "name": "ParticleCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/particle-card",
+ "blurb": "A product feature card whose hero visual is made of particles.",
+ "description": "A product feature card whose hero visual is made of particles. Any SVG is sampled into a grid, and each cell is drawn as a mono glyph, a solid block or a thin scan dash. Rings spread out from the centre like a droplet on water and morph every region between those three looks while the shape turns. On first view the particles fly in and assemble. Move the cursor through it and the particles part like water, opening a clear pool with a dense, softly rippling rim that flows after you; click to drop a ripple that spreads outward. Reach sets the size of the pool and force how strongly it parts, and a film grain can be dialed over the whole card.",
+ "trigger": "hover (plus click, and once in view). The artwork is decorative and hidden from screen readers; the title, line and button stay real content. Drawing pauses while the card is off screen. Reduced motion draws one still, assembled frame.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/particle-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 24122,
+ "license": "MIT (Md Eftakher)"
+}

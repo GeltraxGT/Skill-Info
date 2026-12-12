@@ -1,0 +1,26 @@
+{
+  "slug": "dither-veil",
+  "name": "DitherVeil",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell.",
+  "dependencies": [
+    "ogl@^1.0.11"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "DitherVeil-TS-TW",
+  "files": [
+    "DitherVeil/DitherVeil.tsx"
+  ],
+  "source": "https://reactbits.dev/r/DitherVeil-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/dither-veil",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

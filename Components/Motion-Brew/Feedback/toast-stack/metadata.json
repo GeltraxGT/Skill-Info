@@ -1,0 +1,20 @@
+{
+ "slug": "toast-stack",
+ "name": "ToastStack",
+ "category": "Feedback",
+ "path": "Components/Motion-Brew/Feedback/toast-stack",
+ "blurb": "Notifications gathered in a neat stack in the middle of their container instead of a screen corner.",
+ "description": "Notifications gathered in a neat stack in the middle of their container instead of a screen corner. The newest sits in front and up to two older ones peek out behind it, smaller and quieter. A new toast rises in from below out of a blur and its icon plays (the check draws, the badge shakes, the bin lid lifts) while the rest step back. Hover or focus the stack and it fans open into a list, pausing every timer; leave and it folds back. Swipe a toast left or right and it tilts and fades with your finger, then flies off past a threshold or springs back; the close button works too. Timed toasts show a thin line that runs down along their foot. A row of pills below adds sample toasts, Undo on a delete brings back a Restored toast, and Clear all sweeps them away one after another.",
+ "trigger": "drag (plus hover and press). Each toast is a focusable status with a Dismiss button; Delete or Backspace dismisses a focused toast and Escape folds the stack. New toasts are announced politely. Reduced motion keeps the states without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/toast-stack",
+ "fetched": "2026-12-12",
+ "source_bytes": 47761,
+ "license": "MIT (Md Eftakher)"
+}

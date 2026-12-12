@@ -1,0 +1,21 @@
+{
+ "slug": "orbit-card",
+ "name": "OrbitCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/orbit-card",
+ "blurb": "A feature card for a community, a network or a user count.",
+ "description": "A feature card for a community, a network or a user count. Avatars and small app chips circle a center mark on three faint rings that turn at their own speeds, rising from the bottom of the card. Every few seconds someone joins: a spark leaves the center, lands on a member with a pop, a ripple spreads from the mark and the count in the title rolls up by one like an odometer. Hover slows the rings and pulls nearby people gently toward the cursor; hovering a person stops the rings and shows their name and role. Drag spins the whole system, and it keeps spinning with momentum when let go. The title, body and a gray ghost button rise out of a soft blur when the card scrolls into view.",
+ "trigger": "drag (plus hover and in view). The loop rests while the card is off screen. The rings are decorative; the title keeps an accessible label with the full count. Reduced motion shows a still system and a still count.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/orbit-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 26779,
+ "license": "MIT (Md Eftakher)"
+}

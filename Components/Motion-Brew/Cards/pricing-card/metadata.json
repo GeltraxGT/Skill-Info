@@ -1,0 +1,21 @@
+{
+ "slug": "pricing-card",
+ "name": "PricingCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/pricing-card",
+ "blurb": "One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell.",
+ "description": "One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell. Hover or focus the card and the shell warms with a slowly drifting pastel gradient, the card lifts, the strip rolls up from below to a quiet \"Recommended for you\" with a sparkle, the plan icon plays and the button turns ink; leaving lets it all settle back. A small Yearly switch sits beside the price: flip it and the knob slides, a saving note pops in, the price rolls like an odometer and the billing line blurs to match. Each feature's icon plays when you point at its row. When the card scrolls into view the shell rises in, the white card settles into it, the plan icon plays once and the features follow in a short cascade.",
+ "trigger": "hover (plus press and in view). The card is focusable (focus lights it like hover), the billing control is a labelled switch and the plan has a real button. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/pricing-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 46452,
+ "license": "MIT (Md Eftakher)"
+}

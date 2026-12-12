@@ -1,0 +1,20 @@
+{
+ "slug": "context-menu",
+ "name": "ContextMenu",
+ "category": "Navigation",
+ "path": "Components/Motion-Brew/Navigation/context-menu",
+ "blurb": "Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in.",
+ "description": "Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in. A soft gray pill glides between rows and each row's animated icon plays while it is hovered. Rows can show a shortcut, open a submenu that slides out beside them, roll to a done state in place (Copy link becomes Link copied with a check), or ask twice before a destructive action (Delete rolls to Click again to delete on a red wash). After a choice a small ink pill confirms what happened.",
+ "trigger": "right click (plus long press and keys). Touch opens it on a long press and the keyboard on Shift F10 or the Menu key. It is a real `role=\"menu\"`: the arrow keys move through rows, Right and Left open and close the submenu, Enter picks, and Escape or a click outside closes it and returns focus. Reduced motion keeps the states without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/context-menu",
+ "fetched": "2026-12-12",
+ "source_bytes": 77305,
+ "license": "MIT (Md Eftakher)"
+}

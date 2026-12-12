@@ -1,0 +1,20 @@
+{
+ "slug": "otp-code",
+ "name": "OtpCode",
+ "category": "Forms",
+ "path": "Components/Motion-Brew/Forms/otp-code",
+ "blurb": "A white card that asks for a one time code sent to an email address or a phone.",
+ "description": "A white card that asks for a one time code sent to an email address or a phone. When it scrolls into view it rises out of a soft blur, its icon pops, the title and line follow and the code boxes drop in one after another. The code boxes sit in two groups (3 and 3 for six digits) with a small gap between them. Each digit pops into its box, the box waiting for the next digit shows a blinking caret, and filled boxes turn white with a stroke. There is no confirm button: the last digit starts the check, the boxes ripple in a wave while a spinner says it is checking, and then either the boxes turn green for a beat and the card glides into a confirmation (a green badge springs in with its shield drawing a check while rings ripple out, You're verified rises in, a grouped panel shows the verified address with the time and a Verified chip and a Remember this device switch, and Continue sits below), or they shake red, a message slides in, and the digits drop away from the right so the next try can start. A resend line counts down and then turns into a button whose icon spins when pressed.",
+ "trigger": "type (plus paste, focus and a timeline). It is one real input underneath with `autocomplete=\"one-time-code\"`, so paste, SMS code autofill, backspace and arrow keys all work, and the result is announced politely. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/otp-code",
+ "fetched": "2026-12-12",
+ "source_bytes": 74407,
+ "license": "MIT (Md Eftakher)"
+}

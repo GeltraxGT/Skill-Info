@@ -1,0 +1,20 @@
+{
+ "slug": "auth-card",
+ "name": "AuthCard",
+ "category": "Forms",
+ "path": "Components/Motion-Brew/Forms/auth-card",
+ "blurb": "One white card for signing in and signing up.",
+ "description": "One white card for signing in and signing up. Sign in asks for email and password, with a forgot password link, a Get started button, and Google, Apple and GitHub below. The line at the bottom switches modes, and the card changes in place instead of swapping pages: a name field grows in above the email, the forgot link folds away, a password strength meter fills in under the password, and the title, the button and the bottom line roll to their new words while the logo turns once. Email and password keep what was typed. Fields are full pills. They wake on focus: the surface turns white, a soft ring grows and the field's animated icon plays; once a field holds text and you move on it stays pure white with a thin stroke, so filled fields read as done. A valid email earns a green check, while a malformed one (judged once typing pauses) gets a faint red edge with one light shimmer gliding round it and a red alert where the check would be, whose tooltip (on hover or focus) asks for a full email address, the eye shows or hides the password, and fields that need fixing shake and explain why. Get started presses in; while it works a light sweeps across it, an arc spins and three dots wave after the words; when done it turns green with a soft ripple, and the lock pops open for sign in or a check lands for sign up. Social buttons lift, wiggle their logo and show a spinner while they work.",
+ "trigger": "press and type (plus focus, hover and in view). A real form with labels, `aria-invalid` and described errors, an announced status, and the right `autocomplete` values for password managers. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/auth-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 84327,
+ "license": "MIT (Md Eftakher)"
+}

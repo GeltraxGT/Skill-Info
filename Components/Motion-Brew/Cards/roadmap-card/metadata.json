@@ -1,0 +1,20 @@
+{
+ "slug": "roadmap-card",
+ "name": "RoadmapCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/roadmap-card",
+ "blurb": "A white card that walks through the phases of a product roadmap like stories.",
+ "description": "A white card that walks through the phases of a product roadmap like stories. A row of bars across the top has one per phase: past ones full, the current one filling over the time each phase is shown, the rest empty. Click any bar to jump to its phase, and the small Playing chip pauses and resumes it. A big two digit phase number rolls like an odometer beside the title, the title and body blur across in the direction of travel, and a short list of milestones follows with each check drawing in.",
+ "trigger": "press (plus keys and in view). The arrow keys step through, the bars are labelled buttons, the chip pauses the motion, the position is announced, and reduced motion swaps the moves for plain changes.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/roadmap-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 26740,
+ "license": "MIT (Md Eftakher)"
+}

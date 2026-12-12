@@ -1,0 +1,24 @@
+{
+  "slug": "gradual-blur",
+  "name": "GradualBlur",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Progressive edge blur for headers, footers, captions and carousels, with an optional fade to color that hides at the ends of a scroll.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GradualBlur-TS-TW",
+  "files": [
+    "GradualBlur/GradualBlur.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GradualBlur-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/gradual-blur",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

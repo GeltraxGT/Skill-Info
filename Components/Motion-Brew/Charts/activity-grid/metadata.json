@@ -1,0 +1,20 @@
+{
+ "slug": "activity-grid",
+ "name": "ActivityGrid",
+ "category": "Charts",
+ "path": "Components/Motion-Brew/Charts/activity-grid",
+ "blurb": "A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest.",
+ "description": "A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest. When it scrolls into view the squares sweep in as a diagonal wave from the oldest week to today while the total counts up beside a change chip. Hover a day and its row and column stay lit while the rest dims, with a tooltip naming the day and its count; hover a step of the legend and only the days at that level stay lit. Three tiles below count up the total, the longest streak and the current streak. The grid measures its own width and shows as many recent weeks as fit, so it sits in a small card and stretches to the full year on a wide one, with the numbers counting to their new values as it resizes.",
+ "trigger": "in view, then hover, keys and resize. The grid is focusable and the arrow keys read each day aloud; reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/activity-grid",
+ "fetched": "2026-12-12",
+ "source_bytes": 41046,
+ "license": "MIT (Md Eftakher)"
+}

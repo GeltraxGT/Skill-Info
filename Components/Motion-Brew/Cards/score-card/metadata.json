@@ -1,0 +1,20 @@
+{
+ "slug": "score-card",
+ "name": "ScoreCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/score-card",
+ "blurb": "A white chart card with a big score and a few pill bars.",
+ "description": "A white chart card with a big score and a few pill bars. When it scrolls into view the bars grow in from the left one after another, springing a little past their mark, while the score counts up from zero with a light motion blur. Each bar has its own colour, a light tint at rest. Hover or focus a bar and it fills with its full colour and a quick sheen, the others dim, and the score rolls to that bar's share while the caption names it; move away and it rolls back. Pass new bars and each one glides to its new length while the score counts to the new number.",
+ "trigger": "in view, then hover, press and keys. Bars are buttons, so Tab focuses them like a hover. The score is announced in a polite live region, and reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/score-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 22051,
+ "license": "MIT (Md Eftakher)"
+}

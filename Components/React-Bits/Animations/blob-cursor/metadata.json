@@ -1,0 +1,26 @@
+{
+  "slug": "blob-cursor",
+  "name": "BlobCursor",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink.",
+  "dependencies": [
+    "three@^0.180.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "BlobCursor-TS-TW",
+  "files": [
+    "BlobCursor/BlobCursor.tsx"
+  ],
+  "source": "https://reactbits.dev/r/BlobCursor-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/blob-cursor",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

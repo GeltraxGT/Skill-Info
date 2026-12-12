@@ -1,0 +1,26 @@
+{
+  "slug": "animated-content",
+  "name": "AnimatedContent",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Wrapper that reveals its content on scroll with slides, blur, 3D tilts, soft wipes and staggered children.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "AnimatedContent-TS-TW",
+  "files": [
+    "AnimatedContent/AnimatedContent.tsx"
+  ],
+  "source": "https://reactbits.dev/r/AnimatedContent-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/animated-content",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

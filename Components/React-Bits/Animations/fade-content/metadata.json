@@ -1,0 +1,26 @@
+{
+  "slug": "fade-content",
+  "name": "FadeContent",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Wrapper that fades content in on scroll, plain or out of focus, from washed-out gray, or through grain, mist and pixel blocks.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FadeContent-TS-TW",
+  "files": [
+    "FadeContent/FadeContent.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FadeContent-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/fade-content",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

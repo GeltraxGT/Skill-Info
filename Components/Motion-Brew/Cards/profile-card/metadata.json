@@ -1,0 +1,20 @@
+{
+ "slug": "profile-card",
+ "name": "ProfileCard",
+ "category": "Cards",
+ "path": "Components/Motion-Brew/Cards/profile-card",
+ "blurb": "A white profile card for a creator.",
+ "description": "A white profile card for a creator. Its cover is a soft aurora of pastel colour that drifts on its own and, on hover, flows toward the pointer like liquid. When the card scrolls into view it rises in, the avatar pops over the cover with a breathing online dot, the name with its verified badge (a blue scalloped seal whose check draws in), the role, the bio and the skill chips follow one after another, and the stats count up. Press \"+3\" and more skills spring open. Follow morphs into Following with a check and the follower count ticks up; the round buttons play their icons on hover and the bookmark fills with a pop when saved.",
+ "trigger": "in view, then hover, press and keys. Every control is a button with its state announced (Follow and Save are toggles, the skills chip is expandable), and reduced motion keeps everything still and shows every state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/profile-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 42100,
+ "license": "MIT (Md Eftakher)"
+}
