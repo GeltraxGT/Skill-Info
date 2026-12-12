@@ -1,7 +1,7 @@
 {
  "library": "Fontshare",
  "source": "https://www.fontshare.com (API https://api.fontshare.com/v2/fonts)",
- "license": "Mixed per family: 64 families ITF Free Font License (FFL) v2.0 — free personal/commercial use incl. self-hosting, but font files may NOT be modified or redistributed (repository explicitly named), so binaries stay local-only; 36 families SIL OFL 1.1 — redistribution allowed with licence, kept local here too for consistency. Index/metadata only in this repo; download your own copy from Fontshare.",
+ "license": "Mixed per family: 64 families ITF Free Font License (FFL) v2.0 — free personal/commercial use incl. self-hosting, but font files may NOT be modified or redistributed (repository explicitly named), so binaries stay local-only; 36 families SIL OFL 1.1 — redistribution allowed with licence, published in Inspiration/Fonts/<slug>/ with License/OFL.txt. ITF families: index/metadata only here; download your own copy from Fontshare.",
  "fetched": "2026-12-12",
  "total": 100,
  "total_families": 100,
@@ -11,7 +11,10 @@
   "styles": 926,
   "variable_styles": 126,
   "local_files": 4930,
-  "local_bytes": 351315373
+  "local_bytes": 351315373,
+  "published_ofl_families": 36,
+  "published_ofl_files": 2319,
+  "published_ofl_bytes": 218323277
  },
  "categories": {
   "Display": 14,
@@ -29,7 +32,7 @@
   "itf_ffl": 64,
   "sil_ofl": 36
  },
- "local_mirror": "~/workspace/Fonts-Local/Fontshare/ (binaries local-only, not in repo)",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/ (all 100 families; ITF FFL binaries local-only, 36 OFL families also published in Inspiration/Fonts/<slug>/)",
  "failed": [],
  "components": [
   {
@@ -60,7 +63,7 @@
    "slug": "anton",
    "name": "Anton",
    "category": "Sans, Display",
-   "path": "Inspiration/Fonts/README.md#anton",
+   "path": "Inspiration/Fonts/anton/",
    "description": "<div>Anton is a reworking of a traditional advertising sans serif typeface.",
    "dependencies": []
   },
@@ -68,7 +71,7 @@
    "slug": "archivo",
    "name": "Archivo",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#archivo",
+   "path": "Inspiration/Fonts/archivo/",
    "description": "<div>Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines.",
    "dependencies": []
   },
@@ -84,7 +87,7 @@
    "slug": "asap",
    "name": "Asap",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#asap",
+   "path": "Inspiration/Fonts/asap/",
    "description": "<div>Asap is a contemporary sans-serif family with subtle rounded corners.",
    "dependencies": []
   },
@@ -100,7 +103,7 @@
    "slug": "azeret-mono",
    "name": "Azeret Mono",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#azeret-mono",
+   "path": "Inspiration/Fonts/azeret-mono/",
    "description": "<div>Azeret Mono is a monospaced typeface with a mono-linear character.",
    "dependencies": []
   },
@@ -108,7 +111,7 @@
    "slug": "beVietnam-pro",
    "name": "Be Vietnam Pro",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#beVietnam-pro",
+   "path": "Inspiration/Fonts/beVietnam-pro/",
    "description": "<div>A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe.",
    "dependencies": []
   },
@@ -116,7 +119,7 @@
    "slug": "bebas-neue",
    "name": "Bebas Neue",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#bebas-neue",
+   "path": "Inspiration/Fonts/bebas-neue/",
    "description": "<div>Bebas Neue is a display font for headlines, captions, and titling designed by <a href=\"https://dharmatype.com/\">Ryoichi Tsunekawa</a> of Dharma Type.&nbsp; <br><br>Bebas Neue is licensed under the SIL Open Font License.",
    "dependencies": []
   },
@@ -244,7 +247,7 @@
    "slug": "crimson-pro",
    "name": "Crimson Pro",
    "category": "Serif",
-   "path": "Inspiration/Fonts/README.md#crimson-pro",
+   "path": "Inspiration/Fonts/crimson-pro/",
    "description": "<div>Crimson Pro a professionally produced redesign of <a href=\"https://github.com/skosch/Crimson\">Crimson</a> by Jacques Le Bailly (@Fonthausen), commissioned by Google.",
    "dependencies": []
   },
@@ -252,7 +255,7 @@
    "slug": "dancing-script",
    "name": "Dancing Script",
    "category": "Script",
-   "path": "Inspiration/Fonts/README.md#dancing-script",
+   "path": "Inspiration/Fonts/dancing-script/",
    "description": "<div>Dancing Script is a lively casual script where the letters bounce and change size slightly.",
    "dependencies": []
   },
@@ -260,7 +263,7 @@
    "slug": "epilogue",
    "name": "Epilogue",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#epilogue",
+   "path": "Inspiration/Fonts/epilogue/",
    "description": "<div>Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics).",
    "dependencies": []
   },
@@ -292,7 +295,7 @@
    "slug": "familjen-grotesk",
    "name": "Familjen Grotesk",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#familjen-grotesk",
+   "path": "Inspiration/Fonts/familjen-grotesk/",
    "description": "<div>Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display.",
    "dependencies": []
   },
@@ -300,7 +303,7 @@
    "slug": "fira-sans",
    "name": "Fira Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#fira-sans",
+   "path": "Inspiration/Fonts/fira-sans/",
    "description": "<div>Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.</div><div><br></div><div>This…",
    "dependencies": []
   },
@@ -332,7 +335,7 @@
    "slug": "hind",
    "name": "Hind",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#hind",
+   "path": "Inspiration/Fonts/hind/",
    "description": "<div>Hind is an open source typeface family developed explicitly for use in User Interface design.",
    "dependencies": []
   },
@@ -348,7 +351,7 @@
    "slug": "jet-brains-mono",
    "name": "JetBrains Mono",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#jet-brains-mono",
+   "path": "Inspiration/Fonts/jet-brains-mono/",
    "description": "<div>JetBrains Mono is a typeface family designed for developers.",
    "dependencies": []
   },
@@ -356,7 +359,7 @@
    "slug": "kalam",
    "name": "Kalam",
    "category": "Handwritten",
-   "path": "Inspiration/Fonts/README.md#kalam",
+   "path": "Inspiration/Fonts/kalam/",
    "description": "<div>Kalam is a handwriting-style font family designed for personal communication.",
    "dependencies": []
   },
@@ -364,7 +367,7 @@
    "slug": "karma",
    "name": "Karma",
    "category": "Serif",
-   "path": "Inspiration/Fonts/README.md#karma",
+   "path": "Inspiration/Fonts/karma/",
    "description": "<div>Karma was developed for use in body text on screen.",
    "dependencies": []
   },
@@ -372,7 +375,7 @@
    "slug": "khand",
    "name": "Khand",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#khand",
+   "path": "Inspiration/Fonts/khand/",
    "description": "<div>Khand is a family of compact mono-linear fonts with very open counter forms.",
    "dependencies": []
   },
@@ -404,7 +407,7 @@
    "slug": "literata",
    "name": "Literata",
    "category": "Serif",
-   "path": "Inspiration/Fonts/README.md#literata",
+   "path": "Inspiration/Fonts/literata/",
    "description": "<div>Literata is designed by <a href=\"http://www.type-together.com/\">TypeTogether</a>.",
    "dependencies": []
   },
@@ -412,7 +415,7 @@
    "slug": "lora",
    "name": "Lora",
    "category": "Serif",
-   "path": "Inspiration/Fonts/README.md#lora",
+   "path": "Inspiration/Fonts/lora/",
    "description": "<div>Lora is a well-balanced contemporary serif with roots in calligraphy.",
    "dependencies": []
   },
@@ -420,7 +423,7 @@
    "slug": "manrope",
    "name": "Manrope",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#manrope",
+   "path": "Inspiration/Fonts/manrope/",
    "description": "<div>Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.<br><a href=\"http://manropefont.com/\">http://manropefont.com/</a><br><br></div><div>Manrope is licensed under the SIL Open Font License.",
    "dependencies": []
   },
@@ -436,7 +439,7 @@
    "slug": "merriweather-sans",
    "name": "Merriweather Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#merriweather-sans",
+   "path": "Inspiration/Fonts/merriweather-sans/",
    "description": "<div>Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes.",
    "dependencies": []
   },
@@ -444,7 +447,7 @@
    "slug": "montserrat",
    "name": "Montserrat",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#montserrat",
+   "path": "Inspiration/Fonts/montserrat/",
    "description": "<div>Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires.",
    "dependencies": []
   },
@@ -476,7 +479,7 @@
    "slug": "nunito",
    "name": "Nunito",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#nunito",
+   "path": "Inspiration/Fonts/nunito/",
    "description": "<div>Nunito is a well balanced Sans Serif with rounded terminals.",
    "dependencies": []
   },
@@ -484,7 +487,7 @@
    "slug": "oswald",
    "name": "Oswald",
    "category": "Sans, Display",
-   "path": "Inspiration/Fonts/README.md#oswald",
+   "path": "Inspiration/Fonts/oswald/",
    "description": "<div>Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'.",
    "dependencies": []
   },
@@ -492,7 +495,7 @@
    "slug": "outfit",
    "name": "Outfit",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#outfit",
+   "path": "Inspiration/Fonts/outfit/",
    "description": "<div>Outfit is the official typeface for brand automation company <a href=\"https://outfit.io/\">outfit.io</a>.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family.",
    "dependencies": []
   },
@@ -548,7 +551,7 @@
    "slug": "plus-jakarta-sans",
    "name": "Plus Jakarta Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#plus-jakarta-sans",
+   "path": "Inspiration/Fonts/plus-jakarta-sans/",
    "description": "<div>Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of…",
    "dependencies": []
   },
@@ -556,7 +559,7 @@
    "slug": "poppins",
    "name": "Poppins",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#poppins",
+   "path": "Inspiration/Fonts/poppins/",
    "description": "<div>Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage.",
    "dependencies": []
   },
@@ -572,7 +575,7 @@
    "slug": "public-sans",
    "name": "Public Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#public-sans",
+   "path": "Inspiration/Fonts/public-sans/",
    "description": "<div>Public Sans is a strong, neutral typeface for interfaces, text, and headings.",
    "dependencies": []
   },
@@ -580,7 +583,7 @@
    "slug": "quicksand",
    "name": "Quicksand",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#quicksand",
+   "path": "Inspiration/Fonts/quicksand/",
    "description": "<div>Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation.",
    "dependencies": []
   },
@@ -596,7 +599,7 @@
    "slug": "rajdhani",
    "name": "Rajdhani",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#rajdhani",
+   "path": "Inspiration/Fonts/rajdhani/",
    "description": "<div>Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen.",
    "dependencies": []
   },
@@ -620,7 +623,7 @@
    "slug": "red-hat-display",
    "name": "Red Hat Display",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#red-hat-display",
+   "path": "Inspiration/Fonts/red-hat-display/",
    "description": "<div>The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic.",
    "dependencies": []
   },
@@ -636,7 +639,7 @@
    "slug": "roundo",
    "name": "Roundo",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#roundo",
+   "path": "Inspiration/Fonts/roundo/",
    "description": "<div>Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text.",
    "dependencies": []
   },
@@ -692,7 +695,7 @@
    "slug": "sora",
    "name": "Sora",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#sora",
+   "path": "Inspiration/Fonts/sora/",
    "description": "<div>SORA is a typeface family commissioned for the <a href=\"https://sora.org/\">SORA</a> decentralised autonomous economy as a custom solution for branding and interface design.",
    "dependencies": []
   },
@@ -700,7 +703,7 @@
    "slug": "space-grotesk",
    "name": "Space Grotesk",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#space-grotesk",
+   "path": "Inspiration/Fonts/space-grotesk/",
    "description": "<div>Space Grotesk is a proportional sans-serif typeface variant based on <a href=\"https://www.colophon-foundry.org/\">Colophon Foundry's</a> fixed-width <a href=\"https://github.com/googlefonts/spacemono\">Space Mono</a> family (2016).",
    "dependencies": []
   },
@@ -708,7 +711,7 @@
    "slug": "spline-sans",
    "name": "Spline Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#spline-sans",
+   "path": "Inspiration/Fonts/spline-sans/",
    "description": "<div>Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text.",
    "dependencies": []
   },
@@ -788,7 +791,7 @@
    "slug": "teko",
    "name": "Teko",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#teko",
+   "path": "Inspiration/Fonts/teko/",
    "description": "<div>Teko is an open source typeface created for use in headlines and other display-sized text on screen.",
    "dependencies": []
   },
@@ -812,7 +815,7 @@
    "slug": "work-sans",
    "name": "Work Sans",
    "category": "Sans",
-   "path": "Inspiration/Fonts/README.md#work-sans",
+   "path": "Inspiration/Fonts/work-sans/",
    "description": "<div>Work Sans is a typeface family based loosely on early Grotesques, such as those by <a href=\"https://www.flickr.com/photos/stewf/14444337254/\">Stephenson Blake</a>, <a…",
    "dependencies": []
   },
