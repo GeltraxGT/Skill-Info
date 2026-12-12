@@ -11246,6 +11246,10 @@ Reference boards for brand-guideline work in `Inspiration/` (third-party brand w
 - **Aeonik font poster** (`Inspiration/images/font-aeonik.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: large white Aeonik word over misty green field with church spire and birds
 - **PP Mondwest font poster** (`Inspiration/images/font-pp-mondwest.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: white PP Mondwest pixel serif over foggy suspension bridge in a gorge
 - **Sohne Breit font poster** (`Inspiration/images/font-sohne-breit.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: bold wide Sohne Breit grotesque over lighthouse and crashing waves at dusk
+- **Uizze Mobile** (`Inspiration/Uizze/Mobile/`, 12 apps, 36 screens + grid overview) — Bluesky, Coursera, Airbnb, Peloton, Tasty, BBC, Spotify, Wise, Calm, Etsy, Zoom Workplace, Structured app UI screens from uizze.com
+- **Uizze Web design packs** (`Inspiration/Uizze/Web/`, 12 packs, 24 screens + grid overview) — Inigo, Tally, Cal.com, REJOUICE, XCloud, Casbin Editor, Fileport, Morgen, Excalidraw, Windfinder, Tailwind CSS, Moonshine Dashboard with palette + type specs in Uizze/README.md
+- **Pinterest Phone UI** (`Inspiration/Pinterest/Phone-UI/`, 16 pins + grid overview) — Phone UI design pins (neo-brutalism, glassmorphism, journal, fitness, onboarding) with source links in Pinterest/README.md
+- **Pinterest Web UI** (`Inspiration/Pinterest/Web-UI/`, 17 pins + grid overview) — Web UI/UX design pins (agency landings, SaaS, dashboards, portfolios) with source links in Pinterest/README.md
 
 ## Inspiration: Fontshare fonts (36 OFL in repo, 64 index-only)
 
