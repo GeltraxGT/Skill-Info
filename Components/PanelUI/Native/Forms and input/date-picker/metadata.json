@@ -1,0 +1,35 @@
+{
+ "slug": "date-picker",
+ "name": "DatePicker",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A calendar behind a button.",
+ "dependencies": [
+  "react-native"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/date",
+  "../button",
+  "../calendar",
+  "../popover"
+ ],
+ "exports": [
+  "DatePicker",
+  "DatePickerMode",
+  "DatePickerProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/date-picker/index.tsx",
+ "source_path": "packages/panelui/src/components/date-picker/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

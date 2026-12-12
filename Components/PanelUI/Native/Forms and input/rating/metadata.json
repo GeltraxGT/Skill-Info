@@ -1,0 +1,40 @@
+{
+ "slug": "rating",
+ "name": "Rating",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A row of stars to read or set a score.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/haptics",
+  "./rating-inputs"
+ ],
+ "exports": [
+  "Rating",
+  "RatingColor",
+  "RatingProps",
+  "RatingSize"
+ ],
+ "files": [
+  "index.tsx",
+  "rating-inputs.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/rating/index.tsx",
+ "source_path": "packages/panelui/src/components/rating/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

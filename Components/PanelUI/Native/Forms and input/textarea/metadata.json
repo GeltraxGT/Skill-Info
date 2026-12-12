@@ -1,0 +1,37 @@
+{
+ "slug": "textarea",
+ "name": "Textarea",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Text field that runs to several lines, sized in rows.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-keyboard-avoidance",
+  "../../primitives/keyboard-avoider",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../label",
+  "./textarea-disabled"
+ ],
+ "exports": [
+  "Textarea",
+  "TextareaProps"
+ ],
+ "files": [
+  "index.tsx",
+  "textarea-disabled.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/textarea/index.tsx",
+ "source_path": "packages/panelui/src/components/textarea/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

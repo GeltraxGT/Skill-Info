@@ -1,0 +1,38 @@
+{
+ "slug": "input",
+ "name": "Input",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Text field with label, description and error message.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-keyboard-avoidance",
+  "../../icons",
+  "../../primitives/keyboard-avoider",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../label",
+  "./input-content-padding"
+ ],
+ "exports": [
+  "Input",
+  "InputProps"
+ ],
+ "files": [
+  "index.tsx",
+  "input-content-padding.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/input/index.tsx",
+ "source_path": "packages/panelui/src/components/input/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

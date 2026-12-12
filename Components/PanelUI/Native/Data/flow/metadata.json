@@ -1,0 +1,54 @@
+{
+ "slug": "flow",
+ "name": "Flow",
+ "category": "Data",
+ "platform": "Native",
+ "description": "Pan-and-zoom canvas of draggable nodes joined by animated edges.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  ".",
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/text",
+  "../../utils/cn",
+  "./flow-accessibility",
+  "./flow-identifiers",
+  "./flow-paths"
+ ],
+ "exports": [
+  "Flow",
+  "FlowBackgroundProps",
+  "FlowConnection",
+  "FlowControlsProps",
+  "FlowEdgeProps",
+  "FlowEdgeVariant",
+  "FlowGroupProps",
+  "FlowHandleProps",
+  "FlowMiniMapProps",
+  "FlowNodePosition",
+  "FlowNodeProps",
+  "FlowProps",
+  "FlowViewport"
+ ],
+ "files": [
+  "flow-accessibility.ts",
+  "flow-identifiers.ts",
+  "flow-paths.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/flow/index.tsx",
+ "source_path": "packages/panelui/src/components/flow/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

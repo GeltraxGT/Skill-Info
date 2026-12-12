@@ -1,0 +1,45 @@
+{
+ "slug": "combobox",
+ "name": "Combobox",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A text field that filters a list of options as you type.",
+ "dependencies": [
+  "below",
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-back-handler",
+  "../../hooks/use-keyboard",
+  "../../icons",
+  "../../primitives/portal",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../chip",
+  "../spinner"
+ ],
+ "exports": [
+  "Combobox",
+  "ComboboxGroupProps",
+  "ComboboxItemProps",
+  "ComboboxMode",
+  "ComboboxPresentation",
+  "ComboboxProps",
+  "ComboboxSelection"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/combobox/index.tsx",
+ "source_path": "packages/panelui/src/components/combobox/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

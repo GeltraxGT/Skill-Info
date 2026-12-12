@@ -1,0 +1,46 @@
+{
+ "slug": "search-bar",
+ "name": "SearchBar",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Search field with a clear button, a Cancel button and a panel of results.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../hooks/use-keyboard",
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/keyboard-avoider",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../input",
+  "../spinner",
+  "./search-bar-debounce"
+ ],
+ "exports": [
+  "SearchBar",
+  "SearchBarActionProps",
+  "SearchBarItemProps",
+  "SearchBarPanelMode",
+  "SearchBarPanelPlacement",
+  "SearchBarProps",
+  "SearchBarSectionProps",
+  "SearchBarStatusProps",
+  "SearchBarTokenProps"
+ ],
+ "files": [
+  "index.tsx",
+  "search-bar-debounce.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/search-bar/index.tsx",
+ "source_path": "packages/panelui/src/components/search-bar/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "animated-badge",
+ "name": "AnimatedBadge",
+ "category": "Feedback and status",
+ "platform": "Native",
+ "description": "Status pill whose icon and label roll over when the status changes.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text"
+ ],
+ "exports": [
+  "AnimatedBadge",
+  "AnimatedBadgeProps",
+  "AnimatedBadgeSize",
+  "AnimatedBadgeStatus"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/animated-badge/index.tsx",
+ "source_path": "packages/panelui/src/components/animated-badge/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

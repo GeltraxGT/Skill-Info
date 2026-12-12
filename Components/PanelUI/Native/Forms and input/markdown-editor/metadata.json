@@ -1,0 +1,45 @@
+{
+ "slug": "markdown-editor",
+ "name": "MarkdownEditor",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A field for writing markdown, with a formatting toolbar and a rendered preview.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../button",
+  "../button-group",
+  "../response",
+  "../textarea",
+  "./markdown-transforms"
+ ],
+ "exports": [
+  "MarkdownEditor",
+  "MarkdownEditorAction",
+  "MarkdownEditorHandle",
+  "MarkdownEditorInputProps",
+  "MarkdownEditorMode",
+  "MarkdownEditorPreviewProps",
+  "MarkdownEditorProps",
+  "MarkdownEditorToolbarProps",
+  "MarkdownEditorToolbarVariant"
+ ],
+ "files": [
+  "index.tsx",
+  "markdown-transforms.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/markdown-editor/index.tsx",
+ "source_path": "packages/panelui/src/components/markdown-editor/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "tag-input",
+ "name": "TagInput",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A field whose value is a list of tokens rather than a string.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/haptics",
+  "../chip",
+  "../label",
+  "./tag-input-state"
+ ],
+ "exports": [
+  "TagBlurBehavior",
+  "TagInput",
+  "TagInputProps",
+  "TagInputSize",
+  "TagInputVariant",
+  "TagRejection"
+ ],
+ "files": [
+  "index.tsx",
+  "tag-input-state.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/tag-input/index.tsx",
+ "source_path": "packages/panelui/src/components/tag-input/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

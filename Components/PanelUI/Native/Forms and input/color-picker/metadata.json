@@ -1,0 +1,58 @@
+{
+ "slug": "color-picker",
+ "name": "ColorPicker",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "A colour chosen by dragging — a saturation square or a wheel, a hue scale, and opacity.",
+ "dependencies": [
+  "@react-native-masked-view/masked-view",
+  "expo-linear-gradient",
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../primitives/web-deps",
+  "../../utils/cn",
+  "../../utils/color",
+  "../../utils/haptics",
+  "../popover",
+  "./color-picker-accessibility"
+ ],
+ "exports": [
+  "ColorPicker",
+  "ColorPickerAlphaProps",
+  "ColorPickerAreaProps",
+  "ColorPickerBrightnessProps",
+  "ColorPickerChannel",
+  "ColorPickerChannelProps",
+  "ColorPickerContentProps",
+  "ColorPickerFieldProps",
+  "ColorPickerHueProps",
+  "ColorPickerPresentation",
+  "ColorPickerPreviewProps",
+  "ColorPickerProps",
+  "ColorPickerSize",
+  "ColorPickerSwatchesProps",
+  "ColorPickerTriggerProps",
+  "ColorPickerWheelProps"
+ ],
+ "files": [
+  "color-picker-accessibility.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/color-picker/index.tsx",
+ "source_path": "packages/panelui/src/components/color-picker/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "table",
+ "name": "Table",
+ "category": "Data",
+ "platform": "Native",
+ "description": "Rows and columns that stay lined up, with sortable headers.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/haptics",
+  "../frame"
+ ],
+ "exports": [
+  "Table",
+  "TableBodyProps",
+  "TableCaptionProps",
+  "TableCellProps",
+  "TableColumn",
+  "TableEmptyProps",
+  "TableFooterProps",
+  "TableFrameProps",
+  "TableHeadProps",
+  "TableHeaderProps",
+  "TableProps",
+  "TableRowProps",
+  "TableSortDirection"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/table/index.tsx",
+ "source_path": "packages/panelui/src/components/table/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

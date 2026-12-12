@@ -1,0 +1,57 @@
+{
+ "slug": "questionnaire",
+ "name": "Questionnaire",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "One question at a time, with progress, validation and a way back.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../button",
+  "../frame",
+  "../input"
+ ],
+ "exports": [
+  "Questionnaire",
+  "QuestionnaireActionProps",
+  "QuestionnaireActionState",
+  "QuestionnaireAnswers",
+  "QuestionnaireChoiceProps",
+  "QuestionnaireChoicesProps",
+  "QuestionnaireDescriptionProps",
+  "QuestionnaireErrorProps",
+  "QuestionnaireFooterProps",
+  "QuestionnaireInputProps",
+  "QuestionnaireItemDefinition",
+  "QuestionnaireItemProps",
+  "QuestionnaireItemStatus",
+  "QuestionnaireProgressProps",
+  "QuestionnaireProgressState",
+  "QuestionnaireProgressVariant",
+  "QuestionnaireProps",
+  "QuestionnaireQuestionProps",
+  "QuestionnaireShortcutMode",
+  "QuestionnaireTitleProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/questionnaire/index.tsx",
+ "source_path": "packages/panelui/src/components/questionnaire/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

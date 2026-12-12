@@ -1,0 +1,46 @@
+{
+ "slug": "signature",
+ "name": "Signature",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Sign with a finger, and get the result back out as SVG or PNG.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "./signature-accessibility"
+ ],
+ "exports": [
+  "Signature",
+  "SignatureButtonProps",
+  "SignatureFile",
+  "SignatureHandle",
+  "SignatureProps",
+  "SignatureSaveOptions",
+  "SignatureToolbarProps",
+  "hasSignatureFileSystem",
+  "hasSignatureRaster"
+ ],
+ "files": [
+  "index.tsx",
+  "signature-accessibility.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/signature/index.tsx",
+ "source_path": "packages/panelui/src/components/signature/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

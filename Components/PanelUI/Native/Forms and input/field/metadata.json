@@ -1,0 +1,42 @@
+{
+ "slug": "field",
+ "name": "Field",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Layout and validation-state kit a form control composes into.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../label",
+  "../separator"
+ ],
+ "exports": [
+  "Field",
+  "FieldContentProps",
+  "FieldDescriptionProps",
+  "FieldErrorProps",
+  "FieldGroupProps",
+  "FieldLabelProps",
+  "FieldLegendProps",
+  "FieldProps",
+  "FieldSeparatorProps",
+  "FieldSetProps",
+  "FieldTitleProps",
+  "useFieldLabelledBy"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/field/index.tsx",
+ "source_path": "packages/panelui/src/components/field/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

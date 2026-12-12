@@ -1,0 +1,40 @@
+{
+ "slug": "leaderboard",
+ "name": "Leaderboard",
+ "category": "Data",
+ "platform": "Native",
+ "description": "Entries ranked by a value, with the top three on a podium.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../avatar",
+  "./leaderboard-rank"
+ ],
+ "exports": [
+  "Leaderboard",
+  "LeaderboardEntry",
+  "LeaderboardPodium",
+  "LeaderboardProps",
+  "rankEntries"
+ ],
+ "files": [
+  "index.tsx",
+  "leaderboard-rank.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/leaderboard/index.tsx",
+ "source_path": "packages/panelui/src/components/leaderboard/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

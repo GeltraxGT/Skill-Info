@@ -1,0 +1,62 @@
+{
+ "slug": "map",
+ "name": "Map",
+ "category": "Data",
+ "platform": "Native",
+ "description": "Vector map whose basemap is drawn from your theme tokens.",
+ "dependencies": [
+  "react-native",
+  "react-native-safe-area-context",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/text",
+  "../../utils/cn",
+  "./basemap",
+  "./map-accessibility",
+  "./map-children",
+  "./map-insets",
+  "./maplibre",
+  "./native-style"
+ ],
+ "exports": [
+  "CARTO_SOURCE",
+  "Map",
+  "MapArcProps",
+  "MapClusterProps",
+  "MapControlsPosition",
+  "MapControlsProps",
+  "MapFitBoundsOptions",
+  "MapGeoJSONProps",
+  "MapHandle",
+  "MapHeatmapProps",
+  "MapLabelProps",
+  "MapMarkerProps",
+  "MapOverlayProps",
+  "MapPopupProps",
+  "MapProps",
+  "MapRouteProps",
+  "MapUserLocationProps",
+  "hasMapLibre",
+  "useMap"
+ ],
+ "files": [
+  "basemap.ts",
+  "index.tsx",
+  "map-accessibility.ts",
+  "map-children.ts",
+  "map-insets.ts",
+  "maplibre.ts",
+  "native-style.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/map/index.tsx",
+ "source_path": "packages/panelui/src/components/map/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

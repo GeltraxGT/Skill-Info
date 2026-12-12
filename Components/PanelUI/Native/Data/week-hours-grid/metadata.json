@@ -1,0 +1,35 @@
+{
+ "slug": "week-hours-grid",
+ "name": "WeekHoursGrid",
+ "category": "Data",
+ "platform": "Native",
+ "description": "A week of hours, one row per day, with the taken parts filled in.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "WeekHoursBlock",
+  "WeekHoursGrid",
+  "WeekHoursGridProps",
+  "WeekHoursLegendItem",
+  "WeekHoursRow",
+  "WeekHoursTone"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/week-hours-grid/index.tsx",
+ "source_path": "packages/panelui/src/components/week-hours-grid/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,62 @@
+{
+ "slug": "file-upload",
+ "name": "FileUpload",
+ "category": "Forms and input",
+ "platform": "Native",
+ "description": "Pick files and photos, check them, and run their uploads.",
+ "dependencies": [
+  "${source}",
+  "react-native",
+  "react-native-reanimated",
+  "react-native-svg",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/controllable-state",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../attachment",
+  "../field",
+  "../image-viewer",
+  "../menu",
+  "./file-upload-core"
+ ],
+ "exports": [
+  "FileUpload",
+  "FileUploadDropzoneProps",
+  "FileUploadFile",
+  "FileUploadGridProps",
+  "FileUploadHandler",
+  "FileUploadHandlerContext",
+  "FileUploadImageOptions",
+  "FileUploadItemProps",
+  "FileUploadKind",
+  "FileUploadListProps",
+  "FileUploadProps",
+  "FileUploadRejection",
+  "FileUploadSource",
+  "FileUploadStatus",
+  "FileUploadTriggerProps",
+  "describeFileStatus",
+  "describeFileUploadRules",
+  "formatFileSize",
+  "hasFileUploadSource",
+  "useFileUpload"
+ ],
+ "files": [
+  "file-upload-core.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/file-upload/index.tsx",
+ "source_path": "packages/panelui/src/components/file-upload/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}
