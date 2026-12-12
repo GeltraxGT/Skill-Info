@@ -1164,6 +1164,9 @@ def write_know(entries, system, summary, libraries=None, extras=None):
             out.append(f"- **{img.get('title', img.get('file', ''))}** "
                        f"(`{img.get('file', '')}`) \u2014 "
                        f"{img.get('shows', '')}")
+        for col in insp.get("collections", []):
+            out.append(f"- **{col.get('name', '')}** (`{col.get('path', '')}`, "
+                       f"{col.get('count', '')}) \u2014 {col.get('shows', '')}")
         out.append("")
 
     fonts = extras.get("fonts")
