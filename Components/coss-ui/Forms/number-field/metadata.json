@@ -1,0 +1,48 @@
+{
+ "slug": "number-field",
+ "name": "Number Field",
+ "category": "Forms",
+ "description": "A numeric input element with increment and decrement buttons, and a scrub area.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/label",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "NumberFieldContext",
+  "NumberField",
+  "NumberFieldGroup",
+  "NumberFieldDecrement",
+  "NumberFieldIncrement",
+  "NumberFieldInput",
+  "NumberFieldScrubArea",
+  "CursorGrowIcon",
+  "NumberFieldPrimitive"
+ ],
+ "files": [
+  "number-field.tsx"
+ ],
+ "examples": [
+  "p-number-field-1.tsx",
+  "p-number-field-10.tsx",
+  "p-number-field-11.tsx",
+  "p-number-field-2.tsx",
+  "p-number-field-3.tsx",
+  "p-number-field-4.tsx",
+  "p-number-field-5.tsx",
+  "p-number-field-6.tsx",
+  "p-number-field-7.tsx",
+  "p-number-field-8.tsx",
+  "p-number-field-9.tsx"
+ ],
+ "examples_count": 11,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/number-field.tsx",
+ "source_path": "packages/ui/src/components/number-field.tsx",
+ "install_command": "npx shadcn@latest add @coss/number-field",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "input",
+ "name": "Input",
+ "category": "Forms",
+ "description": "A native input element.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "InputProps",
+  "Input",
+  "InputPrimitive"
+ ],
+ "files": [
+  "input.tsx"
+ ],
+ "examples": [
+  "p-input-1.tsx",
+  "p-input-10.tsx",
+  "p-input-11.tsx",
+  "p-input-12.tsx",
+  "p-input-13.tsx",
+  "p-input-14.tsx",
+  "p-input-15.tsx",
+  "p-input-16.tsx",
+  "p-input-17.tsx",
+  "p-input-18.tsx",
+  "p-input-19.tsx",
+  "p-input-2.tsx",
+  "p-input-3.tsx",
+  "p-input-4.tsx",
+  "p-input-5.tsx",
+  "p-input-6.tsx",
+  "p-input-7.tsx",
+  "p-input-8.tsx",
+  "p-input-9.tsx"
+ ],
+ "examples_count": 19,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/input.tsx",
+ "source_path": "packages/ui/src/components/input.tsx",
+ "install_command": "npx shadcn@latest add @coss/input",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

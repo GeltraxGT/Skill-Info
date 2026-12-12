@@ -1,0 +1,40 @@
+{
+ "slug": "otp-field",
+ "name": "OTP Field",
+ "category": "Forms",
+ "description": "A segmented input for one-time passwords and verification codes.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/separator",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "OTPField",
+  "OTPFieldInput",
+  "OTPFieldSeparator",
+  "OTPFieldPrimitive"
+ ],
+ "files": [
+  "otp-field.tsx"
+ ],
+ "examples": [
+  "p-otp-field-1.tsx",
+  "p-otp-field-10.tsx",
+  "p-otp-field-2.tsx",
+  "p-otp-field-3.tsx",
+  "p-otp-field-4.tsx",
+  "p-otp-field-6.tsx",
+  "p-otp-field-7.tsx",
+  "p-otp-field-8.tsx",
+  "p-otp-field-9.tsx"
+ ],
+ "examples_count": 9,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/otp-field.tsx",
+ "source_path": "packages/ui/src/components/otp-field.tsx",
+ "install_command": "npx shadcn@latest add @coss/otp-field",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

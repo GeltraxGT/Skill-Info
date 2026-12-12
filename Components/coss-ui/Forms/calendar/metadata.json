@@ -1,0 +1,62 @@
+{
+ "slug": "calendar",
+ "name": "Calendar",
+ "category": "Forms",
+ "description": "A date picker component with range and multi-select support.",
+ "dependencies": [
+  "@daypicker/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Calendar"
+ ],
+ "files": [
+  "calendar.tsx"
+ ],
+ "examples": [
+  "p-calendar-1.tsx",
+  "p-calendar-10.tsx",
+  "p-calendar-11.tsx",
+  "p-calendar-12.tsx",
+  "p-calendar-13.tsx",
+  "p-calendar-14.tsx",
+  "p-calendar-15.tsx",
+  "p-calendar-16.tsx",
+  "p-calendar-17.tsx",
+  "p-calendar-18.tsx",
+  "p-calendar-19.tsx",
+  "p-calendar-2.tsx",
+  "p-calendar-20.tsx",
+  "p-calendar-21.tsx",
+  "p-calendar-22.tsx",
+  "p-calendar-23.tsx",
+  "p-calendar-24.tsx",
+  "p-calendar-25.tsx",
+  "p-calendar-3.tsx",
+  "p-calendar-4.tsx",
+  "p-calendar-5.tsx",
+  "p-calendar-6.tsx",
+  "p-calendar-7.tsx",
+  "p-calendar-8.tsx",
+  "p-calendar-9.tsx",
+  "p-date-picker-1.tsx",
+  "p-date-picker-2.tsx",
+  "p-date-picker-3.tsx",
+  "p-date-picker-4.tsx",
+  "p-date-picker-5.tsx",
+  "p-date-picker-6.tsx",
+  "p-date-picker-7.tsx",
+  "p-date-picker-8.tsx",
+  "p-date-picker-9.tsx"
+ ],
+ "examples_count": 34,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/calendar.tsx",
+ "source_path": "packages/ui/src/components/calendar.tsx",
+ "install_command": "npx shadcn@latest add @coss/calendar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

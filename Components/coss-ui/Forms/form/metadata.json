@@ -1,0 +1,28 @@
+{
+ "slug": "form",
+ "name": "Form",
+ "category": "Forms",
+ "description": "A form wrapper component that simplifies validation and submission.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Form",
+  "FormPrimitive"
+ ],
+ "files": [
+  "form.tsx"
+ ],
+ "examples": [
+  "p-form-1.tsx",
+  "p-form-2.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/form.tsx",
+ "source_path": "packages/ui/src/components/form.tsx",
+ "install_command": "npx shadcn@latest add @coss/form",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

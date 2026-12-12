@@ -1,0 +1,61 @@
+{
+ "slug": "input-group",
+ "name": "Input Group",
+ "category": "Forms",
+ "description": "A flexible component for grouping inputs with addons, buttons, and other elements.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/input",
+  "@coss/ui/components/textarea",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "InputGroup",
+  "InputGroupAddon",
+  "InputGroupText",
+  "InputGroupInput",
+  "InputGroupTextarea"
+ ],
+ "files": [
+  "input-group.tsx"
+ ],
+ "examples": [
+  "p-input-group-1.tsx",
+  "p-input-group-10.tsx",
+  "p-input-group-11.tsx",
+  "p-input-group-12.tsx",
+  "p-input-group-13.tsx",
+  "p-input-group-14.tsx",
+  "p-input-group-15.tsx",
+  "p-input-group-16.tsx",
+  "p-input-group-17.tsx",
+  "p-input-group-18.tsx",
+  "p-input-group-19.tsx",
+  "p-input-group-2.tsx",
+  "p-input-group-20.tsx",
+  "p-input-group-21.tsx",
+  "p-input-group-22.tsx",
+  "p-input-group-23.tsx",
+  "p-input-group-24.tsx",
+  "p-input-group-26.tsx",
+  "p-input-group-27.tsx",
+  "p-input-group-28.tsx",
+  "p-input-group-29.tsx",
+  "p-input-group-3.tsx",
+  "p-input-group-4.tsx",
+  "p-input-group-5.tsx",
+  "p-input-group-6.tsx",
+  "p-input-group-7.tsx",
+  "p-input-group-8.tsx",
+  "p-input-group-9.tsx"
+ ],
+ "examples_count": 28,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/input-group.tsx",
+ "source_path": "packages/ui/src/components/input-group.tsx",
+ "install_command": "npx shadcn@latest add @coss/input-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

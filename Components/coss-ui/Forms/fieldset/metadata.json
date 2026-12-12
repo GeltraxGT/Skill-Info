@@ -1,0 +1,30 @@
+{
+ "slug": "fieldset",
+ "name": "Fieldset",
+ "category": "Forms",
+ "description": "A native fieldset element with a legend.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Fieldset",
+  "FieldsetLegend",
+  "FieldsetPrimitive"
+ ],
+ "files": [
+  "fieldset.tsx"
+ ],
+ "examples": [
+  "p-fieldset-1.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/fieldset.tsx",
+ "source_path": "packages/ui/src/components/fieldset.tsx",
+ "install_command": "npx shadcn@latest add @coss/fieldset",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "field",
+ "name": "Field",
+ "category": "Forms",
+ "description": "A component that provides labelling and validation for form controls.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Field",
+  "FieldLabel",
+  "FieldItem",
+  "FieldDescription",
+  "FieldError",
+  "FieldControl",
+  "FieldValidity",
+  "FieldPrimitive"
+ ],
+ "files": [
+  "field.tsx"
+ ],
+ "examples": [
+  "p-field-1.tsx",
+  "p-field-10.tsx",
+  "p-field-11.tsx",
+  "p-field-12.tsx",
+  "p-field-13.tsx",
+  "p-field-14.tsx",
+  "p-field-15.tsx",
+  "p-field-16.tsx",
+  "p-field-17.tsx",
+  "p-field-18.tsx",
+  "p-field-2.tsx",
+  "p-field-3.tsx",
+  "p-field-4.tsx",
+  "p-field-5.tsx",
+  "p-field-6.tsx",
+  "p-field-7.tsx",
+  "p-field-8.tsx",
+  "p-field-9.tsx"
+ ],
+ "examples_count": 18,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/field.tsx",
+ "source_path": "packages/ui/src/components/field.tsx",
+ "install_command": "npx shadcn@latest add @coss/field",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

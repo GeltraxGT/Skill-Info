@@ -1,0 +1,41 @@
+{
+ "slug": "radio-group",
+ "name": "Radio Group",
+ "category": "Forms",
+ "description": "A set of checkable buttons where no more than one of the buttons can be checked at a time.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "RadioGroup",
+  "Radio",
+  "RadioGroupPrimitive",
+  "RadioPrimitive",
+  "RadioGroupItem"
+ ],
+ "files": [
+  "radio-group.tsx"
+ ],
+ "examples": [
+  "p-radio-group-1.tsx",
+  "p-radio-group-10.tsx",
+  "p-radio-group-2.tsx",
+  "p-radio-group-3.tsx",
+  "p-radio-group-4.tsx",
+  "p-radio-group-5.tsx",
+  "p-radio-group-6.tsx",
+  "p-radio-group-7.tsx",
+  "p-radio-group-8.tsx",
+  "p-radio-group-9.tsx"
+ ],
+ "examples_count": 10,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/radio-group.tsx",
+ "source_path": "packages/ui/src/components/radio-group.tsx",
+ "install_command": "npx shadcn@latest add @coss/radio-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "checkbox-group",
+ "name": "Checkbox Group",
+ "category": "Forms",
+ "description": "Provides shared state to a series of checkboxes.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "CheckboxGroup",
+  "CheckboxGroupPrimitive"
+ ],
+ "files": [
+  "checkbox-group.tsx"
+ ],
+ "examples": [
+  "p-checkbox-group-1.tsx",
+  "p-checkbox-group-2.tsx",
+  "p-checkbox-group-3.tsx",
+  "p-checkbox-group-4.tsx",
+  "p-checkbox-group-5.tsx"
+ ],
+ "examples_count": 5,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/checkbox-group.tsx",
+ "source_path": "packages/ui/src/components/checkbox-group.tsx",
+ "install_command": "npx shadcn@latest add @coss/checkbox-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

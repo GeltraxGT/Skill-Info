@@ -1,0 +1,62 @@
+{
+ "slug": "composer",
+ "name": "Composer",
+ "category": "Forms",
+ "description": "A composer for chat and AI assistant interfaces, with a growing input, persistent actions, and optional mentions or slash commands.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/composer-editor",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ComposerProps",
+  "Composer",
+  "ComposerInput",
+  "ComposerToken",
+  "ComposerPopup",
+  "ComposerList",
+  "ComposerItem",
+  "ComposerStatus",
+  "ComposerActions",
+  "ComposerActionGroup",
+  "ComposerSubmit",
+  "ComposerChangeDetails",
+  "ComposerItemValue",
+  "ComposerPart",
+  "ComposerQuery",
+  "ComposerTokenPart",
+  "ComposerTrigger",
+  "ComposerValue",
+  "getComposerText",
+  "useComposerContext",
+  "useComposerFilter"
+ ],
+ "files": [
+  "composer.tsx"
+ ],
+ "examples": [
+  "p-composer-1.tsx",
+  "p-composer-10.tsx",
+  "p-composer-11.tsx",
+  "p-composer-12.tsx",
+  "p-composer-13.tsx",
+  "p-composer-2.tsx",
+  "p-composer-3.tsx",
+  "p-composer-4.tsx",
+  "p-composer-5.tsx",
+  "p-composer-6.tsx",
+  "p-composer-7.tsx",
+  "p-composer-8.tsx",
+  "p-composer-9.tsx"
+ ],
+ "examples_count": 13,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/composer.tsx",
+ "source_path": "packages/ui/src/components/composer.tsx",
+ "install_command": "npx shadcn@latest add @coss/composer",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

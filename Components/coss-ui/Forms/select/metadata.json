@@ -1,0 +1,67 @@
+{
+ "slug": "select",
+ "name": "Select",
+ "category": "Forms",
+ "description": "A common form component for choosing a predefined value in a dropdown menu.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Select",
+  "selectTriggerVariants",
+  "selectTriggerIconClassName",
+  "SelectButtonProps",
+  "SelectButton",
+  "SelectTrigger",
+  "SelectValue",
+  "SelectPopup",
+  "SelectItem",
+  "SelectSeparator",
+  "SelectGroup",
+  "SelectLabel",
+  "SelectGroupLabel",
+  "SelectPrimitive",
+  "SelectContent"
+ ],
+ "files": [
+  "select.tsx"
+ ],
+ "examples": [
+  "p-select-1.tsx",
+  "p-select-10.tsx",
+  "p-select-11.tsx",
+  "p-select-12.tsx",
+  "p-select-13.tsx",
+  "p-select-14.tsx",
+  "p-select-15.tsx",
+  "p-select-16.tsx",
+  "p-select-17.tsx",
+  "p-select-18.tsx",
+  "p-select-19.tsx",
+  "p-select-2.tsx",
+  "p-select-20.tsx",
+  "p-select-21.tsx",
+  "p-select-22.tsx",
+  "p-select-23.tsx",
+  "p-select-24.tsx",
+  "p-select-3.tsx",
+  "p-select-4.tsx",
+  "p-select-5.tsx",
+  "p-select-6.tsx",
+  "p-select-7.tsx",
+  "p-select-8.tsx",
+  "p-select-9.tsx"
+ ],
+ "examples_count": 24,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/select.tsx",
+ "source_path": "packages/ui/src/components/select.tsx",
+ "install_command": "npx shadcn@latest add @coss/select",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

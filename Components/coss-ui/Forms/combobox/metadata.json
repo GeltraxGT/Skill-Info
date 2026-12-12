@@ -1,0 +1,72 @@
+{
+ "slug": "combobox",
+ "name": "Combobox",
+ "category": "Forms",
+ "description": "An input combined with a list of predefined items to select.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/input",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ComboboxContext",
+  "Combobox",
+  "ComboboxChipsInput",
+  "ComboboxInput",
+  "ComboboxTrigger",
+  "ComboboxPopup",
+  "ComboboxItem",
+  "ComboboxSeparator",
+  "ComboboxGroup",
+  "ComboboxGroupLabel",
+  "ComboboxEmpty",
+  "ComboboxRow",
+  "ComboboxValue",
+  "ComboboxList",
+  "ComboboxClear",
+  "ComboboxStatus",
+  "ComboboxCollection",
+  "ComboboxChips",
+  "ComboboxChip",
+  "ComboboxChipRemove",
+  "createComboboxItems",
+  "useComboboxFilter",
+  "ComboboxPrimitive"
+ ],
+ "files": [
+  "combobox.tsx"
+ ],
+ "examples": [
+  "p-combobox-1.tsx",
+  "p-combobox-10.tsx",
+  "p-combobox-11.tsx",
+  "p-combobox-12.tsx",
+  "p-combobox-13.tsx",
+  "p-combobox-14.tsx",
+  "p-combobox-15.tsx",
+  "p-combobox-16.tsx",
+  "p-combobox-17.tsx",
+  "p-combobox-18.tsx",
+  "p-combobox-19.tsx",
+  "p-combobox-2.tsx",
+  "p-combobox-20.tsx",
+  "p-combobox-3.tsx",
+  "p-combobox-4.tsx",
+  "p-combobox-5.tsx",
+  "p-combobox-6.tsx",
+  "p-combobox-7.tsx",
+  "p-combobox-8.tsx",
+  "p-combobox-9.tsx"
+ ],
+ "examples_count": 20,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/combobox.tsx",
+ "source_path": "packages/ui/src/components/combobox.tsx",
+ "install_command": "npx shadcn@latest add @coss/combobox",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}
