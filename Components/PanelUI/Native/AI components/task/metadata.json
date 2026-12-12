@@ -1,0 +1,40 @@
+{
+ "slug": "task",
+ "name": "Task",
+ "category": "AI components",
+ "platform": "Native",
+ "description": "One step an agent took, and what it did while it was there.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/collapse",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../shimmer"
+ ],
+ "exports": [
+  "Task",
+  "TaskContentProps",
+  "TaskFileProps",
+  "TaskItemProps",
+  "TaskProps",
+  "TaskStatus",
+  "TaskTriggerProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/task/index.tsx",
+ "source_path": "packages/panelui/src/components/task/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

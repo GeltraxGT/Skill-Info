@@ -1,0 +1,26 @@
+{
+ "slug": "sleep-score",
+ "name": "Sleep Score",
+ "category": "Widgets",
+ "description": "Sleep score in the DND face layout — sleeping mascot at the bottom, score and quality above, duration tucked below.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "SleepScoreWidget",
+  "SleepScoreWidgetProps"
+ ],
+ "files": [
+  "sleep-score-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/sleep-score-widget.tsx",
+ "source_path": "components/widgets/sleep-score-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "chip",
+ "name": "Chip",
+ "category": "Actions",
+ "platform": "Native",
+ "description": "Interactive pill — a filter, a tag, or a removable token.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/haptics"
+ ],
+ "exports": [
+  "Chip",
+  "ChipLabelProps",
+  "ChipProps",
+  "ChipSize",
+  "ChipVariant",
+  "useChip"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/chip/index.tsx",
+ "source_path": "packages/panelui/src/components/chip/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

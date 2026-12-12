@@ -1,0 +1,42 @@
+{
+ "slug": "toggle-button",
+ "name": "ToggleButton",
+ "category": "Actions",
+ "platform": "Native",
+ "description": "A button that stays down, on its own or in a group.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../../utils/haptics"
+ ],
+ "exports": [
+  "ToggleButton",
+  "ToggleButtonGroup",
+  "ToggleButtonGroupProps",
+  "ToggleButtonLabelProps",
+  "ToggleButtonProps",
+  "ToggleButtonSize",
+  "ToggleButtonVariant",
+  "ToggleSelectionMode",
+  "useToggleButton"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/toggle-button/index.tsx",
+ "source_path": "packages/panelui/src/components/toggle-button/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

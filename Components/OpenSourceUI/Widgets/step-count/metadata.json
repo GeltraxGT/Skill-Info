@@ -1,0 +1,24 @@
+{
+ "slug": "step-count",
+ "name": "Step Count",
+ "category": "Widgets",
+ "description": "Editorial step stat — light wide card, large number, goal in a quiet footer row. No progress bars or icons.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "StepCountWidget",
+  "StepCountWidgetProps"
+ ],
+ "files": [
+  "step-count-widget.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/widgets/step-count-widget.tsx",
+ "source_path": "components/widgets/step-count-widget.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

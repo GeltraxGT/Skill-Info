@@ -1,0 +1,54 @@
+{
+ "slug": "live-line-chart",
+ "name": "LiveLineChart",
+ "category": "Charts",
+ "platform": "Native",
+ "description": "A reading that keeps arriving, against a window that keeps moving.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/chart-accessibility",
+  "../../primitives/text",
+  "../../utils/chart",
+  "../../utils/cn",
+  "./live-line-accessibility",
+  "./live-line-lifecycle"
+ ],
+ "exports": [
+  "LiveLineChart",
+  "LiveLineChartAreaProps",
+  "LiveLineChartGridProps",
+  "LiveLineChartHandle",
+  "LiveLineChartHeaderProps",
+  "LiveLineChartLineProps",
+  "LiveLineChartProps",
+  "LiveLineChartSkeletonProps",
+  "LiveLineChartStatus",
+  "LiveLineChartTipProps",
+  "LiveLineChartTooltipProps",
+  "LiveLineChartXAxisProps",
+  "LiveLineChartYAxisProps",
+  "LiveLineMomentum",
+  "LiveLineMomentumColors",
+  "LiveLinePoint",
+  "useLiveLineChart"
+ ],
+ "files": [
+  "index.tsx",
+  "live-line-accessibility.ts",
+  "live-line-lifecycle.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/live-line-chart/index.tsx",
+ "source_path": "packages/panelui/src/components/live-line-chart/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

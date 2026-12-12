@@ -1,0 +1,35 @@
+{
+ "slug": "response",
+ "name": "Response",
+ "category": "AI components",
+ "platform": "Native",
+ "description": "A model's answer, rendered as markdown while it is still arriving.",
+ "dependencies": [
+  "react-native"
+ ],
+ "internal_imports": [
+  "../../primitives/text",
+  "../../utils/cn",
+  "../code-block",
+  "../table",
+  "../typography",
+  "./markdown"
+ ],
+ "exports": [
+  "Response",
+  "ResponseComponents",
+  "ResponseProps"
+ ],
+ "files": [
+  "index.tsx",
+  "markdown.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/response/index.tsx",
+ "source_path": "packages/panelui/src/components/response/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

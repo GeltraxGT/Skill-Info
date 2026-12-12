@@ -1,0 +1,43 @@
+{
+ "slug": "radar-chart",
+ "name": "RadarChart",
+ "category": "Charts",
+ "platform": "Native",
+ "description": "Several measures of one thing, drawn as one shape.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "react-native-svg",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/chart-accessibility",
+  "../../primitives/text",
+  "../../utils/chart",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "RadarChart",
+  "RadarChartAxisProps",
+  "RadarChartDatum",
+  "RadarChartGridProps",
+  "RadarChartHandle",
+  "RadarChartHeaderProps",
+  "RadarChartLegendProps",
+  "RadarChartProps",
+  "RadarChartSeriesProps",
+  "RadarChartStatus",
+  "useRadarChart"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/radar-chart/index.tsx",
+ "source_path": "packages/panelui/src/components/radar-chart/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

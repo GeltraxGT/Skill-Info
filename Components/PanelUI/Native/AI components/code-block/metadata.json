@@ -1,0 +1,45 @@
+{
+ "slug": "code-block",
+ "name": "CodeBlock",
+ "category": "AI components",
+ "platform": "Native",
+ "description": "A fenced snippet, syntax-coloured and scrolled sideways.",
+ "dependencies": [
+  "react-native",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-copy-to-clipboard",
+  "../../icons",
+  "../../primitives/animated-pressable",
+  "../../primitives/text",
+  "../../utils/cn",
+  "./highlight"
+ ],
+ "exports": [
+  "CodeBlock",
+  "CodeBlockActionsProps",
+  "CodeBlockCopyButtonProps",
+  "CodeBlockFilenameProps",
+  "CodeBlockHeaderProps",
+  "CodeBlockLanguageProps",
+  "CodeBlockProps",
+  "CodeLanguage",
+  "Token",
+  "TokenKind",
+  "resolveLanguage"
+ ],
+ "files": [
+  "highlight.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/code-block/index.tsx",
+ "source_path": "packages/panelui/src/components/code-block/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

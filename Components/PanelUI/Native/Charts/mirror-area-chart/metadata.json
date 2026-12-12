@@ -1,0 +1,50 @@
+{
+ "slug": "mirror-area-chart",
+ "name": "MirrorAreaChart",
+ "category": "Charts",
+ "platform": "Native",
+ "description": "Two readings of one timeline, one above a baseline and one below it.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/chart-accessibility",
+  "../../primitives/finite-chart",
+  "../../primitives/text",
+  "../../utils/chart",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "MirrorAreaChart",
+  "MirrorAreaChartAreaProps",
+  "MirrorAreaChartBaselineProps",
+  "MirrorAreaChartDatum",
+  "MirrorAreaChartGridProps",
+  "MirrorAreaChartHandle",
+  "MirrorAreaChartHeaderProps",
+  "MirrorAreaChartLegendProps",
+  "MirrorAreaChartProps",
+  "MirrorAreaChartSide",
+  "MirrorAreaChartSkeletonProps",
+  "MirrorAreaChartStatus",
+  "MirrorAreaChartTooltipProps",
+  "MirrorAreaChartXAxisProps",
+  "MirrorAreaChartYAxisProps",
+  "useMirrorAreaChart"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/mirror-area-chart/index.tsx",
+ "source_path": "packages/panelui/src/components/mirror-area-chart/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

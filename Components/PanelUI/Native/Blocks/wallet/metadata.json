@@ -1,0 +1,42 @@
+{
+ "slug": "wallet",
+ "name": "Wallet",
+ "category": "Blocks",
+ "platform": "Native",
+ "description": "PanelUI native block: a composed Wallet screen built from panelui-native components.",
+ "dependencies": [
+  "@hugeicons/core-free-icons",
+  "@hugeicons/react-native",
+  "react-native",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../src/components/area-chart",
+  "../src/components/avatar",
+  "../src/components/button",
+  "../src/components/frame",
+  "../src/components/item",
+  "../src/components/swipe",
+  "../src/components/tabs",
+  "../src/components/text-animation",
+  "../src/icons",
+  "../src/primitives/text",
+  "../src/utils/cn"
+ ],
+ "exports": [
+  "WalletBlock",
+  "WalletBlockProps"
+ ],
+ "files": [
+  "wallet.tsx"
+ ],
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/blocks/wallet.tsx",
+ "source_path": "packages/panelui/blocks/wallet.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

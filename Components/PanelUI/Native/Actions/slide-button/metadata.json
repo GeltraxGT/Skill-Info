@@ -1,0 +1,43 @@
+{
+ "slug": "slide-button",
+ "name": "SlideButton",
+ "category": "Actions",
+ "platform": "Native",
+ "description": "Drag across to confirm, with the distance drawn on the button.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../icons",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/haptics",
+  "./slide-button-track"
+ ],
+ "exports": [
+  "SlideButton",
+  "SlideButtonLabelProps",
+  "SlideButtonProps",
+  "SlideButtonSize",
+  "SlideButtonThumbProps",
+  "SlideButtonVariant",
+  "useSlideButton"
+ ],
+ "files": [
+  "index.tsx",
+  "slide-button-track.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/slide-button/index.tsx",
+ "source_path": "packages/panelui/src/components/slide-button/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "line-chart",
+ "name": "LineChart",
+ "category": "Charts",
+ "platform": "Native",
+ "description": "Animated time series, drawn on the UI thread.",
+ "dependencies": [
+  "react-native",
+  "react-native-gesture-handler",
+  "react-native-reanimated",
+  "react-native-svg",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../primitives/chart-accessibility",
+  "../../primitives/text",
+  "../../utils/chart",
+  "../../utils/cn"
+ ],
+ "exports": [
+  "LineChart",
+  "LineChartAreaProps",
+  "LineChartCurve",
+  "LineChartDatum",
+  "LineChartGridProps",
+  "LineChartHandle",
+  "LineChartHeaderProps",
+  "LineChartLegendProps",
+  "LineChartLineProps",
+  "LineChartProps",
+  "LineChartSkeletonProps",
+  "LineChartStatus",
+  "LineChartTooltipProps",
+  "LineChartXAxisProps",
+  "LineChartYAxisProps",
+  "useLineChart"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/line-chart/index.tsx",
+ "source_path": "packages/panelui/src/components/line-chart/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

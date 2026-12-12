@@ -1,0 +1,61 @@
+{
+ "slug": "ai-input",
+ "name": "AIInput",
+ "category": "AI components",
+ "platform": "Native",
+ "description": "A prompt composer: a field that grows to five lines, a row of controls, and the sheet they open.",
+ "dependencies": [
+  "react-native",
+  "react-native-reanimated",
+  "react-native-safe-area-context",
+  "tailwind-variants",
+  "uniwind"
+ ],
+ "internal_imports": [
+  "../../hooks/use-direction",
+  "../../icons",
+  "../../native",
+  "../../primitives/animated-pressable",
+  "../../primitives/glass",
+  "../../primitives/keyboard-avoider",
+  "../../primitives/refs",
+  "../../primitives/text",
+  "../../utils/cn",
+  "../bottom-sheet",
+  "../button",
+  "../soundwave",
+  "../switch",
+  "./ai-input-growth"
+ ],
+ "exports": [
+  "AIInput",
+  "AIInputActionProps",
+  "AIInputFieldProps",
+  "AIInputPillProps",
+  "AIInputProps",
+  "AIInputRecordingProps",
+  "AIInputRowProps",
+  "AIInputSheetChoiceProps",
+  "AIInputSheetGroupProps",
+  "AIInputSheetProps",
+  "AIInputSheetRowProps",
+  "AIInputSheetScreenProps",
+  "AIInputSheetToggleProps",
+  "AIInputStatus",
+  "AIInputSubmitProps",
+  "AIInputToolbarProps",
+  "AIInputVoiceModeProps"
+ ],
+ "files": [
+  "ai-input-growth.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/panelui/src/components/ai-input/index.tsx",
+ "source_path": "packages/panelui/src/components/ai-input/index.tsx",
+ "package": "panelui-native@1.7.1",
+ "install_command": "npm install panelui-native",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}
