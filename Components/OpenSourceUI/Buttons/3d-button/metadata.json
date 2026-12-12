@@ -1,0 +1,26 @@
+{
+ "slug": "3d-button",
+ "name": "Tactile 3D",
+ "category": "Buttons",
+ "description": "Universal 3D button with tactile keycap shadows — pass any children (label, icon + label). Variants: solid, soft, muted. Sizes: sm, md, lg, icon. Press sinks the key in.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "ThreeDButton",
+  "ThreeDButtonProps",
+  "ThreeDButtonSize",
+  "ThreeDButtonVariant"
+ ],
+ "files": [
+  "three-d-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/three-d-button.tsx",
+ "source_path": "components/buttons/three-d-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

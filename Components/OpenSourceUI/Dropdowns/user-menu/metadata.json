@@ -1,0 +1,28 @@
+{
+ "slug": "user-menu",
+ "name": "User Menu",
+ "category": "Dropdowns",
+ "description": "Account pill with avatar, name, and email that opens into profile, settings, messages, and sign out. The header dropdown every SaaS app needs, with keyboard shortcut labels.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "UserMenuDropdown",
+  "UserMenuDropdownProps",
+  "UserMenuItem"
+ ],
+ "files": [
+  "user-menu-dropdown.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/dropdowns/user-menu-dropdown.tsx",
+ "source_path": "components/dropdowns/user-menu-dropdown.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

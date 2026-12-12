@@ -1,0 +1,26 @@
+{
+ "slug": "bookmark-save-button",
+ "name": "Bookmark Save",
+ "category": "Buttons",
+ "description": "Save for later — bookmark icon fills amber and label swaps to Saved. Square-ish control for articles and products.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "BookmarkSaveButton",
+  "BookmarkSaveButtonProps"
+ ],
+ "files": [
+  "bookmark-save-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/bookmark-save-button.tsx",
+ "source_path": "components/buttons/bookmark-save-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

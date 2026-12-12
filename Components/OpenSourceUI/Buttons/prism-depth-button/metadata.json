@@ -1,0 +1,24 @@
+{
+ "slug": "prism-depth-button",
+ "name": "Prism Depth",
+ "category": "Buttons",
+ "description": "Dark depth button with a cyan edge flare, rim glow, and layered core veil — pass any label as children.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "PrismDepthButton",
+  "PrismDepthButtonProps"
+ ],
+ "files": [
+  "prism-depth-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/prism-depth-button.tsx",
+ "source_path": "components/buttons/prism-depth-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

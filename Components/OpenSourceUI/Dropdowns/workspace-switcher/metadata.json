@@ -1,0 +1,30 @@
+{
+ "slug": "workspace-switcher",
+ "name": "Workspace Switcher",
+ "category": "Dropdowns",
+ "description": "Rectangular org bar that expands inline — workspace list opens inside the same bordered box, not a floating panel.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/icons/brands/github",
+  "@/icons/brands/next-js",
+  "@/icons/brands/vercel",
+  "@/lib/cn"
+ ],
+ "exports": [
+  "WorkspaceItem",
+  "WorkspaceSwitcherDropdown",
+  "WorkspaceSwitcherDropdownProps"
+ ],
+ "files": [
+  "workspace-switcher-dropdown.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/dropdowns/workspace-switcher-dropdown.tsx",
+ "source_path": "components/dropdowns/workspace-switcher-dropdown.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

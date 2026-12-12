@@ -1,0 +1,26 @@
+{
+ "slug": "inset-button",
+ "name": "Recessed Inset",
+ "category": "Buttons",
+ "description": "Recessed inset button — looks pressed into the surface. Light or dark variant. Pass any children.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "InsetButton",
+  "InsetButtonProps",
+  "InsetButtonSize",
+  "InsetButtonVariant"
+ ],
+ "files": [
+  "inset-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/inset-button.tsx",
+ "source_path": "components/buttons/inset-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "kebab-actions",
+ "name": "Kebab Actions",
+ "category": "Dropdowns",
+ "description": "List row that expands inline — actions open inside the same card so widths always align.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "KebabActionsDropdown",
+  "KebabActionsDropdownProps",
+  "KebabMenuItem"
+ ],
+ "files": [
+  "kebab-actions-dropdown.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/dropdowns/kebab-actions-dropdown.tsx",
+ "source_path": "components/dropdowns/kebab-actions-dropdown.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

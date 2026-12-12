@@ -1,0 +1,24 @@
+{
+ "slug": "circle-cut-frame",
+ "name": "Circle Cut Frame",
+ "category": "Frames",
+ "description": "Ticket-style frame with circle-cut edges on all sides — defaults to white; pass width, height, frameColor, and any image, video, or content as children.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "CircleCutFrame",
+  "CircleCutFrameProps"
+ ],
+ "files": [
+  "circle-cut-frame.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/frames/circle-cut-frame.tsx",
+ "source_path": "components/frames/circle-cut-frame.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

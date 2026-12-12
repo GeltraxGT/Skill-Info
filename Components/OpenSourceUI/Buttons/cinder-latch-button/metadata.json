@@ -1,0 +1,24 @@
+{
+ "slug": "cinder-latch-button",
+ "name": "Cinder Latch",
+ "category": "Buttons",
+ "description": "Charcoal latch button with a warm ember under-glow, center groove, and face sheen — built for secure-action CTAs.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "CinderLatchButton",
+  "CinderLatchButtonProps"
+ ],
+ "files": [
+  "cinder-latch-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/cinder-latch-button.tsx",
+ "source_path": "components/buttons/cinder-latch-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

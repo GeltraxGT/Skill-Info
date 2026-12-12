@@ -1,0 +1,27 @@
+{
+ "slug": "forgot-password-form",
+ "name": "Forgot Password Form",
+ "category": "Forms",
+ "description": "Password reset request form with email validation, loading state, success screen, and back-to-login navigation.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "ForgotPasswordForm",
+  "ForgotPasswordFormProps"
+ ],
+ "files": [
+  "forgot-password-form.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/forms/forgot-password-form.tsx",
+ "source_path": "components/forms/forgot-password-form.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

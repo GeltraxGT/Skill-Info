@@ -1,0 +1,27 @@
+{
+ "slug": "gallery-grid",
+ "name": "Gallery Grid",
+ "category": "Gallery",
+ "description": "Album preview with title, subtitle, and a three-cell photo grid — last cell shows a +N overflow count. Portfolio and gallery index pages.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "GalleryGridCard",
+  "GalleryGridCardProps"
+ ],
+ "files": [
+  "gallery-grid-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/gallery/gallery-grid-card.tsx",
+ "source_path": "components/gallery/gallery-grid-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

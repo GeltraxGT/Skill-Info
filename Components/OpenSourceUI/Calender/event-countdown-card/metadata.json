@@ -1,0 +1,24 @@
+{
+ "slug": "event-countdown-card",
+ "name": "Event Countdown Card",
+ "category": "Calender",
+ "description": "Live countdown to an event — days, hours, and minutes update every minute. Editorial typography, no ticker gimmicks.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "EventCountdownCard",
+  "EventCountdownCardProps"
+ ],
+ "files": [
+  "event-countdown-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/calender/event-countdown-card.tsx",
+ "source_path": "components/calender/event-countdown-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

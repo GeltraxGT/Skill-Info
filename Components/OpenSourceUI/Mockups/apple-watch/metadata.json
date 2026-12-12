@@ -1,0 +1,22 @@
+{
+ "slug": "apple-watch",
+ "name": "Apple Watch",
+ "category": "Mockups",
+ "description": "Apple Watch frame with sport band and a rounded display slot for your UI. Pass variant for black, silver, titanium, starlight, blue, gold, or rose finishes.",
+ "dependencies": [],
+ "internal_imports": [],
+ "exports": [
+  "AppleWatchFrameVariant",
+  "AppleWatchMockupCard"
+ ],
+ "files": [
+  "apple-watch-mockup-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/mockups/apple-watch-mockup-card.tsx",
+ "source_path": "components/mockups/apple-watch-mockup-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

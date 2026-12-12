@@ -1,0 +1,26 @@
+{
+ "slug": "copy-button",
+ "name": "Copy to Clipboard",
+ "category": "Buttons",
+ "description": "Copies text to the clipboard and cross-fades the copy icon into a check with a Copied label. Monospace value, resets on its own.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "CopyButton",
+  "CopyButtonProps"
+ ],
+ "files": [
+  "copy-button.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/buttons/copy-button.tsx",
+ "source_path": "components/buttons/copy-button.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

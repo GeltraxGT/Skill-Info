@@ -1,0 +1,24 @@
+{
+ "slug": "input-group-field",
+ "name": "Input Group Field",
+ "category": "Inputs",
+ "description": "Grouped input with prefix and suffix slots — URLs, currency, units. Wrapper border highlights on focus; inputs use border-only focus with ring-0.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "InputGroupField",
+  "InputGroupFieldProps"
+ ],
+ "files": [
+  "input-group-field.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/inputs/input-group-field.tsx",
+ "source_path": "components/inputs/input-group-field.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

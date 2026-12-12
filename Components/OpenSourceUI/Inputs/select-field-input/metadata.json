@@ -1,0 +1,27 @@
+{
+ "slug": "select-field-input",
+ "name": "Select Field Input",
+ "category": "Inputs",
+ "description": "Custom listbox select with styled dropdown, keyboard navigation, click-outside close, and hidden input for native form posts.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "SelectFieldInput",
+  "SelectFieldInputProps",
+  "SelectFieldOption"
+ ],
+ "files": [
+  "select-field-input.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/inputs/select-field-input.tsx",
+ "source_path": "components/inputs/select-field-input.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

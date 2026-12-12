@@ -1,0 +1,26 @@
+{
+ "slug": "film-strip",
+ "name": "Film Strip",
+ "category": "Gallery",
+ "description": "Horizontal 35mm strip with sprocket holes and multiple frames. Roll label up top — great for photo galleries and vintage layouts.",
+ "dependencies": [
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "FilmStripCard",
+  "FilmStripCardProps"
+ ],
+ "files": [
+  "film-strip-card.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/gallery/film-strip-card.tsx",
+ "source_path": "components/gallery/film-strip-card.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}
