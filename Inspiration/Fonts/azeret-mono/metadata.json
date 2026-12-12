@@ -1,0 +1,728 @@
+{
+ "slug": "azeret-mono",
+ "name": "Azeret Mono",
+ "category": "Sans",
+ "version": "1.002",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Displaay",
+  "Martin Vácha",
+  "Daniel Quisek"
+ ],
+ "publisher": null,
+ "tags": [
+  "Programming",
+  "coding",
+  "Apps"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 500.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FHIBOHNB3RQ4WIX6IE6WVD4SZ37KX3WH/SBAJEV2A5D6JUJH36OVDTG6PZGRBGKOU/KNN3OUEPICGHVNRGAMHBVU63SKBDKVUA"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4UHWSJN7HNXLY2S43LU6L4T5SLMS372L/IJ3EG52HFO5IXVMSI5FYR7LVJ3BW54QG/WA6NLYALNQMEEVYD4CJGHCG6SUVDFQSL"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GHIDVJJ2CHY6WZ3362RREGXZBO7NOOMK/LZK7IKMFMQHIMTCDFXV2YO6IQEPXEH4I/2ZJ36FLIOWJLEOATPDW7JDZXGNLEXPDV"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5BZJHZNSKTEDLMWHZUQSCVWNLBSR2C5R/IX7DRWACH4CGMRUCEGKX7VLXSOYK4HE2/E2SXU352ZKG3V4T46P5FIRNYWT5PS6R6"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/A4TPQWZUN7QKF3WJNLPU372OM66XZMPU/IYI6FKOPT2HFSNXTQC33Z6FVOTQI2D4L/WO3MD7I45GNCLBXMRDXL2DMZNWCSZR63"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MFULB6YD5LETAHONMSVS7BTEDDUBFUEA/U3IWMSARSYWYVAEOHGKNR35UH5W3VJCP/TUZFFP6XCDEKWNV4C5OY67HSOVRUGZMK"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ANLMHTNB6D2O5I43CFASACQGGIK5JLDZ/IGISU5CKQGLCD252CUY5AVZQ4UQRDFWC/BUAFC2XP3YCVWDC5LF3GWTKRIOZXURVB"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UXBIWBBEKNDWXNSZ7I7YYLGJW6GQ4RCN/LJRYMQIEVM3N6ZLOIBAGSBXGHJJTH3HH/YT3TQS3PHNJRAJGWG4QM4QLRUSOMDE5G"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/H2CH5X247WOB4WHOIRWQAUKL2TT7SHCU/S3EAO5FK5CWWN2B4UGQLSNLG4LKJ4PPJ/7GATDCIWKUNWWA7R3JOEWHUIADJRXY63"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XT6Y6CBS3RACMACNKKEQ3RN4YYIJ3GIH/AYDWPF53PAOUCNYU2K3HIBZD4XYUYEF5/5IQ4EOIYMBXGG24NECIMKYKEULBYSQWV"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZMJRJMHGACTU442QLRNP2Q4ZFGXH56EH/BLQKF3E7IIRZMB4ZLSGS5KPTYCHBDWI6/YYXZTGXTXQKU5DX5FASXC7A7HN57JYNJ"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5P6JUJF3POPMNPX74D7YEGRAKTA3CSX4/UYLGHH3FNLRMFSYB2OAE7PAA432YRHEL/DFUDBMWWQ4ITYN546NIFXGBRXIIFRDCA"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JFPZCQ2B4DQM5GL7FB7YRIP5WWA4C3CF/GBXLKDQWDWQPZ7L2ZLDDIPMUUQCWUEQP/WUFCQKTQOEPANKONNC254WJYN6XHXWAP"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/RXAO7IES5PAFDEHFACPIYMVLF6XDNHL4/C33SPOOS3E22VWNTOHX3ZTNBWBB6NUVM/4UHO3DE5IWRRM5AC746VBGP46XXQJD4V"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6JMYGB57MWNYGEOQLEMJCJSUWIIXAGFW/RI3TUCHANU6JBEDP2OWKXTQYQ6275KCE/TIYXM6LTW3ATIDLPSAUGRP5EICKXDDVV"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DH266TVCJ4OM6ZVCNXM7RFLHJJ6ZK7ZU/ZONZLEWU4RN74T7R5566SJKHR6LNNCUI/RQWZIIQ4EBHYJTQCSEIYL6S2MB4TOR7R"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5AM7LFYTX3LDVBRVFX6QZ3TXZKGTYS5K/UJAE7UGJY3OTWV5RFK3LV6RXEY335NKE/JRA27FDEDPLFADPWJ6HKOHLCZN5ISYQT"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4RRPJLAY6SJJ3EXZOXJ774RDQIUNAWLC/GOXA24HZII44DTEQDFIRDLFT7DWFCUN5/I3DVTNVW4ZTAVRAQDYFQG2NOWJRHR72B"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/ASWSMZKQ23WEXZBVNMUWSVUMPLFQRPHW/NRSBSJV2GBSTS4NZUIGQTFNNJM2L4WXC/6Q6YTQSA7J7EBIZ4AJJG7JJSMMDPZUW6"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/M2BKKGKKHDB6EDBRXOOZPBVQ5GN5YPGM/Y4OK4RYRDC3JJNKHUWO43UEKWAFOUK3U/5ISX64NVT7S3NHOFMN6N4435K3OHXZ4M"
+  }
+ ],
+ "description": "<div>Azeret Mono is a monospaced typeface with a mono-linear character.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=azeret-mono@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/azeret-mono",
+ "page_url": "https://www.fontshare.com/fonts/azeret-mono",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/azeret-mono/",
+ "zip_size": 3520903,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/AzeretMono-VariableItalic.ttf",
+   "size": 112284,
+   "sha256": "d8fef266d11964b6420c89ebb76706a00afa31c80e58d0510db928a65a05de45"
+  },
+  {
+   "path": "Fonts/TTF/AzeretMono-Variable.ttf",
+   "size": 106092,
+   "sha256": "f13962c26c1baa864aff7768364001f9bca6e506f41b9a3037c0d6a31e2ca736"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-BlackItalic.otf",
+   "size": 45972,
+   "sha256": "ff5a345d0ff003c7b375d916e370ca438db838e089523c8a108f5f04216976ca"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Black.otf",
+   "size": 43248,
+   "sha256": "91031cecb9260da7d076f5c2f714d53cb06658931710d8831af0388db77cc7d1"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-ExtraBoldItalic.otf",
+   "size": 48912,
+   "sha256": "a478314173cabe7e444ab4cd9051c0dafcba7f9430ba2164efad7387774a8418"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-ExtraBold.otf",
+   "size": 46056,
+   "sha256": "1b2ea15c905c0b213d5c225f466f54db9a047be18297a4c990c0c8d85cdb506a"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-BoldItalic.otf",
+   "size": 45928,
+   "sha256": "4e8f7608547697040048209c991f98be8d1187d15388920f7f29fea7e6f03cf5"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Bold.otf",
+   "size": 44308,
+   "sha256": "ba3417ae52d49cbd88693b0264bce1c27d8310513e93b35e9c4de5259ddb85ed"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-SemiBoldItalic.otf",
+   "size": 49408,
+   "sha256": "814436244516e6e3fd363a89107d52753ecfe03f1e3cb1d16e0a58cb7bd50d4f"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-SemiBold.otf",
+   "size": 46700,
+   "sha256": "c582e7d0b769ac3b1e94caec48de3ada239e15744668611ea5219f5b7ea9bcca"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-MediumItalic.otf",
+   "size": 48784,
+   "sha256": "31a5566f7a653bc067d0660ea838fcd05f79b4bb3b1a42df40699bcb9514780a"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Medium.otf",
+   "size": 45892,
+   "sha256": "1dd4f262b90a6b3ece55807174bcb25e421ad00e2bee61f6ae150e7ba78b3388"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Italic.otf",
+   "size": 47300,
+   "sha256": "27f60e938a9c7711bcbbb4f17537b31a0c574287ab48afba7d41b432756e86a7"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Regular.otf",
+   "size": 44564,
+   "sha256": "aaaf21f14c5adb56092a027c9608b7c46dcc29d2f854373c6be58e4ebe85cb6d"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-LightItalic.otf",
+   "size": 48428,
+   "sha256": "15cd927cfd408ad50a353c1fe79f427fd12c4165c05ab199c9cbd0f387a1c006"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Light.otf",
+   "size": 45652,
+   "sha256": "12ee386fa7daec327f2809490a63a539da0d2ca5a8283a8facff5ea13a94237e"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-ExtraLightItalic.otf",
+   "size": 48324,
+   "sha256": "d290ea5c037cb478a80d7f28e7658b51d811cb43279efc52a14f96a6d35b6e73"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-ExtraLight.otf",
+   "size": 46272,
+   "sha256": "57dc2db40dad9563bcc42e979fac89256146130af01168536f02e6c694b7eb17"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-ThinItalic.otf",
+   "size": 45532,
+   "sha256": "35212673f2edd6c3057bd483984b8781ce221b83cc07fede25c3b0b9345c6ed5"
+  },
+  {
+   "path": "Fonts/OTF/AzeretMono-Thin.otf",
+   "size": 42920,
+   "sha256": "98ba9530107c356f2ad312de105db8866562236cb4123aeeeb69ed611f30b241"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-VariableItalic.eot",
+   "size": 112500,
+   "sha256": "433972a1e00a4510ef8073817e97db83be704d4d427fd078e149963fddf9e567"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-VariableItalic.woff2",
+   "size": 51388,
+   "sha256": "be4cd55973ec986238b15e8bb8a5f16654854fb5769f51cf3d5cb01130671455"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-VariableItalic.woff",
+   "size": 32484,
+   "sha256": "b02fda44465a92b7cd0cd84bc80879d63db70897253b9619eb2a4fefd5859ad2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-VariableItalic.ttf",
+   "size": 112284,
+   "sha256": "d8fef266d11964b6420c89ebb76706a00afa31c80e58d0510db928a65a05de45"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Variable.eot",
+   "size": 106296,
+   "sha256": "8ee9e74a788b091965b70f08b7f99c504a13bb2c3309e3e0ee80c03c405a2055"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Variable.woff2",
+   "size": 46848,
+   "sha256": "358971a0ead9dcc3b19a92827ee3b57fdc0e3f8c3d5660d0edb2fbbc3c6cd38a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Variable.woff",
+   "size": 30468,
+   "sha256": "375a9b9195990bc5cee90cc0b8633824ce36f0cabf987a648d1014463d7c7307"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Variable.ttf",
+   "size": 106092,
+   "sha256": "f13962c26c1baa864aff7768364001f9bca6e506f41b9a3037c0d6a31e2ca736"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BlackItalic.eot",
+   "size": 46192,
+   "sha256": "a8dca981a08c038ded221d8eb2043f873d4802f68087040b2a24bc2c156a2650"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BlackItalic.woff2",
+   "size": 25656,
+   "sha256": "23d99da0c477f8fb60759aae3a71a99b01c8268cecf936ea29d55e058e4387c4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BlackItalic.woff",
+   "size": 32436,
+   "sha256": "7f86f2ad388da2047b1624bfdf0ef5dcab70ab4d03c47219fb6af77597db06d7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BlackItalic.ttf",
+   "size": 84344,
+   "sha256": "c340af1ce8390f35bc8af81d2cde07b247a8ddc8a0fcf172f4a001c66a524cb7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Black.eot",
+   "size": 43456,
+   "sha256": "99bcabd2035070390fc1466f632969c66d37609b7e9ff3f70be266d297483422"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Black.woff2",
+   "size": 24056,
+   "sha256": "c307d621db67d3b6b67691548fca6ed3b2d1050b4c4093e6c723409cdd780852"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Black.woff",
+   "size": 31000,
+   "sha256": "ff4af59a78dd2999908f4ca288d3a1e8e486229d6c8b5275c64f73787c673ca8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Black.ttf",
+   "size": 80484,
+   "sha256": "bd182b2b128c73b4e99fce104685c196e12101b0d52a0e443ec1a996910c41ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBoldItalic.eot",
+   "size": 49148,
+   "sha256": "f612d5e38c87df2a7caaacef6ee21b4ce4c6ebf4b077f97e2f8fc0a76aee4365"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBoldItalic.woff2",
+   "size": 27304,
+   "sha256": "67f5ff9d03fdc86f41dc40b5330b86907cc982dc014c0721300ed79f2472b890"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBoldItalic.woff",
+   "size": 34348,
+   "sha256": "03ffa4334485c5df51cb6168ce5e213aa16a74b73ffab511f1892c2cb71c8bf1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBoldItalic.ttf",
+   "size": 84944,
+   "sha256": "7708166f338d4add23af7e4b60da3f1b65dc36fb90060057c60f272f9f3c748b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBold.eot",
+   "size": 46280,
+   "sha256": "fe099f2896f7346491d4a80d58e637cdde0074f7bfb5fbdf740e75d09b000bf5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBold.woff2",
+   "size": 25436,
+   "sha256": "bd91a8bc4843e56be26266648bdd1bb06aa9d0d2e72570873518069b2be9e955"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBold.woff",
+   "size": 32504,
+   "sha256": "2cb1826aa4ddfdd57e4fe1b43e49e05c2b859c59c255cae9447c26d2869706c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraBold.ttf",
+   "size": 81212,
+   "sha256": "b210e14898ec5ac93efaf83750931a19fee736c80c527cf5dc9628f5002072a3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BoldItalic.eot",
+   "size": 46144,
+   "sha256": "7d446c905de50159f78ac011d53b003042598fb50271046857b25724e6cd9c4e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BoldItalic.woff2",
+   "size": 25416,
+   "sha256": "b8970d796e0f2adcee1ec1086c86f093ed23d48bdbe380a5b4dfa617c753fa50"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BoldItalic.woff",
+   "size": 32212,
+   "sha256": "33bd1a783ff02bcc00131548223a067434b2bde38cd61aeca01f4d9592b36f07"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-BoldItalic.ttf",
+   "size": 85020,
+   "sha256": "49e2c90ba6fe5dde7514cf216ddbb75271fd1fdaf7501fab0fbff65591de0bdf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Bold.eot",
+   "size": 44496,
+   "sha256": "f79deda8ded52bfce61e6fc683281921c10c5c8fbfb7b402b42d3a9cfcd12d94"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Bold.woff2",
+   "size": 23884,
+   "sha256": "3e93a1ffd7c5d741423467a48688ba745d9ad3986b32dca64d1bafe410ee42d5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Bold.woff",
+   "size": 30732,
+   "sha256": "8ab09815d83455d446f6cc61aadd9979a848c6a90226418d5c69e0abe5df76d9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Bold.ttf",
+   "size": 81560,
+   "sha256": "0b7dd40272d22813833e0e7f21631b14556ca34d5f65ccf475719939c579ba1d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBoldItalic.eot",
+   "size": 49640,
+   "sha256": "eb149b550664e407f74336c59158fb577602c63f0ff3a6e9581d0d2230ca48f9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBoldItalic.woff2",
+   "size": 27836,
+   "sha256": "8e06076b8c0f74229182889fdb20730719b129c2374ad992f4c3d5ac2e612547"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBoldItalic.woff",
+   "size": 34696,
+   "sha256": "4a031ec96a003750ae4bb9d3a1c8d914ac6f60d49be95bc784a265fbe467c8c4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBoldItalic.ttf",
+   "size": 85536,
+   "sha256": "d6e63b95b98f264f1294f76957bba26bd9fbcd911641539965ae0a1783796239"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBold.eot",
+   "size": 46920,
+   "sha256": "d6576e89821a2ea07e3dfc4f2fa6f7bc682fbae4eb47f95aaddc19e1cd6faa8c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBold.woff2",
+   "size": 25724,
+   "sha256": "556ae3539c7ec5ef9c290aac7bfff38e1d1b484a2c3fd81c07086970b8857a55"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBold.woff",
+   "size": 32876,
+   "sha256": "8180a9f100d72e049f71c5d3d857c3826622dc01df4c914d2d567bc78809f432"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-SemiBold.ttf",
+   "size": 82020,
+   "sha256": "955016254c9e86dc922d4050d5683e3700c585e26a3b4381397e1da4730401bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-MediumItalic.eot",
+   "size": 49008,
+   "sha256": "76bd4bf80093fc210bf14d07bf033f3df9dda9cff6b2ba71cb35b328479efbff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-MediumItalic.woff2",
+   "size": 27512,
+   "sha256": "6ca9a34f7fe525c3fc8a7cc527c05b9c426091942408eb4fcac4af7e1c13fa5d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-MediumItalic.woff",
+   "size": 34476,
+   "sha256": "35abb0ce3fd249b1de2a30a37a39801572783fa4a403f04875b001c3264c736e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-MediumItalic.ttf",
+   "size": 85592,
+   "sha256": "99e2830e2e003d0dab976491cafb96fef2d74e36b52f5398c910d84ca07bf6b1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Medium.eot",
+   "size": 46104,
+   "sha256": "b2d31d1546985854ac8417db139cdb11d625c5110a039ccd9feaa75e015f20ec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Medium.woff2",
+   "size": 25612,
+   "sha256": "32072469f15cadc6020ae9dd9e893692f35d2edc0ef4d54cdd7ff1efa06a5c23"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Medium.woff",
+   "size": 32676,
+   "sha256": "0c23eef2c402e4aa0507995ba5b959d124d48640cbab8ba6c9bc3c73547a2379"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Medium.ttf",
+   "size": 81940,
+   "sha256": "b442f305e2cb75500cd23b6faf4b65469dd1bf4af6b0347c487178c82a16f01d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Italic.eot",
+   "size": 47496,
+   "sha256": "3f424f09e1b96219debac521c42577f27a847316f379412f5a3e6de4e32effed"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Italic.woff2",
+   "size": 27208,
+   "sha256": "88c90f04973e7d4748d4d8af6ecbbc2c8b05f92425b16464ccacc259543706cd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Italic.woff",
+   "size": 33888,
+   "sha256": "0b9fce2493a89b25e3634e7fe228aec633338dc57c80d995524a23f9941cb495"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Italic.ttf",
+   "size": 85656,
+   "sha256": "7a450a7de3f37f08401d065669221d1945443a9262a4ea3ad2076a74b19fcb50"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Regular.eot",
+   "size": 44764,
+   "sha256": "5b5260f24e9808c27f49d25f0b8160afa427f07edd8bf74282c5556c6a7bdcc3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Regular.woff2",
+   "size": 25072,
+   "sha256": "7f51010a58defe7e6b681c78ec6fcd8fcf97ef483ae05430b7a796476de250b6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Regular.woff",
+   "size": 31860,
+   "sha256": "241da4179ab5a5e8e1d4fb311a8fd6c32fc9ee7d486b4e6fa2414ada36564b12"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Regular.ttf",
+   "size": 82204,
+   "sha256": "73f777cde8bb7fffa5749b791092b38d5333ffb870596a218ccbb55e0b078259"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-LightItalic.eot",
+   "size": 48648,
+   "sha256": "0d4b619c1e9e03b29fda128ffe3e4f465cc1142360bc20da07880d97097961f3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-LightItalic.woff2",
+   "size": 27692,
+   "sha256": "a68df7ec7845ed4ccec462d687773d5f388dc01a9fbdc31c5d7b9136efe62a5c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-LightItalic.woff",
+   "size": 34412,
+   "sha256": "b85ccca47090eb37cc2e5c3fb6a6e430ecae88d0ae3ba47f93049c9cee0c680c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-LightItalic.ttf",
+   "size": 85936,
+   "sha256": "c8b4da3acf2e4a8d2bea9ea9492b38bf9c2558d79c2157bc20ceee7a0d06facd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Light.eot",
+   "size": 45860,
+   "sha256": "6018752c11a3c719cce34cb007a7a8c9bbc9994424f7c6d71811a694de4e969e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Light.woff2",
+   "size": 25776,
+   "sha256": "47ff582a066b718791ad2f16b02f5d6d038f71c5f125f05890bfb5784e3ad518"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Light.woff",
+   "size": 32612,
+   "sha256": "2af7c11876b951ccebf3dddca87f42c3806d47a4ca8a9cc006aacead398f7402"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Light.ttf",
+   "size": 82688,
+   "sha256": "11827a4a271e85d445e7203aca0e9e679e82659e0fdb7b82b85bd178e18b1a9d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLightItalic.eot",
+   "size": 48564,
+   "sha256": "67e801e6458f3438d1345fdc4f8f7c3eba058096d4fe38d4e2e378a9083b8809"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLightItalic.woff2",
+   "size": 27612,
+   "sha256": "3acc458540da15b0826b3add732d5ffb4bbeeb837d3375cb857a2c0d7fdb8c64"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLightItalic.woff",
+   "size": 34640,
+   "sha256": "954b98083de0be161e42c585f3bf26ac500efec63ee17244eaf8de6fb05d8c5f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLightItalic.ttf",
+   "size": 86324,
+   "sha256": "ea0b25ed355cffb13e8d35ea6ba8686a0c8dfeccb5b1d643580252649aa76f4c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLight.eot",
+   "size": 46500,
+   "sha256": "28d0986130d3e0c7bbd0e2b1932776e1d810c5c1292af23269d1005b3ececd44"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLight.woff2",
+   "size": 26176,
+   "sha256": "981182bf7c7532568539a60751be27b936f69794b344e38457714d5fa533745e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLight.woff",
+   "size": 32964,
+   "sha256": "7e70ea3c6a7dd6dfb42b144ab68fe8c09df20b9ec03c2e294958b410d767e8e0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ExtraLight.ttf",
+   "size": 83032,
+   "sha256": "a2ea33fce138400ebc058aac175512fd7f8772165e06a15923530477471c44ac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ThinItalic.eot",
+   "size": 45748,
+   "sha256": "e507b17cd7b8f82ad9d6566de41d9ff6efb8d92b70bac0164c65589a6423d646"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ThinItalic.woff2",
+   "size": 25348,
+   "sha256": "2b488a9aa407153d3f833f891c6130a40403824b942b58f1faf5820798772d0e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ThinItalic.woff",
+   "size": 32012,
+   "sha256": "e6fd5d848d0094b77f2646a44219c4b7af9c46eabb2f7ed85bc805389a80518d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-ThinItalic.ttf",
+   "size": 86524,
+   "sha256": "69b13c925adde457cd44e9b5210b5223ec980b61432cb41aa0f47616547fef17"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Thin.eot",
+   "size": 43124,
+   "sha256": "75f072943994c1a7e0d4c7e2240ed7432970196e65441f235d8ed1fa2c475e79"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Thin.woff2",
+   "size": 23728,
+   "sha256": "5a311e67abcfbb7de6e96f8e3506f9c18b27db33d28b4181ccaf705424ba2196"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Thin.woff",
+   "size": 30508,
+   "sha256": "30d619aa063b5c76daa9253989deefa8615ed4fe3b1e915cf49292636eec9b02"
+  },
+  {
+   "path": "Fonts/WEB/fonts/AzeretMono-Thin.ttf",
+   "size": 83292,
+   "sha256": "23b641853075fa87c5b093ef129637f57cce10b37ce796e41f935ea0f30d24af"
+  },
+  {
+   "path": "Fonts/WEB/css/azeret-mono.css",
+   "size": 7459,
+   "sha256": "0733906104f7284bd75db74cfc4beefd5b7504abfa6519fd9b8030b3966eb391"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1339,
+   "sha256": "4f65f17536f3b9a3d524f351a2f75c436a4074cdec688be5ab27a2e34b7ce044"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4223,
+   "sha256": "402f11ac87d2c1f2130223a3d69c5e0ff3524339d63c7e9e053d84cd692f8ece"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/azeret-mono/"
+}
