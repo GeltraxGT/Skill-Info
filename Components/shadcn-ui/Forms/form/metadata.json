@@ -1,0 +1,66 @@
+{
+ "slug": "form",
+ "name": "Form",
+ "category": "Forms",
+ "description": "Form scaffolding built on react-hook-form: Form, FormField, FormItem, FormLabel, FormControl, FormDescription and FormMessage wiring validation state and accessibility attributes together.",
+ "dependencies": [
+  "cn",
+  "radix-ui",
+  "react-hook-form"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/label"
+ ],
+ "exports": [
+  "useFormField",
+  "Form",
+  "FormItem",
+  "FormLabel",
+  "FormControl",
+  "FormDescription",
+  "FormMessage",
+  "FormField"
+ ],
+ "files": [
+  "form.tsx"
+ ],
+ "examples": [
+  "form-formisch-array.tsx",
+  "form-formisch-checkbox.tsx",
+  "form-formisch-complex.tsx",
+  "form-formisch-demo.tsx",
+  "form-formisch-input.tsx",
+  "form-formisch-radiogroup.tsx",
+  "form-formisch-select.tsx",
+  "form-formisch-switch.tsx",
+  "form-formisch-textarea.tsx",
+  "form-next-complex.tsx",
+  "form-next-demo.tsx",
+  "form-rhf-array.tsx",
+  "form-rhf-checkbox.tsx",
+  "form-rhf-complex.tsx",
+  "form-rhf-demo.tsx",
+  "form-rhf-input.tsx",
+  "form-rhf-password.tsx",
+  "form-rhf-radiogroup.tsx",
+  "form-rhf-select.tsx",
+  "form-rhf-switch.tsx",
+  "form-rhf-textarea.tsx",
+  "form-tanstack-array.tsx",
+  "form-tanstack-checkbox.tsx",
+  "form-tanstack-complex.tsx",
+  "form-tanstack-demo.tsx",
+  "form-tanstack-input.tsx",
+  "form-tanstack-radiogroup.tsx",
+  "form-tanstack-select.tsx",
+  "form-tanstack-switch.tsx",
+  "form-tanstack-textarea.tsx"
+ ],
+ "examples_count": 30,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/form.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/form.tsx",
+ "install_command": "npx shadcn@latest add form",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

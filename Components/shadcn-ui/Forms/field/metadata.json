@@ -1,0 +1,50 @@
+{
+ "slug": "field",
+ "name": "Field",
+ "category": "Forms",
+ "description": "Combine labels, controls, and help text to compose accessible form fields and grouped inputs.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/label",
+  "@/registry/new-york-v4/ui/separator"
+ ],
+ "exports": [
+  "Field",
+  "FieldLabel",
+  "FieldDescription",
+  "FieldError",
+  "FieldGroup",
+  "FieldLegend",
+  "FieldSeparator",
+  "FieldSet",
+  "FieldContent",
+  "FieldTitle"
+ ],
+ "files": [
+  "field.tsx"
+ ],
+ "examples": [
+  "field-checkbox.tsx",
+  "field-choice-card.tsx",
+  "field-demo.tsx",
+  "field-fieldset.tsx",
+  "field-group.tsx",
+  "field-input.tsx",
+  "field-radio.tsx",
+  "field-responsive.tsx",
+  "field-select.tsx",
+  "field-slider.tsx",
+  "field-switch.tsx",
+  "field-textarea.tsx"
+ ],
+ "examples_count": 12,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/field.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/field.tsx",
+ "install_command": "npx shadcn@latest add field",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

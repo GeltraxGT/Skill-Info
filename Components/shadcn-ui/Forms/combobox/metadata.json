@@ -1,0 +1,49 @@
+{
+ "slug": "combobox",
+ "name": "Combobox",
+ "category": "Forms",
+ "description": "Autocomplete input with a list of suggestions.",
+ "dependencies": [
+  "@base-ui/react",
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button",
+  "@/registry/new-york-v4/ui/input-group"
+ ],
+ "exports": [
+  "Combobox",
+  "ComboboxInput",
+  "ComboboxContent",
+  "ComboboxList",
+  "ComboboxItem",
+  "ComboboxGroup",
+  "ComboboxLabel",
+  "ComboboxCollection",
+  "ComboboxEmpty",
+  "ComboboxSeparator",
+  "ComboboxChips",
+  "ComboboxChip",
+  "ComboboxChipsInput",
+  "ComboboxTrigger",
+  "ComboboxValue",
+  "useComboboxAnchor"
+ ],
+ "files": [
+  "combobox.tsx"
+ ],
+ "examples": [
+  "combobox-demo.tsx",
+  "combobox-dropdown-menu.tsx",
+  "combobox-popover.tsx",
+  "combobox-responsive.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/combobox.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/combobox.tsx",
+ "install_command": "npx shadcn@latest add combobox",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

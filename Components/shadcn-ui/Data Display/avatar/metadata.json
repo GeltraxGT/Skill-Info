@@ -1,0 +1,32 @@
+{
+ "slug": "avatar",
+ "name": "Avatar",
+ "category": "Data Display",
+ "description": "An image element with a fallback for representing the user.",
+ "dependencies": [
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Avatar",
+  "AvatarImage",
+  "AvatarFallback",
+  "AvatarBadge",
+  "AvatarGroup",
+  "AvatarGroupCount"
+ ],
+ "files": [
+  "avatar.tsx"
+ ],
+ "examples": [
+  "avatar-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/avatar.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/avatar.tsx",
+ "install_command": "npx shadcn@latest add avatar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

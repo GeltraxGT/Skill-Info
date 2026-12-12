@@ -1,0 +1,33 @@
+{
+ "slug": "card",
+ "name": "Card",
+ "category": "Data Display",
+ "description": "Displays a card with header, content, and footer.",
+ "dependencies": [
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Card",
+  "CardHeader",
+  "CardFooter",
+  "CardTitle",
+  "CardAction",
+  "CardDescription",
+  "CardContent"
+ ],
+ "files": [
+  "card.tsx"
+ ],
+ "examples": [
+  "card-demo.tsx",
+  "card-with-form.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/card.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/card.tsx",
+ "install_command": "npx shadcn@latest add card",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "badge",
+ "name": "Badge",
+ "category": "Data Display",
+ "description": "Displays a badge or a component that looks like a badge.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Badge",
+  "badgeVariants"
+ ],
+ "files": [
+  "badge.tsx"
+ ],
+ "examples": [
+  "badge-demo.tsx",
+  "badge-destructive.tsx",
+  "badge-outline.tsx",
+  "badge-secondary.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/badge.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/badge.tsx",
+ "install_command": "npx shadcn@latest add badge",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

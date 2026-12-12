@@ -1,0 +1,35 @@
+{
+ "slug": "calendar",
+ "name": "Calendar",
+ "category": "Forms",
+ "description": "A calendar component that allows users to select a date or a range of dates.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "react-day-picker"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "Calendar",
+  "CalendarDayButton"
+ ],
+ "files": [
+  "calendar.tsx"
+ ],
+ "examples": [
+  "calendar-demo.tsx",
+  "calendar-hijri.tsx",
+  "date-picker-demo.tsx",
+  "date-picker-with-presets.tsx",
+  "date-picker-with-range.tsx"
+ ],
+ "examples_count": 5,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/calendar.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/calendar.tsx",
+ "install_command": "npx shadcn@latest add calendar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

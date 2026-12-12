@@ -1,0 +1,34 @@
+{
+ "slug": "input-otp",
+ "name": "Input OTP",
+ "category": "Forms",
+ "description": "Accessible one-time password component with copy-paste functionality.",
+ "dependencies": [
+  "cn",
+  "input-otp",
+  "lucide-react"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "InputOTP",
+  "InputOTPGroup",
+  "InputOTPSlot",
+  "InputOTPSeparator"
+ ],
+ "files": [
+  "input-otp.tsx"
+ ],
+ "examples": [
+  "input-otp-controlled.tsx",
+  "input-otp-demo.tsx",
+  "input-otp-pattern.tsx",
+  "input-otp-separator.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input-otp.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/input-otp.tsx",
+ "install_command": "npx shadcn@latest add input-otp",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

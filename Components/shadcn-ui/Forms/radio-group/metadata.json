@@ -1,0 +1,29 @@
+{
+ "slug": "radio-group",
+ "name": "Radio Group",
+ "category": "Forms",
+ "description": "A set of checkable buttons\u2014known as radio buttons\u2014where no more than one of the buttons can be checked at a time.",
+ "dependencies": [
+  "cn",
+  "lucide-react",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "RadioGroup",
+  "RadioGroupItem"
+ ],
+ "files": [
+  "radio-group.tsx"
+ ],
+ "examples": [
+  "radio-group-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+ "install_command": "npx shadcn@latest add radio-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

@@ -1,0 +1,41 @@
+{
+ "slug": "button",
+ "name": "Button",
+ "category": "Forms",
+ "description": "Displays a button or a component that looks like a button.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Button",
+  "buttonVariants"
+ ],
+ "files": [
+  "button.tsx"
+ ],
+ "examples": [
+  "button-as-child.tsx",
+  "button-default.tsx",
+  "button-demo.tsx",
+  "button-destructive.tsx",
+  "button-ghost.tsx",
+  "button-icon.tsx",
+  "button-link.tsx",
+  "button-loading.tsx",
+  "button-outline.tsx",
+  "button-rounded.tsx",
+  "button-secondary.tsx",
+  "button-size.tsx",
+  "button-with-icon.tsx"
+ ],
+ "examples_count": 13,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/button.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/button.tsx",
+ "install_command": "npx shadcn@latest add button",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

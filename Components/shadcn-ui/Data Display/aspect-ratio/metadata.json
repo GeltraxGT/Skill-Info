@@ -1,0 +1,26 @@
+{
+ "slug": "aspect-ratio",
+ "name": "Aspect Ratio",
+ "category": "Data Display",
+ "description": "Displays content within a desired ratio.",
+ "dependencies": [
+  "radix-ui"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "AspectRatio"
+ ],
+ "files": [
+  "aspect-ratio.tsx"
+ ],
+ "examples": [
+  "aspect-ratio-demo.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/aspect-ratio.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/aspect-ratio.tsx",
+ "install_command": "npx shadcn@latest add aspect-ratio",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

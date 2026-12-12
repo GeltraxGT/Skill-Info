@@ -1,0 +1,32 @@
+{
+ "slug": "native-select",
+ "name": "Native Select",
+ "category": "Forms",
+ "description": "A styled native HTML select element with consistent design system integration.",
+ "dependencies": [
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "NativeSelect",
+  "NativeSelectOptGroup",
+  "NativeSelectOption"
+ ],
+ "files": [
+  "native-select.tsx"
+ ],
+ "examples": [
+  "native-select-demo.tsx",
+  "native-select-disabled.tsx",
+  "native-select-groups.tsx",
+  "native-select-invalid.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/native-select.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/native-select.tsx",
+ "install_command": "npx shadcn@latest add native-select",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "spinner",
+ "name": "Spinner",
+ "category": "Feedback",
+ "description": "An indicator that can be used to show a loading state.",
+ "dependencies": [
+  "cn",
+  "lucide-react"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Spinner"
+ ],
+ "files": [
+  "spinner.tsx"
+ ],
+ "examples": [
+  "spinner-badge.tsx",
+  "spinner-basic.tsx",
+  "spinner-button.tsx",
+  "spinner-color.tsx",
+  "spinner-custom.tsx",
+  "spinner-demo.tsx",
+  "spinner-empty.tsx",
+  "spinner-input-group.tsx",
+  "spinner-item.tsx",
+  "spinner-size.tsx"
+ ],
+ "examples_count": 10,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/spinner.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/spinner.tsx",
+ "install_command": "npx shadcn@latest add spinner",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

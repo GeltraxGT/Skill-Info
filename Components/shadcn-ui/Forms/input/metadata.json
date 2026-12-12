@@ -1,0 +1,31 @@
+{
+ "slug": "input",
+ "name": "Input",
+ "category": "Forms",
+ "description": "A text input component for forms and user data entry with built-in styling and accessibility features.",
+ "dependencies": [
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Input"
+ ],
+ "files": [
+  "input.tsx"
+ ],
+ "examples": [
+  "input-demo.tsx",
+  "input-disabled.tsx",
+  "input-file.tsx",
+  "input-with-button.tsx",
+  "input-with-label.tsx",
+  "input-with-text.tsx"
+ ],
+ "examples_count": 6,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/input.tsx",
+ "install_command": "npx shadcn@latest add input",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

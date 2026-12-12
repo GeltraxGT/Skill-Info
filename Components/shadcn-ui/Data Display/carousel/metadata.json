@@ -1,0 +1,40 @@
+{
+ "slug": "carousel",
+ "name": "Carousel",
+ "category": "Data Display",
+ "description": "A carousel with motion and swipe built using Embla.",
+ "dependencies": [
+  "cn",
+  "embla-carousel-react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/button"
+ ],
+ "exports": [
+  "CarouselApi",
+  "Carousel",
+  "CarouselContent",
+  "CarouselItem",
+  "CarouselPrevious",
+  "CarouselNext"
+ ],
+ "files": [
+  "carousel.tsx"
+ ],
+ "examples": [
+  "carousel-api.tsx",
+  "carousel-demo.tsx",
+  "carousel-orientation.tsx",
+  "carousel-plugin.tsx",
+  "carousel-size.tsx",
+  "carousel-spacing.tsx"
+ ],
+ "examples_count": 6,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/carousel.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/carousel.tsx",
+ "install_command": "npx shadcn@latest add carousel",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

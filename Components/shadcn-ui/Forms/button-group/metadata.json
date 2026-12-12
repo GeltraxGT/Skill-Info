@@ -1,0 +1,43 @@
+{
+ "slug": "button-group",
+ "name": "Button Group",
+ "category": "Forms",
+ "description": "A container that groups related buttons together with consistent styling.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/separator"
+ ],
+ "exports": [
+  "ButtonGroup",
+  "ButtonGroupSeparator",
+  "ButtonGroupText",
+  "buttonGroupVariants"
+ ],
+ "files": [
+  "button-group.tsx"
+ ],
+ "examples": [
+  "button-group-demo.tsx",
+  "button-group-dropdown.tsx",
+  "button-group-input-group.tsx",
+  "button-group-input.tsx",
+  "button-group-nested.tsx",
+  "button-group-orientation.tsx",
+  "button-group-popover.tsx",
+  "button-group-select.tsx",
+  "button-group-separator.tsx",
+  "button-group-size.tsx",
+  "button-group-split.tsx"
+ ],
+ "examples_count": 11,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/button-group.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/button-group.tsx",
+ "install_command": "npx shadcn@latest add button-group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

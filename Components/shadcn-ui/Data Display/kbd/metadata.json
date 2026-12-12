@@ -1,0 +1,31 @@
+{
+ "slug": "kbd",
+ "name": "Kbd",
+ "category": "Data Display",
+ "description": "Used to display textual user input from keyboard.",
+ "dependencies": [
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Kbd",
+  "KbdGroup"
+ ],
+ "files": [
+  "kbd.tsx"
+ ],
+ "examples": [
+  "kbd-button.tsx",
+  "kbd-demo.tsx",
+  "kbd-group.tsx",
+  "kbd-input-group.tsx",
+  "kbd-tooltip.tsx"
+ ],
+ "examples_count": 5,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/kbd.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/kbd.tsx",
+ "install_command": "npx shadcn@latest add kbd",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

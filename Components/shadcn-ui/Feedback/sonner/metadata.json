@@ -1,0 +1,29 @@
+{
+ "slug": "sonner",
+ "name": "Sonner",
+ "category": "Feedback",
+ "description": "An opinionated toast component for React.",
+ "dependencies": [
+  "lucide-react",
+  "next-themes",
+  "sonner"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Toaster"
+ ],
+ "files": [
+  "sonner.tsx"
+ ],
+ "examples": [
+  "sonner-demo.tsx",
+  "sonner-types.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sonner.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/sonner.tsx",
+ "install_command": "npx shadcn@latest add sonner",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

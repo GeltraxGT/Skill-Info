@@ -1,0 +1,48 @@
+{
+ "slug": "item",
+ "name": "Item",
+ "category": "Data Display",
+ "description": "A versatile component for displaying content with media, title, description, and actions.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn",
+  "radix-ui"
+ ],
+ "internal_imports": [
+  "@/registry/new-york-v4/ui/separator"
+ ],
+ "exports": [
+  "Item",
+  "ItemMedia",
+  "ItemContent",
+  "ItemActions",
+  "ItemGroup",
+  "ItemSeparator",
+  "ItemTitle",
+  "ItemDescription",
+  "ItemHeader",
+  "ItemFooter"
+ ],
+ "files": [
+  "item.tsx"
+ ],
+ "examples": [
+  "item-avatar.tsx",
+  "item-demo.tsx",
+  "item-dropdown.tsx",
+  "item-group.tsx",
+  "item-header.tsx",
+  "item-icon.tsx",
+  "item-image.tsx",
+  "item-link.tsx",
+  "item-size.tsx",
+  "item-variant.tsx"
+ ],
+ "examples_count": 10,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/item.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/item.tsx",
+ "install_command": "npx shadcn@latest add item",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}

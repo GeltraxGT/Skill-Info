@@ -1,0 +1,30 @@
+{
+ "slug": "alert",
+ "name": "Alert",
+ "category": "Feedback",
+ "description": "Displays a callout for user attention.",
+ "dependencies": [
+  "class-variance-authority",
+  "cn"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Alert",
+  "AlertTitle",
+  "AlertDescription"
+ ],
+ "files": [
+  "alert.tsx"
+ ],
+ "examples": [
+  "alert-demo.tsx",
+  "alert-destructive.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/alert.tsx",
+ "source_path": "apps/v4/registry/new-york-v4/ui/alert.tsx",
+ "install_command": "npx shadcn@latest add alert",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5"
+}
