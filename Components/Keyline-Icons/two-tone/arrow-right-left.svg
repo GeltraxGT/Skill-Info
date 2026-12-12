@@ -1,0 +1,5 @@
+<!-- ArrowRightLeft (two-tone) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 7L21 7M17 3L21 7L17 11" fill="none" stroke-opacity="0.4"/>
+  <path d="M21 17L3 17M7 21L3 17L7 13" fill="none"/>
+</svg>
