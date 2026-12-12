@@ -1,0 +1,731 @@
+{
+ "slug": "montserrat",
+ "name": "Montserrat",
+ "category": "Sans",
+ "version": "7.222",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Julieta Ulanovsky",
+  "Sol Matas",
+  "Juan Pablo del Peral",
+  "Jacques Le Bailly"
+ ],
+ "publisher": null,
+ "tags": [
+  "Banners",
+  "Packaging",
+  "General",
+  "Posters",
+  "Websites"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 100.0,
+   "range_right": 900.0,
+   "range_default": 180.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GDQXQ6FUTJDWLCU74SELIEOQBF5GNTDS/QWE2DLD3NS5QW4YVRSJUXFS76CSFSQUT/Y6GEVCZGVT2MO74PWXWOGJ7C7M2R65CD"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/Y4ZOO6QOZJE3GNVC5MFYZHON3PXGE6BH/6VMWQV6NSUJOYZCBZV45PT277WAEYUP6/GF2SFYKK7TN3R5OPSWH5GZIHYBJ2FTIA"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MUNPM3XCSK6NHAYFQAYAQRE6HXJS56NA/J3ZRF3TOFRHMPYY6MBZ4OEGBBA2TH2B5/5F4MXQ4TH57ECXVBUCLRURPAJAN5D26D"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/L5XSJNV46267YBGLVDDXJVFX62WOK5LR/W5Y4W2AWBUIOVD6KK4RFTHJPZL6UDUKL/QIUUMEWAYORCUY2B35GHNOXATJTDUYNX"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JBAX5LNUCKEVXKRK3ARXNMEMQYQYP6WR/P3OTF2DNFMTAXKSAW4JNN6DPWEDDI5MN/4IO2HK2EZ7GHCZN7I3I4WKBAO7IH72SS"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CNH2P436UGGNUN7A3WATPUSLXUAUNZXM/WBOFTJORLE3KJUXNB6IW2NWNOCLK5DCI/34EMF6YG4SKA4J64Y4FGBZREAWR4SYHF"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NZ67QOF3FXYLOR27ABJOZVKKBKNRMKMF/EHBFE55HTLOOJHTZSLD54GSL3EBTAFNQ/DI2GHUWG3WKRXISSCTNDMTWKWZC25UIW"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CC6FT7O535LIU5P34T6V2W7R57LGKSDT/KUZZS4REMM64PV6S4GGM77HZQUVJPYU2/3ZPIFBJ6EZFOZSYT4ISIO7DHQQODA5IR"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/G3U4AIP7I5YYMBY4PZ5BNYEWWVH7G7QB/WED2HATCWTE6B4XVIFFTI3EALCE4D6PD/GDZ4LVIJF6WODYKVZK6E2737DCDQPEMZ"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WPZYV4DKXXGBZ3ZQTWYRVOQPYBIT2AN7/QRQ5OKEEZRQ525K55RLKSI4H3LRN5OP7/YJ3ABP6H4VTWOW6FDQ3W5ZIIGLTU346F"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DELXRVKO253LHPYOBD6KD7EW3TJKXCXF/L6SILXET3P727LN5N75LL5PG77IET2IT/6DP3DAT2N5LSQGN5ISPRN63WPP32A54A"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NHQSXRPK2WZQNSVXVPHNEWQTX6ASEI3T/LQUMI7WZAOIVAXJCVJ7ABTISRT4ZYBQO/SOTTHSMCKKCT5M6IOCQJ5LOSJSXCUBMQ"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KDZE2GHZ4MXZP7RVHASNN75AFABT2ZB2/G33WYZOWF5RLCYVGCMU5BFGBXH4DMKUK/SHZ3SDA4YUDBQPNRSIGO7XNSCQQUBDYR"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WVRVHC26IF7VQKSULH6U5DSAGCYOIAQ7/CPARYH2DVA55XB4ZSTA7WTMPVZAVMNA5/BOBO2BRVXZQHPXSPDS5WN3IZQ5SL56OZ"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JXYTN5EJMI2L5HT6DLJ6ADWEKWUDLIUL/RQGLUYA34WAGWBJDMV73S4VWJ3XX5S34/UKL6CY2W4IEGAEO6DES7XSSIJFRRXNXQ"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4GDHX7UKIWUECAZH4LFXLFBN6SGIGHLC/ZGPPPCTRP2ITCQH34OUDWFQNVDMOHNXA/2P5KWF6MERNVRGCBNN3SBY3U52PCA3KI"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/M2RQDXLDLQ2S4ZZ66VQTDSO3OSHWKVY7/JAIF7WXHMOCSPDMQNJH4MHWPR2PHW2YE/C5NBF6PXS6YLHRF7TAQGFAEBX23GMCRA"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XJQZ5FAAHWM4Y24NF2Z7WYOSV6YPTE5O/EO2YIKJILBXPJTK6LHM7BXB3WCNBRFIW/3ITIUZWY6HV7DWK4WDWMNDJF4FUBLRZN"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/WQEWGAOT5Y4ZIJZBMK7T5E3FXSE4KGYR/X4SXWKMX6HZVKZLTW363DK6FT6KM35TT/DPVLBFNJ4QU4LALI56JBIEBZHJEBGHQA"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/HVARTE6S3SEYZLSAHQBVMI6QZMN76RZC/KTDIUGEKR37NF75XS7CAXKR6XXNJCP6Y/KCELIQP7ARAQFOKPV6GLVPZO7GYHUIN7"
+  }
+ ],
+ "description": "<div>Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=montserrat@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/montserrat",
+ "page_url": "https://www.fontshare.com/fonts/montserrat",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/montserrat/",
+ "zip_size": 13972832,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Montserrat-VariableItalic.ttf",
+   "size": 404212,
+   "sha256": "0a855909413334f09fbec411b4b6cf0b3e3a552341492658f43a59294479a362"
+  },
+  {
+   "path": "Fonts/TTF/Montserrat-Variable.ttf",
+   "size": 394260,
+   "sha256": "f35fdf516fb543e9a8a9d408ad5897feb8e43eedcff5339fca4e0e6203ea7b98"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-BlackItalic.otf",
+   "size": 244688,
+   "sha256": "8c524469b7965218626f9f29fd25067469bcdc79d5ab63448623358b82cd0925"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Black.otf",
+   "size": 244072,
+   "sha256": "26811f8e7e1655e3709ebf13bf16102818628918839097e73f495580f8e625cd"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-ExtraBoldItalic.otf",
+   "size": 251308,
+   "sha256": "0ff778f247ce0322fcac460128f37d7d2a93d8ffac72a50fdb6c1980f0652894"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-ExtraBold.otf",
+   "size": 247452,
+   "sha256": "0278d3e8365e1bda29944c49f7c3ebe1b4f31fe4049f63fa0dce90734e9860bf"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-BoldItalic.otf",
+   "size": 247252,
+   "sha256": "b984d87ef60541ba5cc3123e000d3fdfb935e0fce622f6b214b8ff4c1d04e287"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Bold.otf",
+   "size": 245216,
+   "sha256": "63c5e7997333b2a5e1fba0655449cb8a9533ca49efaf67a8d9c13d4ccd993992"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-SemiBoldItalic.otf",
+   "size": 246668,
+   "sha256": "d674879bae0266da500add6996424257f4c7ae8e72931f24eec457c1920a1c45"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-SemiBold.otf",
+   "size": 241352,
+   "sha256": "889ab1ba1e7202839957d23b4f31861ac52e45d72c2d85109853e445f16ccbbb"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-MediumItalic.otf",
+   "size": 243748,
+   "sha256": "3ae93919b104556faa835974bb96ada20e51833b0118f67c842d750c16c27f6b"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Medium.otf",
+   "size": 238104,
+   "sha256": "b7570739ca2c828d3628b0e7d9d3ebcfe6855085f7c36ae9d8ccca2515833d79"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Italic.otf",
+   "size": 243892,
+   "sha256": "bd5e648a85b378423a110556e118b4108da4db1164e80328fc1119b8ef9dd460"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Regular.otf",
+   "size": 238392,
+   "sha256": "0e2fcf7ee0351b2d7320b465f8ef47d3742f143ee535238ac3ae665a716dd75d"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-LightItalic.otf",
+   "size": 242744,
+   "sha256": "65215109b20343d7ec6ccc9980f696c9978a0573ffe7390182b4798fb449bb43"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Light.otf",
+   "size": 236592,
+   "sha256": "2fbe10706046c6680b110e45323080727dbf33f2c699cbba07bbc68dad2adaa4"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-ExtraLightItalic.otf",
+   "size": 240656,
+   "sha256": "c019c218388fe059d8cebeb0ecf9e76b2bd2f4e5d34e05b8ee7386c4d31f1e6a"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-ExtraLight.otf",
+   "size": 234476,
+   "sha256": "56365ddbc306d01331be39f497e99ed1ab903db6037274a507970144049dd1c0"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-ThinItalic.otf",
+   "size": 229580,
+   "sha256": "2e7470a51cbe4352c43465c82b4bdfdb24ff3ca0162bb4ab9331aead233a5da5"
+  },
+  {
+   "path": "Fonts/OTF/Montserrat-Thin.otf",
+   "size": 223728,
+   "sha256": "5c64ae992e4f50eb2f2bc6a4548ff270bb34a318ce9639db013948337d1d13cf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-VariableItalic.eot",
+   "size": 404424,
+   "sha256": "8ea8a43e0229f35d10d0228cda226061a57de4807188d33f6136d8751f6ea438"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-VariableItalic.woff2",
+   "size": 130036,
+   "sha256": "d9f5ecd8b59a7d5dec4bbbdbf7d1cfe64c1b81d17a249ee63513acd6a3aa08ff"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-VariableItalic.woff",
+   "size": 96056,
+   "sha256": "8f0e6c5f03ca84e5e1b51061ffe905274c74243beaea2f628093a5e314f77b0a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-VariableItalic.ttf",
+   "size": 404212,
+   "sha256": "0a855909413334f09fbec411b4b6cf0b3e3a552341492658f43a59294479a362"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Variable.eot",
+   "size": 394460,
+   "sha256": "2db4de2200195b8653f851ff6688ce19bd6547aeffb23ed09be3d9ebcc62caa4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Variable.woff2",
+   "size": 124596,
+   "sha256": "758ec03efffe485ffea4db1bbb73ac9aeb20b63a5ba74aab30718bf001227cfb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Variable.woff",
+   "size": 91784,
+   "sha256": "2a8a209b1d9b62d447874140ae48ac696f070837fbc491317e0b1a6847353d5a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Variable.ttf",
+   "size": 394260,
+   "sha256": "f35fdf516fb543e9a8a9d408ad5897feb8e43eedcff5339fca4e0e6203ea7b98"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BlackItalic.eot",
+   "size": 244978,
+   "sha256": "42dadd6bd4fa23b96184e53e0b6ef6f89182b6215a160c42987cbd13f8946b8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BlackItalic.woff2",
+   "size": 108968,
+   "sha256": "8e82167542d5780fb297bad986803d6c4c587efaade318d789502c5e92da509a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BlackItalic.woff",
+   "size": 149724,
+   "sha256": "6a5f79c820d999571e101329f20408bcc0a65c7b4b0afd2d35afb4b7f75dc381"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BlackItalic.ttf",
+   "size": 355316,
+   "sha256": "6b6b080e8c3db611786e2a9b75a6859b1965f115596c28d311a960c55de36e66"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Black.eot",
+   "size": 244350,
+   "sha256": "dca4ffba8c61b88eea8b0ddd38382c222036b505bdb401fceb41b248d2abd6df"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Black.woff2",
+   "size": 107972,
+   "sha256": "9d8c2ed8d7c396724643d72a169a7d3644e37196cb14d19f951f46f33d064e16"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Black.woff",
+   "size": 147300,
+   "sha256": "310192ed52bad35d566b5b4f666896242da0bb1ecedade60d653a37c397dc834"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Black.ttf",
+   "size": 330976,
+   "sha256": "9c72f3316a3578fd8b98947a8d9e830271da1a16b35fd5ef558381a0533bd4bb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBoldItalic.eot",
+   "size": 251614,
+   "sha256": "eb24c13fc2e93fcde55dfac5b7d1a6ab55ad82ec0a6dca472061dc0f786fdf1d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBoldItalic.woff2",
+   "size": 114052,
+   "sha256": "ecc9a702b7c10bd73c8f044b950e9b6d2bb6f1b828f76fe52fd82d92b53cdd68"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBoldItalic.woff",
+   "size": 156340,
+   "sha256": "7397971c582ff5e918f67022a710f93b4e3c756e273d7be85bc65434228204e7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBoldItalic.ttf",
+   "size": 360408,
+   "sha256": "3e05768e9d362b244c22cb4aec916405a1d4fa26f181308399f38694d7d82a9e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBold.eot",
+   "size": 247746,
+   "sha256": "7a02739b36ef52a2a3c6ff34d8a372f988b1bede5fe364fc5ad780ac8c8abf34"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBold.woff2",
+   "size": 111924,
+   "sha256": "a2aed8c5dee25e840dba46800ae866b71db855b42613f2ac01fa4748a4a3b894"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBold.woff",
+   "size": 153296,
+   "sha256": "160ee53d9973512eec4b7969c84c91dc6f6b06773b3cdfdec270a290c0972cc3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraBold.ttf",
+   "size": 337400,
+   "sha256": "aa91f741b5b0c50f015f8318d576e4053fbccd7bfacd0e3d2ac8dcd7aec21f06"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BoldItalic.eot",
+   "size": 247538,
+   "sha256": "4da9f18f42d214b85b8cd955ca23f073ef04c74e10d6af76c4d89ab005772137"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BoldItalic.woff2",
+   "size": 112832,
+   "sha256": "10a05712bd220a520bd59748d6c9141b1ae9ccfe5769d493315edd233fab7557"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BoldItalic.woff",
+   "size": 154316,
+   "sha256": "cd0815fe37afcd455a7159c9d15c9e35247047f1904a606ef0158c49139d2377"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-BoldItalic.ttf",
+   "size": 360924,
+   "sha256": "b1127deae9da7ac851980c7d19e09fb129430aad3359a7f0be1cd24048aee757"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Bold.eot",
+   "size": 245474,
+   "sha256": "10655705c777b9cb596b03d31e628ab0f653d051fb845acba83b434aa9c11b10"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Bold.woff2",
+   "size": 110412,
+   "sha256": "da30aa6f37f5219d46e820792f08224fafd0de3de9d54605c6356cdf7e25b736"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Bold.woff",
+   "size": 151616,
+   "sha256": "ce5dd8c6f3e6eebfb8dc64bcf30faafb7c9d57c60b212c722a04870a483560f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Bold.ttf",
+   "size": 339220,
+   "sha256": "14246dd8e78cf470f52d6c401163ea522fb81d535ca05872c2a565b9d6841dec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBoldItalic.eot",
+   "size": 246970,
+   "sha256": "3534bcf03fba53334e4b42b15802e3715208190ce1c6a73904f33a0b595473f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBoldItalic.woff2",
+   "size": 112176,
+   "sha256": "b2a13dae4c9e762ddb529d2d53d748d3c51e852ade495136714a373feceaf3a7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBoldItalic.woff",
+   "size": 153528,
+   "sha256": "afff7f6ce42e2403d54334c859fb549d767239570cfec4aec51f3f695dfdb777"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBoldItalic.ttf",
+   "size": 362236,
+   "sha256": "f538dc87ae7ed9bbe72e4fdc2e43adbbd3d475a3326ee730ee89ca7dccf2b8b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBold.eot",
+   "size": 241642,
+   "sha256": "5a321d965e3aff17114c4fa4c280ef8856e51008cbd5406c1110a5dcd6154fe6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBold.woff2",
+   "size": 108656,
+   "sha256": "0cd5879002972e2e9a172b0d0a4522b3bfd53caf3ac2b2dd5788718d20bfd786"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBold.woff",
+   "size": 149112,
+   "sha256": "d8814f2800aa4dbcacb2a6aadb163e7bcc77e48b49985cda1a82eea8725d806a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-SemiBold.ttf",
+   "size": 340932,
+   "sha256": "428712912b64a8a3a19ec380638e291f712865cd4a1a53dac2c56e11fd342427"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-MediumItalic.eot",
+   "size": 244042,
+   "sha256": "50a735ab81aff0c3a484c37a729c49fcd7db0df9e5ca8474660450289f379560"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-MediumItalic.woff2",
+   "size": 111452,
+   "sha256": "7fe536629851743d0da89ef4185acd9edca919ebad60a80766dc7f7f17fcfa55"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-MediumItalic.woff",
+   "size": 151936,
+   "sha256": "54c49d29e941e702ee2a29547013225a5543ca0c1c06bf8a421d3ea9e43a403c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-MediumItalic.ttf",
+   "size": 362164,
+   "sha256": "2426a98a207289d542fbba6bd56e666f49af109f16510e74c38ea0a12d04856a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Medium.eot",
+   "size": 238386,
+   "sha256": "621c315d53c095d8b24e46920044519d24a47eaf9b486a8ddc212f8dd6a92c5d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Medium.woff2",
+   "size": 107668,
+   "sha256": "bec6fc4196487c50816ded3b44f85c825c32d2755b877863a8996d617b5589a6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Medium.woff",
+   "size": 145768,
+   "sha256": "4df345b549cbcecae1b4db202a541dab29ab9a6124df4754032437e392365f52"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Medium.ttf",
+   "size": 340508,
+   "sha256": "1576fea0dad9c310757ce479f1378953c88b6ae27da08a7e63663a1386db66f6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Italic.eot",
+   "size": 244158,
+   "sha256": "82b4229b33bc59f0dbe30116ffde186fd75c701f6ebce8f6fee3c98187cbc9bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Italic.woff2",
+   "size": 111356,
+   "sha256": "a635b384d9559f24088212107a380b957ea4bb8633e7874063bcc4d865e15e74"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Italic.woff",
+   "size": 151440,
+   "sha256": "621ba6c5ae535230d2d2373edb1e71df4748f9df874698974cd8941ec5c05f8c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Italic.ttf",
+   "size": 363616,
+   "sha256": "13699b0efd5fdca98893c07709c23346e59e18a37840a3d108093190d7a61269"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Regular.eot",
+   "size": 238662,
+   "sha256": "482ec762a4a680abfe0e966ff430154b39a7189fd6a7712805acc5ab203fcc6c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Regular.woff2",
+   "size": 107872,
+   "sha256": "6972b40ce796150772d93479f7b8c0bf721bf2da55d5ea215574fd46f4ceb023"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Regular.woff",
+   "size": 145240,
+   "sha256": "b7d94ee0eded1d31737f209040c1cd8fb9ca4321033df1d554938b4fc77d5f46"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Regular.ttf",
+   "size": 340980,
+   "sha256": "e1e3604b59c866158a1cc254bba52e852da21e02fe9b2d28b8de565a40cd0945"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-LightItalic.eot",
+   "size": 243034,
+   "sha256": "123ff387978410d4259a24a5a4b8ac625f59069ef0cb4d5bf33582472afeb078"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-LightItalic.woff2",
+   "size": 109724,
+   "sha256": "04a869e24c779b5218f815bccdb5461808f30c8786b1f9a5aca93a032b9f6612"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-LightItalic.woff",
+   "size": 149920,
+   "sha256": "de312db0d15aa95e84b91d63cb051dca310883ce6c2091c6d842e8c57509dd9a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-LightItalic.ttf",
+   "size": 365680,
+   "sha256": "f0ce16b98def0bf4d360d1d1b8dfd0da872df933493ba58446bb953209881999"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Light.eot",
+   "size": 236870,
+   "sha256": "6ea5949d0b67bda6abaa303a42ca003f71c4728899196010c0f607191f36d085"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Light.woff2",
+   "size": 106696,
+   "sha256": "60ea1bf51a855943aeff2b31c20bd6dd0ed8cf64498d033f7f9f4a47d236bab8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Light.woff",
+   "size": 143568,
+   "sha256": "62bf79dfb564ed3576525517e343d13ddd1561d7375e0eb7b49e9d0e179fef65"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Light.ttf",
+   "size": 342836,
+   "sha256": "775edff4770bf25d18db097044d1862b0b4b3a7451c0d0b1b1a7ae2b20b45402"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLightItalic.eot",
+   "size": 240966,
+   "sha256": "1b42d60c4308792a6138affb70cc85acce2a362e3d1d8d084969e6a0e9582dbc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLightItalic.woff2",
+   "size": 108684,
+   "sha256": "796b248b42d671a881939f8b97d39fe31a3c9c0b592eadf8b7b3b9af98c4389a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLightItalic.woff",
+   "size": 147908,
+   "sha256": "2a152ac342ba9cc3a27ec51379354f5476b6447ec0f8a91517fa905d9c0c4974"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLightItalic.ttf",
+   "size": 366588,
+   "sha256": "d17791162c2fc71133bcd9ba0177f94a75d2b4aaa35b27b41740d0e0bb81c357"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLight.eot",
+   "size": 234774,
+   "sha256": "72ef0440ff8b59b4838e4762affd12ae4059af5d21e75ba990e85cb3eec37b86"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLight.woff2",
+   "size": 104220,
+   "sha256": "ec35a235aa5bc938cd5d708ff5eeddf8803bd787565255df96b0548d55183625"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLight.woff",
+   "size": 140988,
+   "sha256": "68d3734de538a60b2cce3d4a52f698fe1e241bb06739425e6a85ebe4ffea1e8f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ExtraLight.ttf",
+   "size": 344644,
+   "sha256": "9a1ff0e7d4a24a6681fbbdf5f400263c9607c3c34655e34e66bc08fb127efd67"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ThinItalic.eot",
+   "size": 229866,
+   "sha256": "4391d70a2a20347fe5dba5dbfde4ee4202e1e7c93e6aa875be6b47a558d79146"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ThinItalic.woff2",
+   "size": 99916,
+   "sha256": "0eb7ce5e48d6722e490a5cf2587b101a4384ba3ed47f74d5b189ebb3752f7c73"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ThinItalic.woff",
+   "size": 138956,
+   "sha256": "0dc08d40ee93f908b20317d9e90036fb843d2d187351b369d85003e91c7b50e4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-ThinItalic.ttf",
+   "size": 364952,
+   "sha256": "d3402b2573d2a12bde51ead4b2c9fec7f7941fc0e86b68d34f194ef7873bd5cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Thin.eot",
+   "size": 224002,
+   "sha256": "2fa44664f734da858dece0b1456de533207230e365c3656f123fb9b7b5a85c8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Thin.woff2",
+   "size": 95672,
+   "sha256": "4280edebcf496624bd0a31d9ee9074d79a77c141437f3772594397f44de36adf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Thin.woff",
+   "size": 131116,
+   "sha256": "cdc1854ea16992ab53ffba9df09e89b1baa6d16b2bd180f50a7d16bd85f8bf4e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Montserrat-Thin.ttf",
+   "size": 339324,
+   "sha256": "c39fb33e87239b10ffe5e2c235d86df8464b4c01d65644e0609ce27244dce712"
+  },
+  {
+   "path": "Fonts/WEB/css/montserrat.css",
+   "size": 7468,
+   "sha256": "2519972ca2ae1dfb3ef04e6624a1114676f27872b18c56f9be7fe51bf4f1602b"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1334,
+   "sha256": "f01bad9c19cff4670c0fae8b1620781a083c3fef884b8e32475a97c7d43a95f9"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4257,
+   "sha256": "65c3f6e711f0e178ac153a11282410791a313354d626c9d13774022dc052912c"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/montserrat/"
+}
