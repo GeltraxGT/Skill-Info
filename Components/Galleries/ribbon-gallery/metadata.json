@@ -1,0 +1,21 @@
+{
+ "slug": "ribbon-gallery",
+ "name": "RibbonGallery",
+ "category": "Galleries",
+ "path": "Components/Galleries/ribbon-gallery",
+ "blurb": "An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default.",
+ "description": "An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default. Cards near the edges swing toward you while the center sits back, and every card bends smoothly with the curve. Drag or flick to spin it, scroll to glide, or let it drift. The ribbon ripples gently like fabric even at rest, speed swells the ripple, and smears it with a motion blur along its length, both settling as it slows. Hovering a card brings it fully into focus, its ripple settling flat, while the rest of the ribbon fades back. On first view it sweeps in from the side.",
+ "trigger": "drag (plus wheel, trackpad and touch). Each item is announced once to screen readers (repeats are hidden), cards with links are real links, and the focused ribbon moves with the arrow keys. Reduced motion keeps it still, with no ripple, blur, drift or intro.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/ribbon-gallery",
+ "fetched": "2026-12-12",
+ "source_bytes": 21321,
+ "license": "MIT (Md Eftakher)"
+}

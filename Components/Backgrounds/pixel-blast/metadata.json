@@ -1,0 +1,20 @@
+{
+ "slug": "pixel-blast",
+ "name": "PixelBlast",
+ "category": "Backgrounds",
+ "path": "Components/Backgrounds/pixel-blast",
+ "blurb": "A background of dithered pixel clouds.",
+ "description": "A background of dithered pixel clouds. A few soft clouds wander the whole area on slow looping paths, drawn as a grid of dots that grow and shrink in steps through an ordered dither, every dot shimmering on its own beat, with an optional perspective floor of dots rolling toward you along the bottom. The pointer lights the pixels up around it, a press sends a ripple ring out through the field, and while the pointer is away a ripple rises on its own now and then. On the way in the pixels spread out from the centre behind a bright edge. Anything you pass as children sits on top.",
+ "trigger": "hover and press (plus in view). The field is decorative and hidden from screen readers; the loop pauses when it is off screen, and reduced motion draws one still frame.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/pixel-blast",
+ "fetched": "2026-12-12",
+ "source_bytes": 14641,
+ "license": "MIT (Md Eftakher)"
+}

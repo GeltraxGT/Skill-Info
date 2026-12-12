@@ -1,0 +1,20 @@
+{
+ "slug": "deploy-streak",
+ "name": "DeployStreak",
+ "category": "Charts",
+ "path": "Components/Charts/deploy-streak",
+ "blurb": "A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day.",
+ "description": "A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day. When it scrolls into view the dots pop in as a diagonal wave, days that shipped filling in green, while the count runs up on odometer wheels, and today's dot breathes a soft ring. Hover a dot and it lifts and names the day in a small ink tooltip, Shipped or No deploy; hover the card and the flame plays.",
+ "trigger": "in view, then hover. The grid has an accessible summary of the streak, and reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/deploy-streak",
+ "fetched": "2026-12-12",
+ "source_bytes": 17305,
+ "license": "MIT (Md Eftakher)"
+}

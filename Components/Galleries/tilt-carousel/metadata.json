@@ -1,0 +1,20 @@
+{
+ "slug": "tilt-carousel",
+ "name": "TiltCarousel",
+ "category": "Galleries",
+ "path": "Components/Galleries/tilt-carousel",
+ "blurb": "A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits.",
+ "description": "A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits. It starts gliding on its own and loops round forever, pausing while the pointer rests on it. Drag or flick the row and it follows your hand, then settles on the nearest card with a spring; clicking any card on the left steps one card left, on the right one card right, and the arrow keys step through it too.",
+ "trigger": "drag (plus press and keys). The row is a carousel region that takes the arrow keys, and reduced motion swaps the springs for plain moves and does not move on by itself.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/tilt-carousel",
+ "fetched": "2026-12-12",
+ "source_bytes": 11269,
+ "license": "MIT (Md Eftakher)"
+}

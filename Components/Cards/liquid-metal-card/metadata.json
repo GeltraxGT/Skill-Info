@@ -1,0 +1,22 @@
+{
+ "slug": "liquid-metal-card",
+ "name": "LiquidMetalCard",
+ "category": "Cards",
+ "path": "Components/Cards/liquid-metal-card",
+ "blurb": "A white image card that melts into a second picture under a flood of black liquid metal.",
+ "description": "A white image card that melts into a second picture under a flood of black liquid metal. The moment the pointer comes onto it, the metal pours in from the corner nearest the pointer: rivulets run ahead toward the middle, each led by a heavy bead riding its tip, then the pool surges after them and slows as it thickens, its front bulging unevenly. It is lit like polished black chrome, shaded round its edges with a hot highlight on top and a cool rim light below, and while it moves its surface ripples and the reflections slide across it. A beat behind the metal front the second picture surfaces from inside it, settling in from a slight zoom, so the change always arrives through the metal. Leaving drains it back into the same corner: the picture sinks, the rivulets pull in, then the pool. A press or tap pours from the nearest corner too, and Enter and Space from the bottom right. The title under the image rolls to the second picture's name while it shows.",
+ "trigger": "hover (or press). The picture is a button, so a tap, Enter or Space floods and drains it too, and reduced motion swaps the metal for a crossfade.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/liquid-metal-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 22237,
+ "license": "MIT (Md Eftakher)"
+}

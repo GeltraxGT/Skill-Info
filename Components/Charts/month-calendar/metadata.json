@@ -1,0 +1,20 @@
+{
+ "slug": "month-calendar",
+ "name": "MonthCalendar",
+ "category": "Charts",
+ "path": "Components/Charts/month-calendar",
+ "blurb": "A white month calendar.",
+ "description": "A white month calendar. A soft gray disc follows the pointer from day to day, and picking a day springs an ink disc to it. The arrows slide the month sideways in the direction you travel, with the month name rolling the same way and a touch of blur on the move; the arrow nudges toward its side on hover. Days with events carry a small dot, today wears a thin ring, and days from the months around it sit faded at the edges; picking one of those turns to its month.",
+ "trigger": "hover and press. The grid works like a calendar with the keyboard: arrows move by day and week, Page Up and Page Down by month, Home and End to the ends of the week. The month name is announced as it changes, and reduced motion swaps the slides for fades.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/month-calendar",
+ "fetched": "2026-12-12",
+ "source_bytes": 22395,
+ "license": "MIT (Md Eftakher)"
+}

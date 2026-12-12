@@ -1,0 +1,20 @@
+{
+ "slug": "mix-chart",
+ "name": "MixChart",
+ "category": "Charts",
+ "path": "Components/Charts/mix-chart",
+ "blurb": "A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them.",
+ "description": "A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them. When it scrolls into view the gridlines draw in and the bars grow from the baseline one after another, each segment stacking on the one below, while the total counts up. One bar is chosen and shows its full colours; the rest sit in soft hatched tints of theirs. Hover, tap or arrow to another bar and the colours move there; point at one of its segments and only that segment keeps its full colour while a small white card just above it names that source and its value, one source at a time. Click a source in the legend to switch it off or on: its segments shrink away or grow back, the scale eases to fit and the total recounts. Switch the range and new bars grow in as the total counts to the new figure.",
+ "trigger": "in view, then hover, press and keys. Bars are buttons in a toolbar, so left and right, Home and End move between them and up and down move between a bar's sources; the legend chips are toggle buttons, and reduced motion shows every state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/mix-chart",
+ "fetched": "2026-12-12",
+ "source_bytes": 27376,
+ "license": "MIT (Md Eftakher)"
+}

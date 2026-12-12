@@ -1,0 +1,20 @@
+{
+ "slug": "account-menu",
+ "name": "AccountMenu",
+ "category": "Navigation",
+ "path": "Components/Navigation/account-menu",
+ "blurb": "A profile pill that morphs into a full account card.",
+ "description": "A profile pill that morphs into a full account card. Press the pill (avatar with a status dot, name and a chevron) and its outline grows into the card while the avatar and name fly into the header. In the header band a status picker glides a white pill between Online, Focus, Away and Hidden, the avatar's dot changes colour with a pop and a ring pulses out of it, and the line under the name rolls to match. Quick tiles lift and play their icons, a workspace switcher flies its check to the chosen workspace, a storage meter fills with a spring, and Log out asks twice with a red wash that counts down. Escape or the chevron folds it back into the pill.",
+ "trigger": "press (plus hover and keys). Arrow keys move through the rows, Escape folds the card and focus returns to the pill. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/account-menu",
+ "fetched": "2026-12-12",
+ "source_bytes": 66132,
+ "license": "MIT (Md Eftakher)"
+}

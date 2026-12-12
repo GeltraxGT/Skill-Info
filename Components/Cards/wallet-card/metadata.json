@@ -1,0 +1,20 @@
+{
+ "slug": "wallet-card",
+ "name": "WalletCard",
+ "category": "Cards",
+ "path": "Components/Cards/wallet-card",
+ "blurb": "A balance card with a currency switch and quick actions.",
+ "description": "A balance card with a currency switch and quick actions. The balance counts up from zero on odometer wheels when the card comes into view, like the chart cards, while the action circles pop in. Picking another currency from the pill rolls the balance on odometer wheels (with a light motion blur) to the converted amount, formatted the way that currency is written. Each icon enters from the direction of its action, then plays its own animated icon when its circle is hovered: the arrows lift and drop, exchange turns, the card, receipt, coins, phone and trend line each have their own move. Pressing squashes the circle and ripples a ring. \"More\" expands to reveal more actions in a cascade.",
+ "trigger": "in view, then press and hover. The currency list is a keyboard-friendly listbox (Arrow keys, Enter, Escape) with a sliding highlight; a click outside closes it. Reduced motion keeps every change instant.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/wallet-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 65293,
+ "license": "MIT (Md Eftakher)"
+}

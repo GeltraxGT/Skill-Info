@@ -1,0 +1,20 @@
+{
+ "slug": "team-morph",
+ "name": "TeamMorph",
+ "category": "Cards",
+ "path": "Components/Cards/team-morph",
+ "blurb": "A presence pill that morphs into a team card.",
+ "description": "A presence pill that morphs into a team card. At rest it shows an overlapping stack of avatars, a \"+n\" chip, who is online with a soft pulse, and an avatar-sized arrow button; hovering lifts the pill, ripples the stack in a small wave, deepens the arrow's tint and sends its chevron out and back in. Pressing morphs the pill itself into a card: the shell flows from pill to rounded card while each stacked avatar flies to its row in the list, into a calm list grouped under Online and Away, and names and roles cascade in. Close, Escape or a click outside morphs it back.",
+ "trigger": "press, then hover. Focus moves to the close button when it opens and back to the pill when it closes. Reduced motion swaps states without the morph.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/team-morph",
+ "fetched": "2026-12-12",
+ "source_bytes": 36003,
+ "license": "MIT (Md Eftakher)"
+}

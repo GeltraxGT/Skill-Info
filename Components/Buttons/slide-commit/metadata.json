@@ -1,0 +1,20 @@
+{
+ "slug": "slide-commit",
+ "name": "SlideCommit",
+ "category": "Buttons",
+ "path": "Components/Buttons/slide-commit",
+ "blurb": "A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting.",
+ "description": "A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting. An ink handle sits at the left with a row of chevrons that march toward the end, and the label in the track shimmers to show which way to go. Dragging the handle stretches a fill behind it and fades the label out as it travels; letting go early springs it back home with a small overshoot. Past the threshold the handle gives a little pulse to say it will commit, and on release it snaps to the end and turns into a spinner while \"Committing...\" rolls in beside it with a light sweeping through it. Then green floods back across the track from the handle, the track gives a small settle, the handle pops white and draws a check as two rings ripple out of it, and the label rolls in, centred in the space beside the handle. It resets itself after a moment, or on press.",
+ "trigger": "drag (plus keys). With the keyboard, Enter or Space commits and the arrow keys nudge the handle. Progress is announced in a polite live region, and reduced motion swaps the springs and the shimmer for plain moves.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/slide-commit",
+ "fetched": "2026-12-12",
+ "source_bytes": 20791,
+ "license": "MIT (Md Eftakher)"
+}

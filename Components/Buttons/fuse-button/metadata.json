@@ -1,0 +1,21 @@
+{
+ "slug": "fuse-button",
+ "name": "FuseButton",
+ "category": "Buttons",
+ "path": "Components/Buttons/fuse-button",
+ "blurb": "An action button whose done state carries an undo on a burning fuse.",
+ "description": "An action button whose done state carries an undo on a burning fuse. Press it and a ghost Undo button appears inside it, while its own outline burns back around the edge with embers drifting off the burning end. Undo before the fuse runs out to roll back; let it burn and the action sticks, shown by a brief \"Archived\" with a check.",
+ "trigger": "press, then a timed undo. The fuse keeps burning on hover and only stops, rewinding, when Undo is pressed. Focus moves to Undo, and Escape undoes too. Both states share one size, and only transform and opacity animate. Reduced motion keeps the fuse but drops the embers.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/fuse-button",
+ "fetched": "2026-12-12",
+ "source_bytes": 23811,
+ "license": "MIT (Md Eftakher)"
+}

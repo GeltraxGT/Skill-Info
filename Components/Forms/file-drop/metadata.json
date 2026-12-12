@@ -1,0 +1,21 @@
+{
+ "slug": "file-drop",
+ "name": "FileDrop",
+ "category": "Forms",
+ "path": "Components/Forms/file-drop",
+ "blurb": "A white upload card with a drag and drop zone.",
+ "description": "A white upload card with a drag and drop zone. Drag files over it and the dashed border starts marching, the zone swells a touch, the cloud lifts and the line rolls to \"Release to upload\". Drop them and a ripple spreads from where they fell while the cloud gulps them down, then the files slide into the list one after another. Each thumbnail develops like a photo, blurred and grey at first and sharpening as it uploads, while a slider runs along its track: an ink fill with a light sheen gliding through it and a round knob riding its tip, beside a rolling percent. Meanwhile a thin arc circles the cloud and the zone counts the files in flight. When a file finishes the track tucks away, a soft green wash sweeps the row, a faint green glow rises from the bottom of the card to about halfway and fades, the thumbnail pops and a green check draws itself. Hover a finished row and the check turns into a bin; on touch screens the check settles into a quiet gray bin after it plays, so a tap deletes. Deleting breaks the row: a hairline crack draws down it, it shivers, and the two halves and a few small flakes fly free with a little physics, pushed outward and up with a spin, falling under gravity, lifting a shadow and fading, while the list closes the gap. Files of the wrong type or too large shake and say why. Images dragged in from another web page are fetched into files too.",
+ "trigger": "drag (plus press). The zone is a keyboard button (Enter or Space opens the file picker) and each row has a labelled cancel or remove button. Reduced motion keeps every state without movement.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "clsx",
+  "gsap",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx gsap motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/file-drop",
+ "fetched": "2026-12-12",
+ "source_bytes": 56567,
+ "license": "MIT (Md Eftakher)"
+}

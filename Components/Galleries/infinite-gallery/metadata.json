@@ -1,0 +1,20 @@
+{
+ "slug": "infinite-gallery",
+ "name": "InfiniteGallery",
+ "category": "Galleries",
+ "path": "Components/Galleries/infinite-gallery",
+ "blurb": "An endless wall of work you can move in any direction and never reach the edge of.",
+ "description": "An endless wall of work you can move in any direction and never reach the edge of. Cards wrap around seamlessly, so there is no visible reset. Drag to pan with momentum, scroll the wheel or trackpad to glide, or leave it alone and it drifts slowly. Cards shrink a touch while the wall moves fast, cards near the edges sit slightly smaller than the center for depth, and each image shifts inside its frame for parallax. While you drag or flick, the cards stretch like rubber along the direction of travel and smear with a matching motion blur, then snap back with a little overshoot. Hovering a card breaks its image into big pixels that resolve back to sharp in a few quick steps, zooms it in and slides up a title pill on that card only. On first view the wall blooms in from the center outward: each card rises, scales up and fades in while its image resolves out of pixels. Built for portfolios, case studies and agency sites.",
+ "trigger": "drag (plus wheel, trackpad and touch). Each item is announced once to screen readers (repeats are hidden), cards with links are real links, and the focused gallery pans with the arrow keys. Reduced motion turns off drift, momentum and the depth effects.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/infinite-gallery",
+ "fetched": "2026-12-12",
+ "source_bytes": 29225,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,21 @@
+{
+ "slug": "avatar-testimonial",
+ "name": "AvatarTestimonial",
+ "category": "Cards",
+ "path": "Components/Cards/avatar-testimonial",
+ "blurb": "A testimonial card driven by a row of avatars.",
+ "description": "A testimonial card driven by a row of avatars. The quote reveals word by word, each word rising out of a soft blur, and blurs away before the next one comes in, while the card's height glides to fit. The name and role roll in, the stars pop in one after another, and the active avatar wears a ring that fills as time runs down to the next testimonial. The other avatars sit back in gray and come back to color on hover.",
+ "trigger": "press (plus an autoplay timeline that pauses while the card is hovered or focused). The avatars are real tabs with arrow key support, the quote is the tab panel, and the full quote is always available to screen readers. Reduced motion swaps quotes with a fade.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/avatar-testimonial",
+ "fetched": "2026-12-12",
+ "source_bytes": 14957,
+ "license": "MIT (Md Eftakher)"
+}

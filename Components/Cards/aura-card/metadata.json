@@ -1,0 +1,20 @@
+{
+ "slug": "aura-card",
+ "name": "AuraCard",
+ "category": "Cards",
+ "path": "Components/Cards/aura-card",
+ "blurb": "A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy.",
+ "description": "A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy. The pool leans toward the pointer, soft rings ripple out from it, and a press anywhere on the card sends a wave through the colour. Four settings shape it: grain, noise (how much the flow warps), speed and ripple. In front, two glass keycaps press \u2318 and K, and a frosted command palette plays a loop: a command types itself, matching results blur in with the typed letters in bold, a highlight glides down the rows as the arrow key flashes, and Enter runs the chosen row: its icon plays, the return key turns into a green check and the gradient ripples out from the row. Pointing at the palette pauses the loop so you can move the highlight yourself and click a row to run it.",
+ "trigger": "in view and timeline, plus hover and press. The gradient is drawn on one requestAnimationFrame loop that runs only while the card is on screen and the tab is visible, and each command is announced politely. Reduced motion keeps a still frame of the gradient and the first command.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/aura-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 75030,
+ "license": "MIT (Md Eftakher)"
+}

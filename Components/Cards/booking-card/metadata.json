@@ -1,0 +1,23 @@
+{
+ "slug": "booking-card",
+ "name": "BookingCard",
+ "category": "Cards",
+ "path": "Components/Cards/booking-card",
+ "blurb": "A white booking card for a trial class, a demo call or any slot someone reserves.",
+ "description": "A white booking card for a trial class, a demo call or any slot someone reserves. A month pill beside the title names the month in view and opens a small menu of months that glides the strip to the one you pick. A strip of upcoming days scrolls sideways, and the pill follows it; picking a day glides an ink pill to it on a spring and centers it, and the times for that day unfold below with their own sliding pill. The full-width button wakes up once a day and a time are chosen: its label rolls to the chosen slot and the arrow slides through on hover. A press runs a short spinner, then the button turns green and draws a check, and the whole card becomes the confirmation: a green scalloped seal spins in on a GSAP timeline, draws its check and bursts sparks, the date and time tiles rise in with a clock whose hands sweep to the booked time, and the add to calendar button flips its icon to a check. Change goes back to the picker with the slot kept. Days and times that are taken stay visible, struck through, and can't be picked.",
+ "trigger": "press. Dates and times are radio groups that move with the arrow keys and skip what is taken, and every change is announced in a polite live region. Reduced motion swaps the glides for fades.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/booking-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 54350,
+ "license": "MIT (Md Eftakher)"
+}

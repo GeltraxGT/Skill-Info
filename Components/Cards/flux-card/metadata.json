@@ -1,0 +1,20 @@
+{
+ "slug": "flux-card",
+ "name": "FluxCard",
+ "category": "Cards",
+ "path": "Components/Cards/flux-card",
+ "blurb": "A feature card on a pixelated gradient.",
+ "description": "A feature card on a pixelated gradient. The colour flows underneath but is drawn as a grid of small rounded squares, stepped into a few shades and dithered between them like an old screen. The pointer carries a negative magnetic field: squares near it shrink away and the colour is pushed outward, so a clear hole follows the pointer with a crowded, brighter rim around it, and a press sends a shock wave through the grid. In front, a frosted focus timer counts down inside a shield while notification pills drift in from the edges, hit the shield and get pushed back out; every bounce pulses the shield, ripples the grid where it hit and adds to the held back count. The pills flee the pointer too.",
+ "trigger": "in view and timeline, plus hover and press. The loop runs only while the card is visible and the tab is open. Reduced motion keeps a still frame with the pills resting around the timer.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/flux-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 49565,
+ "license": "MIT (Md Eftakher)"
+}

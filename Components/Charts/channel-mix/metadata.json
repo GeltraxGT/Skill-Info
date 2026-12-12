@@ -1,0 +1,21 @@
+{
+ "slug": "channel-mix",
+ "name": "ChannelMix",
+ "category": "Charts",
+ "path": "Components/Charts/channel-mix",
+ "blurb": "A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel.",
+ "description": "A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel. When it scrolls into view the ticks rise in a wave from left to right while every number rolls up from zero. Pointing at the bar or a legend chip lights up that channel's ticks, dims the rest, and rolls the headline to the channel's own sessions and change. Under a hairline sits a small table of metrics: a soft pill glides between rows under the pointer, each row's animated icon plays, and its change arrow nudges the way it points, green when the change is good news and red when it is not. The info button explains the numbers in a tooltip, and Details slides its arrow out and back in. Set `header={false}` to drop the gray header band and show just the chart.",
+ "trigger": "in view, then hover and press. Legend chips are buttons that drive the bar from the keyboard, rows are focusable, the info tooltip opens on focus, and the headline announces politely. Reduced motion keeps every state without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/channel-mix",
+ "fetched": "2026-12-12",
+ "source_bytes": 48971,
+ "license": "MIT (Md Eftakher)"
+}

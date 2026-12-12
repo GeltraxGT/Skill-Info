@@ -1,0 +1,20 @@
+{
+ "slug": "column-card",
+ "name": "ColumnCard",
+ "category": "Cards",
+ "path": "Components/Cards/column-card",
+ "blurb": "A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer.",
+ "description": "A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer. When it scrolls into view the columns grow up from the floor one after another, springing a little past their height, while each value and the total count up from zero. Hover or focus a column and it lifts, the other columns and their legend entries dim, an ink tooltip floats above it with its share of the total and a sheen sweeps up the column; move away and it settles back.",
+ "trigger": "in view, then hover, press and keys. Columns are buttons, so Tab focuses them like a hover. The focused column is announced in a polite live region, and reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/column-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 12657,
+ "license": "MIT (Md Eftakher)"
+}

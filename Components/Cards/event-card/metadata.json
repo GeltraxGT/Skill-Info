@@ -1,0 +1,23 @@
+{
+ "slug": "event-card",
+ "name": "EventCard",
+ "category": "Cards",
+ "path": "Components/Cards/event-card",
+ "blurb": "A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view.",
+ "description": "A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view. Guests sit in a stack that fans out on hover with a name under each face, and the dashed plus adds a guest who pops in while the counts roll. The description fades out under its last line and Show more unfolds the rest. The action row pairs an ink Join button, whose arrow slides through on hover, with round tools drawn in GSAP: the copy sheets slide apart and swap to a check, the pencil rocks and draws a line, and the bin lifts its lid, then widens into a red Delete pill to confirm and leaves an Undo row. Everything rises in one row after another when the card scrolls into view.",
+ "trigger": "hover and press (plus in view). Every tool has a label, results are announced in a polite live region, and reduced motion swaps the movement for fades.",
+ "engine": "Motion + GSAP",
+ "npm_packages": [
+  "@gsap/react",
+  "clsx",
+  "gsap",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/event-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 49326,
+ "license": "MIT (Md Eftakher)"
+}

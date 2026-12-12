@@ -1,0 +1,20 @@
+{
+ "slug": "metric-split",
+ "name": "MetricSplit",
+ "category": "Charts",
+ "path": "Components/Charts/metric-split",
+ "blurb": "A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment.",
+ "description": "A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment. On view the segments slide in one after another while the numbers count up from zero. Switching Week, Month or Year on the compact pill switch rolls the numbers to the new values as the columns glide to their new widths. Hover a column and the others dim while its label swaps to its share of the total. It shares its look and motion with GoalGauge and SpendingMeter.",
+ "trigger": "in view, then hover and press. Columns are focusable and show their share on focus; the period switch is a keyboard-friendly radio group. Reduced motion shows final states at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/metric-split",
+ "fetched": "2026-12-12",
+ "source_bytes": 21465,
+ "license": "MIT (Md Eftakher)"
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "reaction-card",
+ "name": "ReactionCard",
+ "category": "Cards",
+ "path": "Components/Cards/reaction-card",
+ "blurb": "A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed.",
+ "description": "A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed. React opens a row of faces, Love a row of coloured hearts, and Boost a row of numbers to add. Hovering a button for a moment, or holding it on touch, springs the pop-up open with each choice rising in turn; the choice under the pointer swells and lifts with its name above it. Picking one closes the pop-up, pops the choice into the button with a small burst of copies flying out, and rolls the count. A quick press without opening the pop-up toggles the first choice, and Boost adds one each time with a +1 that floats up. The summary line above the buttons stacks the faces picked so far.",
+ "trigger": "hover and press (long press on touch). With the keyboard, Arrow Up opens a pop-up, arrows move through it, Enter picks and Escape closes. Changes are announced in a polite live region, and reduced motion swaps the springs and bursts for fades.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/reaction-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 24447,
+ "license": "MIT (Md Eftakher)"
+}

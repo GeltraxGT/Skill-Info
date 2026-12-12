@@ -1,0 +1,21 @@
+{
+ "slug": "privacy-banner",
+ "name": "PrivacyBanner",
+ "category": "Feedback",
+ "path": "Components/Feedback/privacy-banner",
+ "blurb": "A white cookie consent card.",
+ "description": "A white cookie consent card. It rises in from below while its outline cookie rolls in and settles; hover the cookie and its chips hop and a bite is taken out of it. Three actions sit at the bottom: Customize, Reject all and an ink Accept all whose arrow slides through on hover. Customize grows the card on a spring to show a switch for each kind of cookie, with essential always on, and its button rolls to Save choices. Any choice turns the whole card into a short confirmation: a check draws itself, a line says what is on, and Change opens the settings again.",
+ "trigger": "press (plus hover and in view). The switches are real `role=\"switch\"` buttons and the confirmation is a status line. Reduced motion keeps the states without movement.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "lucide-react",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx lucide-react motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/privacy-banner",
+ "fetched": "2026-12-12",
+ "source_bytes": 17057,
+ "license": "MIT (Md Eftakher)"
+}

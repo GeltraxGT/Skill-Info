@@ -1,0 +1,20 @@
+{
+ "slug": "decay-card",
+ "name": "DecayCard",
+ "category": "Cards",
+ "path": "Components/Cards/decay-card",
+ "blurb": "A full-bleed image card with its text laid over the picture.",
+ "description": "A full-bleed image card with its text laid over the picture. When the pointer comes onto it, the picture decays from the inside out: a hole opens right where the pointer entered and eats outward, its rim torn and eroded, with chunks bitten out just past the edge and fine specks sprayed beyond it, spreading until it has eaten the whole card and a second picture shows through, easing in from a slight zoom. While it spreads the rim keeps crawling and the hole drifts after the pointer. Leaving lets the first picture grow back over the hole until it is whole again. The card also sits in 3D: it leans toward the pointer and lifts a touch, a soft glare slides across it and the text drifts against the lean for depth. The text stays crisp on top.",
+ "trigger": "hover. The text stays real content over the picture, the canvas carries the title as its label, and the loop rests whenever the picture is whole. Reduced motion shows the plain picture.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/decay-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 16322,
+ "license": "MIT (Md Eftakher)"
+}

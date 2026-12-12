@@ -1,0 +1,20 @@
+{
+ "slug": "goal-gauge",
+ "name": "GoalGauge",
+ "category": "Charts",
+ "path": "Components/Charts/goal-gauge",
+ "blurb": "A half-ring goal meter split by source.",
+ "description": "A half-ring goal meter split by source. As the card comes into view the colored segments sweep up in order and the total counts up from zero on odometer wheels. Hover a segment and the center number rolls to that part, with its color, name and share in place of the goal line, while the rest dims. Hover the gray remainder to see what is left to go.",
+ "trigger": "in view, then hover. Arrow keys step through the parts when the meter is focused; Escape returns to the total. The hovered part is always named next to its color, so identity never rides on color alone. Reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/goal-gauge",
+ "fetched": "2026-12-12",
+ "source_bytes": 25724,
+ "license": "MIT (Md Eftakher)"
+}

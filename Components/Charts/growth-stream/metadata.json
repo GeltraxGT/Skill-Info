@@ -1,0 +1,20 @@
+{
+ "slug": "growth-stream",
+ "name": "GrowthStream",
+ "category": "Charts",
+ "path": "Components/Charts/growth-stream",
+ "blurb": "A total built up over time, drawn as nested bands that step wider before each checkpoint.",
+ "description": "A total built up over time, drawn as nested bands that step wider before each checkpoint. As it comes into view the stream reveals left to right in layers, the outer band leading and the inner ones trailing, while the headline counts up on odometer wheels, and each checkpoint pill pops in exactly as the reveal reaches it. Hover a checkpoint and the headline rolls to the running total there, the caption swaps to how far into the period it is, and the other pills fade away. It shares its type and motion with GoalGauge, SpendingMeter and MetricSplit.",
+ "trigger": "in view, then hover. Checkpoints are focusable buttons that do the same on focus. The change badge pairs its color with an arrow and a number. Reduced motion shows the final state at once.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/growth-stream",
+ "fetched": "2026-12-12",
+ "source_bytes": 29135,
+ "license": "MIT (Md Eftakher)"
+}

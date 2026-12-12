@@ -1,0 +1,20 @@
+{
+ "slug": "tilt-card",
+ "name": "TiltCard",
+ "category": "Cards",
+ "path": "Components/Cards/tilt-card",
+ "blurb": "A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt.",
+ "description": "A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt.",
+ "trigger": "hover (mouse only). Touch and `prefers-reduced-motion` get a flat card.",
+ "engine": "Motion",
+ "npm_packages": [
+  "clsx",
+  "motion",
+  "tailwind-merge"
+ ],
+ "install_command": "npm i clsx motion tailwind-merge",
+ "source_url": "https://motion-brew.com/components/tilt-card",
+ "fetched": "2026-12-12",
+ "source_bytes": 4329,
+ "license": "MIT (Md Eftakher)"
+}
