@@ -1,0 +1,536 @@
+{
+ "library": "PinUI",
+ "source": "https://pinui.xyz",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "total": 46,
+ "counts": {
+  "components": 35,
+  "blocks": 11
+ },
+ "categories": {
+  "Audio & media": 2,
+  "Blocks/Auth": 2,
+  "Blocks/Contact Sections": 1,
+  "Blocks/Footer Sections": 2,
+  "Blocks/Hero Sections": 4,
+  "Blocks/Pricing Sections": 2,
+  "Cards & widgets": 14,
+  "Inputs & controls": 14,
+  "Lists & pickers": 5
+ },
+ "examples": {
+  "upstream": 0,
+  "composed": 46
+ },
+ "failed": [],
+ "excluded": [],
+ "components": [
+  {
+   "slug": "add-member",
+   "name": "Add Member",
+   "category": "Lists & pickers",
+   "type": "component",
+   "path": "Components/PinUI/Lists & pickers/add-member",
+   "description": "Pick people for a project, and watch their faces fly into the stack.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "balance-card",
+   "name": "Balance Card",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/balance-card",
+   "description": "A counting balance, a liquid currency selector and a drawer that settles.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "boarding-pass",
+   "name": "Boarding Pass",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/boarding-pass",
+   "description": "A boarding pass you tear to board: the ticket turns into particles that fold into a plane and take off.",
+   "dependencies": [
+    "motion",
+    "three"
+   ]
+  },
+  {
+   "slug": "calendar-card",
+   "name": "Calendar",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/calendar-card",
+   "description": "A month card where the selected day glides from date to date.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "cart-card",
+   "name": "Add To Cart",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/cart-card",
+   "description": "A product card that is only a photo until you open it.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "chat-room",
+   "name": "Chat Room",
+   "category": "Lists & pickers",
+   "type": "component",
+   "path": "Components/PinUI/Lists & pickers/chat-room",
+   "description": "A stack of faces that morphs into a voice chat card, and back.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "chips",
+   "name": "Chips",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/chips",
+   "description": "A selection list of 3D chips that press into the surface.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "cloth-select",
+   "name": "Cloth Select",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/cloth-select",
+   "description": "A select whose menu falls out of the trigger like a sheet of cloth, and stretches when you pull it.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "copy-paste-pad",
+   "name": "Copy Paste Pad",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/copy-paste-pad",
+   "description": "A 3-D aluminium macro pad whose \u2318C and \u2318V copy and paste the theme.",
+   "dependencies": [
+    "three@^0.186.1"
+   ]
+  },
+  {
+   "slug": "cover-drop",
+   "name": "Cover Drop",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/cover-drop",
+   "description": "A cover field you fill by dropping a photo in, and the photo rebuilds itself grain by grain.",
+   "dependencies": []
+  },
+  {
+   "slug": "desk-computer",
+   "name": "Desk Computer",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/desk-computer",
+   "description": "A late-90s desk computer in true isometric that you can actually use.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "dynamic-drop-zone",
+   "name": "Dynamic Drop Zone",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/dynamic-drop-zone",
+   "description": "A file drop zone that turns into a magnetic black hole.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "file-box",
+   "name": "File Box",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/file-box",
+   "description": "A cardboard file box whose folders lift out by their tabs.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "joystick",
+   "name": "Joystick",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/joystick",
+   "description": "A pixel-art arcade stick you can grab, push to the gate and let snap back.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "lamp-switch",
+   "name": "Lamp Switch",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/lamp-switch",
+   "description": "A hanging ceramic lamp that swings on a cord and toggles with a liquid switch.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "liquid-tabs",
+   "name": "Liquid Tabs",
+   "category": "Lists & pickers",
+   "type": "component",
+   "path": "Components/PinUI/Lists & pickers/liquid-tabs",
+   "description": "A notifications card whose active tab is liquid, flowing from tab to tab.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "liquid-voice",
+   "name": "Liquid Voice",
+   "category": "Audio & media",
+   "type": "component",
+   "path": "Components/PinUI/Audio & media/liquid-voice",
+   "description": "A voice-input pill of real liquid glass that stretches into a recorder.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "magnify",
+   "name": "Magnify",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/magnify",
+   "description": "A type specimen you inspect with a real magnifying glass.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "otp-input",
+   "name": "Egg OTP",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/otp-input",
+   "description": "A one-time-code field made of eggs that crack on a wrong code.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "presence-cards",
+   "name": "Presence Cards",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/presence-cards",
+   "description": "Two cards on a shared canvas, worked on live by four people at once.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "progress-image",
+   "name": "Progress Image",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/progress-image",
+   "description": "A rollout card whose photograph is the progress bar.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "prompt-composer",
+   "name": "Prompt Composer",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/prompt-composer",
+   "description": "An assistant's field with its quick actions fanned out behind it.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "reader-card",
+   "name": "Reader Card",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/reader-card",
+   "description": "A story card that scrolls in place and morphs into a liquid-glass reader.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "recorder",
+   "name": "Recorder",
+   "category": "Audio & media",
+   "type": "component",
+   "path": "Components/PinUI/Audio & media/recorder",
+   "description": "A voice recorder with a waveform that scrolls under the playhead.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "search-card",
+   "name": "Search Card",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/search-card",
+   "description": "A centred search bar that rises and morphs open into a card of recent searches.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "selection-list",
+   "name": "Selection List",
+   "category": "Lists & pickers",
+   "type": "component",
+   "path": "Components/PinUI/Lists & pickers/selection-list",
+   "description": "A single-choice list whose halves snap together like magnets.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "session-list",
+   "name": "Count down",
+   "category": "Lists & pickers",
+   "type": "component",
+   "path": "Components/PinUI/Lists & pickers/session-list",
+   "description": "A session broken into blocks, counting down in real time.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "sling-slider",
+   "name": "Sling Slider",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/sling-slider",
+   "description": "A slider you can drag, or sling: pull the ball back and let it fly to the value.",
+   "dependencies": []
+  },
+  {
+   "slug": "swap-card",
+   "name": "Swap Card",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/swap-card",
+   "description": "A token swap card where every number rolls and the button is liquid.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "task-card",
+   "name": "Task Card",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/task-card",
+   "description": "A task with subtasks on a connector tree, progress, priority and status.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "taxi",
+   "name": "Taxi",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/taxi",
+   "description": "Hail a cab in one tap, and ride the whole trip on one card.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "theme-switch",
+   "name": "Theme Switch",
+   "category": "Inputs & controls",
+   "type": "component",
+   "path": "Components/PinUI/Inputs & controls/theme-switch",
+   "description": "A theme toggle that rains, drips or sets off fireworks to change the theme.",
+   "dependencies": []
+  },
+  {
+   "slug": "thermal-dial",
+   "name": "Thermal Dial",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/thermal-dial",
+   "description": "A thermal dial that undulates with heat and rolls through the seasons.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "unfold",
+   "name": "Unfold",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/unfold",
+   "description": "A paper pop-up book of Minecraft worlds that folds open, room by room.",
+   "dependencies": [
+    "three",
+    "@react-three/fiber",
+    "@react-three/drei"
+   ]
+  },
+  {
+   "slug": "weather",
+   "name": "Weather",
+   "category": "Cards & widgets",
+   "type": "component",
+   "path": "Components/PinUI/Cards & widgets/weather",
+   "description": "A weather square that opens out into a five-day forecast.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "caremetric-footer",
+   "name": "CareMetric Footer",
+   "category": "Footer Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Footer Sections/caremetric-footer",
+   "description": "Footer block. Green link columns over a giant, bleeding mark.",
+   "dependencies": [
+    "geist",
+    "motion"
+   ]
+  },
+  {
+   "slug": "contact-form",
+   "name": "Contact Form",
+   "category": "Contact Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Contact Sections/contact-form",
+   "description": "Contact block. Black tiles, a reaching hand and a real form.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "halo-sign-in",
+   "name": "Halo Sign In",
+   "category": "Auth",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Auth/halo-sign-in",
+   "description": "Auth block. A soft card in a tray, its mark in turning dots.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "luna-hero",
+   "name": "Luna Hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Hero Sections/luna-hero",
+   "description": "Hero Section block. Pixel storefront hero with a floating mega menu.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "motion"
+   ]
+  },
+  {
+   "slug": "odometer-pricing",
+   "name": "Odometer Pricing",
+   "category": "Pricing Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Pricing Sections/odometer-pricing",
+   "description": "Pricing block. Prices roll like an odometer on billing.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "orbit-hero",
+   "name": "Orbit Hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Hero Sections/orbit-hero",
+   "description": "Hero Section block. Space hero with a live, turning WebGL Earth.",
+   "dependencies": [
+    "geist",
+    "motion"
+   ]
+  },
+  {
+   "slug": "partylabs-hero",
+   "name": "iPartyLabs Hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Hero Sections/partylabs-hero",
+   "description": "Hero Section block. A headline floating in a field of party photos.",
+   "dependencies": [
+    "geist",
+    "motion"
+   ]
+  },
+  {
+   "slug": "pixelkit-sign-in",
+   "name": "Pixelkit Sign In",
+   "category": "Auth",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Auth/pixelkit-sign-in",
+   "description": "Auth block. A lime tile, three providers and a magic link.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "smart-pricing",
+   "name": "Smart Pricing",
+   "category": "Pricing Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Pricing Sections/smart-pricing",
+   "description": "Pricing block. Lime plans with a yearly switch and rolling prices.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "storybook-hero",
+   "name": "Storybook Hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Hero Sections/storybook-hero",
+   "description": "Hero Section block. A parchment hero with a glowing cottage in an arch.",
+   "dependencies": []
+  },
+  {
+   "slug": "synais-footer",
+   "name": "Synais Footer",
+   "category": "Footer Sections",
+   "type": "block",
+   "path": "Components/PinUI/Blocks/Footer Sections/synais-footer",
+   "description": "Footer block. Dark link columns over a giant cream wordmark.",
+   "dependencies": [
+    "motion"
+   ]
+  }
+ ]
+}

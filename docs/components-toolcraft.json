@@ -1,0 +1,1238 @@
+{
+ "library": "Toolcraft",
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26",
+ "total": 110,
+ "categories": {
+  "Runtime": 13,
+  "Starter": 1,
+  "UI/Composites": 29,
+  "UI/Control Layout": 4,
+  "UI/Controls": 23,
+  "UI/Panel": 7,
+  "UI/Primitives": 33
+ },
+ "failed": [],
+ "excluded": [
+  {
+   "path": "templates/runtime/model-import/worker/model-import.worker.bundle.js",
+   "reason": "prebuilt worker bundle (1.25 MB); its TypeScript sources are vendored alongside"
+  },
+  {
+   "path": "templates/runtime/model-import/formats/vendor/draco/draco_decoder_gltf.wasm.json",
+   "reason": "base64-encoded Draco wasm binary (Apache-2.0 vendor artefact)"
+  },
+  {
+   "path": "templates/runtime/model-import/formats/vendor/draco/draco_wasm_wrapper.cjs",
+   "reason": "generated Draco wasm glue code (Apache-2.0 vendor artefact)"
+  },
+  {
+   "path": "src/**, bin/**, scripts/** (the create CLI itself)",
+   "reason": "app-generator code, not templates/components; documented as text, never run"
+  },
+  {
+   "path": "toolcraft-skills/** (6 agent workflow skills)",
+   "reason": "agent skills, not components; the skills library covers that lane"
+  },
+  {
+   "path": "templates/starter/e2e/** (245 Playwright specs)",
+   "reason": "starter verification harness, not app source"
+  },
+  {
+   "path": "templates/starter/scripts/** (483 check/test scripts)",
+   "reason": "starter verification harness, not app source"
+  }
+ ],
+ "components": [
+  {
+   "slug": "composition",
+   "name": "Composition",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/composition",
+   "description": "Toolcraft runtime module: Composition (12 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "contracts",
+   "name": "Contracts",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/contracts",
+   "description": "Toolcraft runtime module: Contracts (34 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    ",\n        ",
+    "@repo/ui",
+    "node:fs",
+    "node:path",
+    "node:process",
+    "node:url",
+    "postcss",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "export",
+   "name": "Export",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/export",
+   "description": "Toolcraft runtime module: Export (52 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "mediabunny",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "model-import",
+   "name": "Model Import",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/model-import",
+   "description": "Toolcraft runtime module: Model Import (210 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "));\n    const detachedSource = new Uint8Array([9, 8, 7]).buffer;\n    const attemptedRequest = importRequest(",
+    ");\n\n    completeDecode(worker, worker.posts[0]!.message);\n    await expect(active).resolves.toMatchObject({ kind: ",
+    ",\n      kind: ",
+    ",\n      new Uint8Array([1, 2, 3, 4]).buffer,\n    );\n    attemptedRequest.limits = {\n      ...TOOLCRAFT_DEFAULT_MODEL_IMPORT_LIMITS,\n      maxSourceBytes: 3,\n    };\n\n    const attempted = client.importModel(attemptedRequest);\n\n    await expect(attempted).resolves.toMatchObject({\n      feedback: { code: ",
+    ", () => {\n    const base = {\n      assetKind: ",
+    ", detachedSource);\n    detach(detachedSource);\n    let attempted!: ReturnType<typeof client.importModel>;\n\n    expect(() => {\n      attempted = client.importModel(attemptedRequest);\n    }).not.toThrow();\n\n    await expect(attempted).resolves.toMatchObject({\n      feedback: { code: ",
+    "@gltf-transform/core",
+    "@gltf-transform/extensions",
+    "fflate",
+    "meshoptimizer",
+    "node:crypto",
+    "node:fs",
+    "node:os",
+    "node:path",
+    "node:url",
+    "node:vm",
+    "three",
+    "vite",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "modules",
+   "name": "Modules",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/modules",
+   "description": "Toolcraft runtime module: Modules (129 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "@repo/toolcraft-runtime",
+    "@runtime/${target}",
+    "@runtime/model-import",
+    "@testing-library/react",
+    "node:fs",
+    "node:path",
+    "node:url",
+    "typescript",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "performance",
+   "name": "Performance",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/performance",
+   "description": "Toolcraft runtime module: Performance (5 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "react",
+   "name": "React",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/react",
+   "description": "Toolcraft runtime module: React (325 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    " | ",
+    ");\n  if (!releaseOperation) return;\n  const input = document.createElement(",
+    ",\n          label: ",
+    ", () => {\n  it(",
+    ", title: ",
+    "@phosphor-icons/react",
+    "@repo/ui",
+    "@testing-library/react",
+    "lucide-react",
+    "motion",
+    "node:fs",
+    "node:path",
+    "three",
+    "vitest",
+    "}\n          onClick={() => {\n            void importToolcraftSettings({\n              getState,\n              strict: false,\n              sourceAssetCoordinator: sourceAssetCoordinator ?? {},\n              dispatch(command) {\n                dispatch(command);\n              },\n            });\n          }}\n        >\n          <DownloadSimpleIcon aria-hidden="
+   ]
+  },
+  {
+   "slug": "rendering",
+   "name": "Rendering",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/rendering",
+   "description": "Toolcraft runtime module: Rendering (23 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "\n  | ",
+    ", ",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "scene",
+   "name": "Scene",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/scene",
+   "description": "Toolcraft runtime module: Scene (7 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "schema",
+   "name": "Schema",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/schema",
+   "description": "Toolcraft runtime module: Schema (90 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "source-assets",
+   "name": "Source Assets",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/source-assets",
+   "description": "Toolcraft runtime module: Source Assets (76 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    ");\n\n    await lease.put(",
+    ");\n    await lease.put(",
+    ");\n    expect(controller.flush()).toEqual({ status: ",
+    ", ",
+    "fake-indexeddb",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "state",
+   "name": "State",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/state",
+   "description": "Toolcraft runtime module: State (125 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    ");\n  });\n  it(",
+    ",\n    } as const;\n    ",
+    ",\n    },\n    {\n      commandOffset: { x: 24, y: -12 },\n      label: ",
+    "@repo/ui",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "testing",
+   "name": "Testing",
+   "category": "Runtime",
+   "path": "Components/Toolcraft/Runtime/testing",
+   "description": "Toolcraft runtime module: Testing (78 source files from templates/runtime, the canvas/control/export engine generated apps build on).",
+   "dependencies": [
+    "\n  | ",
+    "),\n      timelinePlayback: getToolcraftPerformanceProfileForInteraction(\n        ",
+    ",\n  ",
+    ",\n        ",
+    ",\n        invalidates: [",
+    ",\n      );\n\n      if (!hasMediaImportInvalidation) {\n        errors.push(\n          `rendererPipeline pass ",
+    ",\n      target: ",
+    ", ",
+    ": ",
+    "node:fs",
+    "node:path",
+    "node:url",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "starter-app",
+   "name": "Starter App",
+   "category": "Starter",
+   "path": "Components/Toolcraft/Starter/starter-app",
+   "description": "The Toolcraft starter app template: Vite + React creative-tool shell with canvas, control panel, export flow and agent workflow docs (312 files; e2e specs and check scripts excluded — see manifest).",
+   "dependencies": [
+    "@base-ui/react",
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities",
+    "@emotion/is-prop-valid",
+    "@fontsource-variable/inter",
+    "@gltf-transform/core",
+    "@gltf-transform/extensions",
+    "@phosphor-icons/react",
+    "@repo/toolcraft-runtime",
+    "@repo/ui",
+    "@tanstack/react-router",
+    "class-variance-authority",
+    "clsx",
+    "cross-spawn",
+    "fflate",
+    "lucide-react",
+    "mediabunny",
+    "meshoptimizer",
+    "motion",
+    "react",
+    "react-dom",
+    "react-resizable-panels",
+    "sonner",
+    "tailwind-merge",
+    "three"
+   ]
+  },
+  {
+   "slug": "accordion",
+   "name": "Accordion",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/accordion",
+   "description": "Toolcraft UI composite: Accordion, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/alert",
+   "description": "Toolcraft UI composite: Alert, from the starter kit's component templates.",
+   "dependencies": [
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "Alert Dialog",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/alert-dialog",
+   "description": "Toolcraft UI composite: Alert Dialog, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "aspect-ratio",
+   "name": "Aspect Ratio",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/aspect-ratio",
+   "description": "Toolcraft UI composite: Aspect Ratio, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "avatar",
+   "name": "Avatar",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/avatar",
+   "description": "Toolcraft UI composite: Avatar, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/badge",
+   "description": "Toolcraft UI composite: Badge, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/breadcrumb",
+   "description": "Toolcraft UI composite: Breadcrumb, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "card",
+   "name": "Card",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/card",
+   "description": "Toolcraft UI composite: Card, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/combobox",
+   "description": "Toolcraft UI composite: Combobox, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "class-variance-authority",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "combobox-list",
+   "name": "Combobox List",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/combobox-list",
+   "description": "Toolcraft UI composite: Combobox List, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "command",
+   "name": "Command",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/command",
+   "description": "Toolcraft UI composite: Command, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "context-menu",
+   "name": "Context Menu",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/context-menu",
+   "description": "Toolcraft UI composite: Context Menu, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "dialog",
+   "name": "Dialog",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/dialog",
+   "description": "Toolcraft UI composite: Dialog, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "Dropdown Menu",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/dropdown-menu",
+   "description": "Toolcraft UI composite: Dropdown Menu, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "empty",
+   "name": "Empty",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/empty",
+   "description": "Toolcraft UI composite: Empty, from the starter kit's component templates.",
+   "dependencies": [
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "hover-card",
+   "name": "Hover Card",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/hover-card",
+   "description": "Toolcraft UI composite: Hover Card, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "menubar",
+   "name": "Menubar",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/menubar",
+   "description": "Toolcraft UI composite: Menubar, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "Navigation Menu",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/navigation-menu",
+   "description": "Toolcraft UI composite: Navigation Menu, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "pagination",
+   "name": "Pagination",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/pagination",
+   "description": "Toolcraft UI composite: Pagination, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "progress",
+   "name": "Progress",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/progress",
+   "description": "Toolcraft UI composite: Progress, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "radio-group",
+   "name": "Radio Group",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/radio-group",
+   "description": "Toolcraft UI composite: Radio Group, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "resizable",
+   "name": "Resizable",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/resizable",
+   "description": "Toolcraft UI composite: Resizable, from the starter kit's component templates.",
+   "dependencies": [
+    "react-resizable-panels"
+   ]
+  },
+  {
+   "slug": "sheet",
+   "name": "Sheet",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/sheet",
+   "description": "Toolcraft UI composite: Sheet, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "sidebar",
+   "name": "Sidebar",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/sidebar",
+   "description": "Toolcraft UI composite: Sidebar, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "sidebar-structural",
+   "name": "Sidebar Structural",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/sidebar-structural",
+   "description": "Toolcraft UI composite: Sidebar Structural, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "sonner",
+   "name": "Sonner",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/sonner",
+   "description": "Toolcraft UI composite: Sonner, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "sonner",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "spinner",
+   "name": "Spinner",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/spinner",
+   "description": "Toolcraft UI composite: Spinner, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "table",
+   "name": "Table",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/table",
+   "description": "Toolcraft UI composite: Table, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "UI/Composites",
+   "path": "Components/Toolcraft/UI/Composites/tabs",
+   "description": "Toolcraft UI composite: Tabs, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "control-field-help",
+   "name": "Control Field Help",
+   "category": "UI/Control Layout",
+   "path": "Components/Toolcraft/UI/Control Layout/control-field-help",
+   "description": "Toolcraft UI control layout: Control Field Help, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "control-item",
+   "name": "Control Item",
+   "category": "UI/Control Layout",
+   "path": "Components/Toolcraft/UI/Control Layout/control-item",
+   "description": "Toolcraft UI control layout: Control Item, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "control-section-header",
+   "name": "Control Section Header",
+   "category": "UI/Control Layout",
+   "path": "Components/Toolcraft/UI/Control Layout/control-section-header",
+   "description": "Toolcraft UI control layout: Control Section Header, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "control-section-title",
+   "name": "Control Section Title",
+   "category": "UI/Control Layout",
+   "path": "Components/Toolcraft/UI/Control Layout/control-section-title",
+   "description": "Toolcraft UI control layout: Control Section Title, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "actions",
+   "name": "Actions",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/actions",
+   "description": "Toolcraft UI control: Actions, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "anchor-grid",
+   "name": "Anchor Grid",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/anchor-grid",
+   "description": "Toolcraft UI control: Anchor Grid, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "boolean",
+   "name": "Boolean",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/boolean",
+   "description": "Toolcraft UI control: Boolean, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "channel-mixer",
+   "name": "Channel Mixer",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/channel-mixer",
+   "description": "Toolcraft UI control: Channel Mixer, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "channel-tabs",
+   "name": "Channel Tabs",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/channel-tabs",
+   "description": "Toolcraft UI control: Channel Tabs, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "code-textarea",
+   "name": "Code Textarea",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/code-textarea",
+   "description": "Toolcraft UI control: Code Textarea, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "collection-actions",
+   "name": "Collection Actions",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/collection-actions",
+   "description": "Toolcraft UI control: Collection Actions, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "color",
+   "name": "Color",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/color",
+   "description": "Toolcraft UI control: Color, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "control-types",
+   "name": "Control Types",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/control-types",
+   "description": "Toolcraft UI control: Control Types, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "curves",
+   "name": "Curves",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/curves",
+   "description": "Toolcraft UI control: Curves, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "file-drop",
+   "name": "File Drop",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/file-drop",
+   "description": "Toolcraft UI control: File Drop, from the starter kit's component templates.",
+   "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities",
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "font-picker",
+   "name": "Font Picker",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/font-picker",
+   "description": "Toolcraft UI control: Font Picker, from the starter kit's component templates.",
+   "dependencies": [
+    ", () => {\n  it(",
+    "@phosphor-icons/react",
+    "node:child_process",
+    "node:url",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "gradient",
+   "name": "Gradient",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/gradient",
+   "description": "Toolcraft UI control: Gradient, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "image-picker",
+   "name": "Image Picker",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/image-picker",
+   "description": "Toolcraft UI control: Image Picker, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "range-input",
+   "name": "Range Input",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/range-input",
+   "description": "Toolcraft UI control: Range Input, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "range-slider",
+   "name": "Range Slider",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/range-slider",
+   "description": "Toolcraft UI control: Range Slider, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "segmented",
+   "name": "Segmented",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/segmented",
+   "description": "Toolcraft UI control: Segmented, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/select",
+   "description": "Toolcraft UI control: Select, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/slider",
+   "description": "Toolcraft UI control: Slider, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/tabs",
+   "description": "Toolcraft UI control: Tabs, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "text-input",
+   "name": "Text Input",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/text-input",
+   "description": "Toolcraft UI control: Text Input, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "use-measured-element-width",
+   "name": "Use Measured Element Width",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/use-measured-element-width",
+   "description": "Toolcraft UI control: Use Measured Element Width, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "vector",
+   "name": "Vector",
+   "category": "UI/Controls",
+   "path": "Components/Toolcraft/UI/Controls/vector",
+   "description": "Toolcraft UI control: Vector, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react",
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "internal-panel-hover",
+   "name": "Internal Panel Hover",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/internal-panel-hover",
+   "description": "Toolcraft UI panel: Internal Panel Hover, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "panel",
+   "name": "Panel",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel",
+   "description": "Toolcraft UI panel: Panel, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "panel-actions",
+   "name": "Panel Actions",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel-actions",
+   "description": "Toolcraft UI panel: Panel Actions, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "panel-header",
+   "name": "Panel Header",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel-header",
+   "description": "Toolcraft UI panel: Panel Header, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "panel-icon-button",
+   "name": "Panel Icon Button",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel-icon-button",
+   "description": "Toolcraft UI panel: Panel Icon Button, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "panel-section",
+   "name": "Panel Section",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel-section",
+   "description": "Toolcraft UI panel: Panel Section, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "panel-surface",
+   "name": "Panel Surface",
+   "category": "UI/Panel",
+   "path": "Components/Toolcraft/UI/Panel/panel-surface",
+   "description": "Toolcraft UI panel: Panel Surface, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "anchor",
+   "name": "Anchor",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/anchor",
+   "description": "Toolcraft UI primitive: Anchor, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "animated-loader",
+   "name": "Animated Loader",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/animated-loader",
+   "description": "Toolcraft UI primitive: Animated Loader, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "browser-transport",
+   "name": "Browser Transport",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/browser-transport",
+   "description": "Toolcraft UI primitive: Browser Transport, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/button",
+   "description": "Toolcraft UI primitive: Button, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "button-group",
+   "name": "Button Group",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/button-group",
+   "description": "Toolcraft UI primitive: Button Group, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "canvas-dot-pattern",
+   "name": "Canvas Dot Pattern",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/canvas-dot-pattern",
+   "description": "Toolcraft UI primitive: Canvas Dot Pattern, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "checkbox",
+   "name": "Checkbox",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/checkbox",
+   "description": "Toolcraft UI primitive: Checkbox, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "composed-host-blocked-props",
+   "name": "Composed Host Blocked Props",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/composed-host-blocked-props",
+   "description": "Toolcraft UI primitive: Composed Host Blocked Props, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "editable-slider-value-label",
+   "name": "Editable Slider Value Label",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/editable-slider-value-label",
+   "description": "Toolcraft UI primitive: Editable Slider Value Label, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "field",
+   "name": "Field",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/field",
+   "description": "Toolcraft UI primitive: Field, from the starter kit's component templates.",
+   "dependencies": [
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "input",
+   "name": "Input",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/input",
+   "description": "Toolcraft UI primitive: Input, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "input-group",
+   "name": "Input Group",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/input-group",
+   "description": "Toolcraft UI primitive: Input Group, from the starter kit's component templates.",
+   "dependencies": [
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "internal",
+   "name": "Internal",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/internal",
+   "description": "Toolcraft UI primitive: Internal, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "label",
+   "name": "Label",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/label",
+   "description": "Toolcraft UI primitive: Label, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "popover",
+   "name": "Popover",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/popover",
+   "description": "Toolcraft UI primitive: Popover, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "portal-layer-context",
+   "name": "Portal Layer Context",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/portal-layer-context",
+   "description": "Toolcraft UI primitive: Portal Layer Context, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "primitive-arrow-icon",
+   "name": "Primitive Arrow Icon",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/primitive-arrow-icon",
+   "description": "Toolcraft UI primitive: Primitive Arrow Icon, from the starter kit's component templates.",
+   "dependencies": [
+    "@phosphor-icons/react"
+   ]
+  },
+  {
+   "slug": "sanitize-composed-host-props",
+   "name": "Sanitize Composed Host Props",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/sanitize-composed-host-props",
+   "description": "Toolcraft UI primitive: Sanitize Composed Host Props, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "sanitize-interaction-host-props",
+   "name": "Sanitize Interaction Host Props",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/sanitize-interaction-host-props",
+   "description": "Toolcraft UI primitive: Sanitize Interaction Host Props, from the starter kit's component templates.",
+   "dependencies": [
+    "vitest"
+   ]
+  },
+  {
+   "slug": "scroll-fade",
+   "name": "Scroll Fade",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/scroll-fade",
+   "description": "Toolcraft UI primitive: Scroll Fade, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  },
+  {
+   "slug": "scroll-fade-logic",
+   "name": "Scroll Fade Logic",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/scroll-fade-logic",
+   "description": "Toolcraft UI primitive: Scroll Fade Logic, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "scroll-fade-render",
+   "name": "Scroll Fade Render",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/scroll-fade-render",
+   "description": "Toolcraft UI primitive: Scroll Fade Render, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "scroll-fade-types",
+   "name": "Scroll Fade Types",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/scroll-fade-types",
+   "description": "Toolcraft UI primitive: Scroll Fade Types, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/select",
+   "description": "Toolcraft UI primitive: Select, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "@phosphor-icons/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "selection-state",
+   "name": "Selection State",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/selection-state",
+   "description": "Toolcraft UI primitive: Selection State, from the starter kit's component templates.",
+   "dependencies": []
+  },
+  {
+   "slug": "separator",
+   "name": "Separator",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/separator",
+   "description": "Toolcraft UI primitive: Separator, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/slider",
+   "description": "Toolcraft UI primitive: Slider, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "switch",
+   "name": "Switch",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/switch",
+   "description": "Toolcraft UI primitive: Switch, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "textarea",
+   "name": "Textarea",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/textarea",
+   "description": "Toolcraft UI primitive: Textarea, from the starter kit's component templates.",
+   "dependencies": [
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "toggle",
+   "name": "Toggle",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/toggle",
+   "description": "Toolcraft UI primitive: Toggle, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "toggle-group",
+   "name": "Toggle Group",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/toggle-group",
+   "description": "Toolcraft UI primitive: Toggle Group, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ]
+  },
+  {
+   "slug": "tooltip",
+   "name": "Tooltip",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/tooltip",
+   "description": "Toolcraft UI primitive: Tooltip, from the starter kit's component templates.",
+   "dependencies": [
+    "@base-ui/react"
+   ]
+  },
+  {
+   "slug": "use-overflow-title",
+   "name": "Use Overflow Title",
+   "category": "UI/Primitives",
+   "path": "Components/Toolcraft/UI/Primitives/use-overflow-title",
+   "description": "Toolcraft UI primitive: Use Overflow Title, from the starter kit's component templates.",
+   "dependencies": [
+    "@testing-library/react",
+    "vitest"
+   ]
+  }
+ ]
+}

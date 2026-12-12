@@ -1,0 +1,3247 @@
+{
+ "library": "PanelUI",
+ "source": "https://github.com/panel-ui/PanelUI",
+ "site": "https://panelui.dev",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e",
+ "total": 240,
+ "counts": {
+  "web": 93,
+  "native": 143,
+  "blocks": 4
+ },
+ "packages": {
+  "web": "panelui-web@0.21.0",
+  "native": "panelui-native@1.7.1"
+ },
+ "categories": {
+  "Native/AI components": 12,
+  "Native/Actions": 12,
+  "Native/Blocks": 4,
+  "Native/Charts": 21,
+  "Native/Data": 9,
+  "Native/Feedback and status": 10,
+  "Native/Forms and input": 28,
+  "Native/Layout and structure": 20,
+  "Native/Media and motion": 15,
+  "Native/Navigation": 9,
+  "Native/Overlays": 7,
+  "Web/AI components": 7,
+  "Web/Actions": 3,
+  "Web/Charts": 21,
+  "Web/Data": 12,
+  "Web/Feedback and status": 5,
+  "Web/Forms and input": 19,
+  "Web/Layout and structure": 8,
+  "Web/Media and motion": 1,
+  "Web/Navigation": 8,
+  "Web/Overlays": 9
+ },
+ "failed": [],
+ "excluded": [
+  {
+   "path": "apps/** (docs site + example app, ~136 MB of preview media)",
+   "reason": "documentation site, not component source; not extracted from the tarball"
+  },
+  {
+   "path": "packages/cli, packages/create-panelui-app, templates/**",
+   "reason": "scaffolding CLIs/templates; create-panelui-app is documented as text, never run"
+  },
+  {
+   "path": "skills/apparatus, skills/logo-maker, .agents/**, .claude/**",
+   "reason": "agent skills unrelated to the component source"
+  },
+  {
+   "path": "packages/*/test, packages/panelui/type-tests, packages/*/scripts",
+   "reason": "upstream test/build tooling"
+  }
+ ],
+ "components": [
+  {
+   "slug": "ai-input",
+   "name": "AIInput",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/ai-input",
+   "description": "A prompt composer: a field that grows to five lines, a row of controls, and the sheet they open.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "code-block",
+   "name": "CodeBlock",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/code-block",
+   "description": "A fenced snippet, syntax-coloured and scrolled sideways.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "image-generation",
+   "name": "ImageGeneration",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/image-generation",
+   "description": "The place an image will be, while it is being made.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "panelside",
+   "name": "Panelside",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/panelside",
+   "description": "Navigation panel that moves the app aside instead of covering it.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "plan",
+   "name": "Plan",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/plan",
+   "description": "What an agent intends to do, before it does it.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "reasoning",
+   "name": "Reasoning",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/reasoning",
+   "description": "The model's working, shown while it happens and folded away after.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "response",
+   "name": "Response",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/response",
+   "description": "A model's answer, rendered as markdown while it is still arriving.",
+   "dependencies": [
+    "react-native"
+   ]
+  },
+  {
+   "slug": "shimmer",
+   "name": "Shimmer",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/shimmer",
+   "description": "Animated highlight sweeping across content.",
+   "dependencies": [
+    "@react-native-masked-view/masked-view",
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "soundwave",
+   "name": "Soundwave",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/soundwave",
+   "description": "What a voice looks like while an app listens.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "sources",
+   "name": "Sources",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/sources",
+   "description": "Where an answer came from, folded under a count.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "task",
+   "name": "Task",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/task",
+   "description": "One step an agent took, and what it did while it was there.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "thinking-orb",
+   "name": "ThinkingOrb",
+   "category": "Native/AI components",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/AI components/thinking-orb",
+   "description": "Dotted orb saying which kind of busy an agent is.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/button",
+   "description": "Pressable action with variants, sizes, loading state and icon slots.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "button-group",
+   "name": "ButtonGroup",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/button-group",
+   "description": "Several buttons drawn as one control — a segmented run, a split action, a toolbar.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "chip",
+   "name": "Chip",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/chip",
+   "description": "Interactive pill — a filter, a tag, or a removable token.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "context-menu",
+   "name": "ContextMenu",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/context-menu",
+   "description": "Actions for a piece of content, opened by holding it.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "fab",
+   "name": "Fab",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/fab",
+   "description": "The floating action button — one action pinned over the content, with an optional dial of others behind it.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "menu",
+   "name": "Menu",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/menu",
+   "description": "The list of things you can do to something.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "progress-button",
+   "name": "ProgressButton",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/progress-button",
+   "description": "Press and hold to confirm, with the wait drawn on the button.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "selection-mode",
+   "name": "SelectionMode",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/selection-mode",
+   "description": "Pick several things at once, on a screen or in a sheet.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "slide-button",
+   "name": "SlideButton",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/slide-button",
+   "description": "Drag across to confirm, with the distance drawn on the button.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "stack-card",
+   "name": "StackCard",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/stack-card",
+   "description": "A pile of cards, taken one at a time by throwing the top one off.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "swipe",
+   "name": "Swipe",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/swipe",
+   "description": "A row that slides aside to reveal the things you can do to it.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "toggle-button",
+   "name": "ToggleButton",
+   "category": "Native/Actions",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Actions/toggle-button",
+   "description": "A button that stays down, on its own or in a group.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "activity",
+   "name": "Activity",
+   "category": "Native/Blocks",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Blocks/activity",
+   "description": "PanelUI native block: a composed Activity screen built from panelui-native components.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "react-native",
+    "react-native-safe-area-context",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "boarding-pass",
+   "name": "Boarding Pass",
+   "category": "Native/Blocks",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Blocks/boarding-pass",
+   "description": "PanelUI native block: a composed Boarding Pass screen built from panelui-native components.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "react-native",
+    "react-native-safe-area-context",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "smart-home",
+   "name": "Smart Home",
+   "category": "Native/Blocks",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Blocks/smart-home",
+   "description": "PanelUI native block: a composed Smart Home screen built from panelui-native components.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "react-native",
+    "react-native-safe-area-context",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "wallet",
+   "name": "Wallet",
+   "category": "Native/Blocks",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Blocks/wallet",
+   "description": "PanelUI native block: a composed Wallet screen built from panelui-native components.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "area-chart",
+   "name": "AreaChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/area-chart",
+   "description": "Filled bands over time, stacked or overlaid.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "bar-chart",
+   "name": "BarChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/bar-chart",
+   "description": "Categories compared by length, grouped or stacked.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "bubble-chart",
+   "name": "BubbleChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/bubble-chart",
+   "description": "Named circles on two axes, with a third quantity on their area.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "bump-chart",
+   "name": "BumpChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/bump-chart",
+   "description": "How a set of things ranked against each other over time.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "candlestick-chart",
+   "name": "CandlestickChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/candlestick-chart",
+   "description": "Open, high, low and close for a period, drawn as one mark.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "funnel-chart",
+   "name": "FunnelChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/funnel-chart",
+   "description": "Where a population drained away, one step at a time.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "heatmap-chart",
+   "name": "HeatmapChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/heatmap-chart",
+   "description": "Contribution grid with a themed colour ramp and a readout.",
+   "dependencies": [
+    "I am reading it",
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "hex-chart",
+   "name": "HexChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/hex-chart",
+   "description": "A whole broken into parts, counted out in cells.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "line-chart",
+   "name": "LineChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/line-chart",
+   "description": "Animated time series, drawn on the UI thread.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "live-line-chart",
+   "name": "LiveLineChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/live-line-chart",
+   "description": "A reading that keeps arriving, against a window that keeps moving.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "mirror-area-chart",
+   "name": "MirrorAreaChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/mirror-area-chart",
+   "description": "Two readings of one timeline, one above a baseline and one below it.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "pie-chart",
+   "name": "PieChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/pie-chart",
+   "description": "One whole, divided between its parts.",
+   "dependencies": [
+    "nearly none",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "plot",
+   "name": "Plot",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/plot",
+   "description": "A chart you assemble out of its marks.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "polar-area-chart",
+   "name": "PolarAreaChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/polar-area-chart",
+   "description": "Several readings on one scale, compared as wedges.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "pyramid-chart",
+   "name": "PyramidChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/pyramid-chart",
+   "description": "Two series mirrored about a centre, on one shared scale.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "radar-chart",
+   "name": "RadarChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/radar-chart",
+   "description": "Several measures of one thing, drawn as one shape.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "ring-chart",
+   "name": "RingChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/ring-chart",
+   "description": "Concentric arcs, each measured against its own target.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg"
+   ]
+  },
+  {
+   "slug": "sankey-chart",
+   "name": "SankeyChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/sankey-chart",
+   "description": "Where a quantity came from and where it ended up.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "scatter-chart",
+   "name": "ScatterChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/scatter-chart",
+   "description": "Two quantities against each other, to show how they relate.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "treemap-chart",
+   "name": "TreemapChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/treemap-chart",
+   "description": "A total, cut into the parts it is made of, sized by area.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "waterfall-chart",
+   "name": "WaterfallChart",
+   "category": "Native/Charts",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Charts/waterfall-chart",
+   "description": "How a run of changes carried one total to another.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "countdown",
+   "name": "Countdown",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/countdown",
+   "description": "The time left until a moment, ticking down to it.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "flow",
+   "name": "Flow",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/flow",
+   "description": "Pan-and-zoom canvas of draggable nodes joined by animated edges.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "kpi",
+   "name": "Kpi",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/kpi",
+   "description": "One number, what it is doing, and the shape it made getting there.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "leaderboard",
+   "name": "Leaderboard",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/leaderboard",
+   "description": "Entries ranked by a value, with the top three on a podium.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "map",
+   "name": "Map",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/map",
+   "description": "Vector map whose basemap is drawn from your theme tokens.",
+   "dependencies": [
+    "react-native",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "planner",
+   "name": "Planner",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/planner",
+   "description": "A month of days, each carrying what falls on it.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "table",
+   "name": "Table",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/table",
+   "description": "Rows and columns that stay lined up, with sortable headers.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "timeline",
+   "name": "Timeline",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/timeline",
+   "description": "A sequence of events, vertical or swiped sideways.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "week-hours-grid",
+   "name": "WeekHoursGrid",
+   "category": "Native/Data",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Data/week-hours-grid",
+   "description": "A week of hours, one row per day, with the taken parts filled in.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/alert",
+   "description": "Status message with a built-in icon.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "animated-badge",
+   "name": "AnimatedBadge",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/animated-badge",
+   "description": "Status pill whose icon and label roll over when the status changes.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/badge",
+   "description": "Compact status label, dot, or notification count.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "empty-state",
+   "name": "EmptyState",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/empty-state",
+   "description": "Placeholder for a list or screen with no content.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "loader",
+   "name": "Loader",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/loader",
+   "description": "Nine loading animations behind one variant prop.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "marker",
+   "name": "Marker",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/marker",
+   "description": "Inline note between conversation turns.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "meter",
+   "name": "Meter",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/meter",
+   "description": "A measurement on a fixed scale, coloured by where it falls.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "progress",
+   "name": "Progress",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/progress",
+   "description": "Determinate and indeterminate progress bar.",
+   "dependencies": [
+    "empty and going nowhere",
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "skeleton",
+   "name": "Skeleton",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/skeleton",
+   "description": "Shimmer placeholder for loading content.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated"
+   ]
+  },
+  {
+   "slug": "spinner",
+   "name": "Spinner",
+   "category": "Native/Feedback and status",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Feedback and status/spinner",
+   "description": "Indeterminate loading indicator.",
+   "dependencies": [
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/calendar",
+   "description": "A month of days, for picking one, several, or a range.",
+   "dependencies": [
+    " in value\n            ? (value as DateRange).from\n            : undefined;\n    return startOfCalendarMonth(first ?? new Date(), system, locale);\n    ",
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "checkbox",
+   "name": "Checkbox",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/checkbox",
+   "description": "Animated checkbox, as a row or a selectable card.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "color-picker",
+   "name": "ColorPicker",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/color-picker",
+   "description": "A colour chosen by dragging — a saturation square or a wheel, a hue scale, and opacity.",
+   "dependencies": [
+    "@react-native-masked-view/masked-view",
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/combobox",
+   "description": "A text field that filters a list of options as you type.",
+   "dependencies": [
+    "below",
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "date-picker",
+   "name": "DatePicker",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/date-picker",
+   "description": "A calendar behind a button.",
+   "dependencies": [
+    "react-native"
+   ]
+  },
+  {
+   "slug": "date-time-picker",
+   "name": "DateTimePicker",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/date-time-picker",
+   "description": "A day and a time of day, picked in one panel.",
+   "dependencies": [
+    "react-native"
+   ]
+  },
+  {
+   "slug": "field",
+   "name": "Field",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/field",
+   "description": "Layout and validation-state kit a form control composes into.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "file-upload",
+   "name": "FileUpload",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/file-upload",
+   "description": "Pick files and photos, check them, and run their uploads.",
+   "dependencies": [
+    "${source}",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "form",
+   "name": "Form",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/form",
+   "description": "Form state — values, validation and submission — with no form library underneath.",
+   "dependencies": []
+  },
+  {
+   "slug": "input",
+   "name": "Input",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/input",
+   "description": "Text field with label, description and error message.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "input-group",
+   "name": "InputGroup",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/input-group",
+   "description": "Input with leading and trailing decorators.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "label",
+   "name": "Label",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/label",
+   "description": "Form field label with required, invalid and disabled states.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "markdown-editor",
+   "name": "MarkdownEditor",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/markdown-editor",
+   "description": "A field for writing markdown, with a formatting toolbar and a rendered preview.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "number-input",
+   "name": "NumberInput",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/number-input",
+   "description": "Numeric field stepped by buttons or typed by hand.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "otp-input",
+   "name": "OtpInput",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/otp-input",
+   "description": "One-time-code field drawn as a row of separate cells.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "questionnaire",
+   "name": "Questionnaire",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/questionnaire",
+   "description": "One question at a time, with progress, validation and a way back.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "radio-group",
+   "name": "RadioGroup",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/radio-group",
+   "description": "Single-select list of options.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "rating",
+   "name": "Rating",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/rating",
+   "description": "A row of stars to read or set a score.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "search-bar",
+   "name": "SearchBar",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/search-bar",
+   "description": "Search field with a clear button, a Cancel button and a panel of results.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/select",
+   "description": "Picker shown in a bottom sheet, expanded in place, or floating over the page.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "signature",
+   "name": "Signature",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/signature",
+   "description": "Sign with a finger, and get the result back out as SVG or PNG.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/slider",
+   "description": "Pick a value, or a span, by dragging a thumb along a track.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "switch",
+   "name": "Switch",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/switch",
+   "description": "Animated on/off toggle.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tag-input",
+   "name": "TagInput",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/tag-input",
+   "description": "A field whose value is a list of tokens rather than a string.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "textarea",
+   "name": "Textarea",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/textarea",
+   "description": "Text field that runs to several lines, sized in rows.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "theme-selector",
+   "name": "ThemeSelector",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/theme-selector",
+   "description": "Light, dark or the device's setting, drawn as three miniature screens.",
+   "dependencies": [
+    "react-native",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "time-picker",
+   "name": "TimePicker",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/time-picker",
+   "description": "A time of day, as a wheel, a clock or a swipeable scale.",
+   "dependencies": [
+    "nothing changed\n   * because what I reported was refused",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "week-strip",
+   "name": "WeekStrip",
+   "category": "Native/Forms and input",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Forms and input/week-strip",
+   "description": "One row of days to pick from, with marks for what is on each.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "accordion",
+   "name": "Accordion",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/accordion",
+   "description": "Collapsible sections with single or multiple selection.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "card",
+   "name": "Card",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/card",
+   "description": "Content surface with header, body and footer.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "carousel",
+   "name": "Carousel",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/carousel",
+   "description": "A run of slides, one at a time, dragged with a finger.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated"
+   ]
+  },
+  {
+   "slug": "collapsible",
+   "name": "Collapsible",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/collapsible",
+   "description": "One section of content, shown and hidden by its own header.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "direction",
+   "name": "Direction",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/direction",
+   "description": "Reading direction for everything below it.",
+   "dependencies": [
+    "react-native"
+   ]
+  },
+  {
+   "slug": "frame",
+   "name": "Frame",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/frame",
+   "description": "Widget shell — a card of rows sitting in a titled tray.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "grid-item",
+   "name": "GridItem",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/grid-item",
+   "description": "Bento tiles, and the grid that places them.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "image-viewer",
+   "name": "ImageViewer",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/image-viewer",
+   "description": "An image that opens out of the page over a blur, to zoom into and swipe through.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "item",
+   "name": "Item",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/item",
+   "description": "Row of media, text and actions for lists and settings.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "page-header",
+   "name": "PageHeader",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/page-header",
+   "description": "Cover, face and actions at the top of a profile.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "scroll-blur",
+   "name": "ScrollBlur",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/scroll-blur",
+   "description": "Blurs the edges of a scroll container.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "scroll-canvas",
+   "name": "ScrollCanvas",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/scroll-canvas",
+   "description": "Image frame whose contents move as you scroll.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated"
+   ]
+  },
+  {
+   "slug": "scroll-fade",
+   "name": "ScrollFade",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/scroll-fade",
+   "description": "Fades the edges of a scroll container.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "scroll-header",
+   "name": "ScrollHeader",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/scroll-header",
+   "description": "A screen title that hands over to a compact bar as the page scrolls.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "separator",
+   "name": "Separator",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/separator",
+   "description": "Horizontal or vertical rule between content, optionally labelled.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "sketch",
+   "name": "Sketch",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/sketch",
+   "description": "Draw with a pen, shapes and an eraser, in a sheet or a whole screen.",
+   "dependencies": [
+    "@hugeicons/core-free-icons",
+    "@hugeicons/react-native",
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "split-view",
+   "name": "SplitView",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/split-view",
+   "description": "Two resizable stacked panes that settle on one of a few named heights.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "splitter",
+   "name": "Splitter",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/splitter",
+   "description": "Panes that share a container, with a seam between them you can drag.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "surface",
+   "name": "Surface",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/surface",
+   "description": "Elevated container with a variant ladder.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "typography",
+   "name": "Typography",
+   "category": "Native/Layout and structure",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Layout and structure/typography",
+   "description": "Semantic text presets.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "attachment",
+   "name": "Attachment",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/attachment",
+   "description": "File row with upload states, built on Item.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "avatar",
+   "name": "Avatar",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/avatar",
+   "description": "User image with an initials fallback, a badge overlay, and a stack for a group of them.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "avatar-cropper",
+   "name": "AvatarCropper",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/avatar-cropper",
+   "description": "Frame a photo under a circle, and get that circle back as an image.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "camera",
+   "name": "Camera",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/camera",
+   "description": "A full-screen camera you assemble from parts.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "circular-text",
+   "name": "CircularText",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/circular-text",
+   "description": "Text set around a circle, turning.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "compare",
+   "name": "Compare",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/compare",
+   "description": "Two versions of one picture, with a seam you drag across it.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "flip-card",
+   "name": "FlipCard",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/flip-card",
+   "description": "Two faces of one card, and a turn between them.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "marquee",
+   "name": "Marquee",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/marquee",
+   "description": "Content that travels across its container on a loop.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated"
+   ]
+  },
+  {
+   "slug": "message",
+   "name": "Message",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/message",
+   "description": "Chat turn with avatar, bubble, header and footer.",
+   "dependencies": [
+    "\n        ",
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "message-scroller",
+   "name": "MessageScroller",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/message-scroller",
+   "description": "Scroll behaviour a chat transcript needs.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "post",
+   "name": "Post",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/post",
+   "description": "A social card — author, body, media and the counts underneath, with the votes animated.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "qr-code",
+   "name": "QRCode",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/qr-code",
+   "description": "A string a camera can read — framed, titled, or folded away behind a button.",
+   "dependencies": [
+    "react-native",
+    "react-native-svg",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "scroll-text",
+   "name": "ScrollText",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/scroll-text",
+   "description": "Text that resolves word by word as you scroll.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "support",
+   "name": "Support",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/support",
+   "description": "The screen a person arrives on when they need help.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "text-animation",
+   "name": "TextAnimation",
+   "category": "Native/Media and motion",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Media and motion/text-animation",
+   "description": "Five ways a piece of text or a number arrives.",
+   "dependencies": [
+    "expo-linear-gradient",
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/breadcrumb",
+   "description": "The trail of links back up the hierarchy to the current page.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "pagination",
+   "name": "Pagination",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/pagination",
+   "description": "Paged navigation over a long result set.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "section-progress",
+   "name": "SectionProgress",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/section-progress",
+   "description": "Floating pill with a scroll ring and the section being read.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "react-native-svg",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "section-rail",
+   "name": "SectionRail",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/section-rail",
+   "description": "Floating section navigator for a long screen.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "sortable",
+   "name": "Sortable",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/sortable",
+   "description": "A list whose rows can be dragged into a different order.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "steps",
+   "name": "Steps",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/steps",
+   "description": "Stepper for multi-step flows.",
+   "dependencies": [
+    "react-native",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/tabs",
+   "description": "Segmented navigation with an animated indicator.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tour",
+   "name": "Tour",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/tour",
+   "description": "A walkthrough that introduces a screen one control at a time.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "react-native-svg"
+   ]
+  },
+  {
+   "slug": "tree",
+   "name": "Tree",
+   "category": "Native/Navigation",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Navigation/tree",
+   "description": "A hierarchy you can open a level at a time.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "bottom-sheet",
+   "name": "BottomSheet",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/bottom-sheet",
+   "description": "Draggable sheet anchored to the bottom of the screen.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "dialog",
+   "name": "Dialog",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/dialog",
+   "description": "Modal dialog with a backdrop and footer actions.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "drawer",
+   "name": "Drawer",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/drawer",
+   "description": "A panel that comes in from an edge of the screen and covers the app until dismissed.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "feedback",
+   "name": "Feedback",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/feedback",
+   "description": "Dialog whose body is a well to write in, with the actions in the band around it.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "popover",
+   "name": "Popover",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/popover",
+   "description": "Panel anchored to the element that opened it.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context"
+   ]
+  },
+  {
+   "slug": "toast",
+   "name": "Toast",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/toast",
+   "description": "Transient notification queue with swipe to dismiss.",
+   "dependencies": [
+    "react-native",
+    "react-native-gesture-handler",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants",
+    "uniwind"
+   ]
+  },
+  {
+   "slug": "tooltip",
+   "name": "Tooltip",
+   "category": "Native/Overlays",
+   "platform": "Native",
+   "path": "Components/PanelUI/Native/Overlays/tooltip",
+   "description": "A small label that names the control under your finger.",
+   "dependencies": [
+    "react-native",
+    "react-native-reanimated",
+    "react-native-safe-area-context",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "citations",
+   "name": "Citations",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/citations",
+   "description": "An answer with the sites it was taken from at its foot, as their own marks that open into a list.",
+   "dependencies": [
+    ",\n  backLabel = ",
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "message",
+   "name": "Message",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/message",
+   "description": "One turn of a conversation with an assistant: a person's bubble, or an answer set as prose with actions under it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "model-picker",
+   "name": "Model Picker",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/model-picker",
+   "description": "A select for the model a message goes to, searched by name, filtered by provider and starred.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "prompt",
+   "name": "Prompt",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/prompt",
+   "description": "A field for writing to an assistant, with its files, model and tools in one card.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "soundwave",
+   "name": "Soundwave",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/soundwave",
+   "description": "A voice drawn while an app listens: capsules, bars, a line, a field of dots, spokes round a person, or rings of dots.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "thinking-orbs",
+   "name": "Thinking Orbs",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/thinking-orbs",
+   "description": "A swarm of dots that takes a different shape for each thing an agent is doing.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "usage",
+   "name": "Usage",
+   "category": "Web/AI components",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/AI components/usage",
+   "description": "How full a model's context or a plan is, as a small indicator that opens into the figures.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "Web/Actions",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Actions/button",
+   "description": "Something to press, in the weight its action deserves, with a spinner for while it works.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "button-group",
+   "name": "Button Group",
+   "category": "Web/Actions",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Actions/button-group",
+   "description": "Related buttons joined into one control, with separators, text cells and fields between them.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "toolbar",
+   "name": "Toolbar",
+   "category": "Web/Actions",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Actions/toolbar",
+   "description": "A strip of tools and actions for an editor, with one tool chosen at a time.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "area-chart",
+   "name": "Area Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/area-chart",
+   "description": "Filled bands over time, stacked or overlaid.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "d3-shape",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "bar-chart",
+   "name": "Bar Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/bar-chart",
+   "description": "Categories compared by length, grouped or stacked.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "bubble-chart",
+   "name": "Bubble Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/bubble-chart",
+   "description": "One labelled circle per row, on two measured axes, with a third quantity on each circle's area.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "bump-chart",
+   "name": "Bump Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/bump-chart",
+   "description": "How a set of things ranked against each other over time.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "candlestick-chart",
+   "name": "Candlestick Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/candlestick-chart",
+   "description": "Open, high, low and close for a period, drawn as one mark.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "funnel-chart",
+   "name": "Funnel Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/funnel-chart",
+   "description": "Where a population drained away, one step at a time.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "heatmap-chart",
+   "name": "Heatmap Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/heatmap-chart",
+   "description": "A calendar of bins, shaded by how much happened in each.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "hex-chart",
+   "name": "Hex Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/hex-chart",
+   "description": "A whole broken into parts, counted out in hexagonal cells.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "line-chart",
+   "name": "Line Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/line-chart",
+   "description": "A series over time, drawn in from the left.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "d3-shape",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "live-line-chart",
+   "name": "Live Line Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/live-line-chart",
+   "description": "A reading that keeps arriving, against a window that keeps moving.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "d3-shape",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "mirror-area-chart",
+   "name": "Mirror Area Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/mirror-area-chart",
+   "description": "Two readings of one timeline, one above a baseline and one below it.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "d3-shape",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "pie-chart",
+   "name": "Pie Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/pie-chart",
+   "description": "One total, divided between its parts.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "plot",
+   "name": "Plot",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/plot",
+   "description": "A chart you assemble from marks on one shared scale, for the shapes the named charts do not cover.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "polar-area-chart",
+   "name": "Polar Area Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/polar-area-chart",
+   "description": "Several readings compared on one measure, as a dial.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "pyramid-chart",
+   "name": "Pyramid Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/pyramid-chart",
+   "description": "Two series mirrored about a centre line, one row per category, on one shared scale.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "radar-chart",
+   "name": "Radar Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/radar-chart",
+   "description": "Several measures of one thing, drawn as one shape.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "ring-chart",
+   "name": "Ring Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/ring-chart",
+   "description": "Progress towards several targets, as concentric arcs.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "sankey-chart",
+   "name": "Sankey Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/sankey-chart",
+   "description": "Where a quantity came from and where it ended up, as ribbons between stages.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "scatter-chart",
+   "name": "Scatter Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/scatter-chart",
+   "description": "Two measured quantities against each other, to show how they relate.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "treemap-chart",
+   "name": "Treemap Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/treemap-chart",
+   "description": "A total, cut into the parts it is made of, sized by area.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "waterfall-chart",
+   "name": "Waterfall Chart",
+   "category": "Web/Charts",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Charts/waterfall-chart",
+   "description": "How a run of changes carried one total to another, with each step floating on the running balance.",
+   "dependencies": [
+    "@base-ui/react",
+    "@tanstack/charts",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "avatar",
+   "name": "Avatar",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/avatar",
+   "description": "A person or a team as a picture, or their initials in a colour of their own, with a badge and a group that opens up.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/badge",
+   "description": "A short label for a state or a kind, tinted in its theme colour, with a dot for a state that is still changing.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "bar-picker",
+   "name": "Bar Picker",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/bar-picker",
+   "description": "A short run of values as columns of lights, one column picked.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "day-grid",
+   "name": "Day Grid",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/day-grid",
+   "description": "A run of days as a field of dots, each sized by how much happened on it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "flow",
+   "name": "Flow",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/flow",
+   "description": "A canvas of nodes joined by edges, that you pan, zoom and rearrange.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "kpi",
+   "name": "KPI",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/kpi",
+   "description": "One number and what it is doing: its change, its shape over time, its progress to a target.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "micro",
+   "name": "Micro",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/micro",
+   "description": "A pill holding one small reading or control: a count with its trend, a ring, a timecode, a stepper.",
+   "dependencies": [
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "planet",
+   "name": "Planet",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/planet",
+   "description": "The world as dots on a globe you can turn, with markers pinned to it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "range-meter",
+   "name": "Range Meter",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/range-meter",
+   "description": "A reading on a ruler of ticks that rises where the value is, with the number above it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "rolling-number",
+   "name": "Rolling Number",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/rolling-number",
+   "description": "A number whose digits roll to their new values.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "stat",
+   "name": "Stat",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/stat",
+   "description": "One figure written large, with a label over it, a unit after it and a badge beside it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "table",
+   "name": "Table",
+   "category": "Web/Data",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Data/table",
+   "description": "Rows of records with the same columns, with numbers aligned and a header that stays pinned.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "Web/Feedback and status",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Feedback and status/alert",
+   "description": "A message set into the page that stays until it is dealt with, as a card in a tray of its tone.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "feedback",
+   "name": "Feedback",
+   "category": "Web/Feedback and status",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Feedback and status/feedback",
+   "description": "A dialog with a well to write in and two actions in the band around it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "not-found",
+   "name": "Not Found",
+   "category": "Web/Feedback and status",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Feedback and status/not-found",
+   "description": "An error code drawn in pixels that come apart near the pointer, with a title and a way out.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "spinner",
+   "name": "Spinner",
+   "category": "Web/Feedback and status",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Feedback and status/spinner",
+   "description": "Something working that has not finished: an arc, spokes, dots, an orbit, a pulse or a dither cell.",
+   "dependencies": [
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "toast",
+   "name": "Toast",
+   "category": "Web/Feedback and status",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Feedback and status/toast",
+   "description": "A short message that leaves on its own, with a title that changes through dither.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "checkbox",
+   "name": "Checkbox",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/checkbox",
+   "description": "One choice that is on or off, with a tick that draws itself and a parent box for a group.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "chip",
+   "name": "Chip",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/chip",
+   "description": "A pill that can be pressed: a filter turned on and off, or an added value with a × to take it out.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "choice-cards",
+   "name": "Choice Cards",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/choice-cards",
+   "description": "One option chosen from a few, each shown as a picture of what it does.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "color-picker",
+   "name": "Color Picker",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/color-picker",
+   "description": "A colour disc as a ball, with the value, the swatches, the shades and the colour's name on circles round it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/combobox",
+   "description": "A text field that filters a list of options as you type.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "currency-input",
+   "name": "CurrencyInput",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/currency-input",
+   "description": "An amount in the currency it is counted in, in one card: the figure, the currency's pill and a list to choose from.",
+   "dependencies": [
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "date-picker",
+   "name": "Date Picker",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/date-picker",
+   "description": "A month on a drum that turns on a ball, with the search, the months and the years on circles round it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "emoji-picker",
+   "name": "Emoji Picker",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/emoji-picker",
+   "description": "Every emoji on a sphere that turns under the hand, with its search bent round it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "exchange",
+   "name": "Exchange",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/exchange",
+   "description": "An amount in one currency and what it comes to in another, in two cards that swap places with one press.",
+   "dependencies": [
+    " ? ",
+    " label=",
+    " | ",
+    ",\n    });\n    setTurns((count) => count + 1);\n    requestAnimationFrame(animateSwap);\n  }, [commit, animateSwap]);\n\n  const choose = useCallback(\n    (side: ExchangeSide, code: string) => {\n      const current = latest.current.value;\n      const other: ExchangeSide = side === ",
+    ",\n  }));\n  const controlled = valueProp !== undefined;\n  const value: Required<ExchangeValue> = controlled ? { side: ",
+    ", ...valueProp } : inner;\n\n  const latest = useRef({ value, controlled, onValueChange });\n  latest.current = { value, controlled, onValueChange };\n  const commit = useCallback((next: Required<ExchangeValue>) => {\n    if (!latest.current.controlled) setInner(next);\n    latest.current.onValueChange?.(next);\n  }, []);\n\n  const byCode = useMemo(() => new Map(currencies.map((currency) => [currency.code, currency])), [currencies]);\n\n  const convertWith = useCallback(\n    (amount: number, from: string, to: string) => {\n      if (from === to) return amount;\n      if (convert) return convert(amount, from, to);\n      const a = rates?.[from];\n      const b = rates?.[to];\n      return a && b ? (amount ",
+    ";\n      ",
+    ";\n    const result: Record<ExchangeSide, number | null> = {\n      from: null,\n      to: null,\n    };\n    result[value.side] = value.amount;\n    if (value.amount !== null) {\n      const worked = convertWith(value.amount, value[value.side], value[other]);\n      result[other] = Number.isFinite(worked) ? roundTo(worked, decimalsOf(byCode.get(value[other]))) : null;\n    }\n    return result;\n  }, [value, convertWith, byCode]);\n\n  const rate = useMemo(() => {\n    const forward = convertWith(1, value.from, value.to);\n    const back = convertWith(1, value.to, value.from);\n    return {\n      from: Number.isFinite(forward) ? forward : null,\n      to: Number.isFinite(back) ? back : null,\n    };\n  }, [value.from, value.to, convertWith]);\n\n  const [picking, setPickingState] = useState<ExchangeSide | null>(null);\n  const [turns, setTurns] = useState(0);\n  const cards = useRef<Record<ExchangeSide, HTMLElement | null>>({\n    from: null,\n    to: null,\n  });\n  const pills = useRef<Record<ExchangeSide, HTMLButtonElement | null>>({\n    from: null,\n    to: null,\n  });\n\n  const setPicking = useCallback((side: ExchangeSide | null) => {\n    setPickingState((current) => {\n      ",
+    "]);\n  const decimals = decimalsOf(currency);\n  const labelId = useId();\n\n  ",
+    "tailwind-variants",
+    "}<"
+   ]
+  },
+  {
+   "slug": "field",
+   "name": "Field",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/field",
+   "description": "A form control with its label, a line of help and its error, wired to each other.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "input",
+   "name": "Input",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/input",
+   "description": "A single line to type into, with icons, units and buttons set inside its box.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "label",
+   "name": "Label",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/label",
+   "description": "The name of a field, with its required mark, a hint and an action on one line.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "radio-group",
+   "name": "Radio Group",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/radio-group",
+   "description": "One choice from a short list, with every option visible and the arrow keys moving between them.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/select",
+   "description": "A button that opens a list of options and shows the one chosen.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/slider",
+   "description": "A number set by dragging along a track, with its name and value written inside it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "switch",
+   "name": "Switch",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/switch",
+   "description": "On or off, for a setting that takes effect the moment it changes.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "textarea",
+   "name": "Textarea",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/textarea",
+   "description": "A field for more than one line that grows as it is written in, up to a limit.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "time-picker",
+   "name": "Time Picker",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/time-picker",
+   "description": "Hours and minutes on two drums that turn on a ball, with the parts of the day round it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "xy-pad",
+   "name": "XY Pad",
+   "category": "Web/Forms and input",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Forms and input/xy-pad",
+   "description": "Two numbers set with one drag: a point moved across a field.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "canvas",
+   "name": "Canvas",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/canvas",
+   "description": "A surface of dots, lines or crosses for other components to sit on, with a light that can follow the pointer.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "card",
+   "name": "Card",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/card",
+   "description": "A surface that holds one thing, with a heading, an action beside it and a footer.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "frame",
+   "name": "Frame",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/frame",
+   "description": "A panel of rows set into a tray, with the tray's top strip carrying the title.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "inspector",
+   "name": "Inspector",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/inspector",
+   "description": "The settings panel beside an editor's canvas: a rail of icons, each opening a page of titled sections.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "lane-board",
+   "name": "Lane Board",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/lane-board",
+   "description": "Lanes of cards that can be dragged within a lane and from one lane to another.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "scroll-area",
+   "name": "Scroll Area",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/scroll-area",
+   "description": "A box that scrolls, with a thin scrollbar laid over its content in place of the browser's own.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tilt-card",
+   "name": "Tilt Card",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/tilt-card",
+   "description": "A card that leans towards the pointer, with layers inside it that move by their depth.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "workbench",
+   "name": "Workbench",
+   "category": "Web/Layout and structure",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Layout and structure/workbench",
+   "description": "The frame of an editor: a canvas with the work on it, a toolbar over it, an inspector beside it and a timeline under it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "timeline",
+   "name": "Timeline",
+   "category": "Web/Media and motion",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Media and motion/timeline",
+   "description": "Time laid out left to right: tracks of clips under a ruler, with a playhead.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/breadcrumb",
+   "description": "The trail of links back up a hierarchy to the page you are on, with the middle folded away when the path runs long.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "nav-rail",
+   "name": "Nav Rail",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/nav-rail",
+   "description": "A collapsible sidebar of destinations that keeps one active pill sliding between rows, and folds to a column of icons with tooltips.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "Navigation Menu",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/navigation-menu",
+   "description": "A site's top-level destinations in a bar, with panels that grow out of it for the destinations that hold more.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "pagination",
+   "name": "Pagination",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/pagination",
+   "description": "Page controls for a long result set: the pages near you, the gaps between them, and a way across.",
+   "dependencies": [
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "scroll-header",
+   "name": "Scroll Header",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/scroll-header",
+   "description": "A page title with room around it that hands over to a compact sticky bar as the reader scrolls.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "steps",
+   "name": "Steps",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/steps",
+   "description": "A flow that moves one stop at a time, its numbered stops joined by a line that fills as far as you have got.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "table-of-contents",
+   "name": "Table of Contents",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/table-of-contents",
+   "description": "The sections of a long page as a quiet rail, with one mark that moves to what you are reading.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "Web/Navigation",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Navigation/tabs",
+   "description": "A few views of one thing, one at a time, chosen from a row of tabs whose marker slides to the one chosen.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "Alert Dialog",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/alert-dialog",
+   "description": "A question that must be answered before the page can be used again, with the answers side by side under it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "command",
+   "name": "Command",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/command",
+   "description": "A launcher: type to find a page, an app or an action, and run it with Enter.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "command-dock",
+   "name": "Command Dock",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/command-dock",
+   "description": "A small button that opens into a field, with the answer arriving under it a row at a time.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "dialog",
+   "name": "Dialog",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/dialog",
+   "description": "A task done in a panel over the page, with its buttons in the band beneath it.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "menu",
+   "name": "Menu",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/menu",
+   "description": "A list of actions that opens from a button, with shortcuts, checks and submenus.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "share",
+   "name": "Share",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/share",
+   "description": "Invite people by email, choose what they can do, and copy the link.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "sheet",
+   "name": "Sheet",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/sheet",
+   "description": "A panel that rises from an edge of the screen, floating clear of it, and leaves with a swipe.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tap-menu",
+   "name": "Tap Menu",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/tap-menu",
+   "description": "A button that opens a few actions as cards over a blurred screen.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  },
+  {
+   "slug": "tooltip",
+   "name": "Tooltip",
+   "category": "Web/Overlays",
+   "platform": "Web",
+   "path": "Components/PanelUI/Web/Overlays/tooltip",
+   "description": "A short hint about a control while it is hovered or focused: a pill, a card, its keys or a status.",
+   "dependencies": [
+    "@base-ui/react",
+    "tailwind-variants"
+   ]
+  }
+ ]
+}

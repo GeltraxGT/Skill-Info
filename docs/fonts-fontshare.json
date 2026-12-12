@@ -1,0 +1,836 @@
+{
+ "library": "Fontshare",
+ "source": "https://www.fontshare.com (API https://api.fontshare.com/v2/fonts)",
+ "license": "Mixed per family: 64 families ITF Free Font License (FFL) v2.0 — free personal/commercial use incl. self-hosting, but font files may NOT be modified or redistributed (repository explicitly named), so binaries stay local-only; 36 families SIL OFL 1.1 — redistribution allowed with licence, kept local here too for consistency. Index/metadata only in this repo; download your own copy from Fontshare.",
+ "fetched": "2026-12-12",
+ "total": 100,
+ "total_families": 100,
+ "total_styles": 926,
+ "counts": {
+  "families": 100,
+  "styles": 926,
+  "variable_styles": 126,
+  "local_files": 4930,
+  "local_bytes": 351315373
+ },
+ "categories": {
+  "Display": 14,
+  "Handwritten": 2,
+  "Sans": 55,
+  "Sans, Display": 4,
+  "Script": 5,
+  "Serif": 14,
+  "Serif,  Blackletter, Display": 1,
+  "Serif, Display": 1,
+  "Serif, Slab": 1,
+  "Slab": 3
+ },
+ "licenses": {
+  "itf_ffl": 64,
+  "sil_ofl": 36
+ },
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/ (binaries local-only, not in repo)",
+ "failed": [],
+ "components": [
+  {
+   "slug": "aktura",
+   "name": "Aktura",
+   "category": "Serif,  Blackletter, Display",
+   "path": "Inspiration/Fonts/README.md#aktura",
+   "description": "Aktura is a medieval-style blackletter font.",
+   "dependencies": []
+  },
+  {
+   "slug": "alpino",
+   "name": "Alpino",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#alpino",
+   "description": "Alpino is humanist sans with a small x-height optimised for magazine design and other editorial applications.",
+   "dependencies": []
+  },
+  {
+   "slug": "amulya",
+   "name": "Amulya",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#amulya",
+   "description": "Joana Correia’s Amulya is a friendly-looking typeface and an outstanding humanistic sans.",
+   "dependencies": []
+  },
+  {
+   "slug": "anton",
+   "name": "Anton",
+   "category": "Sans, Display",
+   "path": "Inspiration/Fonts/README.md#anton",
+   "description": "<div>Anton is a reworking of a traditional advertising sans serif typeface.",
+   "dependencies": []
+  },
+  {
+   "slug": "archivo",
+   "name": "Archivo",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#archivo",
+   "description": "<div>Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines.",
+   "dependencies": []
+  },
+  {
+   "slug": "array",
+   "name": "Array",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#array",
+   "description": "Array is a small family of electronic display style fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "asap",
+   "name": "Asap",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#asap",
+   "description": "<div>Asap is a contemporary sans-serif family with subtle rounded corners.",
+   "dependencies": []
+  },
+  {
+   "slug": "author",
+   "name": "Author",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#author",
+   "description": "Author is a family of humanist sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "azeret-mono",
+   "name": "Azeret Mono",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#azeret-mono",
+   "description": "<div>Azeret Mono is a monospaced typeface with a mono-linear character.",
+   "dependencies": []
+  },
+  {
+   "slug": "beVietnam-pro",
+   "name": "Be Vietnam Pro",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#beVietnam-pro",
+   "description": "<div>A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe.",
+   "dependencies": []
+  },
+  {
+   "slug": "bebas-neue",
+   "name": "Bebas Neue",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#bebas-neue",
+   "description": "<div>Bebas Neue is a display font for headlines, captions, and titling designed by <a href=\"https://dharmatype.com/\">Ryoichi Tsunekawa</a> of Dharma Type.&nbsp; <br><br>Bebas Neue is licensed under the SIL Open Font License.",
+   "dependencies": []
+  },
+  {
+   "slug": "bespoke-sans",
+   "name": "Bespoke Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#bespoke-sans",
+   "description": "Bespoke Sans is family of humanist sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "bespoke-serif",
+   "name": "Bespoke Serif",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#bespoke-serif",
+   "description": "Bespoke Serif is family of serif fonts intended for use in text sizes: this is a typeface designed for reading.",
+   "dependencies": []
+  },
+  {
+   "slug": "bespoke-slab",
+   "name": "Bespoke Slab",
+   "category": "Slab",
+   "path": "Inspiration/Fonts/README.md#bespoke-slab",
+   "description": "Bespoke Slab is family of humanist slab serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "bespoke-stencil",
+   "name": "Bespoke Stencil",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#bespoke-stencil",
+   "description": "Bespoke Sans Stencil is family of humanist sans serif fonts that look like stencil letters.",
+   "dependencies": []
+  },
+  {
+   "slug": "bevellier",
+   "name": "Bevellier",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#bevellier",
+   "description": "Bevellier is a family of condensed and simplified sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "bonny",
+   "name": "Bonny",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#bonny",
+   "description": "Bonny is a family of decorative serif fonts, designed for display typography.",
+   "dependencies": []
+  },
+  {
+   "slug": "boska",
+   "name": "Boska",
+   "category": "Serif, Display",
+   "path": "Inspiration/Fonts/README.md#boska",
+   "description": "Boska is a high-contrast ‘modern’, or Didone-style font family, with a calligraphic flourish.",
+   "dependencies": []
+  },
+  {
+   "slug": "boxing",
+   "name": "Boxing",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#boxing",
+   "description": "Boxing is an extended ‘western’ font.",
+   "dependencies": []
+  },
+  {
+   "slug": "britney",
+   "name": "Britney",
+   "category": "Script",
+   "path": "Inspiration/Fonts/README.md#britney",
+   "description": "Britney is a quirky display family with very high contrast and double strokes on the stems.",
+   "dependencies": []
+  },
+  {
+   "slug": "cabinet-grotesk",
+   "name": "Cabinet Grotesk",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#cabinet-grotesk",
+   "description": "Cabinet Grotesk is a family of contemporary fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "chillax",
+   "name": "Chillax",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#chillax",
+   "description": "A new geometric sans for larger-size type in display applications, Chillax is a design bringing a 1920s modernist vibe to contemporary editorial design projects.",
+   "dependencies": []
+  },
+  {
+   "slug": "chubbo",
+   "name": "Chubbo",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#chubbo",
+   "description": "Chubbo is a family of expressive slab serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "clash-display",
+   "name": "Clash Display",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#clash-display",
+   "description": "Clash Grotesk Display is a family of sans serif fonts for use in large sizes.",
+   "dependencies": []
+  },
+  {
+   "slug": "clash-grotesk",
+   "name": "Clash Grotesk",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#clash-grotesk",
+   "description": "Clash Grotesk is a family of sans serif fonts, with a twist.",
+   "dependencies": []
+  },
+  {
+   "slug": "comico",
+   "name": "Comico",
+   "category": "Handwritten",
+   "path": "Inspiration/Fonts/README.md#comico",
+   "description": "Comico is an informal handwriting font.",
+   "dependencies": []
+  },
+  {
+   "slug": "crimson-pro",
+   "name": "Crimson Pro",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#crimson-pro",
+   "description": "<div>Crimson Pro a professionally produced redesign of <a href=\"https://github.com/skosch/Crimson\">Crimson</a> by Jacques Le Bailly (@Fonthausen), commissioned by Google.",
+   "dependencies": []
+  },
+  {
+   "slug": "dancing-script",
+   "name": "Dancing Script",
+   "category": "Script",
+   "path": "Inspiration/Fonts/README.md#dancing-script",
+   "description": "<div>Dancing Script is a lively casual script where the letters bounce and change size slightly.",
+   "dependencies": []
+  },
+  {
+   "slug": "epilogue",
+   "name": "Epilogue",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#epilogue",
+   "description": "<div>Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics).",
+   "dependencies": []
+  },
+  {
+   "slug": "erode",
+   "name": "Erode",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#erode",
+   "description": "Named after a city in Tamil Nadu, Erode is a serif typeface for the Latin script.",
+   "dependencies": []
+  },
+  {
+   "slug": "excon",
+   "name": "Excon",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#excon",
+   "description": "Alisa Nowak’s Excon is a versatile six-weight family of sans serif fonts; it is also a tribute to the work of the master French designer Roger Excoffon (1910–1983).",
+   "dependencies": []
+  },
+  {
+   "slug": "expose",
+   "name": "Expose",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#expose",
+   "description": "Expose is a constructed sans typeface for headlines and general editorial work.",
+   "dependencies": []
+  },
+  {
+   "slug": "familjen-grotesk",
+   "name": "Familjen Grotesk",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#familjen-grotesk",
+   "description": "<div>Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display.",
+   "dependencies": []
+  },
+  {
+   "slug": "fira-sans",
+   "name": "Fira Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#fira-sans",
+   "description": "<div>Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.</div><div><br></div><div>This…",
+   "dependencies": []
+  },
+  {
+   "slug": "gambarino",
+   "name": "Gambarino",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#gambarino",
+   "description": "Gambarino is a condensed, single-weight serif face for headlines.",
+   "dependencies": []
+  },
+  {
+   "slug": "gambetta",
+   "name": "Gambetta",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#gambetta",
+   "description": "Gambetta is a family of serif fonts designed for use in text.",
+   "dependencies": []
+  },
+  {
+   "slug": "general-sans",
+   "name": "General Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#general-sans",
+   "description": "<div>General Sans is a rationalist sans serif typeface.",
+   "dependencies": []
+  },
+  {
+   "slug": "hind",
+   "name": "Hind",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#hind",
+   "description": "<div>Hind is an open source typeface family developed explicitly for use in User Interface design.",
+   "dependencies": []
+  },
+  {
+   "slug": "hoover",
+   "name": "Hoover",
+   "category": "Slab",
+   "path": "Inspiration/Fonts/README.md#hoover",
+   "description": "Hoover is a family of five monolinear slab serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "jet-brains-mono",
+   "name": "JetBrains Mono",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#jet-brains-mono",
+   "description": "<div>JetBrains Mono is a typeface family designed for developers.",
+   "dependencies": []
+  },
+  {
+   "slug": "kalam",
+   "name": "Kalam",
+   "category": "Handwritten",
+   "path": "Inspiration/Fonts/README.md#kalam",
+   "description": "<div>Kalam is a handwriting-style font family designed for personal communication.",
+   "dependencies": []
+  },
+  {
+   "slug": "karma",
+   "name": "Karma",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#karma",
+   "description": "<div>Karma was developed for use in body text on screen.",
+   "dependencies": []
+  },
+  {
+   "slug": "khand",
+   "name": "Khand",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#khand",
+   "description": "<div>Khand is a family of compact mono-linear fonts with very open counter forms.",
+   "dependencies": []
+  },
+  {
+   "slug": "kihim",
+   "name": "Kihim",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#kihim",
+   "description": "Kihim in a single-weight display typeface.",
+   "dependencies": []
+  },
+  {
+   "slug": "kohinoor-zerone",
+   "name": "Kohinoor Zerone",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#kohinoor-zerone",
+   "description": "Kohinoor One is the world’s thinnest font ever produced.",
+   "dependencies": []
+  },
+  {
+   "slug": "kola",
+   "name": "Kola",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#kola",
+   "description": "Kola is a technoid stencil-style sans serif font.",
+   "dependencies": []
+  },
+  {
+   "slug": "literata",
+   "name": "Literata",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#literata",
+   "description": "<div>Literata is designed by <a href=\"http://www.type-together.com/\">TypeTogether</a>.",
+   "dependencies": []
+  },
+  {
+   "slug": "lora",
+   "name": "Lora",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#lora",
+   "description": "<div>Lora is a well-balanced contemporary serif with roots in calligraphy.",
+   "dependencies": []
+  },
+  {
+   "slug": "manrope",
+   "name": "Manrope",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#manrope",
+   "description": "<div>Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.<br><a href=\"http://manropefont.com/\">http://manropefont.com/</a><br><br></div><div>Manrope is licensed under the SIL Open Font License.",
+   "dependencies": []
+  },
+  {
+   "slug": "melodrama",
+   "name": "Melodrama",
+   "category": "Sans, Display",
+   "path": "Inspiration/Fonts/README.md#melodrama",
+   "description": "Melodrama is a family of five sans serif fonts whose letterforms feature very high contrast.",
+   "dependencies": []
+  },
+  {
+   "slug": "merriweather-sans",
+   "name": "Merriweather Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#merriweather-sans",
+   "description": "<div>Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes.",
+   "dependencies": []
+  },
+  {
+   "slug": "montserrat",
+   "name": "Montserrat",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#montserrat",
+   "description": "<div>Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires.",
+   "dependencies": []
+  },
+  {
+   "slug": "neco",
+   "name": "Neco",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#neco",
+   "description": "Neco is a family of serif fonts, designed for use in headlines as well as smaller-sized texts of short and medium length.",
+   "dependencies": []
+  },
+  {
+   "slug": "new-title",
+   "name": "New Title",
+   "category": "Sans, Display",
+   "path": "Inspiration/Fonts/README.md#new-title",
+   "description": "New Title is a typeface family for film titles and credits sequences.",
+   "dependencies": []
+  },
+  {
+   "slug": "nippo",
+   "name": "Nippo",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#nippo",
+   "description": "Nippo is a sans with an instantly-recognisable source of inspiration from the world of athletics.",
+   "dependencies": []
+  },
+  {
+   "slug": "nunito",
+   "name": "Nunito",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#nunito",
+   "description": "<div>Nunito is a well balanced Sans Serif with rounded terminals.",
+   "dependencies": []
+  },
+  {
+   "slug": "oswald",
+   "name": "Oswald",
+   "category": "Sans, Display",
+   "path": "Inspiration/Fonts/README.md#oswald",
+   "description": "<div>Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'.",
+   "dependencies": []
+  },
+  {
+   "slug": "outfit",
+   "name": "Outfit",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#outfit",
+   "description": "<div>Outfit is the official typeface for brand automation company <a href=\"https://outfit.io/\">outfit.io</a>.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family.",
+   "dependencies": []
+  },
+  {
+   "slug": "pally",
+   "name": "Pally",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#pally",
+   "description": "Pally is a highly-informal sans serif design.",
+   "dependencies": []
+  },
+  {
+   "slug": "panchang",
+   "name": "Panchang",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#panchang",
+   "description": "Ranging in weight from Light through ExtraBold, the Panchang family has six wide sans serif fonts on offer.",
+   "dependencies": []
+  },
+  {
+   "slug": "paquito",
+   "name": "Paquito",
+   "category": "Serif, Slab",
+   "path": "Inspiration/Fonts/README.md#paquito",
+   "description": "Paquito is a small family of serif fonts for use in display sizes.",
+   "dependencies": []
+  },
+  {
+   "slug": "pencerio",
+   "name": "Pencerio",
+   "category": "Script",
+   "path": "Inspiration/Fonts/README.md#pencerio",
+   "description": "Pencerio is a new take on a formal style of handwriting.",
+   "dependencies": []
+  },
+  {
+   "slug": "pilcrow-rounded",
+   "name": "Pilcrow Rounded",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#pilcrow-rounded",
+   "description": "<div>Pilcrow Rounded's design is simple and utilitarian, similar to forms found on street and highway signs around the world – or in-use on cast-metal lettering for industrial products.",
+   "dependencies": []
+  },
+  {
+   "slug": "plein",
+   "name": "Plein",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#plein",
+   "description": "Plein is a family of humanist-style sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "plus-jakarta-sans",
+   "name": "Plus Jakarta Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#plus-jakarta-sans",
+   "description": "<div>Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of…",
+   "dependencies": []
+  },
+  {
+   "slug": "poppins",
+   "name": "Poppins",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#poppins",
+   "description": "<div>Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage.",
+   "dependencies": []
+  },
+  {
+   "slug": "pramukh-rounded",
+   "name": "Pramukh Rounded",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#pramukh-rounded",
+   "description": "Pramukh Rounded is a very condensed sans serif typeface in which all strokes end in round semicircular curves.",
+   "dependencies": []
+  },
+  {
+   "slug": "public-sans",
+   "name": "Public Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#public-sans",
+   "description": "<div>Public Sans is a strong, neutral typeface for interfaces, text, and headings.",
+   "dependencies": []
+  },
+  {
+   "slug": "quicksand",
+   "name": "Quicksand",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#quicksand",
+   "description": "<div>Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation.",
+   "dependencies": []
+  },
+  {
+   "slug": "quilon",
+   "name": "Quilon",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#quilon",
+   "description": "Quilon is a high-contrast sans serif family.",
+   "dependencies": []
+  },
+  {
+   "slug": "rajdhani",
+   "name": "Rajdhani",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#rajdhani",
+   "description": "<div>Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen.",
+   "dependencies": []
+  },
+  {
+   "slug": "ranade",
+   "name": "Ranade",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#ranade",
+   "description": "Ranade is a family of sans serif fonts designed in the neo-grotesk style.",
+   "dependencies": []
+  },
+  {
+   "slug": "recia",
+   "name": "Recia",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#recia",
+   "description": "Recia is Carlos De Toro’s debut typeface with ITF.",
+   "dependencies": []
+  },
+  {
+   "slug": "red-hat-display",
+   "name": "Red Hat Display",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#red-hat-display",
+   "description": "<div>The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic.",
+   "dependencies": []
+  },
+  {
+   "slug": "rosaline",
+   "name": "Rosaline",
+   "category": "Script",
+   "path": "Inspiration/Fonts/README.md#rosaline",
+   "description": "Rosaline is a casual script face, inspired by brush-lettering.",
+   "dependencies": []
+  },
+  {
+   "slug": "roundo",
+   "name": "Roundo",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#roundo",
+   "description": "<div>Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text.",
+   "dependencies": []
+  },
+  {
+   "slug": "rowan",
+   "name": "Rowan",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#rowan",
+   "description": "Rowan is a family of serif fonts intended for setting long passages of text for immersive reading.",
+   "dependencies": []
+  },
+  {
+   "slug": "rx-100",
+   "name": "RX100",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#rx-100",
+   "description": "RX100 is a monospaced sans serif font.",
+   "dependencies": []
+  },
+  {
+   "slug": "satoshi",
+   "name": "Satoshi",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#satoshi",
+   "description": "<div>Satoshi is a modernist sans serif typeface.",
+   "dependencies": []
+  },
+  {
+   "slug": "segment",
+   "name": "Segment",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#segment",
+   "description": "Segment is an LCD-style display font from Frode Helland, an Oslo based designer.",
+   "dependencies": []
+  },
+  {
+   "slug": "sentient",
+   "name": "Sentient",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#sentient",
+   "description": "Sentient is a serif family for texts intended for immersive reading.",
+   "dependencies": []
+  },
+  {
+   "slug": "sharpie",
+   "name": "Sharpie",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#sharpie",
+   "description": "Sharpie is an informal family of script fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "sora",
+   "name": "Sora",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#sora",
+   "description": "<div>SORA is a typeface family commissioned for the <a href=\"https://sora.org/\">SORA</a> decentralised autonomous economy as a custom solution for branding and interface design.",
+   "dependencies": []
+  },
+  {
+   "slug": "space-grotesk",
+   "name": "Space Grotesk",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#space-grotesk",
+   "description": "<div>Space Grotesk is a proportional sans-serif typeface variant based on <a href=\"https://www.colophon-foundry.org/\">Colophon Foundry's</a> fixed-width <a href=\"https://github.com/googlefonts/spacemono\">Space Mono</a> family (2016).",
+   "dependencies": []
+  },
+  {
+   "slug": "spline-sans",
+   "name": "Spline Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#spline-sans",
+   "description": "<div>Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text.",
+   "dependencies": []
+  },
+  {
+   "slug": "stardom",
+   "name": "Stardom",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#stardom",
+   "description": "Stardom is a singe weight serif display typeface designed to be used at extreme large sizes.",
+   "dependencies": []
+  },
+  {
+   "slug": "striper",
+   "name": "Striper",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#striper",
+   "description": "Striper is a decorative sans serif font.",
+   "dependencies": []
+  },
+  {
+   "slug": "styro",
+   "name": "Styro",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#styro",
+   "description": "Styro is a family of modernist-style stencil fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "supreme",
+   "name": "Supreme",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#supreme",
+   "description": "Supreme is a large family of constructed-style sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "switzer",
+   "name": "Switzer",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#switzer",
+   "description": "Switzer is a Latin-script typeface with 18 styles; nine of those are italics.",
+   "dependencies": []
+  },
+  {
+   "slug": "synonym",
+   "name": "Synonym",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#synonym",
+   "description": "Synonym is a family of six humanist sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "tabular",
+   "name": "Tabular",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#tabular",
+   "description": "Tabular is a family of ten monospace sans serif fonts; there are five weights, each with a companion italic.",
+   "dependencies": []
+  },
+  {
+   "slug": "tanker",
+   "name": "Tanker",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#tanker",
+   "description": "Tanker is a single-weight, uppercase-only, condensed sans serif.",
+   "dependencies": []
+  },
+  {
+   "slug": "technor",
+   "name": "Technor",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#technor",
+   "description": "Technor is a seven-weight family of constructed sans serif fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "teko",
+   "name": "Teko",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#teko",
+   "description": "<div>Teko is an open source typeface created for use in headlines and other display-sized text on screen.",
+   "dependencies": []
+  },
+  {
+   "slug": "telma",
+   "name": "Telma",
+   "category": "Script",
+   "path": "Inspiration/Fonts/README.md#telma",
+   "description": "Telma is a family of informal script fonts.",
+   "dependencies": []
+  },
+  {
+   "slug": "trench-slab",
+   "name": "Trench Slab",
+   "category": "Slab",
+   "path": "Inspiration/Fonts/README.md#trench-slab",
+   "description": "Trench Slab is part of the Trench superfamily, which also includes Trench Round, and a special series of fonts designed to print text is very small point sizes – Trench Sans.",
+   "dependencies": []
+  },
+  {
+   "slug": "work-sans",
+   "name": "Work Sans",
+   "category": "Sans",
+   "path": "Inspiration/Fonts/README.md#work-sans",
+   "description": "<div>Work Sans is a typeface family based loosely on early Grotesques, such as those by <a href=\"https://www.flickr.com/photos/stewf/14444337254/\">Stephenson Blake</a>, <a…",
+   "dependencies": []
+  },
+  {
+   "slug": "zina",
+   "name": "Zina",
+   "category": "Display",
+   "path": "Inspiration/Fonts/README.md#zina",
+   "description": "Zina is a stately and elegant inline serif face for display use.",
+   "dependencies": []
+  },
+  {
+   "slug": "zodiak",
+   "name": "Zodiak",
+   "category": "Serif",
+   "path": "Inspiration/Fonts/README.md#zodiak",
+   "description": "Zodiak is a family of fonts with sturdy serifs.",
+   "dependencies": []
+  }
+ ]
+}

@@ -1,0 +1,1998 @@
+{
+ "library": "OpenSourceUI",
+ "source": "https://github.com/bidyut10/opensourceui",
+ "site": "https://opensourceui.in",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481",
+ "total": 208,
+ "categories": {
+  "Audio": 3,
+  "Background Gradient": 26,
+  "Background Pattern": 6,
+  "Buttons": 22,
+  "Calender": 5,
+  "Contact": 1,
+  "Docks": 5,
+  "Dropdowns": 7,
+  "Event": 1,
+  "Files": 2,
+  "Folder": 1,
+  "Forms": 5,
+  "Frames": 5,
+  "Gallery": 10,
+  "Inputs": 14,
+  "Loaders": 3,
+  "Mockups": 6,
+  "Notifications": 10,
+  "OTP": 2,
+  "Others": 5,
+  "Pricing": 2,
+  "Profile": 4,
+  "Resources": 1,
+  "Socials": 10,
+  "Table": 6,
+  "Text": 10,
+  "Travel": 2,
+  "Underlines": 1,
+  "Users": 3,
+  "Wallet": 1,
+  "Widgets": 29
+ },
+ "failed": [],
+ "excluded": [
+  {
+   "path": "components/system/**",
+   "reason": "site infrastructure (analytics tracker, page loader), not catalog components"
+  },
+  {
+   "path": "app/**, lib/** (except vendored _shared), public/**",
+   "reason": "the opensourceui.in website itself, not components"
+  }
+ ],
+ "components": [
+  {
+   "slug": "music-player",
+   "name": "Music Player",
+   "category": "Audio",
+   "path": "Components/OpenSourceUI/Audio/music-player",
+   "description": "Full dark player card with cover art, album info, progress scrubber with times, and transport controls. Not a bar — the whole now-playing screen.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "music-playlist",
+   "name": "Music Playlist",
+   "category": "Audio",
+   "path": "Components/OpenSourceUI/Audio/music-playlist",
+   "description": "Playlist card with cover, header stats, and a track list where each row toggles play independently. One component, full playlist UI.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "now-playing-bar",
+   "name": "Now Playing Bar",
+   "category": "Audio",
+   "path": "Components/OpenSourceUI/Audio/now-playing-bar",
+   "description": "Compact dark player bar with artwork, track info, transport controls, and a scrubber. The footer bar every music app eventually needs.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "arc-bands-background",
+   "name": "Arc Bands",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/arc-bands-background",
+   "description": "Retro poster arcs with sky, teal, amber, and rose blending in soft radial gradients from the base — festivals, launches, and playful brand moments.",
+   "dependencies": []
+  },
+  {
+   "slug": "aurora-background",
+   "name": "Aurora Background",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/aurora-background",
+   "description": "Soft aurora wash with lime, mint, cyan, and blue blobs over a warm paper base — wrap any page section or hero and pass children on top.",
+   "dependencies": []
+  },
+  {
+   "slug": "cherry-petal-background",
+   "name": "Cherry Petal",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/cherry-petal-background",
+   "description": "Soft spring canvas with drifting cherry petals and a blush radial glow — weddings, florists, and seasonal campaigns.",
+   "dependencies": []
+  },
+  {
+   "slug": "coral-glow-background",
+   "name": "Coral Glow",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/coral-glow-background",
+   "description": "Warm aurora wash in rose, peach, coral, and gold over a blush paper base — beauty, lifestyle, and invitation hero sections.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-arc-bands-background",
+   "name": "Dark Arc Bands",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-arc-bands-background",
+   "description": "Blended sky, teal, amber, and rose arcs on a midnight base — cinematic dark posters and event keynotes.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-aurora-background",
+   "name": "Dark Aurora",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-aurora-background",
+   "description": "Charcoal stage with soft teal, cyan, and emerald aurora blooms — premium dark hero sections and product launches.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-carbon-spotlight-background",
+   "name": "Dark Carbon Spotlight",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-carbon-spotlight-background",
+   "description": "Carbon black stage with a soft overhead spotlight and vignette — product reveals, keynotes, and gallery dark modes.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-ember-background",
+   "name": "Dark Ember",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-ember-background",
+   "description": "Warm noir base with amber, ember orange, and rose glow pools — luxury dining, nightlife, and editorial dark modes.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-ink-field-background",
+   "name": "Dark Ink Field",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-ink-field-background",
+   "description": "Near-black canvas with soft graphite ink washes — galleries, studios, and minimal dark editorial layouts.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-midnight-mesh-background",
+   "name": "Dark Midnight Mesh",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-midnight-mesh-background",
+   "description": "Midnight frost mesh with whisper-soft grid, teal and sky blooms, and a gentle vignette — dashboards, terminals, and refined dark UI.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-rose-noir-background",
+   "name": "Dark Rose Noir",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-rose-noir-background",
+   "description": "Elegant noir with restrained rose and crimson bloom accents — fashion, beauty, and premium dark branding.",
+   "dependencies": []
+  },
+  {
+   "slug": "dark-teal-depth-background",
+   "name": "Dark Teal Depth",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/dark-teal-depth-background",
+   "description": "Deep oceanic black with layered teal and cyan depth blooms — fintech, dev tools, and refined SaaS dark themes.",
+   "dependencies": []
+  },
+  {
+   "slug": "frost-mesh-background",
+   "name": "Frost Mesh",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/frost-mesh-background",
+   "description": "Cool frost-white mesh with teal and emerald corner washes — SaaS dashboards, health apps, and minimal product launches.",
+   "dependencies": []
+  },
+  {
+   "slug": "halftone-pop-background",
+   "name": "Halftone Pop",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/halftone-pop-background",
+   "description": "Risograph-style halftone dots in rose, teal, and amber on cream — posters, zines, and bold creative brands.",
+   "dependencies": []
+  },
+  {
+   "slug": "honey-ember-background",
+   "name": "Honey Ember",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/honey-ember-background",
+   "description": "Cozy aurora glow in honey, amber, ember orange, and soft rose over warm ivory — food, bakery, and autumn campaigns.",
+   "dependencies": []
+  },
+  {
+   "slug": "ink-wash-background",
+   "name": "Ink Wash",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/ink-wash-background",
+   "description": "Minimal sumi-e ink clouds in soft stone gray on warm paper — galleries, studios, and calm editorial layouts.",
+   "dependencies": []
+  },
+  {
+   "slug": "linen-weave-background",
+   "name": "Linen Weave",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/linen-weave-background",
+   "description": "Warm editorial linen with crosshatch weave, soft paper grain, and a gentle vignette — portfolios, magazines, and craft-brand pages.",
+   "dependencies": []
+  },
+  {
+   "slug": "mint-lagoon-background",
+   "name": "Mint Lagoon",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/mint-lagoon-background",
+   "description": "Cool aurora wash in emerald, teal, cyan, and mint over a fresh white base — wellness, spa, and clean product launches.",
+   "dependencies": []
+  },
+  {
+   "slug": "paper-fold-background",
+   "name": "Paper Fold",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/paper-fold-background",
+   "description": "Tactile cardstock with a diagonal crease, soft highlight, and shadow — invitations, stationery, and craft portfolios.",
+   "dependencies": []
+  },
+  {
+   "slug": "rain-prism-background",
+   "name": "Rain Prism",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/rain-prism-background",
+   "description": "Moody rainfall with angled streaks and a soft prism band across the scene — music, film, and reflective editorial layouts.",
+   "dependencies": []
+  },
+  {
+   "slug": "sand-drift-background",
+   "name": "Sand Drift",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/sand-drift-background",
+   "description": "Layered desert dunes in stone and amber tones with fine grain — travel, hospitality, and calm wellness layouts.",
+   "dependencies": []
+  },
+  {
+   "slug": "soft-spotlight-background",
+   "name": "Soft Spotlight",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/soft-spotlight-background",
+   "description": "Gallery stage light from above with a gentle vignette — product reveals, keynote heroes, and museum-style layouts.",
+   "dependencies": []
+  },
+  {
+   "slug": "sunrise-horizon-background",
+   "name": "Sunrise Horizon",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/sunrise-horizon-background",
+   "description": "Warm dawn sky with peach horizon bands, a soft sun glow, and cool teal lift at the base — editorial hero sections and landing pages.",
+   "dependencies": []
+  },
+  {
+   "slug": "sunset-bloom-background",
+   "name": "Sunset Bloom",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/sunset-bloom-background",
+   "description": "Golden-hour aurora with orange, rose, amber, and sun yellow blooms — events, photography, and warm brand storytelling.",
+   "dependencies": []
+  },
+  {
+   "slug": "terrazzo-fragment-background",
+   "name": "Terrazzo Fragment",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/terrazzo-fragment-background",
+   "description": "Stone terrazzo base with scattered rose, teal, amber, and clay fragments — interior brands, cafés, and design studios.",
+   "dependencies": []
+  },
+  {
+   "slug": "tropical-tide-background",
+   "name": "Tropical Tide",
+   "category": "Background Gradient",
+   "path": "Components/OpenSourceUI/Background Gradient/tropical-tide-background",
+   "description": "Vibrant aurora wash in turquoise, lime, sky blue, and sea green — travel, resorts, and summer product drops.",
+   "dependencies": []
+  },
+  {
+   "slug": "diagonal-box-pattern",
+   "name": "Diagonal Box",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/diagonal-box-pattern",
+   "description": "Classic 45° hairline hatch on white — the same quiet stage used across marketing mockups and component previews.",
+   "dependencies": []
+  },
+  {
+   "slug": "dot-grid-pattern",
+   "name": "Dot Grid",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/dot-grid-pattern",
+   "description": "Soft dotted grid on neutral paper — watch mockup stages, device demos, and minimal product sections.",
+   "dependencies": []
+  },
+  {
+   "slug": "fine-grain-pattern",
+   "name": "Fine Grain",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/fine-grain-pattern",
+   "description": "Micro dot grain for a film-paper feel — hero backgrounds that need texture without competing with content.",
+   "dependencies": []
+  },
+  {
+   "slug": "graph-paper-pattern",
+   "name": "Graph Paper",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/graph-paper-pattern",
+   "description": "Clean square grid for sketches, wireframes, and planning boards — subtle ink lines on white.",
+   "dependencies": []
+  },
+  {
+   "slug": "line-grid-pattern",
+   "name": "Line Grid",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/line-grid-pattern",
+   "description": "Horizontal ruled lines with a soft paper gradient — editorial layouts, docs, and notebook-style sections.",
+   "dependencies": []
+  },
+  {
+   "slug": "reverse-diagonal-box-pattern",
+   "name": "Reverse Diagonal Box",
+   "category": "Background Pattern",
+   "path": "Components/OpenSourceUI/Background Pattern/reverse-diagonal-box-pattern",
+   "description": "Mirrored 45° hairline hatch — same quiet stage as Diagonal Box, rotated right to left for visual variety.",
+   "dependencies": []
+  },
+  {
+   "slug": "3d-button",
+   "name": "Tactile 3D",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/3d-button",
+   "description": "Universal 3D button with tactile keycap shadows — pass any children (label, icon + label). Variants: solid, soft, muted. Sizes: sm, md, lg, icon. Press sinks the key in.",
+   "dependencies": []
+  },
+  {
+   "slug": "3d-icon-button",
+   "name": "Tactile 3D Icon",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/3d-icon-button",
+   "description": "Square 3D icon button — pass any icon as children and a required label for accessibility. Same solid / soft / muted materials as ThreeDButton.",
+   "dependencies": []
+  },
+  {
+   "slug": "add-to-cart-button",
+   "name": "Add to Cart",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/add-to-cart-button",
+   "description": "Raised 3D add-to-cart key that sinks in while adding, with gentle label crossfades, then pops back up in a solid emerald added state before resetting.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "bookmark-save-button",
+   "name": "Bookmark Save",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/bookmark-save-button",
+   "description": "Save for later — bookmark icon fills amber and label swaps to Saved. Square-ish control for articles and products.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cinder-latch-button",
+   "name": "Cinder Latch",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/cinder-latch-button",
+   "description": "Charcoal latch button with a warm ember under-glow, center groove, and face sheen — built for secure-action CTAs.",
+   "dependencies": []
+  },
+  {
+   "slug": "copy-button",
+   "name": "Copy to Clipboard",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/copy-button",
+   "description": "Copies text to the clipboard and cross-fades the copy icon into a check with a Copied label. Monospace value, resets on its own.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "depth-outline-button",
+   "name": "Depth Outline",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/depth-outline-button",
+   "description": "Premium outline button with layered float depth, a soft top lip, and a press-in sink — secondary CTA that still feels tactile. Pass any children.",
+   "dependencies": []
+  },
+  {
+   "slug": "dimple-switch",
+   "name": "Dimple Switch",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/dimple-switch",
+   "description": "Tactile switch with a dimpled knob, metallic track, and amber on-state fill. Hidden checkbox drives the slide — controlled or uncontrolled.",
+   "dependencies": []
+  },
+  {
+   "slug": "download-button",
+   "name": "Download with States",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/download-button",
+   "description": "Raised 3D download key that sinks while downloading — arrow morphs to spinner to check — then pops back up as a solid emerald done state.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "follow-button",
+   "name": "Follow Toggle",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/follow-button",
+   "description": "Social follow toggle — dark Follow pill becomes a quiet Following state with a user-check icon. Tap again to unfollow.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hold-to-delete-button",
+   "name": "Hold to Delete",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/hold-to-delete-button",
+   "description": "Press and hold as a fill sweeps across; release early to cancel, hold to the end to delete. Prevents accidental destructive taps.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "inset-button",
+   "name": "Recessed Inset",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/inset-button",
+   "description": "Recessed inset button — looks pressed into the surface. Light or dark variant. Pass any children.",
+   "dependencies": []
+  },
+  {
+   "slug": "like-button",
+   "name": "Like Toggle",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/like-button",
+   "description": "Heart toggle that pops and scatters particles on the way up, with a live count. Pill fills rose when active — no glow, no gradient.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "linen-tab-button",
+   "name": "Linen Tab",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/linen-tab-button",
+   "description": "Woven linen tab with dashed stitch borders and a soft fold sheen — warm, editorial, and understated.",
+   "dependencies": []
+  },
+  {
+   "slug": "prism-depth-button",
+   "name": "Prism Depth",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/prism-depth-button",
+   "description": "Dark depth button with a cyan edge flare, rim glow, and layered core veil — pass any label as children.",
+   "dependencies": []
+  },
+  {
+   "slug": "quantity-stepper-button",
+   "name": "Quantity Stepper",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/quantity-stepper-button",
+   "description": "Inline minus / count / plus control for carts and forms. Clamps between min and max, disables at the edges.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "segmented-toggle-button",
+   "name": "Segmented Control",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/segmented-toggle-button",
+   "description": "iOS segmented control — sliding white pill between Day, Week, and Month. Pass your own options array for view modes or filters.",
+   "dependencies": []
+  },
+  {
+   "slug": "sheen-pill-button",
+   "name": "Sheen Pill",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/sheen-pill-button",
+   "description": "Frosted pill with layered shade veil, light band, and rim wire — hover brightens the sheen and clears the fill. Pass width, height, and highlight to tune the frame.",
+   "dependencies": []
+  },
+  {
+   "slug": "slate-chip-switch",
+   "name": "Slate Chip Switch",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/slate-chip-switch",
+   "description": "Smooth pill chip switch with a white thumb and sky on-state fill — a cleaner alternative to textured toggles.",
+   "dependencies": []
+  },
+  {
+   "slug": "slide-to-confirm-button",
+   "name": "Slide to Confirm",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/slide-to-confirm-button",
+   "description": "Drag the knob across the track to commit an action — snaps back if you release early, locks green when confirmed. Great for irreversible or high-intent actions.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "soft-pill-button",
+   "name": "Floating Pill",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/soft-pill-button",
+   "description": "Floating rounded pill with a soft drop shadow — light or dark. Pass any children. Nudges down slightly on press.",
+   "dependencies": []
+  },
+  {
+   "slug": "soft-ui-button",
+   "name": "Neumorphic Soft UI",
+   "category": "Buttons",
+   "path": "Components/OpenSourceUI/Buttons/soft-ui-button",
+   "description": "Universal soft-UI / neumorphic button — even light and dark shadows. Pass any children. Press flips to an inset look.",
+   "dependencies": []
+  },
+  {
+   "slug": "booking-slot-calendar",
+   "name": "Booking Slot Calendar",
+   "category": "Calender",
+   "path": "Components/OpenSourceUI/Calender/booking-slot-calendar",
+   "description": "Appointment booking flow — week strip on top, time slots below. Unavailable slots are crossed out, tap to book.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "date-range-picker",
+   "name": "Date Range Picker",
+   "category": "Calender",
+   "path": "Components/OpenSourceUI/Calender/date-range-picker",
+   "description": "Travel-style date range picker — first tap sets check-in, second sets check-out, days between fill in.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "event-countdown-card",
+   "name": "Event Countdown Card",
+   "category": "Calender",
+   "path": "Components/OpenSourceUI/Calender/event-countdown-card",
+   "description": "Live countdown to an event — days, hours, and minutes update every minute. Editorial typography, no ticker gimmicks.",
+   "dependencies": []
+  },
+  {
+   "slug": "month-picker-calendar",
+   "name": "Month Picker Calendar",
+   "category": "Calender",
+   "path": "Components/OpenSourceUI/Calender/month-picker-calendar",
+   "description": "Full month picker with prev/next navigation — tap any day to select it, today gets a quiet ring.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "week-strip-calendar",
+   "name": "Week Strip Calendar",
+   "category": "Calender",
+   "path": "Components/OpenSourceUI/Calender/week-strip-calendar",
+   "description": "Horizontal week strip for booking and scheduling apps — arrow through weeks, tap a day to select.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "copy-email",
+   "name": "Copy Email",
+   "category": "Contact",
+   "path": "Components/OpenSourceUI/Contact/copy-email",
+   "description": "Copies the maintainer email on click — no mailto / mailbox popup. Hover shows “Click to copy”; after click shows “Copied”. (Present in the repo but not registered in the showcase catalog.)",
+   "dependencies": []
+  },
+  {
+   "slug": "app-dock",
+   "name": "App Dock",
+   "category": "Docks",
+   "path": "Components/OpenSourceUI/Docks/app-dock",
+   "description": "Bottom app launcher dock matching MacDock shell, spacing, and hover lift — with active state and optional labels.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "editor-tool-dock",
+   "name": "Editor Tool Dock",
+   "category": "Docks",
+   "path": "Components/OpenSourceUI/Docks/editor-tool-dock",
+   "description": "Vertical editor tool dock using MacDock tile size, padding, and ease-smooth hover scale.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "mac-dock",
+   "name": "Home",
+   "category": "Docks",
+   "path": "Components/OpenSourceUI/Docks/mac-dock",
+   "description": "Frosted macOS-style app dock with smooth hover lift, tooltips, and brand icons — Tailwind-only, no motion library.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "presence-dock",
+   "name": "Presence Dock",
+   "category": "Docks",
+   "path": "Components/OpenSourceUI/Docks/presence-dock",
+   "description": "Collaborator presence dock with MacDock-sized avatar tiles and expandable member list.",
+   "dependencies": []
+  },
+  {
+   "slug": "spotlight-bar",
+   "name": "Spotlight Bar",
+   "category": "Docks",
+   "path": "Components/OpenSourceUI/Docks/spotlight-bar",
+   "description": "Spotlight-style command search in the frosted dock shell — keyboard nav and suggestions.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "file-menu",
+   "name": "File Menu",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/file-menu",
+   "description": "Folder icon you can right-click or tap to open a centered action menu — edit, duplicate, pin, move, delete. Keyboard-friendly item hints included.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "filter-sort",
+   "name": "Filter Sort",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/filter-sort",
+   "description": "Native select-style box — dropdown is flush below the trigger with matching width and a left-border active state.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "kebab-actions",
+   "name": "Kebab Actions",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/kebab-actions",
+   "description": "List row that expands inline — actions open inside the same card so widths always align.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "notification",
+   "name": "Notification",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/notification",
+   "description": "Square bell trigger with a gray inset tray — each notification is a small bordered card inside the panel.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "share-menu",
+   "name": "Share Menu",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/share-menu",
+   "description": "Square icon trigger opens a horizontal brand rail — four social tiles in a row plus a full-width copy button.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "user-menu",
+   "name": "User Menu",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/user-menu",
+   "description": "Account pill with avatar, name, and email that opens into profile, settings, messages, and sign out. The header dropdown every SaaS app needs, with keyboard shortcut labels.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "workspace-switcher",
+   "name": "Workspace Switcher",
+   "category": "Dropdowns",
+   "path": "Components/OpenSourceUI/Dropdowns/workspace-switcher",
+   "description": "Rectangular org bar that expands inline — workspace list opens inside the same bordered box, not a floating panel.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "event-ticket",
+   "name": "Event Ticket",
+   "category": "Event",
+   "path": "Components/OpenSourceUI/Event/event-ticket",
+   "description": "Perforated event ticket with a cover-image date block and VIP pass details on the right. Concert, conference, or launch night — same component.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "ink-stamp-document",
+   "name": "Ink Stamp Document",
+   "category": "Files",
+   "path": "Components/OpenSourceUI/Files/ink-stamp-document",
+   "description": "Paper filing card with reference metadata and a rotated approval stamp — contracts, invoices, and admin dashboards.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "stacked-folder-card",
+   "name": "Stacked Folder Card",
+   "category": "Files",
+   "path": "Components/OpenSourceUI/Files/stacked-folder-card",
+   "description": "Three stacked folder cards with thick white borders and smooth hover rotation — back and middle peeks bring any card to the front.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "opensource-folder-tab-card",
+   "name": "Opensource Folder Tab Card",
+   "category": "Folder",
+   "path": "Components/OpenSourceUI/Folder/opensource-folder-tab-card",
+   "description": "Folder tab card with black frame, top-half image, and dark panel showing library stats. Opensource App branding by default.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "contact-form",
+   "name": "Contact Form",
+   "category": "Forms",
+   "path": "Components/OpenSourceUI/Forms/contact-form",
+   "description": "Contact form with honeypot spam guard, character count, field validation, loading state, and success confirmation screen.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "forgot-password-form",
+   "name": "Forgot Password Form",
+   "category": "Forms",
+   "path": "Components/OpenSourceUI/Forms/forgot-password-form",
+   "description": "Password reset request form with email validation, loading state, success screen, and back-to-login navigation.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "login-form",
+   "name": "Login Form",
+   "category": "Forms",
+   "path": "Components/OpenSourceUI/Forms/login-form",
+   "description": "Production login form with email/password validation, remember me, show password, loading state, and forgot-password link.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "newsletter-form",
+   "name": "Newsletter Form",
+   "category": "Forms",
+   "path": "Components/OpenSourceUI/Forms/newsletter-form",
+   "description": "Email subscribe form with inline button, validation, privacy note, and inline success message — built for footers and landing pages.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "signup-form",
+   "name": "Signup Form",
+   "category": "Forms",
+   "path": "Components/OpenSourceUI/Forms/signup-form",
+   "description": "Registration form with name, email, password strength rules, confirm password match, and required terms acceptance.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "circle-cut-frame",
+   "name": "Circle Cut Frame",
+   "category": "Frames",
+   "path": "Components/OpenSourceUI/Frames/circle-cut-frame",
+   "description": "Ticket-style frame with circle-cut edges on all sides — defaults to white; pass width, height, frameColor, and any image, video, or content as children.",
+   "dependencies": []
+  },
+  {
+   "slug": "hard-shadow-polaroid-frame",
+   "name": "Hard Shadow Polaroid Frame",
+   "category": "Frames",
+   "path": "Components/OpenSourceUI/Frames/hard-shadow-polaroid-frame",
+   "description": "Polaroid frame with a crisp inner border, thick caption chin, and hard offset shadow — pass caption and any image or video as children.",
+   "dependencies": []
+  },
+  {
+   "slug": "sticky-note-polaroid-frame",
+   "name": "Sticky Note Polaroid Frame",
+   "category": "Frames",
+   "path": "Components/OpenSourceUI/Frames/sticky-note-polaroid-frame",
+   "description": "Polaroid-style frame with a paper-clipped sticky note overlay — pass noteHeader, noteBody, noteFooter, and any image or video as children.",
+   "dependencies": []
+  },
+  {
+   "slug": "transform-box-frame",
+   "name": "Transform Box Frame",
+   "category": "Frames",
+   "path": "Components/OpenSourceUI/Frames/transform-box-frame",
+   "description": "Design-tool bounding box with separate line and handle colors — defaults to all black; pass lineColor and handleColor for dual-tone frames.",
+   "dependencies": []
+  },
+  {
+   "slug": "transform-plus-frame",
+   "name": "Transform Plus Frame",
+   "category": "Frames",
+   "path": "Components/OpenSourceUI/Frames/transform-plus-frame",
+   "description": "Bounding box with plus corner handles — thicker handle strokes than border lines. Defaults to all black; pass lineColor and handleColor for dual-tone frames.",
+   "dependencies": []
+  },
+  {
+   "slug": "film-strip",
+   "name": "Film Strip",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/film-strip",
+   "description": "Horizontal 35mm strip with sprocket holes and multiple frames. Roll label up top — great for photo galleries and vintage layouts.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "gallery-grid",
+   "name": "Gallery Grid",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/gallery-grid",
+   "description": "Album preview with title, subtitle, and a three-cell photo grid — last cell shows a +N overflow count. Portfolio and gallery index pages.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "gallery-wall",
+   "name": "Gallery Wall",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/gallery-wall",
+   "description": "Gallery wall mat with cream matting, artwork preview, and caption block — clean exhibition styling.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "glass-overlay-image",
+   "name": "Glass Overlay Image",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/glass-overlay-image",
+   "description": "Full-bleed photo with frosted bottom panel — location, title, saved avatars, and Explore CTA. Like and share buttons float top-right.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "museum-placard",
+   "name": "Museum Placard",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/museum-placard",
+   "description": "Gallery exhibition label that flips to reveal curator notes and acquisition details. Art portfolios and culture sites love this interaction.",
+   "dependencies": []
+  },
+  {
+   "slug": "photo-album",
+   "name": "Photo Album",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/photo-album",
+   "description": "Swipeable square photo carousel with place and date caption plus dot indicators. Swap in your own photos and tell a travel story.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "photo-contact-sheet",
+   "name": "Photo Contact Sheet",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/photo-contact-sheet",
+   "description": "Film contact sheet with a 2×2 numbered frame grid and roll label header. Photographer portfolio vibes, straight from the darkroom.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "polaroid-image",
+   "name": "Polaroid Image",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/polaroid-image",
+   "description": "Classic white polaroid with photo, caption, and date — slight tilt that straightens on hover. Nostalgic without feeling like a filter preset.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "slow-living-polaroid",
+   "name": "Slow Living Polaroid",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/slow-living-polaroid",
+   "description": "Dark editorial layout with a taped, tilted polaroid and lowercase lifestyle copy. Slow living, coffee brands, quiet product launches.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "stamp-postcard",
+   "name": "Stamp Postcard",
+   "category": "Gallery",
+   "path": "Components/OpenSourceUI/Gallery/stamp-postcard",
+   "description": "Vintage postcard with landscape photo, postage stamp overlay, handwritten message, and posted-from address. Travel and lifestyle brands love this one.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "checkbox-field-input",
+   "name": "Checkbox Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/checkbox-field-input",
+   "description": "Accessible checkbox with custom mark, inline label, hint, and error. Controlled or uncontrolled checked state.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "combobox-field-input",
+   "name": "Combobox Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/combobox-field-input",
+   "description": "Searchable combobox with filtered listbox, keyboard navigation, click-outside close, and hidden field for form posts.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "date-field-input",
+   "name": "Date Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/date-field-input",
+   "description": "Custom calendar popover with month navigation, today shortcut, min/max limits, and styled day grid — no native browser picker.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "file-upload-field-input",
+   "name": "File Upload Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/file-upload-field-input",
+   "description": "Card-style file upload with drag-and-drop zone, browse button, format/size hints, typed file rows, and remove actions.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "floating-label-field-input",
+   "name": "Floating Label Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/floating-label-field-input",
+   "description": "Outlined floating label that rests on the border notch when focused or filled — matches Material-style fields with autofill detection.",
+   "dependencies": []
+  },
+  {
+   "slug": "input-group-field",
+   "name": "Input Group Field",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/input-group-field",
+   "description": "Grouped input with prefix and suffix slots — URLs, currency, units. Wrapper border highlights on focus; inputs use border-only focus with ring-0.",
+   "dependencies": []
+  },
+  {
+   "slug": "password-field-input",
+   "name": "Password Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/password-field-input",
+   "description": "Password input with show/hide toggle, hint text, and error state. Keeps autocomplete defaults and accessible visibility control.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "phone-field-input",
+   "name": "Phone Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/phone-field-input",
+   "description": "Phone field with dial-code prefix and live US-style formatting. Returns raw digits via onChange for validation and API calls.",
+   "dependencies": []
+  },
+  {
+   "slug": "radio-group-field-input",
+   "name": "Radio Group Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/radio-group-field-input",
+   "description": "Card-style radio group for checkout and settings flows. Vertical or horizontal layout, descriptions, and arrow-key navigation.",
+   "dependencies": []
+  },
+  {
+   "slug": "search-input",
+   "name": "Search Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/search-input",
+   "description": "Search field with leading icon and clear button. Controlled or uncontrolled value, hidden native cancel, and keyboard-friendly reset.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "select-field-input",
+   "name": "Select Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/select-field-input",
+   "description": "Custom listbox select with styled dropdown, keyboard navigation, click-outside close, and hidden input for native form posts.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "switch-field-input",
+   "name": "Switch Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/switch-field-input",
+   "description": "Toggle switch with role=switch, keyboard support, hidden input for forms, and label/hint/error layout.",
+   "dependencies": []
+  },
+  {
+   "slug": "text-field-input",
+   "name": "Text Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/text-field-input",
+   "description": "Standard labeled text field with hint and error states. Supports all native input types, required marker, disabled, and full a11y wiring.",
+   "dependencies": []
+  },
+  {
+   "slug": "textarea-field-input",
+   "name": "Textarea Field Input",
+   "category": "Inputs",
+   "path": "Components/OpenSourceUI/Inputs/textarea-field-input",
+   "description": "Multiline field with live character count, max length guard, resize support, and the same label/hint/error pattern as text fields.",
+   "dependencies": []
+  },
+  {
+   "slug": "apple-hello-loader",
+   "name": "Apple Hello Loader",
+   "category": "Loaders",
+   "path": "Components/OpenSourceUI/Loaders/apple-hello-loader",
+   "description": "Apple-style greeting loader that cycles through hello, bonjour, hola, and more with a soft fade. Pass greetings, intervalMs, and fadeMs to tune the loop.",
+   "dependencies": []
+  },
+  {
+   "slug": "spin-loader",
+   "name": "Spin Loader",
+   "category": "Loaders",
+   "path": "Components/OpenSourceUI/Loaders/spin-loader",
+   "description": "Minimal spinning loader built on a lucide icon — defaults to Loader, but pass any icon prop. Sizes: sm, md, lg.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "text-loader",
+   "name": "Text Loader",
+   "category": "Loaders",
+   "path": "Components/OpenSourceUI/Loaders/text-loader",
+   "description": "Animated text loader with a spinning color orb and staggered letter pulses. Pass text, variant, and textColor to match your UI.",
+   "dependencies": []
+  },
+  {
+   "slug": "apple-watch",
+   "name": "Apple Watch",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/apple-watch",
+   "description": "Apple Watch frame with sport band and a rounded display slot for your UI. Pass variant for black, silver, titanium, starlight, blue, gold, or rose finishes.",
+   "dependencies": []
+  },
+  {
+   "slug": "browser",
+   "name": "Apple Browser",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/browser",
+   "description": "Desktop browser chrome with traffic lights and a URL bar framing your website screenshot. Pass theme for light, dark, or transparent chrome.",
+   "dependencies": []
+  },
+  {
+   "slug": "ipad",
+   "name": "Apple iPad",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/ipad",
+   "description": "iPad Air frame with metallic bezel, top-edge buttons, and a full-screen preview slot. Pass variant for space gray, space black, silver, starlight, blue, purple, pink, or yellow finishes. Use visibleRatio to crop from the top, and showCamera to toggle the front camera dot.",
+   "dependencies": []
+  },
+  {
+   "slug": "ipod",
+   "name": "Apple iPod",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/ipod",
+   "description": "Classic iPod frame with a screen slot and click wheel — silver, black, white, pink, blue, green, or red finishes. Drop any UI into the screen area.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "laptop",
+   "name": "Apple Macbook",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/laptop",
+   "description": "",
+   "dependencies": []
+  },
+  {
+   "slug": "phone",
+   "name": "Apple iPhone",
+   "category": "Mockups",
+   "path": "Components/OpenSourceUI/Mockups/phone",
+   "description": "iPhone 15 Pro frame with Dynamic Island and a full-screen preview slot. Pass variant for purple, orange, white, titanium, or cherry finishes. Use visibleRatio to crop from the top, and showDynamicIsland to toggle the island and camera.",
+   "dependencies": []
+  },
+  {
+   "slug": "apple-notification",
+   "name": "Apple Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/apple-notification",
+   "description": "Frosted iOS notification with app name, sender, message, and avatar — dismisses with animation and can be triggered again via button.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "calendar-reminder-notification",
+   "name": "Calendar Reminder Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/calendar-reminder-notification",
+   "description": "Calendar reminder on the iOS grid — red app tile, event name, and time until it starts.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "chat-bubble-notification",
+   "name": "Chat Bubble Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/chat-bubble-notification",
+   "description": "Messenger-style bubble — small avatar, sender name, rounded message bubble with a flat tail corner.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "delivery-notification",
+   "name": "Delivery Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/delivery-notification",
+   "description": "Shipping update — package icon, delivery status, ETA, and order number in a compact row.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "deploy-notification",
+   "name": "Deploy Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/deploy-notification",
+   "description": "Deploy alert on the iOS grid — Vercel triangle tile, short status line with project, branch, and duration.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "email-notification",
+   "name": "Email Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/email-notification",
+   "description": "Mail alert on the iOS grid — sender avatar, app name header, natural from: subject — preview body line.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "incoming-call-notification",
+   "name": "Incoming Call Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/incoming-call-notification",
+   "description": "Incoming call card — large avatar, caller name, FaceTime label, Accept and Decline buttons.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "payment-notification",
+   "name": "Payment Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/payment-notification",
+   "description": "Payment received on the iOS grid — emerald tile, amount, and sender name.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "system-alert",
+   "name": "System Alert",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/system-alert",
+   "description": "Settings-style iOS alert — amber app tile, title: description in one natural line. For storage, limits, and warnings.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "toast-notification",
+   "name": "Toast Notification",
+   "category": "Notifications",
+   "path": "Components/OpenSourceUI/Notifications/toast-notification",
+   "description": "Light snackbar with check icon — message, undo action, slides up on dismiss. For save confirmations and quick feedback.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "otp-boxed-input",
+   "name": "Otp Boxed Input",
+   "category": "OTP",
+   "path": "Components/OpenSourceUI/OTP/otp-boxed-input",
+   "description": "Full email verification card with icon header, destination text, animated square cells, progress dots, shake-on-error, and resend countdown.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "otp-underline-input",
+   "name": "Otp Underline Input",
+   "category": "OTP",
+   "path": "Components/OpenSourceUI/OTP/otp-underline-input",
+   "description": "Editorial underline OTP with serif heading and animated focus rules. Same edge-case handling as boxed — typing, delete, paste, and one-time-code autocomplete.",
+   "dependencies": []
+  },
+  {
+   "slug": "progress-ring",
+   "name": "Progress Ring",
+   "category": "Others",
+   "path": "Components/OpenSourceUI/Others/progress-ring",
+   "description": "Animated SVG ring with percentage label and clickable stage rows below. Defaults to Design/Development/Testing — pass your own milestones.",
+   "dependencies": []
+  },
+  {
+   "slug": "stacked-cards-effect",
+   "name": "Stacked Cards Effect",
+   "category": "Others",
+   "path": "Components/OpenSourceUI/Others/stacked-cards-effect",
+   "description": "Three skewed cards fanned behind a front hero card — hover brings subtle motion. Collection and portfolio layouts with depth, no Three.js required.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "terminal-log",
+   "name": "Terminal Log",
+   "category": "Others",
+   "path": "Components/OpenSourceUI/Others/terminal-log",
+   "description": "macOS terminal window with traffic-light dots, colored log lines, blinking cursor, and status footer. Dev tool aesthetic for changelogs or demos.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "thermal-receipt",
+   "name": "Thermal Receipt",
+   "category": "Others",
+   "path": "Components/OpenSourceUI/Others/thermal-receipt",
+   "description": "Monospace receipt with line items, tax, total, perforated edges, and a QR footer. Reads like paper from a real register.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "weather-snapshot",
+   "name": "Weather Snapshot",
+   "category": "Others",
+   "path": "Components/OpenSourceUI/Others/weather-snapshot",
+   "description": "Compact weather card with temperature, highs/lows, humidity, and wind — clear or rain variants.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "retail-price-tag",
+   "name": "Retail Price Tag",
+   "category": "Pricing",
+   "path": "Components/OpenSourceUI/Pricing/retail-price-tag",
+   "description": "Hanging store tag with discount badge, sale price, SKU, and barcode stripes. E-commerce editorial and product drops.",
+   "dependencies": []
+  },
+  {
+   "slug": "toggle-pricing-cards",
+   "name": "Toggle Pricing Cards",
+   "category": "Pricing",
+   "path": "Components/OpenSourceUI/Pricing/toggle-pricing-cards",
+   "description": "Monthly and yearly billing toggle that updates three plan cards side by side — price and feature checklist included. SaaS pricing page, one paste away.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "contact-profile",
+   "name": "Contact Profile",
+   "category": "Profile",
+   "path": "Components/OpenSourceUI/Profile/contact-profile",
+   "description": "Museum placard contact directory — mono labels, serif name, and typographic rows without icon clutter.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "editorial-staff-profile",
+   "name": "Editorial Staff Profile",
+   "category": "Profile",
+   "path": "Components/OpenSourceUI/Profile/editorial-staff-profile",
+   "description": "Numbered editorial roster row with serif name, uppercase role, and a square photo. Built for about pages and team indexes.",
+   "dependencies": []
+  },
+  {
+   "slug": "team-member-profile-grid",
+   "name": "Team Member Profile Grid",
+   "category": "Profile",
+   "path": "Components/OpenSourceUI/Profile/team-member-profile-grid",
+   "description": "Responsive team grid with vertical portrait cards — section header plus name, role, bio, and profile link per member.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "user-profile",
+   "name": "User Profile",
+   "category": "Profile",
+   "path": "Components/OpenSourceUI/Profile/user-profile",
+   "description": "Author byline on warm editorial paper — square portrait, serif name, and text links. Built for personal sites and portfolio sidebars.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "resource-links-panel",
+   "name": "Resource Links Panel",
+   "category": "Resources",
+   "path": "Components/OpenSourceUI/Resources/resource-links-panel",
+   "description": "Resource link list with logo, name, description, and domain per row — same layout as the homepage Resources section. Copy and pass title + items.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "discord-chat",
+   "name": "Discord Chat",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/discord-chat",
+   "description": "Dark Discord channel with server header, threaded messages, avatars, timestamps, and a send input. Community product mockups in one card.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "facebook-post",
+   "name": "Facebook Post",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/facebook-post",
+   "description": "Facebook feed post with reactions, comments, share counts, optional image, and the full action bar. Familiar layout, your content.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "github-contribution",
+   "name": "Github Contribution",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/github-contribution",
+   "description": "GitHub-style contribution heatmap with year selector, total count, and Less/More legend. Pulls real data when you pass a username.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "github-repo",
+   "name": "Github Repo",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/github-repo",
+   "description": "GitHub repo card with owner, description, language dot, star/fork counts, and a toggleable Star button. Open source landing pages, simplified.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "instagram-post",
+   "name": "Instagram Post",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/instagram-post",
+   "description": "Full Instagram post layout — header, square image, action icons, like count, caption, and timestamp. Looks native, props for your content.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "linked-in-post",
+   "name": "Linked In Post",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/linked-in-post",
+   "description": "LinkedIn feed post with headline, body text, link preview card, reaction counts, and like/comment/repost/send actions.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "linked-in-profile",
+   "name": "Linked In Profile",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/linked-in-profile",
+   "description": "LinkedIn profile card with cover photo, avatar, headline, stats, bio, and Connect/Message buttons. Professional social, component-sized.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "threads-post",
+   "name": "Threads Post",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/threads-post",
+   "description": "Threads-style post with avatar thread line, text, optional image, and engagement counts. Like toggles on tap.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "twitter-post",
+   "name": "Twitter Post",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/twitter-post",
+   "description": "Tweet card with avatar, handle, timestamp, hashtags, and full engagement row. For social embeds, mockups, or feed previews.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "twitter-profile",
+   "name": "Twitter Profile",
+   "category": "Socials",
+   "path": "Components/OpenSourceUI/Socials/twitter-profile",
+   "description": "Twitter/X profile with cover, avatar, bio, location, website link, and follower counts. Follow button included.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "customers-table",
+   "name": "Customers Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/customers-table",
+   "description": "SaaS customer list with plan, last active, and MRR. Common billing dashboard table.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "orders-table",
+   "name": "Orders Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/orders-table",
+   "description": "E-commerce orders table — sort by date, total, or status. The standard admin dashboard orders view.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "recent-transactions-table",
+   "name": "Recent Transactions Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/recent-transactions-table",
+   "description": "Stripe-style transaction list with positive and negative amounts and simple pagination.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "tasks-table",
+   "name": "Tasks Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/tasks-table",
+   "description": "Project tasks with checkboxes, assignee avatars, and due dates. Tap to mark complete.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "team-members-table",
+   "name": "Team Members Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/team-members-table",
+   "description": "Team members with profile photos, email, role, and status. Uses /profile-picture.png and /woman.png avatars.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "users-select-table",
+   "name": "Users Select Table",
+   "category": "Table",
+   "path": "Components/OpenSourceUI/Table/users-select-table",
+   "description": "Bulk-select users table with header checkbox and live selection count. Clean white admin pattern for permissions or exports.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "cafe-menu-board",
+   "name": "Cafe Menu Board",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/cafe-menu-board",
+   "description": "Dark chalkboard-style menu with cafe header, item notes, and amber price accents — hospitality and local brand sites.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cinema-ticket",
+   "name": "Cinema Ticket",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/cinema-ticket",
+   "description": "Split cinema ticket with film title, venue, screen, seats, show time, and a perforated stub. Dark ticket stock that feels printed, not flat.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "daily-motivation",
+   "name": "Daily Motivation",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/daily-motivation",
+   "description": "Editorial poster with multi-line headline, flower icon, tilted polaroid, and a GOOD DAY sticker. Morning routine apps and wellness newsletters.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "denim-product-editorial",
+   "name": "Denim Product Editorial",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/denim-product-editorial",
+   "description": "Fashion editorial with two square photos, rotated callout labels, and uppercase product description. Lookbook energy for apparel and accessories.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "drop-cap-editorial",
+   "name": "Drop Cap Editorial",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/drop-cap-editorial",
+   "description": "Editorial quote block with a large drop-cap letter, body text, and author attribution. Magazine typography without opening InDesign.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "editorial-quote",
+   "name": "Editorial Quote",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/editorial-quote",
+   "description": "Pull quote with issue metadata and a highlighted word inside the line — author and role at the bottom. Built for case studies and long reads.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "journal-writing",
+   "name": "Journal Writing",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/journal-writing",
+   "description": "Journal card with title, date header, editable textarea, live word count, and saving status. The writing flow, not just a static textarea mockup.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "keyboard-shortcuts",
+   "name": "Keyboard Shortcuts",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/keyboard-shortcuts",
+   "description": "Shortcut reference card with rendered key caps and a ⌘K header hint. Docs pages and onboarding modals use this constantly.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "magazine-cover",
+   "name": "Magazine Cover",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/magazine-cover",
+   "description": "Tall magazine cover with issue badge, category, title, author, and read time. Hover zoom on the cover image — editorial hero material.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "notepad",
+   "name": "Notepad",
+   "category": "Text",
+   "path": "Components/OpenSourceUI/Text/notepad",
+   "description": "Sticky notepad with an italic quote, author line, and checkbox task list. Bookmark ribbon on top — good for editorial or productivity layouts.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "flight-boarding",
+   "name": "Flight Boarding",
+   "category": "Travel",
+   "path": "Components/OpenSourceUI/Travel/flight-boarding",
+   "description": "Airline boarding pass with tear line, route codes, seat, gate, boarding time, and passenger name. Travel mockups that feel airport-real.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "travel-postcard",
+   "name": "Travel Postcard",
+   "category": "Travel",
+   "path": "Components/OpenSourceUI/Travel/travel-postcard",
+   "description": "Vintage sepia postcard with map badge, greeting title, location, and author signature. Wanderlust landing pages and newsletter headers.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "annotated-text",
+   "name": "Annotated Text",
+   "category": "Underlines",
+   "path": "Components/OpenSourceUI/Underlines/annotated-text",
+   "description": "Hand-drawn text annotations — wavy underlines, highlights, arrows, brackets, and more. Pass variant and optional color to style any inline label or callout.",
+   "dependencies": []
+  },
+  {
+   "slug": "credit-card-glass",
+   "name": "Credit Card Glass",
+   "category": "Users",
+   "path": "Components/OpenSourceUI/Users/credit-card-glass",
+   "description": "Glassmorphism payment card with chip, masked number, holder name, and expiry. Glow on hover — fintech landing pages eat this up.",
+   "dependencies": []
+  },
+  {
+   "slug": "team-member",
+   "name": "Team Member",
+   "category": "Users",
+   "path": "Components/OpenSourceUI/Users/team-member",
+   "description": "Full-bleed portrait card — hover reveals GitHub and mail buttons, role, name, and bio. About pages without the generic card grid.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "testimonial",
+   "name": "Testimonial",
+   "category": "Users",
+   "path": "Components/OpenSourceUI/Users/testimonial",
+   "description": "Auto-advancing testimonial carousel with stars, quote, avatar, and dot navigation. Social proof that moves on its own.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "wallet-pass",
+   "name": "Wallet Pass",
+   "category": "Wallet",
+   "path": "Components/OpenSourceUI/Wallet/wallet-pass",
+   "description": "Flippable membership pass — gradient front with tier and expiry, QR grid on the back. Tap or hover to flip between sides.",
+   "dependencies": [
+    "next"
+   ]
+  },
+  {
+   "slug": "analog-clock-minimal",
+   "name": "Analog Clock — Minimal",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/analog-clock-minimal",
+   "description": "Ticks and hands on a quiet face, nothing else. When you want the time to sit in the background without shouting over your UI.",
+   "dependencies": []
+  },
+  {
+   "slug": "analog-clock-numeric",
+   "name": "Analog Clock — Numeric",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/analog-clock-numeric",
+   "description": "Arabic numerals and a live second hand on a clean analog dial. Readable from across the room, still far from a default system clock.",
+   "dependencies": []
+  },
+  {
+   "slug": "analog-clock-roman",
+   "name": "Analog Clock — Roman",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/analog-clock-roman",
+   "description": "A live analog clock dressed in roman numerals — classic dial, real moving hands. Swap the variant prop to match the mood of your layout.",
+   "dependencies": []
+  },
+  {
+   "slug": "audio-recorder",
+   "name": "Audio Recorder",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/audio-recorder",
+   "description": "Dark recording card with title, date, animated red waveform, and elapsed time. Play and pause feel like a native voice memo app.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "battery-face",
+   "name": "Battery Face",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/battery-face",
+   "description": "Battery level as a character — arc ring, percentage, hours left, and a face that actually looks sad when you're running low.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "blob-profile",
+   "name": "Blob Profile",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/blob-profile",
+   "description": "Profile card with an organic blob-shaped photo frame, name, verified check, and handle. Stands out from every circular-avatar layout on the web.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "bluetooth-face",
+   "name": "Bluetooth Face",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/bluetooth-face",
+   "description": "A teal mascot face that reacts when Bluetooth connects or drops. Toggle on/off with an expression change — playful, but still reads as a real status widget.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "compass",
+   "name": "Compass",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/compass",
+   "description": "A compass dial with labeled directions and a needle that follows device tilt. Pass a heading prop or let the browser handle orientation.",
+   "dependencies": []
+  },
+  {
+   "slug": "daily-activity-calendar",
+   "name": "Daily Activity Calendar",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/daily-activity-calendar",
+   "description": "Month grid for the current month — today is highlighted in orange, with a short emerald streak on prior days. Pass activeDays or highlightDay to override.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "dnd-face",
+   "name": "Dnd Face",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/dnd-face",
+   "description": "Focus mode as a purple moon mascot — tap to toggle DND and watch the expression shift. Makes a utilitarian setting feel a little human.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "electric-scooter",
+   "name": "Electric Scooter",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/electric-scooter",
+   "description": "Ride summary with scooter photo, distance, average speed, and duration. Leaf icon included — built for micro-mobility or fitness stats.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "flight-arrival",
+   "name": "Flight Arrival",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/flight-arrival",
+   "description": "Countdown to landing with departure and arrival airports and a plane moving along a progress bar. Built for travel dashboards and trip widgets.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "focus-breath",
+   "name": "Focus Breath",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/focus-breath",
+   "description": "A breathing guide that pulses between inhale and exhale every four seconds. One tap to start — useful in wellness or focus flows.",
+   "dependencies": []
+  },
+  {
+   "slug": "heart-rate",
+   "name": "Heart Rate",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/heart-rate",
+   "description": "Heart rate in the DND face layout — mascot at the bottom, BPM above the dial, soft pulse on the ring.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hydration",
+   "name": "Hydration",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/hydration",
+   "description": "Tall bottle card — count at the top, water level rises inside a simple bottle outline. Tap to log a glass.",
+   "dependencies": []
+  },
+  {
+   "slug": "ios-calender",
+   "name": "Ios Calender",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/ios-calender",
+   "description": "Today's date in the classic iOS calendar tile — red weekday, big day number, month underneath. Updates live, no refresh needed.",
+   "dependencies": []
+  },
+  {
+   "slug": "ios-digital-clock",
+   "name": "Ios Digital Clock",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/ios-digital-clock",
+   "description": "Live HH:MM in an iOS squircle with subtle tick marks around the edge. The kind of clock tile you'd find on a lock screen.",
+   "dependencies": []
+  },
+  {
+   "slug": "ios-earbuds",
+   "name": "Ios Earbuds",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/ios-earbuds",
+   "description": "AirPods-style widget showing device name and connection status. Small, familiar, and perfect beside other iOS-style controls.",
+   "dependencies": []
+  },
+  {
+   "slug": "ios-map-location",
+   "name": "Ios Map Location",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/ios-map-location",
+   "description": "Map pin widget with your city name — simple location card in the iOS family. Good for travel apps, weather screens, or profile headers.",
+   "dependencies": []
+  },
+  {
+   "slug": "minimal-agenda",
+   "name": "Minimal Agenda",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/minimal-agenda",
+   "description": "Today's tasks with times — tap a row to mark it done with a strikethrough and checkmark. Clean enough for a daily planner sidebar.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "pomodoro",
+   "name": "Pomodoro",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/pomodoro",
+   "description": "Dark pomodoro timer — thin ring, split monospace time, tap to start or pause. Polished to match the DND card size and proportions.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "recorder-face",
+   "name": "Recorder Face",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/recorder-face",
+   "description": "A quirky record button with a mascot face, circular dial, and live timer. Tap to start and pause — feels like a tiny dedicated recorder app.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "ride-pickup",
+   "name": "Ride Pickup",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/ride-pickup",
+   "description": "Uber-style pickup card with brand, ETA, car illustration, and vehicle ID. The waiting-screen moment, ready to paste into a mobility app.",
+   "dependencies": [
+    "lucide-react",
+    "next"
+   ]
+  },
+  {
+   "slug": "sleep-score",
+   "name": "Sleep Score",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/sleep-score",
+   "description": "Sleep score in the DND face layout — sleeping mascot at the bottom, score and quality above, duration tucked below.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "step-count",
+   "name": "Step Count",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/step-count",
+   "description": "Editorial step stat — light wide card, large number, goal in a quiet footer row. No progress bars or icons.",
+   "dependencies": []
+  },
+  {
+   "slug": "stopwatch",
+   "name": "Stopwatch",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/stopwatch",
+   "description": "Millisecond-precision stopwatch with reset, play-pause, and stop in a compact white widget. Running state shown with a small indicator dot.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "torch-face",
+   "name": "Torch Face",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/torch-face",
+   "description": "Yellow flashlight toggle with a face that lights up when the torch is on. Small detail, but the kind people notice on a control sheet.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "voice-assistant",
+   "name": "Voice Assistant",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/voice-assistant",
+   "description": "Animated equalizer bars and a mic button that flip between idle and listening. Builds the voice-AI moment without building the whole assistant.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "wifi-toggle",
+   "name": "Wifi Toggle",
+   "category": "Widgets",
+   "path": "Components/OpenSourceUI/Widgets/wifi-toggle",
+   "description": "The toggle you'd expect on an iPhone — network name, on/off switch, that familiar iOS weight. Drop it into any control panel or settings screen.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  }
+ ]
+}

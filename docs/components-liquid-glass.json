@@ -1,0 +1,30 @@
+{
+ "library": "Liquid-Glass",
+ "source": "https://www.npmjs.com/package/@samasante/liquid-glass",
+ "repository": "https://github.com/samasante/liquid-glass",
+ "site": "https://glass.samasante.com",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.1.1",
+ "total": 1,
+ "categories": {
+  "Effects": 1
+ },
+ "failed": [],
+ "excluded": [
+  {
+   "path": "dist/index.js.map",
+   "reason": "sourcemap; its embedded original TypeScript sources are vendored verbatim under src/ instead (the map itself is a build artefact)"
+  }
+ ],
+ "components": [
+  {
+   "slug": "glass",
+   "name": "Glass",
+   "category": "Effects",
+   "path": "Components/Liquid-Glass/Effects/glass",
+   "description": "A headless React liquid-glass lens that refracts the live DOM. Apple-style Liquid Glass that works in Chrome, Safari, and Firefox. Zero runtime dependencies.",
+   "dependencies": []
+  }
+ ]
+}

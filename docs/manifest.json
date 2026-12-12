@@ -1,25 +1,25 @@
 {
  "generated": "scripts/build-library.py",
  "summary": {
-  "total_skills": 698,
-  "total_instances_scanned": 925,
-  "total_files": 7989,
-  "total_bytes": 112971227,
+  "total_skills": 716,
+  "total_instances_scanned": 946,
+  "total_files": 8379,
+  "total_bytes": 117981795,
   "categories": {
-   "Code/Frontend-UI": 156,
+   "Code/Frontend-UI": 159,
    "Code/Backend": 32,
    "Code/Mobile": 47,
    "Code/DevOps-Cloud": 20,
-   "Code/Testing-QA": 39,
+   "Code/Testing-QA": 41,
    "Code/Security": 17,
    "Code/Data-AI-ML": 13,
-   "Code/Languages-Frameworks": 21,
-   "Agents-Workflows": 155,
+   "Code/Languages-Frameworks": 23,
+   "Agents-Workflows": 159,
    "Video": 57,
-   "Animations": 40,
-   "Design": 23,
+   "Animations": 41,
+   "Design": 24,
    "Product-Business": 40,
-   "Research-Writing": 35,
+   "Research-Writing": 40,
    "Life-Productivity": 3
   },
   "system_skills_appendix": 57,
@@ -882,6 +882,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "antfu-design",
+   "category": "Code/Frontend-UI",
+   "tags": [],
+   "path": "Code/Frontend-UI/antfu-design",
+   "description": "Use when building or restyling devtools-style Vue 3 UIs with @antfu/design \u2014 wiring the composable UnoCSS preset, using the semantic token vocabulary (bg-base, color-base, badge-color-*, color-scale-*), choosing prefixed primitives (DisplayBadge, ActionButton, DisplayFilePath, OverlayModal, \u2026), and keeping light/dark contrast and the \"anti-slop\" rules. Reach for it whenever generating or reviewing UI in a project that depends on @antfu/design.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/antfu-design",
+   "alternates": [],
+   "files": 9,
+   "bytes": 39342,
+   "contents": {
+    "references": 8,
+    "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "api-connector-builder",
    "category": "Code/Backend",
    "tags": [],
@@ -1526,10 +1544,14 @@
    "category": "Code/Frontend-UI",
    "tags": [],
    "path": "Code/Frontend-UI/better-colors",
-   "description": "Helps you build and check a color system for your project. It generates palettes, names semantic tokens, converts between formats and measures contrast.",
+   "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
    "source_root": "custom-skills",
-   "source_path": "custom-skills/local-skills/skills/better-colors",
+   "source_path": "custom-skills/better-colors",
    "alternates": [
+    {
+     "root": "custom-skills",
+     "path": "custom-skills/local-skills/skills/better-colors"
+    },
     {
      "root": "skills",
      "path": "skills/better-colors"
@@ -1539,13 +1561,13 @@
      "path": "skills/skills/skills/better-colors"
     }
    ],
-   "files": 8,
-   "bytes": 38480,
+   "files": 9,
+   "bytes": 37855,
    "contents": {
-    "(root files)": 7,
+    "(root files)": 8,
     "agents": 1
    },
-   "license": "MIT",
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -1599,22 +1621,26 @@
    "category": "Design",
    "tags": [],
    "path": "Design/better-typography",
-   "description": "Sets and reviews how text renders in your product, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+   "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
    "source_root": "custom-skills",
-   "source_path": "custom-skills/local-skills/skills/better-typography",
+   "source_path": "custom-skills/better-typography",
    "alternates": [
+    {
+     "root": "custom-skills",
+     "path": "custom-skills/local-skills/skills/better-typography"
+    },
     {
      "root": "skills",
      "path": "skills/skills/skills/better-typography"
     }
    ],
-   "files": 8,
-   "bytes": 29460,
+   "files": 9,
+   "bytes": 24874,
    "contents": {
-    "(root files)": 7,
+    "(root files)": 8,
     "agents": 1
    },
-   "license": "MIT",
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -1779,6 +1805,29 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "brand-identity",
+   "category": "Design",
+   "tags": [],
+   "path": "Design/brand-identity",
+   "description": "Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, small-size logo renders) and compared side by side as identity cards, shown on the user's own site, then a brand guidelines kit (PDF, logo files, tokens) for the chosen set. Use for a new brand or any part of one (logo, fonts, colours, or a mix), for refreshing an identity, or for critiquing one, even if the user only says \"branding\".",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/brand-identity",
+   "alternates": [],
+   "files": 334,
+   "bytes": 4747832,
+   "contents": {
+    "evals": 236,
+    "templates": 39,
+    "scripts": 34,
+    "references": 12,
+    "assets": 10,
+    "(root files)": 2,
+    "agents": 1
+   },
+   "license": "MIT",
    "nested_skills_excluded": []
   },
   {
@@ -2193,6 +2242,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "chief-of-staff",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/chief-of-staff",
+   "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/chief-of-staff",
+   "alternates": [],
+   "files": 2,
+   "bytes": 4665,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "choreograph",
    "category": "Animations",
    "tags": [],
@@ -2273,6 +2340,24 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "claude-handoff",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/claude-handoff",
+   "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/claude-handoff",
+   "alternates": [],
+   "files": 2,
+   "bytes": 1565,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -3035,6 +3120,23 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "create-color",
+   "category": "Code/Frontend-UI",
+   "tags": [],
+   "path": "Code/Frontend-UI/create-color",
+   "description": "Generate color annotation specifications mapping UI elements to design tokens. Use when the user mentions \"color\", \"color annotation\", \"color spec\", \"tokens\", \"design tokens\", or wants to document which color tokens a component uses.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/create-color",
+   "alternates": [],
+   "files": 1,
+   "bytes": 54264,
+   "contents": {
+    "(root files)": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -4973,6 +5075,27 @@
    "bytes": 8823,
    "contents": {
     "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "git-guardrails-claude-code",
+   "category": "Code/Languages-Frameworks",
+   "tags": [
+    "Agents-Workflows"
+   ],
+   "path": "Code/Languages-Frameworks/git-guardrails-claude-code",
+   "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/git-guardrails-claude-code",
+   "alternates": [],
+   "files": 3,
+   "bytes": 2932,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1,
+    "scripts": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -7315,6 +7438,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "loop-me",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/loop-me",
+   "description": "Grill me about specs for the workflows I want to build, within this workspace.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/loop-me",
+   "alternates": [],
+   "files": 2,
+   "bytes": 2662,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "lottie-animation",
    "category": "Animations",
    "tags": [],
@@ -7672,9 +7813,13 @@
    ],
    "path": "Code/Frontend-UI/micro-interaction",
    "description": "This skill should be used when the user asks to \"add a hover/press effect\", \"animate a toggle or switch\", \"build an animated like button\", \"make a toast/snackbar slide in\", \"animate a drawer or modal\", \"animate list reordering or add/remove\", \"do a shared-element layout transition\", or \"polish UI feedback\". Covers UI motion with Framer Motion (motion/react) and modern CSS.",
-   "source_root": "skills",
-   "source_path": "skills/micro-interaction",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/micro-interaction",
    "alternates": [
+    {
+     "root": "skills",
+     "path": "skills/micro-interaction"
+    },
     {
      "root": "Videos_Editer-with-Muse",
      "path": "Videos_Editer-with-Muse/.agents/skills/micro-interaction"
@@ -7685,7 +7830,7 @@
     }
    ],
    "files": 4,
-   "bytes": 19501,
+   "bytes": 19274,
    "contents": {
     "(root files)": 2,
     "references": 2
@@ -7713,6 +7858,26 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "microinteraction-polish",
+   "category": "Animations",
+   "tags": [
+    "Code/Frontend-UI"
+   ],
+   "path": "Animations/microinteraction-polish",
+   "description": "Audit a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap, checkboxes with no response) and fix each gap with a production-ready component from the MicroKit shadcn registry (@microkit). Use when the user asks to polish a UI, make it feel better or more alive, add microinteractions, animations, hover effects, loading or success states, a hold-to-confirm or undo pattern, animated tabs, an animated counter or a theme toggle animation in a React or Next.js project.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/microinteraction-polish",
+   "alternates": [],
+   "files": 2,
+   "bytes": 33939,
+   "contents": {
+    "(root files)": 1,
+    "references": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "migrate-radix-to-base",
    "category": "Code/Frontend-UI",
    "tags": [],
@@ -7725,6 +7890,24 @@
    "bytes": 176645,
    "contents": {
     "(root files)": 10
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "migrate-to-shoehorn",
+   "category": "Code/Testing-QA",
+   "tags": [],
+   "path": "Code/Testing-QA/migrate-to-shoehorn",
+   "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/migrate-to-shoehorn",
+   "alternates": [],
+   "files": 2,
+   "bytes": 2905,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -8851,6 +9034,24 @@
     "(root files)": 1
    },
    "license": "MIT",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "perfect-docs",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/perfect-docs",
+   "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/perfect-docs",
+   "alternates": [],
+   "files": 8,
+   "bytes": 13185,
+   "contents": {
+    "(root files)": 7,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -11228,6 +11429,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "scaffold-exercises",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/scaffold-exercises",
+   "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/scaffold-exercises",
+   "alternates": [],
+   "files": 2,
+   "bytes": 3697,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "scientific-db-pubmed-database",
    "category": "Research-Writing",
    "tags": [],
@@ -11493,6 +11712,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "setup-pre-commit",
+   "category": "Code/Testing-QA",
+   "tags": [],
+   "path": "Code/Testing-QA/setup-pre-commit",
+   "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/setup-pre-commit",
+   "alternates": [],
+   "files": 2,
+   "bytes": 2357,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "setup-pstack",
    "category": "Agents-Workflows",
    "tags": [],
@@ -11512,6 +11749,24 @@
     "(root files)": 1
    },
    "license": "MIT",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "setup-ts-deep-modules",
+   "category": "Code/Languages-Frameworks",
+   "tags": [],
+   "path": "Code/Languages-Frameworks/setup-ts-deep-modules",
+   "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/setup-ts-deep-modules",
+   "alternates": [],
+   "files": 3,
+   "bytes": 11640,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -11796,6 +12051,23 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "software-factory",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/software-factory",
+   "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/software-factory",
+   "alternates": [],
+   "files": 6,
+   "bytes": 42712,
+   "contents": {
+    "(root files)": 6
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -13224,6 +13496,26 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "visual-design-foundations",
+   "category": "Code/Frontend-UI",
+   "tags": [
+    "Design"
+   ],
+   "path": "Code/Frontend-UI/visual-design-foundations",
+   "description": "Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improving visual hierarchy and consistency.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/visual-design-foundations",
+   "alternates": [],
+   "files": 4,
+   "bytes": 37548,
+   "contents": {
+    "references": 3,
+    "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "visual-hierarchy",
    "category": "Code/Frontend-UI",
    "tags": [
@@ -13488,6 +13780,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "writing-beats",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/writing-beats",
+   "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/writing-beats",
+   "alternates": [],
+   "files": 2,
+   "bytes": 4997,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "writing-for-agents",
    "category": "Agents-Workflows",
    "tags": [
@@ -13502,6 +13812,42 @@
    "bytes": 13617,
    "contents": {
     "(root files)": 2,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "writing-fragments",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/writing-fragments",
+   "description": "Writing, explore: mine raw fragments, no structure yet.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/writing-fragments",
+   "alternates": [],
+   "files": 2,
+   "bytes": 3698,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "writing-shape",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/writing-shape",
+   "description": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/writing-shape",
+   "alternates": [],
+   "files": 2,
+   "bytes": 6066,
+   "contents": {
+    "(root files)": 1,
     "agents": 1
    },
    "license": null,

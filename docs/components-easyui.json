@@ -1,0 +1,1628 @@
+{
+ "library": "EasyUI",
+ "source": "https://easyui.site",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "total": 142,
+ "categories": {
+  "Auth": 2,
+  "Buttons": 13,
+  "Feedback": 36,
+  "Forms": 14,
+  "Motion": 48,
+  "Navigation": 18,
+  "Overlays": 11
+ },
+ "examples": {
+  "upstream": 142,
+  "composed": 0
+ },
+ "failed": [],
+ "excluded": [],
+ "components": [
+  {
+   "slug": "activity-feed",
+   "name": "Activity Feed",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/activity-feed",
+   "description": "A developer telemetry and audit log stream featuring category filtering, live real-time event simulation with Framer Motion slide insertions, and expandable JSON payloads.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "activity-heatmap",
+   "name": "Activity Heatmap",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/activity-heatmap",
+   "description": "A GitHub-style contribution calendar and weekday-by-hour activity grid with automatic column fitting, quarterly color levels, hover tooltips, and keyboard navigation.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "advanced-data-table",
+   "name": "Advanced Data Table",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/advanced-data-table",
+   "description": "A powerful, accessible data table component with multi-column sorting, faceted filters, global search, row selection, bulk actions, expandable sub-rows, and pagination.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "ai-agent-activity",
+   "name": "AI Agent Activity",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/ai-agent-activity",
+   "description": "A timeline component for tracking AI agent reasoning, tool calls, API queries, database fetches, and execution states with inspectable parameters and results.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "ai-image-reveal",
+   "name": "AI Image Reveal",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/ai-image-reveal",
+   "description": "A particle cloud gathers into a finished image, then resolves from a noisy mosaic into a sharp result.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "ai-response",
+   "name": "AI Response",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/ai-response",
+   "description": "A production-ready, accessible AI response component supporting streaming markdown, syntax-styled code blocks, citations, feedback actions, and tool execution status.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "airport-matrix-clock",
+   "name": "Airport Matrix Clock",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/airport-matrix-clock",
+   "description": "A live world clock that renders local times and city names as crisp dot-matrix characters with restrained, character-level rolling transitions.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/alert",
+   "description": "An alert component that collapses smoothly in height and opacity on dismissal, with tone-aware icons, action slot, and accessibility roles.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "animated-file-upload",
+   "name": "Animated File Upload",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/animated-file-upload",
+   "description": "A minimal, physical drag-and-drop file uploader with smooth drop reaction, independent file upload tracking, progressive state morphing, and accessible retry flows.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "animated-number",
+   "name": "Animated Number Morph",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/animated-number",
+   "description": "An Apple-grade smooth rolling digit counter that independently morphs individual numerical columns with physics-based springs, locale commas, currencies, and compact notation.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "animated-tabs",
+   "name": "Animated Tabs",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/animated-tabs",
+   "description": "A tabbed switcher with physical pill indicator sliding smoothly between active items with content cross-fades.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "avatar-stack",
+   "name": "Avatar Stack",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/avatar-stack",
+   "description": "An interactive, stacked facepile of overlapping avatars that smoothly elevates and scales the hovered avatar to the front with spring physics, revealing the full image and name tooltip.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/badge",
+   "description": "An animated status badge where numbers and strings roll on value change, with live status pulse dot, removable chip actions, and rich tone variants.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "bar-chart",
+   "name": "Bar Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/bar-chart",
+   "description": "A hand-written, dependency-free SVG bar chart with grouped and stacked layouts, morphing bar transitions, interactive legend toggles, and accessible hover and keyboard tooltips.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "batch-gesture-tray",
+   "name": "Batch Gesture Tray",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/batch-gesture-tray",
+   "description": "A touch-ready contextual tray that slides into view upon item selection, presenting bulk actions and real-time count telemetry.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "book-call-button",
+   "name": "Book Call Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/book-call-button",
+   "description": "A premium \"Book a call\" pill with a green expanding capsule. At rest, a 36% accent capsule holds a dotted arrow + label; on hover, the capsule fills the pill, the label slides out, and a phone icon with ringing lines fades in centered.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "bookshelf",
+   "name": "Bookshelf",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/bookshelf",
+   "description": "An interactive 3D bookshelf with animated book covers, keyboard navigation, and expandable reading details.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "branching-submenu",
+   "name": "Branching Submenu",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/branching-submenu",
+   "description": "A spatial submenu that connects parent options to child actions with staged branch motion.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/breadcrumb",
+   "description": "A navigation trail with a gliding hover pill, smooth expansion for collapsed trails with automatic focus transfer, and light/dark theme adaptation.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "butterfly",
+   "name": "Butterfly",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/butterfly",
+   "description": "A split-medium butterfly with fine SVG line-art wings on one side and live frame-rasterized ASCII character wings on the other, driven by a natural flap, glide, and perch flight cycle.",
+   "dependencies": []
+  },
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/button",
+   "description": "A versatile, production-ready button system with 8 visual variants, 4 sizes, loading spinner states, icon slots, and spring tap feedback.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/calendar",
+   "description": "A dependency-free calendar with a selected-day pill that glides from date to date, range support with a live hover preview band, and months that slide in the direction you navigate.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "candlestick-chart",
+   "name": "Candlestick Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/candlestick-chart",
+   "description": "A production-ready financial candlestick chart powered by TradingView lightweight-charts, with an OHLCV crosshair, volume bars, wheel zoom, drag panning, range presets, theme-aware styling, and loading, empty, and error states.",
+   "dependencies": [
+    "lightweight-charts"
+   ]
+  },
+  {
+   "slug": "car-smoke-page-transition",
+   "name": "Car Smoke Page Transition",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/car-smoke-page-transition",
+   "description": "A cinematic page transition where a speeding car crosses the screen, leaving a smoke trail before transitioning to the next page.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "chat",
+   "name": "Chat",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/chat",
+   "description": "A production-grade conversational chat component with thread history sidebar, rich message rendering, status indicators, file attachments, and auto-expanding composer.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "circular-orbit",
+   "name": "Circular Orbit",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/circular-orbit",
+   "description": "A circular gallery of image tiles orbiting around a centered title. All motion runs on a single MotionValue driven by useAnimationFrame, so no React renders per frame.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "code-snippet-deck",
+   "name": "Code Snippet Deck",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/code-snippet-deck",
+   "description": "An interactive multi-runtime developer code snippet deck with runtime switching (cURL, TypeScript, Python, Go, Rust), live dynamic parameter customizations, and line highlighting.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/combobox",
+   "description": "A searchable select where one highlight glides between options as you move (keyboard or mouse), the match underlines as you type, and the check pops in on selection.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "command-menu",
+   "name": "Command Menu",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/command-menu",
+   "description": "A global keyboard-first command palette with fuzzy filtering, category badges, and keyboard arrow controls.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cursor-follower",
+   "name": "Cursor Follower",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/cursor-follower",
+   "description": "A smooth spring-based cursor follower with customizable physics, velocity scaling, and custom child icons or badges.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "data-table",
+   "name": "Data Table",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/data-table",
+   "description": "A sortable, searchable data table with sticky headers, row selection and range selection, animated bulk actions, paging, responsive stacked cards, and ready-made sparkline and delta cells.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "date-picker",
+   "name": "Date Picker",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/date-picker",
+   "description": "A date picker (and date range picker) whose popover pops from the trigger edge with a spring, flips above when there is no room below, lands the selection pill, then closes and hands focus back to the trigger.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "density-lens",
+   "name": "Density Lens",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/density-lens",
+   "description": "An interactive floating lens that tracks pointer movement to reveal high-density data, magnified details, or alternative views.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "dependency-trace",
+   "name": "Dependency Trace",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/dependency-trace",
+   "description": "An interactive SVG node graph that maps and dynamically traces relationship connections with directional bezier curves.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "depth-corridor",
+   "name": "Depth Corridor",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/depth-corridor",
+   "description": "A 3D spatial layer stack with receding perspective depth, progressive focal blurs, and pointer parallax motion.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "directional-tooltip",
+   "name": "DirectionalTooltip",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/directional-tooltip",
+   "description": "A tooltip that appears from the direction it originates \u2014 it starts a small distance outside the trigger in its preferred direction and springs inward, so it feels like it materializes from the trigger.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "donut-chart",
+   "name": "Donut Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/donut-chart",
+   "description": "A hand-written SVG donut and half-ring gauge with animated arcs, a live center readout, hover highlighting, and a legend that filters slices without collapsing the ring.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "dot-field",
+   "name": "Dot Field",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/dot-field",
+   "description": "High-performance lightweight static Canvas dot matrix background with dynamic gradient coloring and responsive density scaling.",
+   "dependencies": []
+  },
+  {
+   "slug": "dot-shader",
+   "name": "Dot Shader",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/dot-shader",
+   "description": "A GPU-accelerated interactive dot matrix background shader with magnetic cursor repulsion, proximity illumination glow, dynamic lens scaling, and ambient wave motion.",
+   "dependencies": []
+  },
+  {
+   "slug": "drag-to-confirm",
+   "name": "Drag to Confirm",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/drag-to-confirm",
+   "description": "A minimalist physical drag-to-confirm slider for high-stakes and destructive actions, equipped with progressive track fill physics, spring snapback resistance, full light/dark theme adaptation, and accessible keyboard controls.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "draw-checkbox",
+   "name": "DrawCheckbox",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/draw-checkbox",
+   "description": "A checkbox whose checkmark draws itself (path length animation) and settles with a tiny overshoot. The box scales from 0.9 -> 1.04 -> 1.0 for a tactile snap feel.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "dynamic-island",
+   "name": "Dynamic Island",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/dynamic-island",
+   "description": "A physical morphing island component that smoothly transitions between a compact indicator, interactive summary, profile card, and social dock with spring physics.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "earnings",
+   "name": "Earnings",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/earnings",
+   "description": "An earnings summary card that counts up the total, plots a scrubable trend line, and breaks income down by source with a hoverable split bar and a 7D / 30D / 12M period switcher. Light and dark themes, fully responsive.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "evil-eye",
+   "name": "Evil Eye",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/evil-eye",
+   "description": "A hanging navy amulet disc with concentric sky-blue and white rings that swings with realistic inertia in response to the pointer, painted as a layered SVG and driven by a single spring pipeline.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "expandable-data-row",
+   "name": "Expandable Data Row",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/expandable-data-row",
+   "description": "A polished table component with fluid accordion row unfolding, revealing deep metadata, audit activity feeds, and quick actions, with automatic card restructuring on mobile viewports.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "expandable-search",
+   "name": "Expandable Search",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/expandable-search",
+   "description": "A compact search pill that smoothly widens on focus with shortcut hint pills and clear button.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "faq",
+   "name": "FAQ",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/faq",
+   "description": "An expandable accordion FAQ component with smooth spring height calculation, single/multi-open modes, category filtering, search, and full ARIA keyboard accessibility.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "floating-action-dock",
+   "name": "Floating Action Dock",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/floating-action-dock",
+   "description": "A floating quick-action toolbar inspired by macOS dock physics with smooth magnification and subtle tooltips.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "focus-mode",
+   "name": "Focus Mode",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/focus-mode",
+   "description": "An atmospheric focus-mode interaction that isolates selected cards or sections by smoothly dimming surrounding distractions with zero layout shift, tactile spring scaling, and Escape key dismissal.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "form",
+   "name": "Form",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/form",
+   "description": "A modular, composable form system with accessible inputs, textareas, custom selects, checkboxes, radio groups, switches, and animated validation messages.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "funnel-chart",
+   "name": "Funnel Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/funnel-chart",
+   "description": "A conversion funnel with per-stage widths, curved drop-off bridges, and a loss chip between every stage. An optional summary line reports overall conversion and the single biggest drop-off, all in hand-written SVG.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "glass-navbar",
+   "name": "Glass Navbar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/glass-navbar",
+   "description": "A modern, responsive glassmorphic navbar with smooth spring navigation pills, mobile menu drawer, and keyboard accessibility.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "glitch-text",
+   "name": "Glitch Text",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/glitch-text",
+   "description": "A multi-modal cybernetic glitch typography component featuring 5 distinct animation variants (RGB split chromatic aberration, cyberpunk clip-slicing, analog VHS tracking loss, matrix rune scramble decode, and electrical voltage surge).",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "glyph-matrix",
+   "name": "Glyph Matrix",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/glyph-matrix",
+   "description": "A high-performance, canvas-driven Matrix digital rain background effect featuring streaming Katakana and numeric glyphs, glowing head highlights, decaying phosphor trails, and interactive cursor disturbances.",
+   "dependencies": []
+  },
+  {
+   "slug": "gooey-menu",
+   "name": "Gooey Menu",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/gooey-menu",
+   "description": "A tactile liquid dropdown menu with organic SVG metaball fusion filter and spring-driven extrusion animation.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "gravity-particle-burst",
+   "name": "Gravity Particle Burst",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/gravity-particle-burst",
+   "description": "A pointer-triggered canvas particle burst with velocity, gravity, friction, and short-lived physical follow-through.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hamburger-menu",
+   "name": "Hamburger Menu",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/hamburger-menu",
+   "description": "An iconic three-line menu toggle that transforms smoothly into a symmetrical close symbol.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "interactive-area-chart",
+   "name": "Interactive Area Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/interactive-area-chart",
+   "description": "A hand-written, dependency-free interactive SVG area chart with interruptible dataset morphing, Catmull-Rom spline resampling, scrubbing tooltip, and keyboard accessibility.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "interactive-timeline",
+   "name": "Interactive Timeline",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/interactive-timeline",
+   "description": "A developer-focused milestone and deployment timeline featuring dynamic progress lines, pulsating status nodes, expandable telemetry cards, and commit hash copy.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "intro-loader",
+   "name": "Intro Loader",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/intro-loader",
+   "description": "An Apple-inspired multilingual welcome splash and intro loader that rapidly cycles localized greetings with fluid blur transitions, progress tracking, and accessible skip controls.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "ios-search-bar",
+   "name": "iOS-style Search Bar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/ios-search-bar",
+   "description": "A minimalist search pill that smoothly expands on focus and reveals quick-clear controls with spring animation.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "liquid-ripple-button",
+   "name": "Liquid Ripple Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/liquid-ripple-button",
+   "description": "A tactile button whose pointer-origin ripple and subtle wave layer make press feedback feel fluid.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "liquid-toggle",
+   "name": "Liquid Toggle",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/liquid-toggle",
+   "description": "A toggle with a liquid/blob-like transition. The internal shape deforms organically as it travels from off to on \u2014 stretching along the travel axis and settling into a natural blob shape rather than simply translating.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "live-line-chart",
+   "name": "Live Line Chart",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/live-line-chart",
+   "description": "A real-time line chart that scrolls right-to-left, with a large current-value readout, a live delta, and a pause control. Hover or touch the chart to freeze the stream and scrub it with a crosshair tooltip.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "loader",
+   "name": "Loader",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/loader",
+   "description": "A minimal, purpose-driven loading indicator with 4 calm, non-anxious motion variants.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "lock-input",
+   "name": "LockInput",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/lock-input",
+   "description": "A text input whose focus state subtly \"locks\" into place \u2014 a focus ring scales in from the center and the border tweens to active, giving the impression that the input snaps closed on itself.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "login",
+   "name": "Login",
+   "category": "Auth",
+   "type": "component",
+   "path": "Components/EasyUI/Auth/login",
+   "description": "A production-ready authentication card built with the EasyUI form system, featuring password show/hide, remember me, validation states, and social logins.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "mac-os-folder-cards",
+   "name": "macOS Folder Cards",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/mac-os-folder-cards",
+   "description": "An authentic porcelain-white macOS Finder folder icon that unrolls interactive cards with fluid Apple spring physics.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "magnetic-button",
+   "name": "Magnetic Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/magnetic-button",
+   "description": "A responsive button with subtle proximity-based physics that pulls towards the cursor on hover and snaps back on departure.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "meteors",
+   "name": "Meteors",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/meteors",
+   "description": "A lightweight, highly aesthetic animated meteor shower effect that streams diagonal glowing celestial light beams across cards, badges, hero containers, and call-to-action sections.",
+   "dependencies": []
+  },
+  {
+   "slug": "metric-hud",
+   "name": "Metric HUD",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/metric-hud",
+   "description": "An interactive developer telemetry card featuring hardware-accelerated SVG sparklines, pointer-scrubbing point inspection, spring-animated time range morphing, and delta indicators.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "model-picker",
+   "name": "Model Picker",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/model-picker",
+   "description": "A searchable AI model selector that adapts from a desktop popover to a mobile bottom sheet.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "money-card",
+   "name": "Money Card",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/money-card",
+   "description": "An interactive financial wallet card featuring animated live balance updates, quick-send contact shortcuts, recent transaction history, and responsive modal sheets for sending, receiving, and viewing activity.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "morphing-blob",
+   "name": "Morphing Blob",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/morphing-blob",
+   "description": "An ambient, accessible SVG blob background that continuously morphs with spring physics and subtly follows the cursor for a fluid, interactive visual effect.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "morphing-button",
+   "name": "Morphing Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/morphing-button",
+   "description": "A layout-stable interactive action button that smoothly transitions between Idle, Loading, Success, and Error states without jarring jumps or dimension shifts.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "morphing-dialog",
+   "name": "Morphing Dialog",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/morphing-dialog",
+   "description": "An expandable card trigger that fluidly morphs into a centered dialog without jarring popup animations.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "morphing-icon",
+   "name": "Morphing Icon",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/morphing-icon",
+   "description": "An animated micro-interaction wrapper that smoothly morphs between two icon states with coordinated rotation, scale, and cross-fade transitions.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "morphing-mega-menu",
+   "name": "Morphing Mega Menu",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/morphing-mega-menu",
+   "description": "A Stripe-inspired mega menu with a single continuous morphing panel that smoothly adapts its size, position, and arrow to any trigger.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "morphing-shape-loader",
+   "name": "Morphing Shape Loader",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/morphing-shape-loader",
+   "description": "A loading indicator that continuously morphs between configurable SVG shapes via real path interpolation. The transition is a genuine geometric morph \u2014 never a fade out / in.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "neon-edge-button",
+   "name": "Neon Edge Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/neon-edge-button",
+   "description": "A button with a restrained light source travelling around the border while the label remains primary.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "nimbu-mirchi",
+   "name": "Nimbu Mirchi",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/nimbu-mirchi",
+   "description": "A hanging lemon-and-green-chilli charm that swings with realistic inertia in response to the pointer, built from layered physical springs rather than a single rigid illustration.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "not-found",
+   "name": "Not Found",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/not-found",
+   "description": "A minimal, production-ready 404 / route error component featuring floating spring-physics proximity displacement on individual glyphs, clear typography hierarchy, and accessible recovery actions.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "notification-bell",
+   "name": "Notification Bell",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/notification-bell",
+   "description": "An interactive notification trigger with animated badge counter, arrival shake feedback, and dropdown panel.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "notification-stack",
+   "name": "Notification Stack",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/notification-stack",
+   "description": "A stacked notification card system with physical spring stacking elevation, swipe-to-dismiss drag, and simulation triggers.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "orbital-loading-ring",
+   "name": "Orbital Loading Ring",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/orbital-loading-ring",
+   "description": "A lightweight loading indicator with layered rings and orbiting particles that communicate active processing.",
+   "dependencies": []
+  },
+  {
+   "slug": "origin-dropdown",
+   "name": "OriginDropdown",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/origin-dropdown",
+   "description": "A dropdown with origin-aware expansion \u2014 the menu materializes from the chosen side with a slight scale and an inward translation, so its perceived origin is the trigger edge closest to the menu.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "otp-input",
+   "name": "OTP Input",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/otp-input",
+   "description": "An accessible one-time-passcode input made of auto-advancing digit boxes, each with a spring-driven pop animation on entry, built with Framer Motion and Tailwind CSS.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "package-box",
+   "name": "Package Box",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/package-box",
+   "description": "A pure CSS 3D cardboard package box featuring interactive tape-splitting physics, flap-folding choreography, and an animated packing slip that rises out and turns to face the viewer.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "particle-delete",
+   "name": "Particle Delete",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/particle-delete",
+   "description": "Premium physics-driven particle dissolution delete animation that rasterizes components into thousands of authentic tiny pixels and disperses them smoothly before state removal.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "payment-receipt-printer",
+   "name": "Payment Receipt Printer",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/payment-receipt-printer",
+   "description": "An animated payment and order receipt printer component for React featuring realistic thermal paper extrusion, chassis micro-vibration, customizable receipt itemization, and replay controls.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "payment-status",
+   "name": "Payment Status",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/payment-status",
+   "description": "A calm, Apple-grade payment confirmation card with animated SVG path checkmark drawing, staged verification lifecycle transitions, receipt inspection, and failure recovery.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "peek-card",
+   "name": "Peek Card",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/peek-card",
+   "description": "An origin-anchored contextual preview popover that emerges directly from target triggers on hover or tap with smart collision edge detection and rich metadata summaries.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "photo-box",
+   "name": "Photo Box",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/photo-box",
+   "description": "Tactile Japanese stationery-inspired photo box featuring frosted glass translucency, sliding paper box mechanics, fanning polaroid prints, and full-bleed image zoom.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "pill-navigation",
+   "name": "Pill Navigation",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/pill-navigation",
+   "description": "A restrained segmented navigation control with shared pill layout morphing and nested submenu dropdown support.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "press-button",
+   "name": "PressButton",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/press-button",
+   "description": "A button that compresses slightly on press and settles with a tiny natural overshoot for a tactile, physical feel.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "pricing",
+   "name": "Pricing",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/pricing",
+   "description": "A minimal two-tier pricing component for EasyUI. Native to the existing design system, fully theme-aware, with a quiet Free tier and a slightly more attractive Pro tier \u2014 without resorting to SaaS marketing tropes.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "product-tour",
+   "name": "Product Tour",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/product-tour",
+   "description": "An interactive product walkthrough with spring-animated spotlight cutout, auto-scrolling targets, responsive bottom-sheet docking, and keyboard navigation.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "profile-card",
+   "name": "Profile Card",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/profile-card",
+   "description": "A premium dark social profile card with a painted blue cover-art panel, action row, and a detail panel with avatar, verified name, bio, follower stats, and outbound website link.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "prompt-input",
+   "name": "Prompt Input",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/prompt-input",
+   "description": "A production-ready AI chat composer with an auto-growing textarea, streaming stop control, attachment chips with drag-and-drop and paste, an accessible model picker, prompt history, and keyboard-first send behavior.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "pull-to-refresh",
+   "name": "Pull to Refresh",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/pull-to-refresh",
+   "description": "A physical pull-to-refresh component and container featuring realistic elastic resistance curves, smooth cubic bezier line chart visualization with interactive point scrubbing, high/low metrics, and seamless light & dark mode compatibility.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "rainbow-button",
+   "name": "Rainbow Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/rainbow-button",
+   "description": "A vibrant button featuring an animated chromatic rainbow gradient border, dynamic 3D surface reflections, and an ambient blurred rainbow underglow.",
+   "dependencies": []
+  },
+  {
+   "slug": "recovery-ledger",
+   "name": "Recovery Ledger",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/recovery-ledger",
+   "description": "An archival audit timeline and state recovery ledger with chronological snapshot markers, diff inspection, and one-click rollback triggers.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "reveal-card",
+   "name": "Reveal Card",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/reveal-card",
+   "description": "A high-definition product card with smooth cursor-driven 3D perspective rotation, dynamic glare, and revealed content.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "rocket-party-popper",
+   "name": "Rocket Party Popper",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/rocket-party-popper",
+   "description": "An interactive black rocket launch that blasts into a colorful party popper confetti shower to reveal celebratory milestones.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "schedule-planner",
+   "name": "Schedule Planner",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/schedule-planner",
+   "description": "A responsive, interactive calendar task scheduler with Day, Week, and Month views, drag-and-drop time blocks, reorderable agenda list, and weekly task overview.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "scroll-progress-nav",
+   "name": "Scroll Progress Navigation",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/scroll-progress-nav",
+   "description": "A floating table-of-contents navigation pill that tracks scroll depth, dynamically morphs between resting and floating states, highlights active sections, and enables smooth scrolling.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "scrollvelocitytext",
+   "name": "Scroll Velocity Text",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/scrollvelocitytext",
+   "description": "A direction-aware kinetic typography component that smoothly expands letter-spacing and scale on downward scroll, and winds back on upward scroll, with zero per-frame React re-renders.",
+   "dependencies": []
+  },
+  {
+   "slug": "selection-basket",
+   "name": "Selection Basket",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/selection-basket",
+   "description": "A floating bulk-action toolbar that smoothly rises from the bottom of the screen when multiple dataset items are selected, supporting batch operations, horizontal scrolling, and clear triggers.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "settle-modal",
+   "name": "SettleModal",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/settle-modal",
+   "description": "A modal whose content has a tiny scale/settle instead of a generic fade. The panel scales 0.94 -> 1.02 -> 1.0 with a small y travel, then the inner content layers its own gentle settle on top.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "sheet",
+   "name": "Sheet",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/sheet",
+   "description": "A draggable sheet / drawer that slides in from any side and can be dragged away to dismiss \u2014 swipe left/right sheets anywhere on touch, top/bottom sheets via the grab handle. Springs back if you let go early.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "shooting-stars",
+   "name": "Shooting Stars",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/shooting-stars",
+   "description": "A high-performance deep-space cosmos background featuring multi-depth twinkling celestial stars, glowing atmospheric nebula clouds, and cinematic shooting stars with luminous head flares, tapered fading trails, ember stardust, and click-to-summon interactivity.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "sidebar",
+   "name": "Sidebar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/sidebar",
+   "description": "A collapsible application sidebar with a hover pill that follows the cursor and a shared-layout active pill that glides between items. Includes nested sections, icon-only mode with tooltips, \u2318B toggle, and a draggable mobile drawer.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "sign-up",
+   "name": "Sign Up",
+   "category": "Auth",
+   "type": "component",
+   "path": "Components/EasyUI/Auth/sign-up",
+   "description": "A comprehensive registration card with live password strength metrics, password confirmation matching, terms validation, and social onboarding.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "skeleton",
+   "name": "Skeleton",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/skeleton",
+   "description": "Placeholder blocks with a subtle light sweep, text/avatar presets, and a SkeletonReveal container that eases real content in with a gentle rise and un-blur.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "slide-pagination",
+   "name": "SlidePagination",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/slide-pagination",
+   "description": "A pagination control where the active indicator slides between pages rather than instantly switching. The active background uses shared layoutId so the indicator visibly travels from one item to the next.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "small-floating-dock",
+   "name": "Small Floating Dock",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/small-floating-dock",
+   "description": "A minimal, gesture-responsive floating dock for quick access to 3-5 primary actions.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "smart-comparison",
+   "name": "Smart Comparison",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/smart-comparison",
+   "description": "An interactive feature matrix and SaaS tier comparison component featuring live difference filtering, collapsible specification categories, search indexing, and mobile card toggle.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "smooth-accordion",
+   "name": "Smooth Accordion",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/smooth-accordion",
+   "description": "An accordion component with physics height transition, rotating chevron indicators, and accessible keyboard toggles.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "sparkles-core",
+   "name": "Sparkles Core",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/sparkles-core",
+   "description": "A high-performance, zero-dependency particle sparkle canvas with multi-shape geometry (circles, radiant diamond stars, cross starlets), organic twinkling, interactive cursor repulsion/attraction, click particle bursts, and fluid SSR safety.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "speed-warp",
+   "name": "Speed Warp",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/speed-warp",
+   "description": "A 3D perspective canvas starfield simulation that projects relativistic light streaks toward the viewer, creating an intense hyperspace or warp drive velocity effect.",
+   "dependencies": []
+  },
+  {
+   "slug": "split-button",
+   "name": "Split Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/split-button",
+   "description": "A primary action fused with a chevron trigger that reveals related actions in a spring-timed dropdown, sharing a single pill silhouette.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "spotlight-card",
+   "name": "Spotlight Card",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/spotlight-card",
+   "description": "A dark elevated surface that illuminates border and inner surfaces dynamically based on mouse pointer coordinates.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "spotlight-search",
+   "name": "Spotlight Search",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/EasyUI/Overlays/spotlight-search",
+   "description": "A global command palette and search overlay triggered by \u2318K featuring real-time fuzzy filtering, moving active highlight springs, kbd shortcuts, and full keyboard navigation.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "spring-select",
+   "name": "SpringSelect",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/spring-select",
+   "description": "A select dropdown whose menu follows the trigger with a tiny spring. The chevron rotates a hair past 180\u00b0 before settling, and the panel slides down with a subtle overshoot.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "stack-unfold-panel",
+   "name": "Stack Unfold Panel",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/stack-unfold-panel",
+   "description": "A vertically stacked card deck that unfolds progressively with spring physics, shifting adjacent panels with zero layout jank.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "stacked-cards",
+   "name": "Stacked Cards",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/stacked-cards",
+   "description": "A responsive, scroll-driven stacking cards component built with Tailwind CSS and Framer Motion. Cards start aligned in a column and stack gracefully on scroll without hijacking page scrolling.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "stat-card",
+   "name": "Stat Card",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/stat-card",
+   "description": "A KPI tile with a count-up headline number, a direction-aware delta pill, and a scrubable sparkline. Pair several with StatGrid for a responsive metrics row that works from phones to wide dashboards.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "stepper",
+   "name": "Stepper",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/EasyUI/Navigation/stepper",
+   "description": "A multi-step progress indicator with line fills, gliding active rings, drawing checkmarks, and direction-aware sliding step panels.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "sticky-pages",
+   "name": "Sticky Pages",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/sticky-pages",
+   "description": "A pure static full-page sticky stacking scroll component where pages slide up and stack cleanly one over another without any tilting or distortion, before releasing smoothly into natural page scrolling.",
+   "dependencies": []
+  },
+  {
+   "slug": "story-card",
+   "name": "Story Cards",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/story-card",
+   "description": "A responsive, accessible story cards carousel for React applications built with Tailwind CSS and Framer Motion.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "stretch-switch",
+   "name": "StretchSwitch",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/EasyUI/Forms/stretch-switch",
+   "description": "A toggle switch whose thumb stretches slightly while dragging or pressing, then snaps naturally to its destination via a snappy spring.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "text-scramble-decoder",
+   "name": "Text Scramble Decoder",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/text-scramble-decoder",
+   "description": "A controlled text reveal that resolves scrambled glyphs into readable copy without changing the text semantics.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "thinking-orb",
+   "name": "Thinking Orb",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/thinking-orb",
+   "description": "Minimalist monochrome spherical particle vortex with orbital physics, pure black-and-white luminous styling, and 9 cognitive state deformations.",
+   "dependencies": []
+  },
+  {
+   "slug": "torque-dial",
+   "name": "Torque Dial",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/torque-dial",
+   "description": "A rotational control dial with realistic physical angular momentum, velocity tracking, and exponential friction deceleration.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "traffic-card",
+   "name": "Traffic Card",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/traffic-card",
+   "description": "A compact traffic block with a count-up visit total, a Day / Week switcher, and a stacked column chart where every channel is its own rounded capsule. Built with hand-written SVG, light and dark themes, and full keyboard support.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "typewriter-button",
+   "name": "Typewriter Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/EasyUI/Buttons/typewriter-button",
+   "description": "An interactive button that reveals its label character-by-character with optional synthesized mechanical audio feedback.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "undo-toast",
+   "name": "Undo Toast",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/undo-toast",
+   "description": "An advanced undo notification toast featuring an interactive progress countdown, pause-on-hover mechanics, action reversal animation, and versatile position anchoring.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "unfold-accordion",
+   "name": "UnfoldAccordion",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/unfold-accordion",
+   "description": "An accordion whose content unfolds with the chevron and spacing moving together. The chevron rotates 180\u00b0 while the content height expands and the inner content slides up to close the gap, producing a single, fluid motion.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "velocity-toast",
+   "name": "VelocityToast",
+   "category": "Feedback",
+   "type": "component",
+   "path": "Components/EasyUI/Feedback/velocity-toast",
+   "description": "A toast that enters with velocity and settles, with a progress indicator that responds naturally \u2014 pauses on hover, resumes with no jump, and eases slightly in the final 10% so dismissal feels intentional.",
+   "dependencies": [
+    "framer-motion",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "wallet-balance",
+   "name": "Wallet Balance",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/wallet-balance",
+   "description": "An interactive wallet balance component where branded cards tuck neatly into an embossed leather pouch with spring physics. Tap the eye button to reveal or mask balances with smooth blur-crossfade transitions.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "wallet-card",
+   "name": "Wallet Card",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/wallet-card",
+   "description": "A premium dark wallet card with a blue radial-gradient surface, live balance display, iOS-style toggle, and a primary action button. The card surface responds to the pointer with a soft cyan shine driven entirely by MotionValues.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  },
+  {
+   "slug": "wave-transition",
+   "name": "Wave Transition",
+   "category": "Motion",
+   "type": "component",
+   "path": "Components/EasyUI/Motion/wave-transition",
+   "description": "A source-aware view transition with a soft rainbow light wave, refracted color, and theme-friendly edge glow.",
+   "dependencies": [
+    "framer-motion"
+   ]
+  }
+ ]
+}
