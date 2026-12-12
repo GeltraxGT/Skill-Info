@@ -1,0 +1,298 @@
+{
+ "slug": "roundo",
+ "name": "Roundo",
+ "category": "Sans",
+ "version": "2.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Indian Type Foundry"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "App",
+  "Websites",
+  "Headline",
+  "Editorial"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 200.0,
+   "range_right": 700.0,
+   "range_default": 650.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/QEQFPRBWHITXVW7AGDPA3WHMKIG2FSOC/5GNOJ4773AHJ6NTX4G662T444WRDFATF/AHDZLCWILESAAPRL7S5733QTBJ2D7BVT"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JY4DJWCEHXY6MXYF3MOU5QVUFK7CGNB3/QMWRC3WIRYKRCJLWBVQJYKESG4K6MHM3/2JKPBTPPWLIQMC3QAQH2B7WFRKRHJZAX"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/U2WCOTLND2HQV2ULWYIDRI2M6NL36ENE/E3D5WEVXPGTWYSMZ4PPC2QQJ6PWPBAB6/TKDKVV533PJFHTPALHLWYWKVIT6IG6AD"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/EA637L4BIXB6O4MML2VOERWRQRJTV5JG/5WN5KIABABGBSH6P6F4H6MI4TYM5DSR3/F3PKOKZGKRKQJ4TVZHC35VVZNVO6G5U6"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/5X6EXGMDFEMG55FJQNEB43YX6JZ4F2M6/OLCOJ2EA5TYY45PFJRIHCTSERNKWJ44F/A5Y3H4CLF6CEJ4Q7GRBFAXPQ7TLYAONM"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FE6LFMIMV2EZQMC5ONCXSAK5QYWEOHP4/SDYEVNAIXEHBYASCAGCXKYAUD3B5IK6S/V4PHQ63ODHAFH7T7R7RJRLEOHETBHSLX"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/Q27SHUILAI67FICNJF2CYV5TY5DNQNJ3/43ZQHOC6QBKEJW3PNBS6TWWZIQGW27JN/WA7OX75GZRWOZCVPMRPD4RIBFFTMCHCK"
+  }
+ ],
+ "description": "<div>Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=roundo@1,200,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/roundo",
+ "page_url": "https://www.fontshare.com/fonts/roundo",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/roundo/",
+ "zip_size": 741842,
+ "formats": {
+  "css": 1,
+  "eot": 7,
+  "md": 1,
+  "otf": 6,
+  "ttf": 8,
+  "txt": 1,
+  "woff": 7,
+  "woff2": 7
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Roundo-Variable.ttf",
+   "size": 79884,
+   "sha256": "1c3fe8f5353baac9ab4460bd2de102a9b9e5a1440dcb51ea96c46b1863f15373"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-Bold.otf",
+   "size": 23220,
+   "sha256": "ba38fa6f1db31fe26a93c520977f2464cb6d4c0639a371027cbd2e8f8f7b2167"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-SemiBold.otf",
+   "size": 24820,
+   "sha256": "04802971c295b417a61ec8d176fa0c6f2a2234a21d1d25383fa6c8ed3e7f1151"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-Medium.otf",
+   "size": 24984,
+   "sha256": "e3757a174b7f8209aac9349b3567de9173b59fc6abc061f5d2dc5e5ab4fdbb1d"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-Regular.otf",
+   "size": 24480,
+   "sha256": "da6f6834f69ed7b147707c23f619d2596935e690cc7c83611253290fb2604ef3"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-Light.otf",
+   "size": 24468,
+   "sha256": "18d85f736359d05a30c26e9a4ec647094a7bd0213d514a4a6f36fe31a6330a02"
+  },
+  {
+   "path": "Fonts/OTF/Roundo-ExtraLight.otf",
+   "size": 22592,
+   "sha256": "979682f488475bafb513bad5fa7255ea06a3b46729f44bb23c7d1d6ff84aba28"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Variable.eot",
+   "size": 80100,
+   "sha256": "9c212e9405e2d79e96ecce9401b9f0799c17779eb3b66153108ede0454c93d5b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Variable.woff2",
+   "size": 28676,
+   "sha256": "74481965a428478803e36f6aaf21d163c36c5c8fc2cb27029dfbf1f9fb6f5a65"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Variable.woff",
+   "size": 20604,
+   "sha256": "35682a4a3b3c7efe3c9b263ce7ecf999bbbcde134b1beddf5de1b2e480bb09c1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Variable.ttf",
+   "size": 79884,
+   "sha256": "1c3fe8f5353baac9ab4460bd2de102a9b9e5a1440dcb51ea96c46b1863f15373"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Bold.eot",
+   "size": 23388,
+   "sha256": "26e30408d6f228917496a179e0e2bfcc60c30a18ad1fd5f371d83a71c20e10bf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Bold.woff2",
+   "size": 14976,
+   "sha256": "900c7b8b2b7dd4b06339ca998c09b30e64444961d5f4cd6b2f4a53a32895b551"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Bold.woff",
+   "size": 17356,
+   "sha256": "b6decf49b36278dbff7cd848cc970d14219a18ca3a05967ef7d0c9506be413f7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Bold.ttf",
+   "size": 40432,
+   "sha256": "57afefbf0c42700cc918648f6efd22390f4a3123d37d1a1a22a1d139671fab23"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-SemiBold.eot",
+   "size": 25020,
+   "sha256": "cf821a3f2dd3c801217b8e195f7e6808f3926a9fd83a52435098661eeee5e77e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-SemiBold.woff2",
+   "size": 16288,
+   "sha256": "90cb1c76f0168b56faae81a5170f51c1a6b10108e09c5ea7063a64b95b88da6f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-SemiBold.woff",
+   "size": 18752,
+   "sha256": "19fc9e7f05f6d1faf7e2d82d383270efc06a5948011699bd7ffac854d38fb550"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-SemiBold.ttf",
+   "size": 40732,
+   "sha256": "6f06862e9c8a4b0ec6ce77f41d2fdad6a7effb01cfa1afa0675a905f494a5861"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Medium.eot",
+   "size": 25176,
+   "sha256": "887b3be9a90e02e0776a936d260b9f7c9f2db8a9eeefef5cbf2e0e94a5f738af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Medium.woff2",
+   "size": 16492,
+   "sha256": "25fd6c0278825e99847878c3f9c058ce2940d461b72c396bccf1296942a3ca6a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Medium.woff",
+   "size": 18848,
+   "sha256": "0ffccc785c6492b746271c68652cc660fe4f8c2aff33f60176ac1828cc8bd304"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Medium.ttf",
+   "size": 40996,
+   "sha256": "1188b35166aa7ed3039dffd8f5d9d26cfef0a753daee67480ac42c63e1d32030"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Regular.eot",
+   "size": 24660,
+   "sha256": "883cc6aa86a3a69a1b9f6ec349abae3cdbcfcd6a7a4677f9e389c51e6dde4d57"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Regular.woff2",
+   "size": 16320,
+   "sha256": "3f3b135d114bc40c313bfc4f806e11ce26d86d5aa1308951abd01112ca7965de"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Regular.woff",
+   "size": 18744,
+   "sha256": "c8a923f6fbc9d1b8f6b079523083c4b8ad255ccfb00d2dc22c76e62b2d1a9d2b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Regular.ttf",
+   "size": 41092,
+   "sha256": "c130673106bafd33d08ab1b218d0193af41c94471f622a4fabdfbdb880d7b973"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Light.eot",
+   "size": 24656,
+   "sha256": "aaa5d0cdae9b3c96760c53c07dcbe96a8620fb44af21d4fee741d88deb4ce691"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Light.woff2",
+   "size": 16300,
+   "sha256": "65bf554b01221257bd4b9041fac2a4e9c0c89ffb261929c7b765acafebafeecc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Light.woff",
+   "size": 18608,
+   "sha256": "9d942978d6e5b6f0d85a0d27b7c7fa16cbf98d18de976deb7811185974a7283a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-Light.ttf",
+   "size": 41244,
+   "sha256": "0fa3389c38055f99f62e606946cced8e4cffe00ccdd359ce06b1af1d69f72c76"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-ExtraLight.eot",
+   "size": 22800,
+   "sha256": "ae4283d1796cf4d8d80326e89853e093a2dbbbfe85f118964a0be3213ce28467"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-ExtraLight.woff2",
+   "size": 14768,
+   "sha256": "82852bf89f96855257db20d2e288456f73237881324a70da41f65451e91d855b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-ExtraLight.woff",
+   "size": 17088,
+   "sha256": "13670259535c62ddce494d3313ee61f26676fab42e59f2a3131d14b4b644dc99"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Roundo-ExtraLight.ttf",
+   "size": 41172,
+   "sha256": "9c721fccec6860690dde314a2989d659c8e9d1ddf434252fecbb90a09a2d817a"
+  },
+  {
+   "path": "Fonts/WEB/css/roundo.css",
+   "size": 2531,
+   "sha256": "3db77206d9e1cc9bde35ae3ebe247350c5db57c2ba7be5db2ba41cc7efa92421"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 811,
+   "sha256": "d9257600932da15b72b5e91a5b8d33f3392a513dd30f0572060c834eee1bd413"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4208,
+   "sha256": "2d956ec546e8726ad541ca01dca5ec22f2eb1c1fca4b1c0395c4eefd8993b47b"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/roundo/"
+}

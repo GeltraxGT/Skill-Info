@@ -1,0 +1,596 @@
+{
+ "slug": "red-hat-display",
+ "name": "Red Hat Display",
+ "category": "Sans",
+ "version": "1.01",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "MCKL",
+  "Jeremy Mickel"
+ ],
+ "publisher": null,
+ "tags": [
+  "Magazines",
+  "Banners",
+  "Corporate",
+  "Websites"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 900.0,
+   "range_default": 780.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WKZYESYLAOZV7QJXYH53EY2U224QZMO3/DV6Z3MFLSFIU6P4RS3MAMTW22SBWNN2H/SFBDRAIT3XPOS56HPLP7ONJZJVLSVEIE"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/27D7VKRPCV4MQZ3F75NE5U45SBWXQZYY/7DX53TSQRJALQNURKMWO372OHBTZA772/POQKOSIIZJ6272FHVI4GWLPLJSZHLA35"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/E52PJYVTUVBJ4GPMC3ESVCHLHEZ27YKB/NFMP7Q5STQUP55VX2D3PLPQGFPMHPMT6/DKDC2XHYR66B5ZTKT2XG7XDSMKXEZIVO"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KAOHM5FYDFNDWM667MFZTHEVCIWKPYK5/RCUSZLFDGRO37473HVSWFNLL7BDIIWW2/RIJ465I6NGBQP333S3OMRIXXR7KFDUVJ"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HGWRZTHLV7DR7QFLIJMAF7MPVMPMZDTO/UUISMBAQX4GNE4PCMY2YDAZ4UUZ2U2TS/SNRYPPDTYQZU5ZGAP2IPWB6EKK4MW7FZ"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HGVV2J5HN6FJIZWRZE5NDBODCNWOZPKB/2QWGMNZDL43HDTOU5DACUSNMY3DGNBGS/KGYP2SIVMRKAY5WTGPQ4YYD7LW2WQLRJ"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WDQIEWCFLN6EMYQOS5KYW4367I2WBYD3/DUIROOVG2NP7SN523URKVY2XPJTPXDD3/OVH4LNHLST7KQG4JHAKO4QQRUL7CTSCU"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GGFKU6W27ZFOSCSFV6H5BBUN2YMR4CPQ/3FROSAREH4S722PHS6EQ5NRUUNVPPGBQ/T4HYXMTBX2HW7JHOSUN3DMGG7IDYZCI6"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MH5EUMJLFHOACOC5EPWMZKGKE6C676DA/B6XSSNJX2SESKDWPNWH4WCP2CJSK4NIU/YV7HPRET3QHJIMR56F6TM2MVPYSI4S5Z"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/KUHOMH73MLFBXZQ3N2ZCGC3ZH7XGWCIX/7SW7IZX5FCQZG5HMCPGJPIJ24YS7Q5F4/U2CA4BMSDJ4IIU4MAMTSLCQGD6FFJBJU"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/MMZ5CNXXF3OOGYXW6Y2BEPS66Z5J7O4T/RQMGAQTCFJNFSDVT6TZ7TETC6WEXAEF3/MYQLOUO4VZXDACA33B2ZYRT63XOGKINZ"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/BK3SSWJRSZIP3IF47O5U5OKGO4G4UEHQ/DRK5PW4U7DZWIHHWGEVMXGC5WOWJUEHD/E244YIROHJLOOOVQTULF46L26Q3PGGVG"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZSCEK7S4VBCWIURNDFQ4JMFGVSANTY3E/NU7JB62SOLQOUPO3QU2C52CLGXBBG2WE/EHWSSXP2VWBWZLNGMJRPPQDBKQGP7BTU"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/4VUBSLP5CMLQC42AM3WNHRQQAFQWGDBC/5ZMRIDJPO46EN3G4KCFXIMS6MSBFFBJB/BVPEXTD2C3ADGOOREOJ4HI32Q4GGUVQX"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/NFPFQM42FVUFGDBDPO6ZIVUCKOWCFAW4/GECSITZOKLEXZOL3FFSWGXE7YIIGDOA4/BVKASQ6Z3WBHIIKNAJZJLKRYSR272UVY"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/ORKITEL3FEC7CUJTRXFATSBPMJRQY7DF/AZI4YNOVJXZZDIB5G2I5VXYZC55RP5RN/NYHMCYRAIMPLMKWND4K7BRJ7M7P2IM4J"
+  }
+ ],
+ "description": "<div>The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=red-hat-display@1,2,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/red-hat-display",
+ "page_url": "https://www.fontshare.com/fonts/red-hat-display",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/red-hat-display/",
+ "zip_size": 2486899,
+ "formats": {
+  "css": 1,
+  "eot": 16,
+  "md": 1,
+  "otf": 14,
+  "ttf": 18,
+  "txt": 1,
+  "woff": 16,
+  "woff2": 16
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/RedHatDisplay-VariableItalic.ttf",
+   "size": 137756,
+   "sha256": "cf82677cfac0ddcd7eed4cab3d2e4804b126fc2b80eb91f5dbcb19338b77ad44"
+  },
+  {
+   "path": "Fonts/TTF/RedHatDisplay-Variable.ttf",
+   "size": 134960,
+   "sha256": "9b29fca39f74cc209f5f1fa245863317734001bd859a559494238b025b78001c"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-BlackItalic.otf",
+   "size": 39536,
+   "sha256": "c35f1c0f251fb367efe51f519089224d4fb3b72a55907dc26c40aa51a6e41e8c"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Black.otf",
+   "size": 39548,
+   "sha256": "3fb2d42bf3a977b1bc779bacd2071de3c0ff8fabef0f17d06021578543f8bd6b"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-ExtraBoldItalic.otf",
+   "size": 43204,
+   "sha256": "d0b9067506753d0fe47fac87b2a57eb8f52cc91513780eb609e109f07d9dfb66"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-ExtraBold.otf",
+   "size": 42112,
+   "sha256": "01c52a267dc47cb1825b03660b2c12f9f31fb132f308a1e921a104728910efce"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-BoldItalic.otf",
+   "size": 42800,
+   "sha256": "d1e741bb64b90a71622f7f945ac111d876b8304e9eca38b981f0f7db5b78b631"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Bold.otf",
+   "size": 41816,
+   "sha256": "244b242465298b4db2a9cbf7fc323c0ce9054e6c72d9d426abb80aeade82d9c4"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-SemiBoldItalic.otf",
+   "size": 43092,
+   "sha256": "9216cfd07eda55907d65177db9c46447cc2c434af54fc377de7e0254a3338166"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-SemiBold.otf",
+   "size": 41540,
+   "sha256": "35cde23066a3ae98a20874290d9893856f7b7492ec722f8a7c9107a089b831f7"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-MediumItalic.otf",
+   "size": 42676,
+   "sha256": "72668fb5fa8e95046126dac7b5626b530918e166e407c574490757a8cecc1faa"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Medium.otf",
+   "size": 41632,
+   "sha256": "57cf18d08dc6933a540dac4a8d7b8badcff174a73853be3f487a07c0d6497e87"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Italic.otf",
+   "size": 40468,
+   "sha256": "852eb41f9f4d7e6ea1b596f8a9878dd2a040309eff036da3a7b5d005b78ea949"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Regular.otf",
+   "size": 38692,
+   "sha256": "0f158d7b8799c94a5d35219fee464469b16787e9c7de9a0c4b13d77215c09baf"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-LightItalic.otf",
+   "size": 39496,
+   "sha256": "e7a951645e049701e37f812c29f866a61fb86bd83d76f1e2cb03a5e521297621"
+  },
+  {
+   "path": "Fonts/OTF/RedHatDisplay-Light.otf",
+   "size": 38184,
+   "sha256": "81f6f742c370238aab1556affb86b28fba018886ca1e7f7dae1d54cd42ab101a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-VariableItalic.eot",
+   "size": 138004,
+   "sha256": "b17d5ec04631d04e0a433e8e8e708cc44d5038dc7a0994c1f14374fc58eb8546"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-VariableItalic.woff2",
+   "size": 48404,
+   "sha256": "48f7b562b358141f2d2b689c4b731c00eeb818ab12b29d03df277903ffd4ae98"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-VariableItalic.woff",
+   "size": 31528,
+   "sha256": "371f942a650f7d850c80eebf13c4da7fdccda95105e7e3b94c7a6b221024a58b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-VariableItalic.ttf",
+   "size": 137756,
+   "sha256": "cf82677cfac0ddcd7eed4cab3d2e4804b126fc2b80eb91f5dbcb19338b77ad44"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Variable.eot",
+   "size": 135212,
+   "sha256": "846d138e83080f7d8385eca973bd129824a2ce2c2406fa4bc4fca17e154cf8b9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Variable.woff2",
+   "size": 46656,
+   "sha256": "7355b16c9f0cc29f3b90be45723c0b0ec4506ee581753b9a8187d1b45b2fd9e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Variable.woff",
+   "size": 30448,
+   "sha256": "46f5a5a70f28a197c7d14d401b9704949cb999caa6ca510a9aedd1d3451808c2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Variable.ttf",
+   "size": 134960,
+   "sha256": "9b29fca39f74cc209f5f1fa245863317734001bd859a559494238b025b78001c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BlackItalic.eot",
+   "size": 39772,
+   "sha256": "2afa9c87d3cc5e18058a0a4d7e20188f7f13e2f7c7ded3947b29e973af0c9a52"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BlackItalic.woff2",
+   "size": 21088,
+   "sha256": "7a26e4f1b385e8beb05c54897dfbc2c8b3ccc99214c483ee0fa2f9153eb8efd5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BlackItalic.woff",
+   "size": 25896,
+   "sha256": "759bc06e2fab79aff941188e45da8729dd7fb968b604725799362a410f5f25b9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BlackItalic.ttf",
+   "size": 62016,
+   "sha256": "2489ea29032db79eaef71b09a93dcbbf76e44f3b02dc76a0cbe0add368eb6404"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Black.eot",
+   "size": 39772,
+   "sha256": "22ae03fb256c35c624754c1fcbee15bd90348aff8fa0233d9d00a120f9c7b2da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Black.woff2",
+   "size": 20492,
+   "sha256": "3790e4d4b7c7b915c3fb28c816a8b06c16bd01ec0f94e5bab217d3f741647467"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Black.woff",
+   "size": 25484,
+   "sha256": "6c119e342a12984e4484a663cfa995934c899d6f8d05445d61e06a07a4f01f94"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Black.ttf",
+   "size": 59728,
+   "sha256": "343882ae5f2504d1c22aa42dce4a4816582d33d3b5a754bcfbe10b9c156b60c0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBoldItalic.eot",
+   "size": 43456,
+   "sha256": "f75f06f0c60fa2cd571b5d8685d777fbb6e785992bcf60b9f4b9828f4786a465"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBoldItalic.woff2",
+   "size": 23792,
+   "sha256": "404ae0f391f3221c5a63f757b21b0929c6b4589f00796aab3ea0a1faea7d9971"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBoldItalic.woff",
+   "size": 28964,
+   "sha256": "14e3d512c713d01d4f3576581519efbbdfd4486c1db753b989a400c86bc9f9c8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBoldItalic.ttf",
+   "size": 63348,
+   "sha256": "643f3ce1ce7c2cbdce33d80097bfcf9de0dc60d3a2b260706f1070b8e2b0f90e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBold.eot",
+   "size": 42352,
+   "sha256": "667973339155dee4c782e1e68182aee0f42150240622a393839442fcd648d7f6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBold.woff2",
+   "size": 22908,
+   "sha256": "c258c7f512a52c1f0edce45e048b6f7af41846071ae8113198bc7a2fb11d4159"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBold.woff",
+   "size": 27884,
+   "sha256": "c96b54b81e5e6332b4cba22c189c38aa4eef6954e408841941fe5bd014484ee9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-ExtraBold.ttf",
+   "size": 60664,
+   "sha256": "47b3c92aecad852798ff9df8f0d7aa87bd4ab013c619a646ef4d126f16091207"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BoldItalic.eot",
+   "size": 43032,
+   "sha256": "aa6c183001d3f204c1f9ba2bfd0d50758ef28311693b7ec175816d0bd40d8b01"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BoldItalic.woff2",
+   "size": 23852,
+   "sha256": "70cee06e7b7907e3293580eb3baa7321cb24802f4fd36815acef75fa8a506e5d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BoldItalic.woff",
+   "size": 28684,
+   "sha256": "af86d9202223c3186bafd1d82c9355a68dcab8d706e13113ca9c485db2fec4da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-BoldItalic.ttf",
+   "size": 63220,
+   "sha256": "51d6b03ca8bc652c7134fbffc990b8ee9ee16ce73a1c16ac3804e7194ce0d672"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Bold.eot",
+   "size": 42020,
+   "sha256": "5ad4a0d2b961842010cdee841f8378230793cbc8ca64f2e669f60511a3d303e9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Bold.woff2",
+   "size": 22616,
+   "sha256": "99ce6169dda15a40da6fcac6efb1936e3dc356b32faf8dbb2921ca44f461df8a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Bold.woff",
+   "size": 27688,
+   "sha256": "3790b7199e053d34aa08c6816b810f6e9e5ce0187f496a09b175089583823e7a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Bold.ttf",
+   "size": 60524,
+   "sha256": "169ddb56d4a6ff22365605968ee9430b0579642f229be205aa2d7261e21adb3a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBoldItalic.eot",
+   "size": 43340,
+   "sha256": "8383b5a52f10b872a039542b31f0a567566a5450fde3277cfbd93dc4776d4f00"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBoldItalic.woff2",
+   "size": 23704,
+   "sha256": "3e386492778e4cf502b316fe72bc0730f1e4157f6dd16572d2d94f55c90ba658"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBoldItalic.woff",
+   "size": 28780,
+   "sha256": "4249d00e3cb36bc6a0fd10766e7f05f540d7d02e99779eb4ada59273942845c8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBoldItalic.ttf",
+   "size": 63552,
+   "sha256": "21b930a2665416e618467f52a21521802b6863400daec293de04110274afe8c8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBold.eot",
+   "size": 41776,
+   "sha256": "f15b5dc661d50fe1dbb9039b8add758721028d6de88f7a61a7a56ee6e4785df2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBold.woff2",
+   "size": 22624,
+   "sha256": "4be1086478b5d3a6ee39758afa7fda8984101cd133a4578374275e9343d0d48d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBold.woff",
+   "size": 27724,
+   "sha256": "52cde7d35d6b9f1d934fe0b59c193bebf8a862258f8b7149a212767d36881ba2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-SemiBold.ttf",
+   "size": 60876,
+   "sha256": "4339a98b7865544995db54d17542ea3baf811d0fa4f5e6fa0fbc20f3963605ce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-MediumItalic.eot",
+   "size": 42916,
+   "sha256": "a5069b02fa1cc811eeb800030cb809f1621f32d452e090ba18596517ad15ccf4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-MediumItalic.woff2",
+   "size": 23572,
+   "sha256": "8673a7e081651b91fdf5044d8a39a81b17342a1e46d49bb8534053fd5c7f9c78"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-MediumItalic.woff",
+   "size": 28592,
+   "sha256": "a8e594f9ac4fa0b23899ae3c4863bcb622283e205b2ebb3c8b3145e489a007aa"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-MediumItalic.ttf",
+   "size": 63524,
+   "sha256": "6c8078112a515b180bed30f1ae2b6c54b27c13681800a0430e3d77582a495785"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Medium.eot",
+   "size": 41860,
+   "sha256": "407b3fbf16540ca138f62b8af26a7703734aeffb08c857aece00390a15c1dac9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Medium.woff2",
+   "size": 22788,
+   "sha256": "db5d44e603b94201b31c67a4e50d9a9fe965a998034adbd58eb8fe4110ffe502"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Medium.woff",
+   "size": 27812,
+   "sha256": "19094209488bcd503d972df8e4aeafffad71ff616eacf129a4002bac35920399"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Medium.ttf",
+   "size": 61072,
+   "sha256": "8903ad0f4863d5ee5fbdd54fa84e95b959c8aef64f65d292287bffeb3c721972"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Italic.eot",
+   "size": 40680,
+   "sha256": "66aee441d125fd0fb4a1c81cbeb96e3baf00e2602b3b69d9049e64d8b6a62df7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Italic.woff2",
+   "size": 21476,
+   "sha256": "3999b7a18ccfeab1a40fdda12d810dbc64128322430b6071b9d18ea9a48fe361"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Italic.woff",
+   "size": 26360,
+   "sha256": "55054c4aa400ab840d0e71a769afb7923598f90ac22651bbfeb9b4bad22d787d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Italic.ttf",
+   "size": 62744,
+   "sha256": "55847b2cbd5c78877488c40ed773952db1628d05f1a7a12126bea001af82185f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Regular.eot",
+   "size": 38908,
+   "sha256": "094f310916b82e92d5a2f1fcb252bfe282522dcb4c847da38c2ac3cc349486da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Regular.woff2",
+   "size": 20864,
+   "sha256": "8a18fba0370e5831324d2fbe816efe860aa64dfbb913470a373deb14dbd252a3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Regular.woff",
+   "size": 25452,
+   "sha256": "9b3dd8c0e2c0928b1bf8a068c7a0d5b743dd0fbae2d58358af496463a41194f7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Regular.ttf",
+   "size": 59924,
+   "sha256": "f81914c6c7eb6a53e42a5aed363c0612b8b0f8f2d628f352fba48cdde0612241"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-LightItalic.eot",
+   "size": 39732,
+   "sha256": "52d020c9c592b792fceb58d98c6072fcc224f2ea7e0ba5d359086e9ee63a8550"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-LightItalic.woff2",
+   "size": 21232,
+   "sha256": "896d5932b17f7bd7aa0ebfcd89ba6256def8848a6474f0e1fe558edb705068b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-LightItalic.woff",
+   "size": 25776,
+   "sha256": "ef8744a1eaa011a156b021f72b57000682d97a8a0b588342da7d5f5fe75946d3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-LightItalic.ttf",
+   "size": 62640,
+   "sha256": "71544f79486b6e9b4ccd97856ccb1998eefd614a43913b90808f2ab872bbb8a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Light.eot",
+   "size": 38408,
+   "sha256": "57d82874e78030d1dad51600436fd9529264c515735fb60031248c37941cead8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Light.woff2",
+   "size": 20388,
+   "sha256": "ca74545a8ba7991fcf9e243bee8225d640116d30d4398fa4d692917edde01ad8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Light.woff",
+   "size": 25152,
+   "sha256": "4ff691234e0b1227191ce0747b6d7eff21ca59e014c90f401bbb5b7d0fe21bb4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/RedHatDisplay-Light.ttf",
+   "size": 59696,
+   "sha256": "41bbd109c6ed610c119767b564dd15f6e8e2628de024f62503b06132277b1bf3"
+  },
+  {
+   "path": "Fonts/WEB/css/red-hat-display.css",
+   "size": 6312,
+   "sha256": "32ad26c1b57de9136f96fbf73d314362163ac190bc3d06a89c7a34d72f9f0461"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1263,
+   "sha256": "664bf41b161b5d94b18598a388a9a7678f23c752a6beb6c692cd1df9a528b25f"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4215,
+   "sha256": "c38f2abd3ae83624d38e83dd7554943b1800f5b1ec0d4c25f4f9ae3cd3362134"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/red-hat-display/"
+}
