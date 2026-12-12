@@ -8823,7 +8823,7 @@ React components and blocks from [Velora UI](https://velora.colorlib.com) by Col
 
 ## Components: React Bits (424 items)
 
-Index of [React Bits](https://reactbits.dev) components. **Source is not copied here**: React Bits is MIT + Commons Clause, which forbids redistributing the components themselves in a bundle. Each folder holds metadata, variants, dependencies and the install command instead; fetch the code from the registry with the `@react-bits` shadcn registry config shown in `Components/React-Bits/README.md`. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/React-Bits/README.md`. Manifest: `docs/components-react-bits.json`. Refresh with `python3 scripts/pull-react-bits.py`.
+Index of [React Bits](https://reactbits.dev) components. **Source is not copied here**: React Bits is MIT + Commons Clause, which forbids redistributing the components themselves in a bundle. Each folder holds metadata, variants, dependencies and the install command instead; fetch the code from the registry with the `@react-bits` shadcn registry config shown in `Components/React-Bits/README.md`. A private local-only source mirror (all 424, TS-TW/TS variants) lives outside this repo at `~/workspace/React-Bits-Local/` (`pull-local.py` refreshes it) — never publish it. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/React-Bits/README.md`. Manifest: `docs/components-react-bits.json`. Refresh with `python3 scripts/pull-react-bits.py`.
 
 | Category | Items |
 |---|---:|
