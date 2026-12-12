@@ -1,0 +1,37 @@
+{
+ "slug": "alert",
+ "name": "Alert",
+ "category": "Feedback",
+ "description": "A callout for displaying important information.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Alert",
+  "AlertTitle",
+  "AlertDescription",
+  "AlertAction"
+ ],
+ "files": [
+  "alert.tsx"
+ ],
+ "examples": [
+  "p-alert-1.tsx",
+  "p-alert-2.tsx",
+  "p-alert-3.tsx",
+  "p-alert-4.tsx",
+  "p-alert-5.tsx",
+  "p-alert-6.tsx",
+  "p-alert-7.tsx"
+ ],
+ "examples_count": 7,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/alert.tsx",
+ "source_path": "packages/ui/src/components/alert.tsx",
+ "install_command": "npx shadcn@latest add @coss/alert",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

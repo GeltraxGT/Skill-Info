@@ -1,0 +1,33 @@
+{
+ "slug": "chat-reply-preview",
+ "name": "Chat Reply Preview",
+ "category": "Chat",
+ "description": "Chat Reply Preview \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [
+  "lucide-react",
+  "motion"
+ ],
+ "internal_imports": [
+  "./chat-message-bubble",
+  "@coss/ui/components/button",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/components/tooltip",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatReplyTarget",
+  "ChatReplyPreviewProps",
+  "ChatReplyPreview"
+ ],
+ "files": [
+  "chat-reply-preview.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reply-preview.tsx",
+ "source_path": "packages/ui/src/chat/chat-reply-preview.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

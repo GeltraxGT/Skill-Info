@@ -1,0 +1,27 @@
+{
+ "slug": "kbd",
+ "name": "Kbd",
+ "category": "Data Display",
+ "description": "A component for displaying keyboard keys and shortcuts.",
+ "dependencies": [],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Kbd",
+  "KbdGroup"
+ ],
+ "files": [
+  "kbd.tsx"
+ ],
+ "examples": [
+  "p-kbd-1.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/kbd.tsx",
+ "source_path": "packages/ui/src/components/kbd.tsx",
+ "install_command": "npx shadcn@latest add @coss/kbd",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

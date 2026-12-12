@@ -1,0 +1,49 @@
+{
+ "slug": "toast",
+ "name": "Toast",
+ "category": "Feedback",
+ "description": "A temporary notification that appears on screen to inform users.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/button",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "toastManager",
+  "anchoredToastManager",
+  "ToastPosition",
+  "ToastProviderProps",
+  "ToastProvider",
+  "AnchoredToastProviderProps",
+  "AnchoredToastProvider",
+  "ToastPrimitive"
+ ],
+ "files": [
+  "toast.tsx"
+ ],
+ "examples": [
+  "p-toast-1.tsx",
+  "p-toast-10.tsx",
+  "p-toast-11.tsx",
+  "p-toast-12.tsx",
+  "p-toast-13.tsx",
+  "p-toast-2.tsx",
+  "p-toast-3.tsx",
+  "p-toast-4.tsx",
+  "p-toast-5.tsx",
+  "p-toast-6.tsx",
+  "p-toast-7.tsx",
+  "p-toast-8.tsx",
+  "p-toast-9.tsx"
+ ],
+ "examples_count": 13,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toast.tsx",
+ "source_path": "packages/ui/src/components/toast.tsx",
+ "install_command": "npx shadcn@latest add @coss/toast",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

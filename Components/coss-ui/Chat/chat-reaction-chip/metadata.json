@@ -1,0 +1,30 @@
+{
+ "slug": "chat-reaction-chip",
+ "name": "Chat Reaction Chip",
+ "category": "Chat",
+ "description": "Chat Reaction Chip \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [
+  "motion"
+ ],
+ "internal_imports": [
+  "./hooks/use-chat-popup-dismissal",
+  "@coss/ui/components/popover",
+  "@coss/ui/components/toggle",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatReactionChipProps",
+  "ChatReactionChip"
+ ],
+ "files": [
+  "chat-reaction-chip.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reaction-chip.tsx",
+ "source_path": "packages/ui/src/chat/chat-reaction-chip.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

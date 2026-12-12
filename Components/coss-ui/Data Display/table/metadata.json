@@ -1,0 +1,44 @@
+{
+ "slug": "table",
+ "name": "Table",
+ "category": "Data Display",
+ "description": "A simple table component for displaying tabular data.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "TableVariant",
+  "TableProps",
+  "Table",
+  "TableHeader",
+  "TableBody",
+  "TableFooter",
+  "TableRow",
+  "TableHead",
+  "TableCell",
+  "TableCaption"
+ ],
+ "files": [
+  "table.tsx"
+ ],
+ "examples": [
+  "p-table-1.tsx",
+  "p-table-2.tsx",
+  "p-table-3.tsx",
+  "p-table-4.tsx",
+  "p-table-5.tsx",
+  "p-table-6.tsx",
+  "p-table-7.tsx",
+  "p-table-8.tsx"
+ ],
+ "examples_count": 8,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/table.tsx",
+ "source_path": "packages/ui/src/components/table.tsx",
+ "install_command": "npx shadcn@latest add @coss/table",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

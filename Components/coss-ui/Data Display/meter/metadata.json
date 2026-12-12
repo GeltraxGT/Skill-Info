@@ -1,0 +1,36 @@
+{
+ "slug": "meter",
+ "name": "Meter",
+ "category": "Data Display",
+ "description": "A graphical display of a numeric value within a range.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Meter",
+  "MeterLabel",
+  "MeterTrack",
+  "MeterIndicator",
+  "MeterValue",
+  "MeterPrimitive"
+ ],
+ "files": [
+  "meter.tsx"
+ ],
+ "examples": [
+  "p-meter-1.tsx",
+  "p-meter-2.tsx",
+  "p-meter-3.tsx",
+  "p-meter-4.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/meter.tsx",
+ "source_path": "packages/ui/src/components/meter.tsx",
+ "install_command": "npx shadcn@latest add @coss/meter",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

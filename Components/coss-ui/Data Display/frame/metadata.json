@@ -1,0 +1,34 @@
+{
+ "slug": "frame",
+ "name": "Frame",
+ "category": "Data Display",
+ "description": "A framed container for grouping related information.",
+ "dependencies": [],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Frame",
+  "FramePanel",
+  "FrameHeader",
+  "FrameTitle",
+  "FrameDescription",
+  "FrameFooter"
+ ],
+ "files": [
+  "frame.tsx"
+ ],
+ "examples": [
+  "p-frame-1.tsx",
+  "p-frame-2.tsx",
+  "p-frame-3.tsx",
+  "p-frame-4.tsx"
+ ],
+ "examples_count": 4,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/frame.tsx",
+ "source_path": "packages/ui/src/components/frame.tsx",
+ "install_command": "npx shadcn@latest add @coss/frame",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

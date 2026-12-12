@@ -1,0 +1,51 @@
+{
+ "slug": "card",
+ "name": "Card",
+ "category": "Data Display",
+ "description": "A content container for grouping related information.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Card",
+  "CardFrame",
+  "CardFrameHeader",
+  "CardFrameTitle",
+  "CardFrameDescription",
+  "CardFrameAction",
+  "CardFrameFooter",
+  "CardHeader",
+  "CardTitle",
+  "CardDescription",
+  "CardAction",
+  "CardPanel",
+  "CardFooter",
+  "CardContent"
+ ],
+ "files": [
+  "card.tsx"
+ ],
+ "examples": [
+  "p-card-1.tsx",
+  "p-card-10.tsx",
+  "p-card-11.tsx",
+  "p-card-2.tsx",
+  "p-card-3.tsx",
+  "p-card-4.tsx",
+  "p-card-5.tsx",
+  "p-card-6.tsx",
+  "p-card-7.tsx",
+  "p-card-8.tsx",
+  "p-card-9.tsx"
+ ],
+ "examples_count": 11,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/card.tsx",
+ "source_path": "packages/ui/src/components/card.tsx",
+ "install_command": "npx shadcn@latest add @coss/card",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

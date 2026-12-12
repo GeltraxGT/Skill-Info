@@ -1,0 +1,25 @@
+{
+ "slug": "chat-message-text",
+ "name": "Chat Message Text",
+ "category": "Chat",
+ "description": "Chat Message Text \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatMessageTextProps",
+  "ChatMessageText"
+ ],
+ "files": [
+  "chat-message-text.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-text.tsx",
+ "source_path": "packages/ui/src/chat/chat-message-text.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

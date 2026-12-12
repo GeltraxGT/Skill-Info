@@ -1,0 +1,54 @@
+{
+ "slug": "avatar",
+ "name": "Avatar",
+ "category": "Data Display",
+ "description": "An image element with a fallback for representing the user.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Avatar",
+  "AvatarImage",
+  "AvatarFallback",
+  "AvatarGroupProps",
+  "AvatarGroup",
+  "AvatarGroupCount",
+  "AvatarPrimitive"
+ ],
+ "files": [
+  "avatar.tsx"
+ ],
+ "examples": [
+  "p-avatar-1.tsx",
+  "p-avatar-10.tsx",
+  "p-avatar-11.tsx",
+  "p-avatar-12.tsx",
+  "p-avatar-13.tsx",
+  "p-avatar-14.tsx",
+  "p-avatar-15.tsx",
+  "p-avatar-16.tsx",
+  "p-avatar-17.tsx",
+  "p-avatar-18.tsx",
+  "p-avatar-19.tsx",
+  "p-avatar-2.tsx",
+  "p-avatar-20.tsx",
+  "p-avatar-21.tsx",
+  "p-avatar-3.tsx",
+  "p-avatar-4.tsx",
+  "p-avatar-5.tsx",
+  "p-avatar-6.tsx",
+  "p-avatar-7.tsx",
+  "p-avatar-8.tsx",
+  "p-avatar-9.tsx"
+ ],
+ "examples_count": 21,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/avatar.tsx",
+ "source_path": "packages/ui/src/components/avatar.tsx",
+ "install_command": "npx shadcn@latest add @coss/avatar",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

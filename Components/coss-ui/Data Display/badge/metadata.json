@@ -1,0 +1,50 @@
+{
+ "slug": "badge",
+ "name": "Badge",
+ "category": "Data Display",
+ "description": "A badge or a component that looks like a badge.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "badgeVariants",
+  "BadgeProps",
+  "Badge"
+ ],
+ "files": [
+  "badge.tsx"
+ ],
+ "examples": [
+  "p-badge-1.tsx",
+  "p-badge-10.tsx",
+  "p-badge-11.tsx",
+  "p-badge-12.tsx",
+  "p-badge-13.tsx",
+  "p-badge-14.tsx",
+  "p-badge-15.tsx",
+  "p-badge-16.tsx",
+  "p-badge-17.tsx",
+  "p-badge-18.tsx",
+  "p-badge-19.tsx",
+  "p-badge-2.tsx",
+  "p-badge-20.tsx",
+  "p-badge-3.tsx",
+  "p-badge-4.tsx",
+  "p-badge-5.tsx",
+  "p-badge-6.tsx",
+  "p-badge-7.tsx",
+  "p-badge-8.tsx",
+  "p-badge-9.tsx"
+ ],
+ "examples_count": 20,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/badge.tsx",
+ "source_path": "packages/ui/src/components/badge.tsx",
+ "install_command": "npx shadcn@latest add @coss/badge",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

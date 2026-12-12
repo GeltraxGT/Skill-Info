@@ -1,0 +1,30 @@
+{
+ "slug": "chat-states",
+ "name": "Chat States",
+ "category": "Chat",
+ "description": "Chat States \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+ "dependencies": [],
+ "internal_imports": [
+  "./chat-message-layout",
+  "@coss/ui/components/empty",
+  "@coss/ui/components/skeleton",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "ChatEmptyStateProps",
+  "ChatEmptyState",
+  "ChatLoadingState",
+  "ChatStatusBar"
+ ],
+ "files": [
+  "chat-states.tsx"
+ ],
+ "examples": [],
+ "examples_count": 0,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-states.tsx",
+ "source_path": "packages/ui/src/chat/chat-states.tsx",
+ "install_command": "npx shadcn@latest add @coss/chat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "skeleton",
+ "name": "Skeleton",
+ "category": "Feedback",
+ "description": "A loading state skeleton for your components.",
+ "dependencies": [],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Skeleton"
+ ],
+ "files": [
+  "skeleton.tsx"
+ ],
+ "examples": [
+  "p-skeleton-1.tsx",
+  "p-skeleton-2.tsx"
+ ],
+ "examples_count": 2,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/skeleton.tsx",
+ "source_path": "packages/ui/src/components/skeleton.tsx",
+ "install_command": "npx shadcn@latest add @coss/skeleton",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

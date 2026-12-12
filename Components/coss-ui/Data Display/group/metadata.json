@@ -1,0 +1,57 @@
+{
+ "slug": "group",
+ "name": "Group",
+ "category": "Data Display",
+ "description": "A component for visually grouping a series of controls.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/separator",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "groupVariants",
+  "Group",
+  "GroupText",
+  "GroupSeparator",
+  "ButtonGroup",
+  "ButtonGroupText",
+  "ButtonGroupSeparator"
+ ],
+ "files": [
+  "group.tsx"
+ ],
+ "examples": [
+  "p-group-1.tsx",
+  "p-group-10.tsx",
+  "p-group-11.tsx",
+  "p-group-12.tsx",
+  "p-group-13.tsx",
+  "p-group-14.tsx",
+  "p-group-15.tsx",
+  "p-group-16.tsx",
+  "p-group-17.tsx",
+  "p-group-18.tsx",
+  "p-group-19.tsx",
+  "p-group-2.tsx",
+  "p-group-20.tsx",
+  "p-group-22.tsx",
+  "p-group-23.tsx",
+  "p-group-3.tsx",
+  "p-group-4.tsx",
+  "p-group-5.tsx",
+  "p-group-6.tsx",
+  "p-group-7.tsx",
+  "p-group-8.tsx",
+  "p-group-9.tsx"
+ ],
+ "examples_count": 22,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/group.tsx",
+ "source_path": "packages/ui/src/components/group.tsx",
+ "install_command": "npx shadcn@latest add @coss/group",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

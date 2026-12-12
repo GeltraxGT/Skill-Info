@@ -1,0 +1,33 @@
+{
+ "slug": "empty",
+ "name": "Empty",
+ "category": "Data Display",
+ "description": "A container for displaying empty state information.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Empty",
+  "EmptyHeader",
+  "EmptyMedia",
+  "EmptyTitle",
+  "EmptyDescription",
+  "EmptyContent"
+ ],
+ "files": [
+  "empty.tsx"
+ ],
+ "examples": [
+  "p-empty-1.tsx"
+ ],
+ "examples_count": 1,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/empty.tsx",
+ "source_path": "packages/ui/src/components/empty.tsx",
+ "install_command": "npx shadcn@latest add @coss/empty",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

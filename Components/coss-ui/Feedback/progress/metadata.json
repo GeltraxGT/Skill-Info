@@ -1,0 +1,35 @@
+{
+ "slug": "progress",
+ "name": "Progress",
+ "category": "Feedback",
+ "description": "Displays the status of a task that takes a long time.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Progress",
+  "ProgressLabel",
+  "ProgressTrack",
+  "ProgressIndicator",
+  "ProgressValue",
+  "ProgressPrimitive"
+ ],
+ "files": [
+  "progress.tsx"
+ ],
+ "examples": [
+  "p-progress-1.tsx",
+  "p-progress-2.tsx",
+  "p-progress-3.tsx"
+ ],
+ "examples_count": 3,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/progress.tsx",
+ "source_path": "packages/ui/src/components/progress.tsx",
+ "install_command": "npx shadcn@latest add @coss/progress",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}

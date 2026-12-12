@@ -1,0 +1,62 @@
+{
+ "slug": "autocomplete",
+ "name": "Autocomplete",
+ "category": "Forms",
+ "description": "An input that suggests options as you type.",
+ "dependencies": [
+  "@base-ui/react",
+  "lucide-react"
+ ],
+ "internal_imports": [
+  "@coss/ui/components/input",
+  "@coss/ui/components/scroll-area",
+  "@coss/ui/lib/utils"
+ ],
+ "exports": [
+  "Autocomplete",
+  "AutocompleteInput",
+  "AutocompletePopup",
+  "AutocompleteItem",
+  "AutocompleteSeparator",
+  "AutocompleteGroup",
+  "AutocompleteGroupLabel",
+  "AutocompleteEmpty",
+  "AutocompleteRow",
+  "AutocompleteValue",
+  "AutocompleteList",
+  "AutocompleteClear",
+  "AutocompleteStatus",
+  "AutocompleteCollection",
+  "AutocompleteTrigger",
+  "useAutocompleteFilter",
+  "AutocompletePrimitive"
+ ],
+ "files": [
+  "autocomplete.tsx"
+ ],
+ "examples": [
+  "p-autocomplete-1.tsx",
+  "p-autocomplete-10.tsx",
+  "p-autocomplete-11.tsx",
+  "p-autocomplete-12.tsx",
+  "p-autocomplete-13.tsx",
+  "p-autocomplete-14.tsx",
+  "p-autocomplete-15.tsx",
+  "p-autocomplete-16.tsx",
+  "p-autocomplete-2.tsx",
+  "p-autocomplete-3.tsx",
+  "p-autocomplete-4.tsx",
+  "p-autocomplete-5.tsx",
+  "p-autocomplete-6.tsx",
+  "p-autocomplete-7.tsx",
+  "p-autocomplete-8.tsx",
+  "p-autocomplete-9.tsx"
+ ],
+ "examples_count": 16,
+ "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/autocomplete.tsx",
+ "source_path": "packages/ui/src/components/autocomplete.tsx",
+ "install_command": "npx shadcn@latest add @coss/autocomplete",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2"
+}
