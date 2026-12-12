@@ -1,0 +1,2139 @@
+{
+ "generated": "scripts/pull-motion-brew.py",
+ "source": "https://motion-brew.com/mcp",
+ "server": {
+  "name": "motion-brew",
+  "title": "Motion Brew",
+  "version": "0.1.9",
+  "websiteUrl": "https://motion-brew.com",
+  "icons": [
+   {
+    "src": "https://motion-brew.com/icon-512.png",
+    "mimeType": "image/png",
+    "sizes": [
+     "512x512"
+    ]
+   },
+   {
+    "src": "https://motion-brew.com/icon-192.png",
+    "mimeType": "image/png",
+    "sizes": [
+     "192x192"
+    ]
+   },
+   {
+    "src": "https://motion-brew.com/mcp-icon-light.svg",
+    "mimeType": "image/svg+xml",
+    "sizes": [
+     "any"
+    ],
+    "theme": "light"
+   },
+   {
+    "src": "https://motion-brew.com/mcp-icon-dark.svg",
+    "mimeType": "image/svg+xml",
+    "sizes": [
+     "any"
+    ],
+    "theme": "dark"
+   }
+  ]
+ },
+ "fetched": "2026-12-12",
+ "total": 101,
+ "categories": {
+  "Cards": 33,
+  "Forms": 12,
+  "Navigation": 9,
+  "Buttons": 7,
+  "Charts": 14,
+  "Text": 10,
+  "Galleries": 7,
+  "Backgrounds": 7,
+  "Feedback": 2
+ },
+ "total_source_bytes": 3295007,
+ "excluded": [],
+ "components": [
+  {
+   "slug": "account-menu",
+   "name": "AccountMenu",
+   "category": "Navigation",
+   "path": "Components/Navigation/account-menu",
+   "blurb": "A profile pill that morphs into a full account card.",
+   "description": "A profile pill that morphs into a full account card. Press the pill (avatar with a status dot, name and a chevron) and its outline grows into the card while the avatar and name fly into the header. In the header band a status picker glides a white pill between Online, Focus, Away and Hidden, the avatar's dot changes colour with a pop and a ring pulses out of it, and the line under the name rolls to match. Quick tiles lift and play their icons, a workspace switcher flies its check to the chosen workspace, a storage meter fills with a spring, and Log out asks twice with a red wash that counts down. Escape or the chevron folds it back into the pill.",
+   "trigger": "press (plus hover and keys). Arrow keys move through the rows, Escape folds the card and focus returns to the pill. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/account-menu",
+   "fetched": "2026-12-12",
+   "source_bytes": 66132,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "action-menu",
+   "name": "ActionMenu",
+   "category": "Navigation",
+   "path": "Components/Navigation/action-menu",
+   "blurb": "A dropdown of actions and links with a crafted feel.",
+   "description": "A dropdown of actions and links with a crafted feel. Opening springs the panel out of its trigger while the items cascade in. A soft highlight slides between items as you hover or arrow through them. Copy actions shrink their icon away and draw a check while the label swaps to \"Copied\"; download actions bounce their arrow while a light gray water fill (the ReceiptButton loader) washes across the row, then draw the check. Link items nudge their arrow.",
+   "trigger": "press, then hover. Full keyboard support: Arrow keys, Home and End move through items, Enter or Space chooses, Escape closes and returns focus to the trigger, Tab closes. A click outside closes it. Uses menu roles, and confirmations are announced.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/action-menu",
+   "fetched": "2026-12-12",
+   "source_bytes": 27311,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "activity-grid",
+   "name": "ActivityGrid",
+   "category": "Charts",
+   "path": "Components/Charts/activity-grid",
+   "blurb": "A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest.",
+   "description": "A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest. When it scrolls into view the squares sweep in as a diagonal wave from the oldest week to today while the total counts up beside a change chip. Hover a day and its row and column stay lit while the rest dims, with a tooltip naming the day and its count; hover a step of the legend and only the days at that level stay lit. Three tiles below count up the total, the longest streak and the current streak. The grid measures its own width and shows as many recent weeks as fit, so it sits in a small card and stretches to the full year on a wide one, with the numbers counting to their new values as it resizes.",
+   "trigger": "in view, then hover, keys and resize. The grid is focusable and the arrow keys read each day aloud; reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/activity-grid",
+   "fetched": "2026-12-12",
+   "source_bytes": 41046,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "add-card",
+   "name": "AddCard",
+   "category": "Cards",
+   "path": "Components/Cards/add-card",
+   "blurb": "An empty state for payments: a white card that asks for a first payment card.",
+   "description": "An empty state for payments: a white card that asks for a first payment card. Above the copy, a dark card floats over a dashed slot, tipped and waiting. Hovering it tilts it toward the cursor with a glare that follows, and the plus in the button turns on hover. Pressing the button types the card in: the last four digits roll in one by one, the name and expiry fill, then the card drops into its slot with a bounce, the dashes fade, a check pops on the card and the button turns green and rolls to its done label.",
+   "trigger": "press (plus hover and in view). Changes are announced in a polite live region, and reduced motion swaps the movement for fades.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/add-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 35310,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "amount-slider",
+   "name": "AmountSlider",
+   "category": "Forms",
+   "path": "Components/Forms/amount-slider",
+   "blurb": "A white card for picking an amount.",
+   "description": "A white card for picking an amount. The big amount rolls its digits like an odometer as you drag, and a soft gray row works out the monthly payment as you go. Grab the white grip thumb and it swells while its grip lines spread; drag past either end and it stretches like rubber, then springs back. Press anywhere on the track and the thumb glides there on a spring. The ink button's arrow slides through on hover.",
+   "trigger": "drag (plus press and keys). The slider is a real `role=\"slider\"`: arrows step by one step, Page Up and Down by a tenth of the range, Home and End jump to the ends, and screen readers hear the formatted amount. Reduced motion swaps the rolls and springs for plain changes.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/amount-slider",
+   "fetched": "2026-12-12",
+   "source_bytes": 22369,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "annotation-text",
+   "name": "AnnotationText",
+   "category": "Text",
+   "path": "Components/Text/annotation-text",
+   "blurb": "Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled.",
+   "description": "Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled. Chain several with `delay`.",
+   "trigger": "in view, once. The marks are decorative; the words stay plain text. Reduced motion shows the marks already drawn.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/annotation-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 4432,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "aura-card",
+   "name": "AuraCard",
+   "category": "Cards",
+   "path": "Components/Cards/aura-card",
+   "blurb": "A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy.",
+   "description": "A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy. The pool leans toward the pointer, soft rings ripple out from it, and a press anywhere on the card sends a wave through the colour. Four settings shape it: grain, noise (how much the flow warps), speed and ripple. In front, two glass keycaps press \u2318 and K, and a frosted command palette plays a loop: a command types itself, matching results blur in with the typed letters in bold, a highlight glides down the rows as the arrow key flashes, and Enter runs the chosen row: its icon plays, the return key turns into a green check and the gradient ripples out from the row. Pointing at the palette pauses the loop so you can move the highlight yourself and click a row to run it.",
+   "trigger": "in view and timeline, plus hover and press. The gradient is drawn on one requestAnimationFrame loop that runs only while the card is on screen and the tab is visible, and each command is announced politely. Reduced motion keeps a still frame of the gradient and the first command.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/aura-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 75030,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "auth-card",
+   "name": "AuthCard",
+   "category": "Forms",
+   "path": "Components/Forms/auth-card",
+   "blurb": "One white card for signing in and signing up.",
+   "description": "One white card for signing in and signing up. Sign in asks for email and password, with a forgot password link, a Get started button, and Google, Apple and GitHub below. The line at the bottom switches modes, and the card changes in place instead of swapping pages: a name field grows in above the email, the forgot link folds away, a password strength meter fills in under the password, and the title, the button and the bottom line roll to their new words while the logo turns once. Email and password keep what was typed. Fields are full pills. They wake on focus: the surface turns white, a soft ring grows and the field's animated icon plays; once a field holds text and you move on it stays pure white with a thin stroke, so filled fields read as done. A valid email earns a green check, while a malformed one (judged once typing pauses) gets a faint red edge with one light shimmer gliding round it and a red alert where the check would be, whose tooltip (on hover or focus) asks for a full email address, the eye shows or hides the password, and fields that need fixing shake and explain why. Get started presses in; while it works a light sweeps across it, an arc spins and three dots wave after the words; when done it turns green with a soft ripple, and the lock pops open for sign in or a check lands for sign up. Social buttons lift, wiggle their logo and show a spinner while they work.",
+   "trigger": "press and type (plus focus, hover and in view). A real form with labels, `aria-invalid` and described errors, an announced status, and the right `autocomplete` values for password managers. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/auth-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 84327,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "avatar-testimonial",
+   "name": "AvatarTestimonial",
+   "category": "Cards",
+   "path": "Components/Cards/avatar-testimonial",
+   "blurb": "A testimonial card driven by a row of avatars.",
+   "description": "A testimonial card driven by a row of avatars. The quote reveals word by word, each word rising out of a soft blur, and blurs away before the next one comes in, while the card's height glides to fit. The name and role roll in, the stars pop in one after another, and the active avatar wears a ring that fills as time runs down to the next testimonial. The other avatars sit back in gray and come back to color on hover.",
+   "trigger": "press (plus an autoplay timeline that pauses while the card is hovered or focused). The avatars are real tabs with arrow key support, the quote is the tab panel, and the full quote is always available to screen readers. Reduced motion swaps quotes with a fade.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/avatar-testimonial",
+   "fetched": "2026-12-12",
+   "source_bytes": 14957,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "backspace-text",
+   "name": "BackspaceText",
+   "category": "Text",
+   "path": "Components/Text/backspace-text",
+   "blurb": "Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret.",
+   "description": "Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret. New letters pop in with a tiny rise.",
+   "trigger": "timeline, looping. Screen readers get the full list once. Reduced motion shows the first word, still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/backspace-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 3939,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "bell-toggle",
+   "name": "BellToggle",
+   "category": "Buttons",
+   "path": "Components/Buttons/bell-toggle",
+   "blurb": "A pill toggle for notifications.",
+   "description": "A pill toggle for notifications. Off, it is a soft gray pill with a muted bell crossed by a slash. Pressing it turns it on: the pill unfurls wider and turns white, the slash draws itself away, the bell rings (it swings on its hanger while the clapper swings the other way a beat behind, and two sound waves draw out on each side and fade), and the label crossfades to the on text. Pressing again turns it off: the slash strokes back across the bell, the bell gives a small droop, the label crossfades back and the pill folds down to its gray rest. Hovering the on pill gives the bell a little nudge.",
+   "trigger": "press. It is a real switch (`role=\"switch\"` with `aria-checked`), works controlled or uncontrolled, and reduced motion keeps the changes but drops the swinging.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/bell-toggle",
+   "fetched": "2026-12-12",
+   "source_bytes": 9716,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "bill-list",
+   "name": "BillList",
+   "category": "Cards",
+   "path": "Components/Cards/bill-list",
+   "blurb": "A white card of upcoming bills and subscriptions.",
+   "description": "A white card of upcoming bills and subscriptions. When it scrolls into view the rows rise in one after another while the amount still to pay counts up. Each row shows an animated icon in a soft disc, when it is due (an amber chip with a breathing dot when it is close, and an Autopay tag where it applies) and its amount in a soft pill. Hover or focus a row and it tints, its icon plays and the amount gives way to a Pay button; press it and a spinner turns into a check, the row turns paid where it stands and the total counts down. If the payment does not go through, the row turns red where it stands: a Payment failed chip, a Retry button that shakes in, and the total stays put. In the sample list the second bill fails once, then goes through on Retry. A filter pill opens a small menu of All, each kind and Due soon; picking one reflows the list, rows gliding to their places and blurring in and out.",
+   "trigger": "in view, then hover, press and keys. Rows show their Pay button on focus too, the menu works with the arrow keys and closes on Escape or a click outside, and reduced motion shows every state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/bill-list",
+   "fetched": "2026-12-12",
+   "source_bytes": 55825,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "binary-text",
+   "name": "BinaryText",
+   "category": "Text",
+   "path": "Components/Text/binary-text",
+   "blurb": "The text scrambles into 0s and 1s, then decodes left to right back into the real characters.",
+   "description": "The text scrambles into 0s and 1s, then decodes left to right back into the real characters. It plays when it first scrolls into view and again on every hover or focus. A monospace face keeps widths steady while it churns.",
+   "trigger": "hover and focus, plus once in view. Screen readers only get the real text. Reduced motion shows it plain.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/binary-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 3131,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "blur-accordion",
+   "name": "BlurAccordion",
+   "category": "Navigation",
+   "path": "Components/Navigation/blur-accordion",
+   "blurb": "An accordion whose panels open on a spring and smear with a vertical motion blur while they move.",
+   "description": "An accordion whose panels open on a spring and smear with a vertical motion blur while they move. The blur follows the speed of the height change, so it peaks mid-travel and clears as the panel settles. The plus folds into a minus, the open row picks up a soft tint, and the content rises out of a light blur.",
+   "trigger": "press (Enter or Space on a header). Arrow keys, Home and End move between headers; each header is a real button with `aria-expanded` and a labelled region. Reduced motion opens instantly with no blur.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/blur-accordion",
+   "fetched": "2026-12-12",
+   "source_bytes": 9594,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "blur-text",
+   "name": "BlurText",
+   "category": "Text",
+   "path": "Components/Text/blur-text",
+   "blurb": "Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place.",
+   "description": "Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place.",
+   "trigger": "in view, once (or on mount with `trigger=\"mount\"`). Screen readers get the plain sentence. Reduced motion shows the text at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/blur-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 3449,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "booking-card",
+   "name": "BookingCard",
+   "category": "Cards",
+   "path": "Components/Cards/booking-card",
+   "blurb": "A white booking card for a trial class, a demo call or any slot someone reserves.",
+   "description": "A white booking card for a trial class, a demo call or any slot someone reserves. A month pill beside the title names the month in view and opens a small menu of months that glides the strip to the one you pick. A strip of upcoming days scrolls sideways, and the pill follows it; picking a day glides an ink pill to it on a spring and centers it, and the times for that day unfold below with their own sliding pill. The full-width button wakes up once a day and a time are chosen: its label rolls to the chosen slot and the arrow slides through on hover. A press runs a short spinner, then the button turns green and draws a check, and the whole card becomes the confirmation: a green scalloped seal spins in on a GSAP timeline, draws its check and bursts sparks, the date and time tiles rise in with a clock whose hands sweep to the booked time, and the add to calendar button flips its icon to a check. Change goes back to the picker with the slot kept. Days and times that are taken stay visible, struck through, and can't be picked.",
+   "trigger": "press. Dates and times are radio groups that move with the arrow keys and skip what is taken, and every change is announced in a polite live region. Reduced motion swaps the glides for fades.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/booking-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 54350,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "brand-bridge",
+   "name": "BrandBridge",
+   "category": "Cards",
+   "path": "Components/Cards/brand-bridge",
+   "blurb": "A feature card for any site or app.",
+   "description": "A feature card for any site or app. On top, brand tiles (Google, Facebook, Slack, GitHub, Stripe and Spotify by default) stand in two columns either side of a hub, and only the connected ones are wired in. Each wire is a gradient in its brand's own colours fading into ink at the hub, and a glowing comet runs along it now and then; when it lands the hub's rotating colour ring pulses and a few sparks fly off. Press a tile to connect it: the wire draws itself in, brand coloured particles stream to the hub and the logo turns from gray to colour. Press again to disconnect. On its own it wires the brands in one at a time in a random order and then stays connected; a reload plays it again. Pressing a tile takes over. The wires are magnetic: bring the pointer near one and it bends toward it, lights up, and springs back with a wobble when you move away. Behind the graphic a sparse field of particles drifts, circles the hub and scatters from the pointer. A centred heading and line sit underneath.",
+   "trigger": "press and hover (plus in view). Tiles are toggle buttons with `aria-pressed`, and changes are announced politely. Everything pauses off screen. Reduced motion keeps the wires and particles still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/brand-bridge",
+   "fetched": "2026-12-12",
+   "source_bytes": 38264,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "calendar-agenda",
+   "name": "CalendarAgenda",
+   "category": "Charts",
+   "path": "Components/Charts/calendar-agenda",
+   "blurb": "A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar.",
+   "description": "A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar. Swipe a row left to mark it done: the row slides off a green Done waiting underneath; tap it or swipe far, and the title is struck through while confetti rises from across the row and floats up out of the card. Swiping a done row left offers Undo. Swipe a row right to delete it: the row slides off a red Delete underneath, and the rows below slide up to close the gap. Picking another day slides the selection pill across and swaps the list with a soft blur, and the header counts what is left.",
+   "trigger": "drag (plus press and keys). Rows are real list items: Enter or Space marks done, Delete or Backspace removes, and every change is announced politely. Reduced motion keeps every action but skips the travel and the confetti.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/calendar-agenda",
+   "fetched": "2026-12-12",
+   "source_bytes": 52410,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "channel-mix",
+   "name": "ChannelMix",
+   "category": "Charts",
+   "path": "Components/Charts/channel-mix",
+   "blurb": "A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel.",
+   "description": "A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel. When it scrolls into view the ticks rise in a wave from left to right while every number rolls up from zero. Pointing at the bar or a legend chip lights up that channel's ticks, dims the rest, and rolls the headline to the channel's own sessions and change. Under a hairline sits a small table of metrics: a soft pill glides between rows under the pointer, each row's animated icon plays, and its change arrow nudges the way it points, green when the change is good news and red when it is not. The info button explains the numbers in a tooltip, and Details slides its arrow out and back in. Set `header={false}` to drop the gray header band and show just the chart.",
+   "trigger": "in view, then hover and press. Legend chips are buttons that drive the bar from the keyboard, rows are focusable, the info tooltip opens on focus, and the headline announces politely. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/channel-mix",
+   "fetched": "2026-12-12",
+   "source_bytes": 48971,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "column-card",
+   "name": "ColumnCard",
+   "category": "Cards",
+   "path": "Components/Cards/column-card",
+   "blurb": "A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer.",
+   "description": "A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer. When it scrolls into view the columns grow up from the floor one after another, springing a little past their height, while each value and the total count up from zero. Hover or focus a column and it lifts, the other columns and their legend entries dim, an ink tooltip floats above it with its share of the total and a sheen sweeps up the column; move away and it settles back.",
+   "trigger": "in view, then hover, press and keys. Columns are buttons, so Tab focuses them like a hover. The focused column is announced in a polite live region, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/column-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 12657,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "contact-card",
+   "name": "ContactCard",
+   "category": "Cards",
+   "path": "Components/Cards/contact-card",
+   "blurb": "A Contact link that lives inside a sentence (\"Not just a simple Contact button.\"), set in the sentence's own size, weight and colour with just an arrow after it.",
+   "description": "A Contact link that lives inside a sentence (\"Not just a simple Contact button.\"), set in the sentence's own size, weight and colour with just an arrow after it. Hovering draws an underline under it, turns the arrow up toward the card and lifts a white contact card out of it with a soft spring and a blur, its rows rising in one after another: an avatar with a breathing \"available\" dot, the name and role, the email address, a LinkedIn link and a Book a call button. Pressing the email copies it, the icon flipping to a check while the label rolls to Copied. The LinkedIn and Book arrows slide through on hover. The card stays open while the pointer travels from the link onto it, and closes a moment after it leaves, on Escape, or on a click elsewhere. Keyboard focus and a tap on touch open it too.",
+   "trigger": "hover (plus focus and press). The link reports whether the card is open, the card is a labelled dialog, and reduced motion keeps every state but drops the movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/contact-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 37189,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "context-menu",
+   "name": "ContextMenu",
+   "category": "Navigation",
+   "path": "Components/Navigation/context-menu",
+   "blurb": "Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in.",
+   "description": "Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in. A soft gray pill glides between rows and each row's animated icon plays while it is hovered. Rows can show a shortcut, open a submenu that slides out beside them, roll to a done state in place (Copy link becomes Link copied with a check), or ask twice before a destructive action (Delete rolls to Click again to delete on a red wash). After a choice a small ink pill confirms what happened.",
+   "trigger": "right click (plus long press and keys). Touch opens it on a long press and the keyboard on Shift F10 or the Menu key. It is a real `role=\"menu\"`: the arrow keys move through rows, Right and Left open and close the submenu, Enter picks, and Escape or a click outside closes it and returns focus. Reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/context-menu",
+   "fetched": "2026-12-12",
+   "source_bytes": 77305,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "contour-feature-card",
+   "name": "ContourFeatureCard",
+   "category": "Cards",
+   "path": "Components/Cards/contour-feature-card",
+   "blurb": "A product feature card: a browser window with a small dashboard rises in front of a live topographic map.",
+   "description": "A product feature card: a browser window with a small dashboard rises in front of a live topographic map. The map is drifting noise traced into contour lines, with every fourth line a little heavier like the index lines on a real map. The pointer raises a soft hill, so the lines bend and crowd around it and light up near it; a press sends a wave out through the terrain, and while the pointer is away one rises on its own now and then. On the way in the card rises, the lines spread out from the centre and the window slides up, then tilts toward the pointer while its dashboard builds itself: the figures count, the chart draws its line and the tiles rise in.",
+   "trigger": "hover and press (plus in view). The map is decorative and hidden from screen readers; the loop pauses when the card is off screen, and reduced motion draws one still frame and keeps the window flat.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/contour-feature-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 25239,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "contour-lines",
+   "name": "ContourLines",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/contour-lines",
+   "blurb": "A background of live topographic contour lines.",
+   "description": "A background of live topographic contour lines. Drifting noise is traced into contour lines, every fourth line a little heavier like the index lines on a real map. The pointer raises a soft hill, so the lines bend and crowd around it and light up near it; a press sends a wave out through the terrain, and while the pointer is away one rises on its own now and then. On the way in the lines spread out from the centre. Anything you pass as children sits on top.",
+   "trigger": "hover and press (plus in view). The lines are decorative and hidden from screen readers; the loop pauses when they are off screen, and reduced motion draws one still frame.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/contour-lines",
+   "fetched": "2026-12-12",
+   "source_bytes": 12669,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "decay-card",
+   "name": "DecayCard",
+   "category": "Cards",
+   "path": "Components/Cards/decay-card",
+   "blurb": "A full-bleed image card with its text laid over the picture.",
+   "description": "A full-bleed image card with its text laid over the picture. When the pointer comes onto it, the picture decays from the inside out: a hole opens right where the pointer entered and eats outward, its rim torn and eroded, with chunks bitten out just past the edge and fine specks sprayed beyond it, spreading until it has eaten the whole card and a second picture shows through, easing in from a slight zoom. While it spreads the rim keeps crawling and the hole drifts after the pointer. Leaving lets the first picture grow back over the hole until it is whole again. The card also sits in 3D: it leans toward the pointer and lifts a touch, a soft glare slides across it and the text drifts against the lean for depth. The text stays crisp on top.",
+   "trigger": "hover. The text stays real content over the picture, the canvas carries the title as its label, and the loop rests whenever the picture is whole. Reduced motion shows the plain picture.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/decay-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 16322,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "deploy-streak",
+   "name": "DeployStreak",
+   "category": "Charts",
+   "path": "Components/Charts/deploy-streak",
+   "blurb": "A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day.",
+   "description": "A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day. When it scrolls into view the dots pop in as a diagonal wave, days that shipped filling in green, while the count runs up on odometer wheels, and today's dot breathes a soft ring. Hover a dot and it lifts and names the day in a small ink tooltip, Shipped or No deploy; hover the card and the flame plays.",
+   "trigger": "in view, then hover. The grid has an accessible summary of the streak, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/deploy-streak",
+   "fetched": "2026-12-12",
+   "source_bytes": 17305,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "depth-carousel",
+   "name": "DepthCarousel",
+   "category": "Galleries",
+   "path": "Components/Galleries/depth-carousel",
+   "blurb": "A stack of cards receding into depth along a diagonal, each turned a little toward the viewer.",
+   "description": "A stack of cards receding into depth along a diagonal, each turned a little toward the viewer. It drifts slowly on its own; scroll, drag or the arrow keys glide it through the stack with momentum, and fast moves smear with a motion blur along the diagonal. Hovering a card pulls it up out of the stack, brings it forward and tilts it toward the cursor in perspective, while every other card sinks out of focus. The stack climbs up or down the frame, set by `direction`; changing it eases the whole stack across. Cards loop forever, fading in at the back and out at the front.",
+   "trigger": "hover, drag and scroll. The stage takes the arrow keys and announces the card in front once you steer with them. Reduced motion stops the drift, the blur and the tilt.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/depth-carousel",
+   "fetched": "2026-12-12",
+   "source_bytes": 17932,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "device-traffic",
+   "name": "DeviceTraffic",
+   "category": "Charts",
+   "path": "Components/Charts/device-traffic",
+   "blurb": "A white traffic card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the total visitors on rolling digits and a column per device.",
+   "description": "A white traffic card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the total visitors on rolling digits and a column per device. Each column has a tall gauge in its own color that fills to the device's share of visitors. When the card scrolls into view the gauges fill one after another while the numbers roll up from zero. While live, new visits arrive every few seconds: the total rolls on, a small green \"+n\" floats up beside the Live chip, the shares drift and the gauges settle to their new levels on a spring. Pointing at a column dims the others, plays its device icon in the gauge's color and swaps its change for the visitor count. Live updates pause when the card is off screen or the tab is hidden. Set `header={false}` to drop the gray header band and show just the chart.",
+   "trigger": "in view, then hover, plus a live timeline. Columns are focusable and describe themselves to screen readers. Reduced motion keeps the numbers current without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/device-traffic",
+   "fetched": "2026-12-12",
+   "source_bytes": 42344,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "download-button",
+   "name": "DownloadButton",
+   "category": "Buttons",
+   "path": "Components/Buttons/download-button",
+   "blurb": "An ink pill that shows a download from start to finish.",
+   "description": "An ink pill that shows a download from start to finish. The icon is a page with a folded corner and an arrow on it; on hover the arrow eases down a touch. A press sets the arrow floating on a slow, even bob while the page fills from the bottom like liquid, its surface rolling gently sideways and rising in step with the progress. A lighter fill sweeps across the button behind a softly waving edge, the label rolls to Downloading and a percentage counts up in uneven bursts the way real downloads do. At the end the arrow settles and shrinks away, the corner gives a little flip, a check draws on the page, the button turns green and the label rolls to Downloaded with the file size. Pressing again resets it.",
+   "trigger": "press (plus hover). The button is busy while it runs, start and end are announced in a polite live region, and reduced motion keeps the fills but drops the bob and the rolling surface.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/download-button",
+   "fetched": "2026-12-12",
+   "source_bytes": 12499,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "duo-flip",
+   "name": "DuoFlip",
+   "category": "Galleries",
+   "path": "Components/Galleries/duo-flip",
+   "blurb": "A gallery that turns its pictures over with a liquid fold.",
+   "description": "A gallery that turns its pictures over with a liquid fold. A fold line sweeps across the card: the incoming picture opens on one side, the outgoing one on the other. Right at the fold the page being turned lifts like liquid glass: it swells above and below the card in soft curves, blurs, splits its colours into a blue and pink fringe and casts a shadow on the page beside it. While it moves, a grainy frost runs as a gradient from the fold, strongest beside it and fading toward the far edge: the outgoing picture frosts as it leaves and the incoming one comes into focus as it settles. The card has thickness: a bevel round its edge, and a rim where the page lifts, like a sheet of glass. Half way across, the lift hands over from the outgoing page to the incoming one, and once the fold leaves the card its last edge wobbles and settles flat.",
+   "trigger": "press or drag (plus keys and a timer). Tap or click for the next picture, or drag sideways to move the fold by hand and let go to finish or undo it. The card is a focusable carousel region: Left and Right turn the pages, the steppers are labelled buttons and the current picture is announced politely. It turns on its own until hovered, focused, off screen or in a hidden tab. Reduced motion swaps pictures without movement, and without WebGL the pictures crossfade.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/duo-flip",
+   "fetched": "2026-12-12",
+   "source_bytes": 28735,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "event-card",
+   "name": "EventCard",
+   "category": "Cards",
+   "path": "Components/Cards/event-card",
+   "blurb": "A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view.",
+   "description": "A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view. Guests sit in a stack that fans out on hover with a name under each face, and the dashed plus adds a guest who pops in while the counts roll. The description fades out under its last line and Show more unfolds the rest. The action row pairs an ink Join button, whose arrow slides through on hover, with round tools drawn in GSAP: the copy sheets slide apart and swap to a check, the pencil rocks and draws a line, and the bin lifts its lid, then widens into a red Delete pill to confirm and leaves an Undo row. Everything rises in one row after another when the card scrolls into view.",
+   "trigger": "hover and press (plus in view). Every tool has a label, results are announced in a polite live region, and reduced motion swaps the movement for fades.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/event-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 49326,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "file-drop",
+   "name": "FileDrop",
+   "category": "Forms",
+   "path": "Components/Forms/file-drop",
+   "blurb": "A white upload card with a drag and drop zone.",
+   "description": "A white upload card with a drag and drop zone. Drag files over it and the dashed border starts marching, the zone swells a touch, the cloud lifts and the line rolls to \"Release to upload\". Drop them and a ripple spreads from where they fell while the cloud gulps them down, then the files slide into the list one after another. Each thumbnail develops like a photo, blurred and grey at first and sharpening as it uploads, while a slider runs along its track: an ink fill with a light sheen gliding through it and a round knob riding its tip, beside a rolling percent. Meanwhile a thin arc circles the cloud and the zone counts the files in flight. When a file finishes the track tucks away, a soft green wash sweeps the row, a faint green glow rises from the bottom of the card to about halfway and fades, the thumbnail pops and a green check draws itself. Hover a finished row and the check turns into a bin; on touch screens the check settles into a quiet gray bin after it plays, so a tap deletes. Deleting breaks the row: a hairline crack draws down it, it shivers, and the two halves and a few small flakes fly free with a little physics, pushed outward and up with a spin, falling under gravity, lifting a shadow and fading, while the list closes the gap. Files of the wrong type or too large shake and say why. Images dragged in from another web page are fetched into files too.",
+   "trigger": "drag (plus press). The zone is a keyboard button (Enter or Space opens the file picker) and each row has a labelled cancel or remove button. Reduced motion keeps every state without movement.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/file-drop",
+   "fetched": "2026-12-12",
+   "source_bytes": 56567,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "flip-words",
+   "name": "FlipWords",
+   "category": "Text",
+   "path": "Components/Text/flip-words",
+   "blurb": "One word in a sentence flips to the next on a loop.",
+   "description": "One word in a sentence flips to the next on a loop. The outgoing word tips away while the incoming one flips up letter by letter in 3D, and the sentence reflows smoothly as the width changes.",
+   "trigger": "timeline, looping. Screen readers hear the whole list once. Reduced motion swaps words without motion.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/flip-words",
+   "fetched": "2026-12-12",
+   "source_bytes": 3781,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "flux-card",
+   "name": "FluxCard",
+   "category": "Cards",
+   "path": "Components/Cards/flux-card",
+   "blurb": "A feature card on a pixelated gradient.",
+   "description": "A feature card on a pixelated gradient. The colour flows underneath but is drawn as a grid of small rounded squares, stepped into a few shades and dithered between them like an old screen. The pointer carries a negative magnetic field: squares near it shrink away and the colour is pushed outward, so a clear hole follows the pointer with a crowded, brighter rim around it, and a press sends a shock wave through the grid. In front, a frosted focus timer counts down inside a shield while notification pills drift in from the edges, hit the shield and get pushed back out; every bounce pulses the shield, ripples the grid where it hit and adds to the held back count. The pills flee the pointer too.",
+   "trigger": "in view and timeline, plus hover and press. The loop runs only while the card is visible and the tab is open. Reduced motion keeps a still frame with the pills resting around the timer.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/flux-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 49565,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "fuse-button",
+   "name": "FuseButton",
+   "category": "Buttons",
+   "path": "Components/Buttons/fuse-button",
+   "blurb": "An action button whose done state carries an undo on a burning fuse.",
+   "description": "An action button whose done state carries an undo on a burning fuse. Press it and a ghost Undo button appears inside it, while its own outline burns back around the edge with embers drifting off the burning end. Undo before the fuse runs out to roll back; let it burn and the action sticks, shown by a brief \"Archived\" with a check.",
+   "trigger": "press, then a timed undo. The fuse keeps burning on hover and only stops, rewinding, when Undo is pressed. Focus moves to Undo, and Escape undoes too. Both states share one size, and only transform and opacity animate. Reduced motion keeps the fuse but drops the embers.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/fuse-button",
+   "fetched": "2026-12-12",
+   "source_bytes": 23811,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "globe-card",
+   "name": "GlobeCard",
+   "category": "Cards",
+   "path": "Components/Cards/globe-card",
+   "blurb": "A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow.",
+   "description": "A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow. People sit in cities around the world; arcs draw between them with a small glowing comet at the head, and each landing pops that person's avatar with a ripple. The globe turns slowly, leans toward the cursor on hover and spins and tips under a drag with momentum. When the card scrolls into view, the title and body rise out of a soft blur, followed by a gray ghost button whose arrow slides through on hover.",
+   "trigger": "drag (plus hover and in view). Rendering pauses while the card is off screen, and everything is disposed on unmount. The globe is decorative; the text stays real content. Reduced motion shows a still globe with its arcs already drawn.",
+   "engine": "Motion + Three.js",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge",
+    "three"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge three",
+   "source_url": "https://motion-brew.com/components/globe-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 37622,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "goal-gauge",
+   "name": "GoalGauge",
+   "category": "Charts",
+   "path": "Components/Charts/goal-gauge",
+   "blurb": "A half-ring goal meter split by source.",
+   "description": "A half-ring goal meter split by source. As the card comes into view the colored segments sweep up in order and the total counts up from zero on odometer wheels. Hover a segment and the center number rolls to that part, with its color, name and share in place of the goal line, while the rest dims. Hover the gray remainder to see what is left to go.",
+   "trigger": "in view, then hover. Arrow keys step through the parts when the meter is focused; Escape returns to the total. The hovered part is always named next to its color, so identity never rides on color alone. Reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/goal-gauge",
+   "fetched": "2026-12-12",
+   "source_bytes": 25724,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "gradient-card",
+   "name": "GradientCard",
+   "category": "Cards",
+   "path": "Components/Cards/gradient-card",
+   "blurb": "A metric card on a live mesh gradient.",
+   "description": "A metric card on a live mesh gradient. Soft colour blobs drift on their own under a fine grain, and one of them leans toward the pointer. The colours follow the value: bright and playful when younger than the reference, warm orange around it, and a deep mix of reds when older. A glass chip in the corner shows the reference. The number is set in a dot matrix, and when it changes each dot springs on or off, so digits morph into each other. At the bottom a frosted glass panel holds a thermostat style dial: the rim of a wheel of ticks turns under a fixed needle, with a round minus and plus button either side. Drag or flick the dial and it turns with momentum, the ticks near the needle grow, the number and caption follow, and the gradient blends to the new colours, then it springs onto the nearest whole step. When it scrolls into view the card rises in and the dial turns up to the value while the number counts with it.",
+   "trigger": "drag (plus hover, wheel, keys and in view). The dial is a real `role=\"slider\"` and the round buttons step it by one: arrows step by one, Page Up and Down by five, Home and End jump to the ends, and screen readers hear the value with its caption. Reduced motion keeps the gradient still and swaps glides for jumps.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/gradient-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 21039,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "gradient-text",
+   "name": "GradientText",
+   "category": "Text",
+   "path": "Components/Text/gradient-text",
+   "blurb": "A slow gradient flows through the letters on a seamless loop, clipped to the glyphs.",
+   "description": "A slow gradient flows through the letters on a seamless loop, clipped to the glyphs. The text stays real and selectable.",
+   "trigger": "timeline, looping. Reduced motion holds the gradient still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/gradient-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 2182,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "gravity-tag-pile",
+   "name": "GravityTagPile",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/gravity-tag-pile",
+   "blurb": "Tags drop into the card, bounce, spin and pile up under real physics.",
+   "description": "Tags drop into the card, bounce, spin and pile up under real physics. Grab any tag to drag it and throw it, sweep the cursor through the pile to nudge tags aside, and click a tag for a little pop or to follow its link. Tags squash on hard landings and wobble back, and an optional reset button drops them again. Great for skills, services, disciplines and brand values. The pile is transparent, so it sits right on your card's background. It ships five solid tag palettes (Studio, Pastel, Candy, Mono, Earth), optional dotted or grid backgrounds, and three entrances (random, sequence, together).",
+   "trigger": "drag (plus click and cursor push). Every tag is a real button or link, so keyboard and screen reader users get the plain list. Physics runs only while the pile is on screen. Reduced motion settles the pile instantly.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/gravity-tag-pile",
+   "fetched": "2026-12-12",
+   "source_bytes": 32999,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "growth-stream",
+   "name": "GrowthStream",
+   "category": "Charts",
+   "path": "Components/Charts/growth-stream",
+   "blurb": "A total built up over time, drawn as nested bands that step wider before each checkpoint.",
+   "description": "A total built up over time, drawn as nested bands that step wider before each checkpoint. As it comes into view the stream reveals left to right in layers, the outer band leading and the inner ones trailing, while the headline counts up on odometer wheels, and each checkpoint pill pops in exactly as the reveal reaches it. Hover a checkpoint and the headline rolls to the running total there, the caption swaps to how far into the period it is, and the other pills fade away. It shares its type and motion with GoalGauge, SpendingMeter and MetricSplit.",
+   "trigger": "in view, then hover. Checkpoints are focusable buttons that do the same on focus. The change badge pairs its color with an arrow and a number. Reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/growth-stream",
+   "fetched": "2026-12-12",
+   "source_bytes": 29135,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "highlight-text",
+   "name": "HighlightText",
+   "category": "Text",
+   "path": "Components/Text/highlight-text",
+   "blurb": "A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew.",
+   "description": "A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew. The text stays plain and readable.",
+   "trigger": "in view, once. Reduced motion shows the highlights already drawn.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/highlight-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 3434,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "hold-to-confirm",
+   "name": "HoldToConfirm",
+   "category": "Buttons",
+   "path": "Components/Buttons/hold-to-confirm",
+   "blurb": "A button you hold to confirm.",
+   "description": "A button you hold to confirm. It fills left to right while held, springs back if you let go early, and morphs into a confirmed state when the hold completes: the label lifts away, a check draws itself and the confirmed label rises in, at the same size.",
+   "trigger": "press and hold (pointer, or Space / Enter). Good for destructive actions.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/hold-to-confirm",
+   "fetched": "2026-12-12",
+   "source_bytes": 8710,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "infinite-gallery",
+   "name": "InfiniteGallery",
+   "category": "Galleries",
+   "path": "Components/Galleries/infinite-gallery",
+   "blurb": "An endless wall of work you can move in any direction and never reach the edge of.",
+   "description": "An endless wall of work you can move in any direction and never reach the edge of. Cards wrap around seamlessly, so there is no visible reset. Drag to pan with momentum, scroll the wheel or trackpad to glide, or leave it alone and it drifts slowly. Cards shrink a touch while the wall moves fast, cards near the edges sit slightly smaller than the center for depth, and each image shifts inside its frame for parallax. While you drag or flick, the cards stretch like rubber along the direction of travel and smear with a matching motion blur, then snap back with a little overshoot. Hovering a card breaks its image into big pixels that resolve back to sharp in a few quick steps, zooms it in and slides up a title pill on that card only. On first view the wall blooms in from the center outward: each card rises, scales up and fades in while its image resolves out of pixels. Built for portfolios, case studies and agency sites.",
+   "trigger": "drag (plus wheel, trackpad and touch). Each item is announced once to screen readers (repeats are hidden), cards with links are real links, and the focused gallery pans with the arrow keys. Reduced motion turns off drift, momentum and the depth effects.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/infinite-gallery",
+   "fetched": "2026-12-12",
+   "source_bytes": 29225,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "integration-hub",
+   "name": "IntegrationHub",
+   "category": "Cards",
+   "path": "Components/Cards/integration-hub",
+   "blurb": "A ring of app tiles wired into one hub in the middle.",
+   "description": "A ring of app tiles wired into one hub in the middle. When it scrolls into view the hub pops in, the curved wires grow out from it one by one, clockwise, and each tile springs in from the hub's side just as its wire reaches it. Then small dots (or packets with a fading trail) flow along every wire into the hub, which gives off a soft pulse as they land. Hover a tile or its wire (or focus a tile) and it lifts, its wire turns solid ink, its packets speed up and grow, the other wires dim, and the app's name shows in a pill under the hub.",
+   "trigger": "hover (plus in view). Tiles are buttons with their app names, so Tab moves around the ring like a hover. The loop pauses when the card is off screen, and reduced motion skips the entrance and keeps the packets still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/integration-hub",
+   "fetched": "2026-12-12",
+   "source_bytes": 19498,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "liquid-card",
+   "name": "LiquidCard",
+   "category": "Cards",
+   "path": "Components/Cards/liquid-card",
+   "blurb": "A tall card with a huge icon bleeding off its right edge, used as a glass container.",
+   "description": "A tall card with a huge icon bleeding off its right edge, used as a glass container. The empty part is a soft tint and a coloured liquid fills it to the value, glowing. When the card scrolls into view the liquid pours in from empty and settles with a little spring while the number counts up. Its surface rolls with two offset waves and bubbles rise through it. Move the pointer quickly and the liquid sloshes, tilting against the motion before it wobbles level again. Drag up or down on the icon to set the level and the number follows. Hover the card and a soft glow in the liquid's colour follows the pointer while a thin line of the same colour runs round its outline, all kept inside the card. A blurred copy of the icon, liquid and all, glows softly behind it, and a faint glow of the colour rises from the card's bottom edge, gentler on the white card than the dark one, with a touch of cool blue light from the bottom left corner. Four icons ship: a bolt (battery), a cloud (storage), a shield (security) and a drop (hydration), and LiquidCarousel lays them side by side in a row you drag or swipe left and right. Each card stands alone, so copy just the one you need.",
+   "trigger": "drag (plus hover, keys and in view). The icon is a `role=\"slider\"` when interactive, and the Up and Down keys step it by 5. In the carousel, drag the row or use the Left and Right keys. Reduced motion shows the level still, with no waves or bubbles.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/liquid-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 23988,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "liquid-metal-card",
+   "name": "LiquidMetalCard",
+   "category": "Cards",
+   "path": "Components/Cards/liquid-metal-card",
+   "blurb": "A white image card that melts into a second picture under a flood of black liquid metal.",
+   "description": "A white image card that melts into a second picture under a flood of black liquid metal. The moment the pointer comes onto it, the metal pours in from the corner nearest the pointer: rivulets run ahead toward the middle, each led by a heavy bead riding its tip, then the pool surges after them and slows as it thickens, its front bulging unevenly. It is lit like polished black chrome, shaded round its edges with a hot highlight on top and a cool rim light below, and while it moves its surface ripples and the reflections slide across it. A beat behind the metal front the second picture surfaces from inside it, settling in from a slight zoom, so the change always arrives through the metal. Leaving drains it back into the same corner: the picture sinks, the rivulets pull in, then the pool. A press or tap pours from the nearest corner too, and Enter and Space from the bottom right. The title under the image rolls to the second picture's name while it shows.",
+   "trigger": "hover (or press). The picture is a button, so a tap, Enter or Space floods and drains it too, and reduced motion swaps the metal for a crossfade.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/liquid-metal-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 22237,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "liquid-tabs",
+   "name": "LiquidTabs",
+   "category": "Navigation",
+   "path": "Components/Navigation/liquid-tabs",
+   "blurb": "Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece.",
+   "description": "Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece. Choose another tab and the bump flows there like liquid: its leading edge shoots ahead on a quick spring while the trailing edge follows on a slower one, so the shape stretches into a long blob, its top sags and its curves widen, then it snaps back into a round tab under the new icon, whose animated icon plays. The content slides in from the side you moved toward through a blur while the panel eases to the new height. The demo is a profile settings screen: a profile with an avatar and a status picker, notification switches, security with your signed in devices that you can sign out, and usage with a rolling number and growing bars.",
+   "trigger": "press (plus hover, keys and in view). A real `role=\"tablist\"` with roving focus: the arrow keys, Home and End move between tabs, and the panel is labelled by its tab. Reduced motion jumps the bump and swaps content without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/liquid-tabs",
+   "fetched": "2026-12-12",
+   "source_bytes": 52646,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "magnetic-button",
+   "name": "MagneticButton",
+   "category": "Buttons",
+   "path": "Components/Buttons/magnetic-button",
+   "blurb": "A button that leans toward the cursor on a spring.",
+   "description": "A button that leans toward the cursor on a spring. The label leans a little further for a parallax pull, a soft spotlight follows the cursor, and a press squashes it to 0.96.",
+   "trigger": "magnetic cursor (mouse only). Touch and `prefers-reduced-motion` get a still button with press feedback.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/magnetic-button",
+   "fetched": "2026-12-12",
+   "source_bytes": 6445,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "magnetic-flow",
+   "name": "MagneticFlow",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/magnetic-flow",
+   "blurb": "A stack of cards that follows the leader like a snake, then bursts open like the sun.",
+   "description": "A stack of cards that follows the leader like a snake, then bursts open like the sun. The front card follows the pointer and every card behind chases the one ahead, so the stack slithers and leans with its speed. Click and the cards fly out into rays around the center; click again, or wait, and they fold back and flow on.",
+   "trigger": "hover, then press. With no pointer the stack floats gently at the center. Enter or Space bursts and folds. Reduced motion keeps a still stack and a plain burst.",
+   "engine": "GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap tailwind-merge",
+   "source_url": "https://motion-brew.com/components/magnetic-flow",
+   "fetched": "2026-12-12",
+   "source_bytes": 10343,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "message-composer",
+   "name": "MessageComposer",
+   "category": "Forms",
+   "path": "Components/Forms/message-composer",
+   "blurb": "A white rich text composer for a chat or a comment thread.",
+   "description": "A white rich text composer for a chat or a comment thread. A toolbar on top holds a text style menu (Title, Heading, Body, Small) that pours open with its rows sliding in and a pill gliding under the pointer, bold, italic, underline, bulleted and numbered lists, a quote and a code block, each lighting up while the caret is in that style, and a red bin that clears the message through a blur. The writing area grows with a spring as you write. Typing @ opens a list of people that inserts a mention chip (hovering a chip shows a small card with their photo, name and role), and an emoji button opens a small picker. Attachments show as thumbnails whose upload ring fills and turns into a check. The bottom bar holds attach, a voice note with a live timer, video, an AI polish that sweeps a shimmer across the text and rewrites it, a button that folds the toolbar away, and a split send button: the plane flies off as the message clears, and the chevron offers send now, send quietly and schedule. Schedule slides over to quick times (in an hour, this evening, tomorrow morning, Monday morning) and on to a small calendar with time slots; once a time is set, a chip shows when it sends (tap to change it, or cancel it) and the button turns into Schedule with a clock that winds away as it goes. Edge cases have their own states: a send that fails leaves the message and its files where they are, with a red notice and Retry, a file that fails to upload turns red with its own Retry, a character limit shows a counter and holds Send while over, offline shows an amber notice, and a locked composer dims and says why.",
+   "trigger": "type (plus press). Enter sends and Shift with Enter makes a new line; inside a list, a quote or code, Enter makes a new line and Cmd or Ctrl with Enter sends. Bold, italic and underline also work with their usual shortcuts, menus work with the arrow keys and Escape, and paste always comes in as plain text. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/message-composer",
+   "fetched": "2026-12-12",
+   "source_bytes": 195709,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "metal-card-stack",
+   "name": "MetalCardStack",
+   "category": "Cards",
+   "path": "Components/Cards/metal-card-stack",
+   "blurb": "A stack of metal payment cards that feel like the real thing: brushed metal with a fine grain, bevelled edges that catch the light, a visible card edge underneath, an embossed number and a light sheen that slides across the surface as the front card tilts toward the pointer.",
+   "description": "A stack of metal payment cards that feel like the real thing: brushed metal with a fine grain, bevelled edges that catch the light, a visible card edge underneath, an embossed number and a light sheen that slides across the surface as the front card tilts toward the pointer. Grab the front card and it follows your hand, leaning into the drag. Throw it any way, left, right, up or down, and it flies off that way and tucks in at the back of the stack. Click the front card (or press Enter) and it turns over in 3D to show its back: the magnetic stripe, the signature panel with the security code and the small print; click again to turn it back. A short drag springs back. The rest of the stack slides up or down a step each time, smaller and dimmer the deeper it sits. The arrow keys do the same. On a narrow screen the stack scales down to fit, and on touch the page still scrolls over it: swipe or flick sideways to throw the card, tap to turn it over.",
+   "trigger": "drag (plus hover and keys). Every arrow key sends the front card to the back, flying off that way; Enter or Space turns the front card over. The front card is announced in a polite live region, and reduced motion swaps the throws for quick moves.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/metal-card-stack",
+   "fetched": "2026-12-12",
+   "source_bytes": 28177,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "metric-split",
+   "name": "MetricSplit",
+   "category": "Charts",
+   "path": "Components/Charts/metric-split",
+   "blurb": "A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment.",
+   "description": "A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment. On view the segments slide in one after another while the numbers count up from zero. Switching Week, Month or Year on the compact pill switch rolls the numbers to the new values as the columns glide to their new widths. Hover a column and the others dim while its label swaps to its share of the total. It shares its look and motion with GoalGauge and SpendingMeter.",
+   "trigger": "in view, then hover and press. Columns are focusable and show their share on focus; the period switch is a keyboard-friendly radio group. Reduced motion shows final states at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/metric-split",
+   "fetched": "2026-12-12",
+   "source_bytes": 21465,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "mix-chart",
+   "name": "MixChart",
+   "category": "Charts",
+   "path": "Components/Charts/mix-chart",
+   "blurb": "A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them.",
+   "description": "A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them. When it scrolls into view the gridlines draw in and the bars grow from the baseline one after another, each segment stacking on the one below, while the total counts up. One bar is chosen and shows its full colours; the rest sit in soft hatched tints of theirs. Hover, tap or arrow to another bar and the colours move there; point at one of its segments and only that segment keeps its full colour while a small white card just above it names that source and its value, one source at a time. Click a source in the legend to switch it off or on: its segments shrink away or grow back, the scale eases to fit and the total recounts. Switch the range and new bars grow in as the total counts to the new figure.",
+   "trigger": "in view, then hover, press and keys. Bars are buttons in a toolbar, so left and right, Home and End move between them and up and down move between a bar's sources; the legend chips are toggle buttons, and reduced motion shows every state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/mix-chart",
+   "fetched": "2026-12-12",
+   "source_bytes": 27376,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "month-calendar",
+   "name": "MonthCalendar",
+   "category": "Charts",
+   "path": "Components/Charts/month-calendar",
+   "blurb": "A white month calendar.",
+   "description": "A white month calendar. A soft gray disc follows the pointer from day to day, and picking a day springs an ink disc to it. The arrows slide the month sideways in the direction you travel, with the month name rolling the same way and a touch of blur on the move; the arrow nudges toward its side on hover. Days with events carry a small dot, today wears a thin ring, and days from the months around it sit faded at the edges; picking one of those turns to its month.",
+   "trigger": "hover and press. The grid works like a calendar with the keyboard: arrows move by day and week, Page Up and Page Down by month, Home and End to the ends of the week. The month name is announced as it changes, and reduced motion swaps the slides for fades.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/month-calendar",
+   "fetched": "2026-12-12",
+   "source_bytes": 22395,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "morph-search",
+   "name": "MorphSearch",
+   "category": "Forms",
+   "path": "Components/Forms/morph-search",
+   "blurb": "A search pill that turns into a white card on focus.",
+   "description": "A search pill that turns into a white card on focus. Each typed letter rises out of a light blur while the real input stays underneath, so the caret, selection and paste behave normally. Matches grow the card and cascade in, re-flowing smoothly as the list narrows, with the matched part of each title marked by a soft highlighter tint. A query with no matches gets a small head-shake and a friendly empty state: a puzzled face that tilts its head while a question mark pops up beside it, a hint, and a Clear search button.",
+   "trigger": "focus, then type. It is an ARIA combobox: Arrow keys move a sliding highlight, Enter picks, Escape clears and then closes, and the result count is announced. Reduced motion drops the letter and list motion.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/morph-search",
+   "fetched": "2026-12-12",
+   "source_bytes": 25021,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "orbit-card",
+   "name": "OrbitCard",
+   "category": "Cards",
+   "path": "Components/Cards/orbit-card",
+   "blurb": "A feature card for a community, a network or a user count.",
+   "description": "A feature card for a community, a network or a user count. Avatars and small app chips circle a center mark on three faint rings that turn at their own speeds, rising from the bottom of the card. Every few seconds someone joins: a spark leaves the center, lands on a member with a pop, a ripple spreads from the mark and the count in the title rolls up by one like an odometer. Hover slows the rings and pulls nearby people gently toward the cursor; hovering a person stops the rings and shows their name and role. Drag spins the whole system, and it keeps spinning with momentum when let go. The title, body and a gray ghost button rise out of a soft blur when the card scrolls into view.",
+   "trigger": "drag (plus hover and in view). The loop rests while the card is off screen. The rings are decorative; the title keeps an accessible label with the full count. Reduced motion shows a still system and a still count.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/orbit-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 26779,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "otp-code",
+   "name": "OtpCode",
+   "category": "Forms",
+   "path": "Components/Forms/otp-code",
+   "blurb": "A white card that asks for a one time code sent to an email address or a phone.",
+   "description": "A white card that asks for a one time code sent to an email address or a phone. When it scrolls into view it rises out of a soft blur, its icon pops, the title and line follow and the code boxes drop in one after another. The code boxes sit in two groups (3 and 3 for six digits) with a small gap between them. Each digit pops into its box, the box waiting for the next digit shows a blinking caret, and filled boxes turn white with a stroke. There is no confirm button: the last digit starts the check, the boxes ripple in a wave while a spinner says it is checking, and then either the boxes turn green for a beat and the card glides into a confirmation (a green badge springs in with its shield drawing a check while rings ripple out, You're verified rises in, a grouped panel shows the verified address with the time and a Verified chip and a Remember this device switch, and Continue sits below), or they shake red, a message slides in, and the digits drop away from the right so the next try can start. A resend line counts down and then turns into a button whose icon spins when pressed.",
+   "trigger": "type (plus paste, focus and a timeline). It is one real input underneath with `autocomplete=\"one-time-code\"`, so paste, SMS code autofill, backspace and arrow keys all work, and the result is announced politely. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/otp-code",
+   "fetched": "2026-12-12",
+   "source_bytes": 74407,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "particle-card",
+   "name": "ParticleCard",
+   "category": "Cards",
+   "path": "Components/Cards/particle-card",
+   "blurb": "A product feature card whose hero visual is made of particles.",
+   "description": "A product feature card whose hero visual is made of particles. Any SVG is sampled into a grid, and each cell is drawn as a mono glyph, a solid block or a thin scan dash. Rings spread out from the centre like a droplet on water and morph every region between those three looks while the shape turns. On first view the particles fly in and assemble. Move the cursor through it and the particles part like water, opening a clear pool with a dense, softly rippling rim that flows after you; click to drop a ripple that spreads outward. Reach sets the size of the pool and force how strongly it parts, and a film grain can be dialed over the whole card.",
+   "trigger": "hover (plus click, and once in view). The artwork is decorative and hidden from screen readers; the title, line and button stay real content. Drawing pauses while the card is off screen. Reduced motion draws one still, assembled frame.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/particle-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 24122,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "payment-form",
+   "name": "PaymentForm",
+   "category": "Forms",
+   "path": "Components/Forms/payment-form",
+   "blurb": "A white card for adding a payment card.",
+   "description": "A white card for adding a payment card. Every field is a soft gray pill with a label that floats up on focus, and one ink focus ring glides from field to field as you move through the form; each field's icon gives the same quick pop and tilt when it takes focus. The card number groups itself as you type and the card network logo rolls in when the number is recognised. The expiry adds its own slash. Valid fields draw a light check; a field left wrong shakes once and rolls in a hint. A spring switch saves the card. The button stays muted until the form is complete, its lock shackle snapping shut when it is ready; a press runs a spinner, then the button turns green and draws a check. Then the whole card becomes a confirmation in the style of VerifyFlow: the green seal spins in, draws its check and bursts sparks, a pill shows the card's logo, last four and expiry, and Add another and Continue sit side by side. When the card scrolls into view, the title, fields, switch and button rise out of a soft blur one after another; Add another blurs the confirmation away and plays the same rise back into a fresh form with the cursor in the number field.",
+   "trigger": "type (plus focus and press). Fields use the standard card autocomplete names, errors are tied to their inputs, results are announced in a polite live region, and reduced motion swaps the movement for fades. Card numbers are checked for length and the Luhn checksum; real payments still need your provider's own validation.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/payment-form",
+   "fetched": "2026-12-12",
+   "source_bytes": 39925,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "pill-tabs",
+   "name": "PillTabs",
+   "category": "Navigation",
+   "path": "Components/Navigation/pill-tabs",
+   "blurb": "Tabs on a tinted track with a white pill that slides to the active tab.",
+   "description": "Tabs on a tinted track with a white pill that slides to the active tab. It moves like a rubber band: the leading edge darts ahead, the trailing edge holds back and then follows on a looser spring, so the pill stretches long and thins, then settles with just a hint of give. A horizontal motion blur, scaled by its speed, smears it mid-travel and clears at rest. The rounded ends never distort, because the pill is two caps and a flat middle that scales.",
+   "trigger": "press. It is an ARIA tab list: Arrow keys, Home and End move between tabs with roving focus. Reduced motion jumps the pill with no stretch or blur.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/pill-tabs",
+   "fetched": "2026-12-12",
+   "source_bytes": 10107,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "pixel-blast",
+   "name": "PixelBlast",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/pixel-blast",
+   "blurb": "A background of dithered pixel clouds.",
+   "description": "A background of dithered pixel clouds. A few soft clouds wander the whole area on slow looping paths, drawn as a grid of dots that grow and shrink in steps through an ordered dither, every dot shimmering on its own beat, with an optional perspective floor of dots rolling toward you along the bottom. The pointer lights the pixels up around it, a press sends a ripple ring out through the field, and while the pointer is away a ripple rises on its own now and then. On the way in the pixels spread out from the centre behind a bright edge. Anything you pass as children sits on top.",
+   "trigger": "hover and press (plus in view). The field is decorative and hidden from screen readers; the loop pauses when it is off screen, and reduced motion draws one still frame.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/pixel-blast",
+   "fetched": "2026-12-12",
+   "source_bytes": 14641,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "pixel-feature-card",
+   "name": "PixelFeatureCard",
+   "category": "Cards",
+   "path": "Components/Cards/pixel-feature-card",
+   "blurb": "A product feature card: a phone with a small app screen stands in front of a field of dithered pixel clouds.",
+   "description": "A product feature card: a phone with a small app screen stands in front of a field of dithered pixel clouds. The clouds are drifting noise drawn through an ordered dither as a grid of dots that grow and shrink in steps, every dot shimmers on its own beat, and an optional perspective floor of dots rolls toward you along the bottom. The pointer lights the pixels up around it, a press sends a ripple ring out through the field, and while the pointer is away a ripple rises on its own now and then. The phone floats in when the card scrolls into view and tilts toward the pointer, and the screen inside builds itself up: the score counts, bars grow and rows slide in. On the way in the card rises and the pixels spread out from the centre behind a bright edge.",
+   "trigger": "hover and press (plus in view). The field is decorative and hidden from screen readers; the loop pauses when the card is off screen, and reduced motion draws one still frame and keeps the phone flat.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/pixel-feature-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 26155,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "pixel-scroll",
+   "name": "PixelScroll",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/pixel-scroll",
+   "blurb": "A scroll-driven pixel transition.",
+   "description": "A scroll-driven pixel transition. A tall track scrolls past a sticky stage, and as it does a grid of pixels flips from state A to state B. Colors mode goes from one color to another, with optional accent pixels flickering in the moving band; two-layer mode goes from image A to image B. Direction sets where the flip starts, pattern breaks up the front, intensity sets how much the pattern wins over the direction, easing shapes the timing and End At sets how far through the scroll the transition finishes. Pixels that have settled fill their gaps, so the result is seamless; the grid only shows along the moving front.",
+   "trigger": "scroll. Scrolling is the user's own input, so it runs under reduced motion too. The canvas is hidden from screen readers; pass `label` to describe the visual, or put real content in `children`.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/pixel-scroll",
+   "fetched": "2026-12-12",
+   "source_bytes": 12816,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "pricing-card",
+   "name": "PricingCard",
+   "category": "Cards",
+   "path": "Components/Cards/pricing-card",
+   "blurb": "One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell.",
+   "description": "One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell. Hover or focus the card and the shell warms with a slowly drifting pastel gradient, the card lifts, the strip rolls up from below to a quiet \"Recommended for you\" with a sparkle, the plan icon plays and the button turns ink; leaving lets it all settle back. A small Yearly switch sits beside the price: flip it and the knob slides, a saving note pops in, the price rolls like an odometer and the billing line blurs to match. Each feature's icon plays when you point at its row. When the card scrolls into view the shell rises in, the white card settles into it, the plan icon plays once and the features follow in a short cascade.",
+   "trigger": "hover (plus press and in view). The card is focusable (focus lights it like hover), the billing control is a labelled switch and the plan has a real button. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/pricing-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 46452,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "prism-carousel",
+   "name": "PrismCarousel",
+   "category": "Galleries",
+   "path": "Components/Galleries/prism-carousel",
+   "blurb": "An endless loop of cards, images or metrics, circling slowly through a soft stage that fills its container, with a liquid glass lens at each edge.",
+   "description": "An endless loop of cards, images or metrics, circling slowly through a soft stage that fills its container, with a liquid glass lens at each edge. The lenses are frosted strips that blur and over saturate whatever passes beneath them, so a card's colours bloom as it slides into the glass. They behave like a magnetic field: as a card nears an edge the lens swells out to meet it. Inside the glass a card pivots on its inner edge so its outer top and bottom corners flare out, stretched toward the edge, and it eases back to its perfect flat shape before it comes out, on both sides. An optional flip turns each card over in a half turn as it leaves the right glass and enters the left. Hover slows the drift to a crawl; drag, scroll, keys or the dots take over and it drifts on again a couple of seconds later.",
+   "trigger": "drag (plus press, wheel and keys). The stage is a focusable carousel region: Left and Right step through the cards, the dots are labelled buttons, and the current card is announced politely. Reduced motion keeps the layout without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/prism-carousel",
+   "fetched": "2026-12-12",
+   "source_bytes": 28491,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "prism-flow",
+   "name": "PrismFlow",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/prism-flow",
+   "blurb": "A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air.",
+   "description": "A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air. Its edges split into colour the way light does through a prism: a bright core fades out through your four colours on either side, under a wide glow, with a fainter echo band trailing behind. The light leans toward the pointer and settles back when it leaves, and fine film grain keeps the gradients smooth. Put anything on top.",
+   "trigger": "hover (plus a timeline). It pauses off screen and in a hidden tab, and reduced motion holds one still frame. Without WebGL it falls back to a still CSS gradient.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/prism-flow",
+   "fetched": "2026-12-12",
+   "source_bytes": 11154,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "privacy-banner",
+   "name": "PrivacyBanner",
+   "category": "Feedback",
+   "path": "Components/Feedback/privacy-banner",
+   "blurb": "A white cookie consent card.",
+   "description": "A white cookie consent card. It rises in from below while its outline cookie rolls in and settles; hover the cookie and its chips hop and a bite is taken out of it. Three actions sit at the bottom: Customize, Reject all and an ink Accept all whose arrow slides through on hover. Customize grows the card on a spring to show a switch for each kind of cookie, with essential always on, and its button rolls to Save choices. Any choice turns the whole card into a short confirmation: a check draws itself, a line says what is on, and Change opens the settings again.",
+   "trigger": "press (plus hover and in view). The switches are real `role=\"switch\"` buttons and the confirmation is a status line. Reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/privacy-banner",
+   "fetched": "2026-12-12",
+   "source_bytes": 17057,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "profile-card",
+   "name": "ProfileCard",
+   "category": "Cards",
+   "path": "Components/Cards/profile-card",
+   "blurb": "A white profile card for a creator.",
+   "description": "A white profile card for a creator. Its cover is a soft aurora of pastel colour that drifts on its own and, on hover, flows toward the pointer like liquid. When the card scrolls into view it rises in, the avatar pops over the cover with a breathing online dot, the name with its verified badge (a blue scalloped seal whose check draws in), the role, the bio and the skill chips follow one after another, and the stats count up. Press \"+3\" and more skills spring open. Follow morphs into Following with a check and the follower count ticks up; the round buttons play their icons on hover and the bookmark fills with a pop when saved.",
+   "trigger": "in view, then hover, press and keys. Every control is a button with its state announced (Follow and Save are toggles, the skills chip is expandable), and reduced motion keeps everything still and shows every state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/profile-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 42100,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "profile-menu",
+   "name": "ProfileMenu",
+   "category": "Navigation",
+   "path": "Components/Navigation/profile-menu",
+   "blurb": "A white profile menu card for a workspace app.",
+   "description": "A white profile menu card for a workspace app. When it scrolls into view the card rises in and its rows follow one after another. A soft gray pill glides between rows under the pointer, and every row's animated icon plays while its row is hovered: the house, the opening folder, the people, the envelope, the card and the pulse line each have their own move. Thin lines run edge to edge between the groups. In the Appearance switch a white pill slides to the choice while the sun's rays turn, the moon tips, or the screen lights up, and the card itself fades to dark for Dark or follows the device for System, live. Log out steps its arrow out through the door.",
+   "trigger": "hover and press (plus keys and in view). It is a real `role=\"menu\"`: the arrow keys move through the rows, and the appearance switch is a radio group. Reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/profile-menu",
+   "fetched": "2026-12-12",
+   "source_bytes": 81499,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "project-index",
+   "name": "ProjectIndex",
+   "category": "Galleries",
+   "path": "Components/Galleries/project-index",
+   "blurb": "An editorial project index: a numbered list of projects beside a large image panel.",
+   "description": "An editorial project index: a numbered list of projects beside a large image panel. Hover or select a project to bring its photograph into focus through a WebGL transition (Pixel, Grain, Gradient or Mirror), then open it with a single press. The active row gets a gliding highlight and an arrow that springs in, the panel's caption and title roll to match, and the photo leans gently with the pointer. Autoplay can cycle through the list.",
+   "trigger": "hover or press (plus keys, in view and an optional timeline). Arrow keys move through the list. Reduced motion swaps the photos with a quick fade, and without WebGL it cross fades plain images.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/project-index",
+   "fetched": "2026-12-12",
+   "source_bytes": 32464,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "prompt-input",
+   "name": "PromptInput",
+   "category": "Forms",
+   "path": "Components/Forms/prompt-input",
+   "blurb": "A white composer for an AI assistant.",
+   "description": "A white composer for an AI assistant. The field grows smoothly as you write, and while it is empty its placeholder rolls through example prompts. Underneath sits a row of tools: an attach icon that plays on hover and adds file chips that pop in (and shrink away when removed), a model picker that opens upward with a sliding highlight, a web search toggle with an earth that turns on hover, and a mic that turns into live sound bars with a running timer, then types out what it heard. The send button stays quiet until there is something to send, then wakes into ink; pressing it (or Enter) launches the arrow upward and turns the button into a stop square while a soft neutral glow breathes around the card and a light shimmer travels round its edge until the reply is done. Shift and Enter make a new line.",
+   "trigger": "type (plus press). Enter sends and Shift+Enter makes a new line. Every tool is a labelled button, the model menu is a listbox that closes on Escape, status is announced in a polite live region, and reduced motion keeps every state but drops the movement.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/prompt-input",
+   "fetched": "2026-12-12",
+   "source_bytes": 65885,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "quota-gauge",
+   "name": "QuotaGauge",
+   "category": "Charts",
+   "path": "Components/Charts/quota-gauge",
+   "blurb": "A white card for a plan's credit quota: a three quarter gauge made of radial ticks, like a speedometer, around a bolt.",
+   "description": "A white card for a plan's credit quota: a three quarter gauge made of radial ticks, like a speedometer, around a bolt. When it scrolls into view the ticks light up one by one up to the amount used, the lit ones growing a little longer and the tip glowing, while the credits count up on odometer wheels under the bolt. Hover the card and the bolt plays while the caption rolls from the share of the plan to what is left.",
+   "trigger": "in view, then hover. The gauge has a text label with the amount, limit and percent, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/quota-gauge",
+   "fetched": "2026-12-12",
+   "source_bytes": 16226,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "range-chart",
+   "name": "RangeChart",
+   "category": "Charts",
+   "path": "Components/Charts/range-chart",
+   "blurb": "A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line.",
+   "description": "A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line. A 7D, 15D or 30D switch picks how many days to show; the bars slim down or widen to fit and grow back in, and the labels change from weekdays to dates. When the card scrolls into view it rises and the pills grow out from the average one after another. Hover a day and its pills widen with white dots at their ends while the other days fade; the big range in the header rolls to that day like an odometer, the caption names it, and the Lowest, Average and Peak tiles roll to match. Move away and it all rolls back. The Full stats button slides its arrow through on hover.",
+   "trigger": "hover (plus press, keys and in view). Each day is a labelled button, so Tab and the Left and Right keys step through them, and the header is announced politely. Reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/range-chart",
+   "fetched": "2026-12-12",
+   "source_bytes": 20529,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "reaction-card",
+   "name": "ReactionCard",
+   "category": "Cards",
+   "path": "Components/Cards/reaction-card",
+   "blurb": "A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed.",
+   "description": "A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed. React opens a row of faces, Love a row of coloured hearts, and Boost a row of numbers to add. Hovering a button for a moment, or holding it on touch, springs the pop-up open with each choice rising in turn; the choice under the pointer swells and lifts with its name above it. Picking one closes the pop-up, pops the choice into the button with a small burst of copies flying out, and rolls the count. A quick press without opening the pop-up toggles the first choice, and Boost adds one each time with a +1 that floats up. The summary line above the buttons stacks the faces picked so far.",
+   "trigger": "hover and press (long press on touch). With the keyboard, Arrow Up opens a pop-up, arrows move through it, Enter picks and Escape closes. Changes are announced in a polite live region, and reduced motion swaps the springs and bursts for fades.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/reaction-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 24447,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "recap-card",
+   "name": "RecapCard",
+   "category": "Cards",
+   "path": "Components/Cards/recap-card",
+   "blurb": "A white summary card that reads like a sentence.",
+   "description": "A white summary card that reads like a sentence. The period's numbers sit inline in soft gray chips, each with an animated icon, and count up from zero when the card scrolls into view while their icons play once. Below, a row of round milestone badges pops in one after another on a spring: earned ones carry their icon in ink with a small check, and a badge still in reach shows a ring filling to how close it is. Hover or focus a badge and it lifts, its disc turns to ink and its icon plays, and a dark note on how it was earned grows up out of the disc like liquid: a column rises, spreads into the note and stays joined to the disc by soft curves, then drains back when you move away. A full width button at the bottom slides its arrow on hover.",
+   "trigger": "in view, then hover, focus and press. Badges are buttons, so Tab opens their notes like a hover; the sentence is read out with its final numbers, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/recap-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 63696,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "receipt-button",
+   "name": "ReceiptButton",
+   "category": "Buttons",
+   "path": "Components/Buttons/receipt-button",
+   "blurb": "A pay button that turns into a receipt printer.",
+   "description": "A pay button that turns into a receipt printer. Press it and a success fill sweeps across, a check draws itself and \"Paid\" rises in, then a receipt feeds up from behind the button line by line and is torn off with a ripped edge.",
+   "trigger": "press, then a timeline. Clicking the torn receipt (or waiting `resetAfter`) resets it. Reduced motion jumps straight to the printed receipt.",
+   "engine": "GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap tailwind-merge",
+   "source_url": "https://motion-brew.com/components/receipt-button",
+   "fetched": "2026-12-12",
+   "source_bytes": 14761,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "ribbon-gallery",
+   "name": "RibbonGallery",
+   "category": "Galleries",
+   "path": "Components/Galleries/ribbon-gallery",
+   "blurb": "An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default.",
+   "description": "An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default. Cards near the edges swing toward you while the center sits back, and every card bends smoothly with the curve. Drag or flick to spin it, scroll to glide, or let it drift. The ribbon ripples gently like fabric even at rest, speed swells the ripple, and smears it with a motion blur along its length, both settling as it slows. Hovering a card brings it fully into focus, its ripple settling flat, while the rest of the ribbon fades back. On first view it sweeps in from the side.",
+   "trigger": "drag (plus wheel, trackpad and touch). Each item is announced once to screen readers (repeats are hidden), cards with links are real links, and the focused ribbon moves with the arrow keys. Reduced motion keeps it still, with no ripple, blur, drift or intro.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/ribbon-gallery",
+   "fetched": "2026-12-12",
+   "source_bytes": 21321,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "roadmap-card",
+   "name": "RoadmapCard",
+   "category": "Cards",
+   "path": "Components/Cards/roadmap-card",
+   "blurb": "A white card that walks through the phases of a product roadmap like stories.",
+   "description": "A white card that walks through the phases of a product roadmap like stories. A row of bars across the top has one per phase: past ones full, the current one filling over the time each phase is shown, the rest empty. Click any bar to jump to its phase, and the small Playing chip pauses and resumes it. A big two digit phase number rolls like an odometer beside the title, the title and body blur across in the direction of travel, and a short list of milestones follows with each check drawing in.",
+   "trigger": "press (plus keys and in view). The arrow keys step through, the bars are labelled buttons, the chip pauses the motion, the position is announced, and reduced motion swaps the moves for plain changes.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/roadmap-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 26740,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "rolling-card-stack",
+   "name": "RollingCardStack",
+   "category": "Cards",
+   "path": "Components/Cards/rolling-card-stack",
+   "blurb": "A deck of metric cards that rolls forward like a rolodex.",
+   "description": "A deck of metric cards that rolls forward like a rolodex. The cards behind peek out above the front one, smaller and softer. On each advance the front card tips forward and rolls down out of view with a touch of blur, the next card glides into place, and the rolled card fades into the back of the stack. The new front card counts its number up and fills its segmented bar.",
+   "trigger": "drag (plus wheel, arrow keys and an autoplay timeline that pauses on hover or focus). Only the front card is exposed to assistive tech, and each change is announced politely. Reduced motion swaps cards with a fade.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/rolling-card-stack",
+   "fetched": "2026-12-12",
+   "source_bytes": 13494,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "rolling-stepper",
+   "name": "RollingStepper",
+   "category": "Forms",
+   "path": "Components/Forms/rolling-stepper",
+   "blurb": "A number stepper whose digits roll like an odometer.",
+   "description": "A number stepper whose digits roll like an odometer. Each digit springs to its new value on its own, and pushing past the min or max shakes the stepper instead of doing nothing.",
+   "trigger": "press. Arrow Up / Down also step the value when the number is focused.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/rolling-stepper",
+   "fetched": "2026-12-12",
+   "source_bytes": 5780,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "rotating-text",
+   "name": "RotatingText",
+   "category": "Text",
+   "path": "Components/Text/rotating-text",
+   "blurb": "Text set on a circle spins slowly around a center badge.",
+   "description": "Text set on a circle spins slowly around a center badge. Hovering speeds the spin up and turns the arrow; leaving eases the spin back down without restarting.",
+   "trigger": "hover. It is one labelled image for screen readers. Reduced motion keeps the ring still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/rotating-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 8245,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "score-card",
+   "name": "ScoreCard",
+   "category": "Cards",
+   "path": "Components/Cards/score-card",
+   "blurb": "A white chart card with a big score and a few pill bars.",
+   "description": "A white chart card with a big score and a few pill bars. When it scrolls into view the bars grow in from the left one after another, springing a little past their mark, while the score counts up from zero with a light motion blur. Each bar has its own colour, a light tint at rest. Hover or focus a bar and it fills with its full colour and a quick sheen, the others dim, and the score rolls to that bar's share while the caption names it; move away and it rolls back. Pass new bars and each one glides to its new length while the score counts to the new number.",
+   "trigger": "in view, then hover, press and keys. Bars are buttons, so Tab focuses them like a hover. The score is announced in a polite live region, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/score-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 22051,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "search-modal",
+   "name": "SearchModal",
+   "category": "Forms",
+   "path": "Components/Forms/search-modal",
+   "blurb": "A search field with a card that drops down once it is used.",
+   "description": "A search field with a card that drops down once it is used. The empty field rolls through example searches, and Tab takes the one showing. A segmented scope control slides a white pill between All and your groups, with live counts while you type. With nothing typed the card offers Jump back in, a grid of soft tinted cards, and Shortcuts as small pills. As you type, the best match rises in as a featured Top result card and the rest follow as a quiet list tagged with their groups, matches highlighted. The active entry shows an Open hint, Enter opens it, and the card's height glides to fit. Set `modal` to open it over the page with Cmd or Ctrl K.",
+   "trigger": "type and press (plus keys and in view). Arrow keys move, Enter opens, Alt with the side arrows changes scope, \u2318 plus a shortcut's letter runs it, and Escape clears, then folds the card (or closes the modal). It uses the combobox pattern. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/search-modal",
+   "fetched": "2026-12-12",
+   "source_bytes": 88871,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "shimmer-text",
+   "name": "ShimmerText",
+   "category": "Text",
+   "path": "Components/Text/shimmer-text",
+   "blurb": "A bright band sweeps across muted text on a loop, the thinking sheen used for AI and loading states.",
+   "description": "A bright band sweeps across muted text on a loop, the thinking sheen used for AI and loading states. The text stays real.",
+   "trigger": "timeline, looping. Reduced motion shows it plain.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/shimmer-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 2483,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "sidebar-nav",
+   "name": "SidebarNav",
+   "category": "Navigation",
+   "path": "Components/Navigation/sidebar-nav",
+   "blurb": "A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only.",
+   "description": "A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only. The card glides to its new width while the icons hold still on their own line: labels blur out on the way in and come back one after another on the way out, section titles shrink to short hairlines, and count badges become dots on their icons. On the slim rail one dark tooltip slides from row to row under the pointer. The fold button glides from the end of the brand row to just under the logo, so it stays in reach on the slim rail, and the logo's pinwheel turns a quarter when you point at it. A soft gray pill glides to the chosen page while a lighter one follows the pointer, and every icon plays its own animation as its row is hovered. Groups open into a threaded list where a short ink tick slides to the chosen child.",
+   "trigger": "press and hover (plus keys and in view). Rows are buttons with `aria-current=\"page\"`, groups use `aria-expanded`, the fold button reports its state, and the arrow keys move through the rows. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/sidebar-nav",
+   "fetched": "2026-12-12",
+   "source_bytes": 111128,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "slide-commit",
+   "name": "SlideCommit",
+   "category": "Buttons",
+   "path": "Components/Buttons/slide-commit",
+   "blurb": "A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting.",
+   "description": "A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting. An ink handle sits at the left with a row of chevrons that march toward the end, and the label in the track shimmers to show which way to go. Dragging the handle stretches a fill behind it and fades the label out as it travels; letting go early springs it back home with a small overshoot. Past the threshold the handle gives a little pulse to say it will commit, and on release it snaps to the end and turns into a spinner while \"Committing...\" rolls in beside it with a light sweeping through it. Then green floods back across the track from the handle, the track gives a small settle, the handle pops white and draws a check as two rings ripple out of it, and the label rolls in, centred in the space beside the handle. It resets itself after a moment, or on press.",
+   "trigger": "drag (plus keys). With the keyboard, Enter or Space commits and the arrow keys nudge the handle. Progress is announced in a polite live region, and reduced motion swaps the springs and the shimmer for plain moves.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/slide-commit",
+   "fetched": "2026-12-12",
+   "source_bytes": 20791,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "spatial-gallery",
+   "name": "SpatialGallery",
+   "category": "Backgrounds",
+   "path": "Components/Backgrounds/spatial-gallery",
+   "blurb": "A WebGL media tunnel that turns a list of images and videos into an endless space you travel through.",
+   "description": "A WebGL media tunnel that turns a list of images and videos into an endless space you travel through. Small planes line the wall of a true circular tunnel, with a hollow core that keeps the middle an open circle, and they recycle in both directions, so the journey never ends. In Funnel facing they lean into the wall so you see each image at an angle, each with its own roll; Front turns them all toward you. The canvas is transparent, so it sits on any page. Spiral mode bends the ring into a corkscrew that turns as it travels, so scrolling makes the whole tunnel twist past you. Auto move drifts on its own and stacks on top of the wheel, the page's own scrolling, dragging and the arrow keys. A hovered plane grows and names itself, and a hovered video loads and plays only then, so many video planes cost one decoder. Built for portfolios, showreels and studio landing pages.",
+   "trigger": "scroll, drag and hover (plus a timeline). Drags have a threshold so they never fire a link. Rounded corners, cropping and the fade are drawn in the shader. It pauses off screen and in a hidden tab, survives a lost WebGL context, and under reduced motion it stays put until you move it. A visually hidden list carries every item's alt text and link for search engines and screen readers.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/spatial-gallery",
+   "fetched": "2026-12-12",
+   "source_bytes": 34940,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "spending-meter",
+   "name": "SpendingMeter",
+   "category": "Charts",
+   "path": "Components/Charts/spending-meter",
+   "blurb": "A spending card with a segmented bar.",
+   "description": "A spending card with a segmented bar. As it comes into view the pills fill one after another while the amount counts up from zero on odometer wheels, with a light motion blur. Each pill is an equal slice of the limit: hover one and the rest dim, and the number rolls to what was spent in that slice with how much of it is used, like the GoalGauge segments. Leave and it rolls back. Reaching the limit swaps the caption to \"Limit reached\". It shares its look and motion with GoalGauge.",
+   "trigger": "in view, then hover. Arrow keys step through the pills when the meter is focused; Escape returns to the total. Reduced motion shows the final state at once. It is a `role=\"meter\"` with a full text value for screen readers.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/spending-meter",
+   "fetched": "2026-12-12",
+   "source_bytes": 21299,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "tab-bar",
+   "name": "TabBar",
+   "category": "Navigation",
+   "path": "Components/Navigation/tab-bar",
+   "blurb": "A white, fully rounded mobile bottom navigation in three styles.",
+   "description": "A white, fully rounded mobile bottom navigation in three styles. **Pill:** the active tab grows into a soft gray capsule that shows its label and glides between tabs. **Labels:** icons over labels, the active one in ink on a soft disc with a small dot gliding beneath it. **Action:** four icon-only tabs around a raised ink button with a white plus in the middle that springs and turns its plus when pressed. Every tap bounces the tab's icon in with a little wiggle, plays its animation, dips the tab and sends a soft ripple out from under it, and badges pop in.",
+   "trigger": "press (plus keys and in view). It is a `nav` with `aria-current` on the active tab, and the left and right arrows move between tabs. Reduced motion keeps every state without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/tab-bar",
+   "fetched": "2026-12-12",
+   "source_bytes": 57003,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "team-member-card",
+   "name": "TeamMemberCard",
+   "category": "Cards",
+   "path": "Components/Cards/team-member-card",
+   "blurb": "A white card for a person on the team.",
+   "description": "A white card for a person on the team. When it scrolls into view the card rises in, the photo sharpens out of a soft blur and settles from a slight zoom, and the name and role follow. White dithered pixels burn up from the bottom of the photo like fire, rising in flickering tongues that thin into finer specks as they climb, the same look as PixelBlast, and die down to a softer glow while the card is hovered so the face shows more clearly. At rest it shows the photo, name, role and Connect; hover the card (or move keyboard focus into it, or tap it on touch) and the details slide out from under the header on a soft spring, the location with live local time, the bio and the social links rising in one after another out of a blur, then fold away again on leave. Over the photo it tilts toward the pointer with a soft shine and a little zoom. Connect rolls to Connected as its icon swaps. The social links at the bottom are round buttons whose animated icons play on hover while a small ink label pops above them.",
+   "trigger": "hover and press (plus in view). The social links are real links with labels, Connect is a toggle button, and reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/team-member-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 63403,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "team-morph",
+   "name": "TeamMorph",
+   "category": "Cards",
+   "path": "Components/Cards/team-morph",
+   "blurb": "A presence pill that morphs into a team card.",
+   "description": "A presence pill that morphs into a team card. At rest it shows an overlapping stack of avatars, a \"+n\" chip, who is online with a soft pulse, and an avatar-sized arrow button; hovering lifts the pill, ripples the stack in a small wave, deepens the arrow's tint and sends its chevron out and back in. Pressing morphs the pill itself into a card: the shell flows from pill to rounded card while each stacked avatar flies to its row in the list, into a calm list grouped under Online and Away, and names and roles cascade in. Close, Escape or a click outside morphs it back.",
+   "trigger": "press, then hover. Focus moves to the close button when it opens and back to the pill when it closes. Reduced motion swaps states without the morph.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/team-morph",
+   "fetched": "2026-12-12",
+   "source_bytes": 36003,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "testimonial-stack",
+   "name": "TestimonialStack",
+   "category": "Cards",
+   "path": "Components/Cards/testimonial-stack",
+   "blurb": "A stack of white testimonial cards that you swipe through like a deck.",
+   "description": "A stack of white testimonial cards that you swipe through like a deck. Each card has the company's logo, the quote in large type and the person behind it with their photo, name and role, plus an optional row of stars. The first time it scrolls into view the deck is dealt: the cards glide up into the stack one by one, back card first. Cards behind the front one are ghosts, soft gray shapes where their logo, quote and person will be, so nothing is readable before it comes to the front. Grab the front card and it follows your hand, leaning into the drag; throw it any way and it flies off and tucks in at the back, while the stack slides up a step. Every card that reaches the front plays a small arrival: the logo slides in, its stars (when shown) pop in one after another, its words come into focus in a quick wave, then the photo settles in and the name and role rise in. With autoplay on it swipes itself every few seconds, a random way each time, pausing while you hover, drag or focus it, and while it is off screen.",
+   "trigger": "drag (plus hover, press and keys). A click or Enter sends the front card on, the arrow keys throw it that way, touch keeps the page scrolling and throws on a sideways swipe or flick, on narrow screens the cards narrow to 320px (quote down to 20px) before the stack scales down to fit, and reduced motion swaps the throws and arrivals for quick moves.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/testimonial-stack",
+   "fetched": "2026-12-12",
+   "source_bytes": 31403,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "tilt-card",
+   "name": "TiltCard",
+   "category": "Cards",
+   "path": "Components/Cards/tilt-card",
+   "blurb": "A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt.",
+   "description": "A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt.",
+   "trigger": "hover (mouse only). Touch and `prefers-reduced-motion` get a flat card.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/tilt-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 4329,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "tilt-carousel",
+   "name": "TiltCarousel",
+   "category": "Galleries",
+   "path": "Components/Galleries/tilt-carousel",
+   "blurb": "A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits.",
+   "description": "A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits. It starts gliding on its own and loops round forever, pausing while the pointer rests on it. Drag or flick the row and it follows your hand, then settles on the nearest card with a spring; clicking any card on the left steps one card left, on the right one card right, and the arrow keys step through it too.",
+   "trigger": "drag (plus press and keys). The row is a carousel region that takes the arrow keys, and reduced motion swaps the springs for plain moves and does not move on by itself.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/tilt-carousel",
+   "fetched": "2026-12-12",
+   "source_bytes": 11269,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "toast-stack",
+   "name": "ToastStack",
+   "category": "Feedback",
+   "path": "Components/Feedback/toast-stack",
+   "blurb": "Notifications gathered in a neat stack in the middle of their container instead of a screen corner.",
+   "description": "Notifications gathered in a neat stack in the middle of their container instead of a screen corner. The newest sits in front and up to two older ones peek out behind it, smaller and quieter. A new toast rises in from below out of a blur and its icon plays (the check draws, the badge shakes, the bin lid lifts) while the rest step back. Hover or focus the stack and it fans open into a list, pausing every timer; leave and it folds back. Swipe a toast left or right and it tilts and fades with your finger, then flies off past a threshold or springs back; the close button works too. Timed toasts show a thin line that runs down along their foot. A row of pills below adds sample toasts, Undo on a delete brings back a Restored toast, and Clear all sweeps them away one after another.",
+   "trigger": "drag (plus hover and press). Each toast is a focusable status with a Dismiss button; Delete or Backspace dismisses a focused toast and Escape folds the stack. New toasts are announced politely. Reduced motion keeps the states without movement.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/toast-stack",
+   "fetched": "2026-12-12",
+   "source_bytes": 47761,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "usage-ring",
+   "name": "UsageRing",
+   "category": "Charts",
+   "path": "Components/Charts/usage-ring",
+   "blurb": "A white card for plan usage: a ring made of short segments around a big percent.",
+   "description": "A white card for plan usage: a ring made of short segments around a big percent. When it scrolls into view the segments light up one after another, clockwise, while the percent and the caption's amount count up on odometer wheels. The library's PillTabs under the ring switch the resource (API, Storage, Seats): its white pill stretches across to the tab, the segments glide to the new share of the plan and the numbers roll to match. Its colour walks round the colour wheel as it fills, from cool indigo through violet and magenta to coral red at the limit, so the closer usage gets to the plan limit the warmer the ring turns. Hover the ring and the lit segments lift outward in a wave.",
+   "trigger": "in view, then press and hover. The ring has a text label with the amount and percent, the tabs are real tabs, and reduced motion shows the final state at once.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/usage-ring",
+   "fetched": "2026-12-12",
+   "source_bytes": 23222,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "verify-flow",
+   "name": "VerifyFlow",
+   "category": "Forms",
+   "path": "Components/Forms/verify-flow",
+   "blurb": "A verification card in three stages: connect, check, verified.",
+   "description": "A verification card in three stages: connect, check, verified. A segmented progress bar fills as it goes, with a rolling timer underneath. First a provider row waits for sign-in, its button shimmering until pressed. Then the checks run in a soft list: a white highlight slides down to whichever check is running, and each row's status rolls from Queued to Checking to Passed while the header icon spins. Finally the header icon turns into a check with a ring pulse, a green seal spins in with a burst of sparks to show the account connected, and the Continue button counts down with a ring that drains inside it. The card's height glides between stages.",
+   "trigger": "timeline. It plays itself as a demo, or you drive it with `stage` and `completed`. Status changes are announced politely to screen readers. Reduced motion swaps states without travel.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap lucide-react motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/verify-flow",
+   "fetched": "2026-12-12",
+   "source_bytes": 39411,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "voice-prompt",
+   "name": "VoicePrompt",
+   "category": "Forms",
+   "path": "Components/Forms/voice-prompt",
+   "blurb": "A composer for an AI assistant that you can talk to.",
+   "description": "A composer for an AI assistant that you can talk to. At rest a low tide of colour breathes along the bottom of the card. Press the mic and the card opens up while the tide rises: a soft glow that deepens from a lit crest to a dark core, with slow noise swirling through it and a thin light along the crest. The crest is shaped by your voice: a wide lobe swells with low tones, twin lobes with the middle and a fine ripple with the highs. Loud moments overdrive it: rows shear, strips tear and the colour channels split apart, like a signal pushed too hard. With microphone access it follows your real voice; without it, a made-up voice drives it. The words it hears arrive one by one at the top of the card, each sharpening out of a blur, in a two line window that works like a teleprompter: as you keep talking the text glides up and the oldest line fades away through the top. A faint shimmer runs round the card's outline in the glow colours. Press the mic again (now a check) to keep them, ready to send, or the cross to throw them away. A mode picker opens upward with a sliding highlight, and the send button wakes once there is text.",
+   "trigger": "press. Every control is a labelled button, Escape cancels listening, Enter sends and Shift and Enter make a new line. The heard words are announced politely. Reduced motion keeps every state but holds the glow still.",
+   "engine": "Motion + GSAP",
+   "npm_packages": [
+    "@gsap/react",
+    "clsx",
+    "gsap",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i @gsap/react clsx gsap motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/voice-prompt",
+   "fetched": "2026-12-12",
+   "source_bytes": 60448,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "wallet-card",
+   "name": "WalletCard",
+   "category": "Cards",
+   "path": "Components/Cards/wallet-card",
+   "blurb": "A balance card with a currency switch and quick actions.",
+   "description": "A balance card with a currency switch and quick actions. The balance counts up from zero on odometer wheels when the card comes into view, like the chart cards, while the action circles pop in. Picking another currency from the pill rolls the balance on odometer wheels (with a light motion blur) to the converted amount, formatted the way that currency is written. Each icon enters from the direction of its action, then plays its own animated icon when its circle is hovered: the arrows lift and drop, exchange turns, the card, receipt, coins, phone and trend line each have their own move. Pressing squashes the circle and ripples a ring. \"More\" expands to reveal more actions in a cascade.",
+   "trigger": "in view, then press and hover. The currency list is a keyboard-friendly listbox (Arrow keys, Enter, Escape) with a sliding highlight; a click outside closes it. Reduced motion keeps every change instant.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/wallet-card",
+   "fetched": "2026-12-12",
+   "source_bytes": 65293,
+   "license": "MIT (Md Eftakher)"
+  },
+  {
+   "slug": "wave-text",
+   "name": "WaveText",
+   "category": "Text",
+   "path": "Components/Text/wave-text",
+   "blurb": "A heading whose words warp like liquid when you touch them.",
+   "description": "A heading whose words warp like liquid when you touch them. Each word carries its own SVG filter, where fractal noise drives a displacement map that bends the glyphs into flowing bands. Hovering a word ramps the warp up and keeps the noise drifting so it flows; leaving eases it back to crisp type. The filter is only attached while a word is warping, so idle text costs nothing.",
+   "trigger": "hover (a tap ripples a word once on touch). It stays a real heading for screen readers. Reduced motion leaves the type still.",
+   "engine": "Motion",
+   "npm_packages": [
+    "clsx",
+    "motion",
+    "tailwind-merge"
+   ],
+   "install_command": "npm i clsx motion tailwind-merge",
+   "source_url": "https://motion-brew.com/components/wave-text",
+   "fetched": "2026-12-12",
+   "source_bytes": 5427,
+   "license": "MIT (Md Eftakher)"
+  }
+ ]
+}

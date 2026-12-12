@@ -1,12 +1,12 @@
 {
  "generated": "scripts/build-library.py",
  "summary": {
-  "total_skills": 674,
-  "total_instances_scanned": 897,
-  "total_files": 7922,
-  "total_bytes": 112787177,
+  "total_skills": 675,
+  "total_instances_scanned": 898,
+  "total_files": 7924,
+  "total_bytes": 112792304,
   "categories": {
-   "Code/Frontend-UI": 153,
+   "Code/Frontend-UI": 154,
    "Code/Backend": 32,
    "Code/Mobile": 47,
    "Code/DevOps-Cloud": 20,
@@ -7756,6 +7756,23 @@
    "contents": {
     "(root files)": 2,
     "references": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "motion-brew",
+   "category": "Code/Frontend-UI",
+   "tags": [],
+   "path": "Code/Frontend-UI/motion-brew",
+   "description": "Use Motion Brew animated React components (101 cards, forms, navigation, buttons, charts, text effects, galleries, backgrounds and feedback components built with Motion, GSAP, Three.js and Tailwind CSS v4) through its public MCP server or the local Components library in skillInfor. Use when the user mentions Motion Brew, or wants an animated card, menu, tab bar, chart, text effect, carousel, background, toast, OTP input, tilt or magnetic interaction in a React project and a ready self-contained component would fit.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/local-motion-brew",
+   "alternates": [],
+   "files": 2,
+   "bytes": 5127,
+   "contents": {
+    "(root files)": 2
    },
    "license": null,
    "nested_skills_excluded": []
