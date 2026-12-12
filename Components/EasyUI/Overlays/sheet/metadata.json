@@ -1,0 +1,41 @@
+{
+ "slug": "sheet",
+ "name": "Sheet",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A draggable sheet / drawer that slides in from any side and can be dragged away to dismiss \u2014 swipe left/right sheets anywhere on touch, top/bottom sheets via the grab handle. Springs back if you let go early.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "sheet.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/sheet.tsx",
+   "target": "components/ui/sheet.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/sheet",
+ "registry": "https://easyui.site/r/sheet.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/sheet.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Drag-to-dismiss sheet with spring physics",
+ "badges": [
+  "Drag to Dismiss",
+  "Spring Physics",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

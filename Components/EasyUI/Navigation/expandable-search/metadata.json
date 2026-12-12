@@ -1,0 +1,46 @@
+{
+ "slug": "expandable-search",
+ "name": "Expandable Search",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A compact search pill that smoothly widens on focus with shortcut hint pills and clear button.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "expandable-search.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ExpandableSearch.tsx",
+   "target": "components/ui/expandable-search.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/expandable-search",
+ "registry": "https://easyui.site/r/expandable-search.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ExpandableSearch.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Compact spring width morphing search input",
+ "badges": [
+  "Spring Expansion",
+  "Shortcuts",
+  "Compact"
+ ],
+ "createdAt": "2026-08-02"
+}

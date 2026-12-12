@@ -1,0 +1,24 @@
+{
+ "slug": "sand-drift-background",
+ "name": "Sand Drift",
+ "category": "Background Gradient",
+ "description": "Layered desert dunes in stone and amber tones with fine grain — travel, hospitality, and calm wellness layouts.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "SandDriftBackground",
+  "SandDriftBackgroundProps"
+ ],
+ "files": [
+  "sand-drift-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/sand-drift-background.tsx",
+ "source_path": "components/background-gradient/sand-drift-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

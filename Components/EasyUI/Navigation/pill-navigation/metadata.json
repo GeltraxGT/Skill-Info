@@ -1,0 +1,47 @@
+{
+ "slug": "pill-navigation",
+ "name": "Pill Navigation",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A restrained segmented navigation control with shared pill layout morphing and nested submenu dropdown support.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "pill-navigation.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/PillNavigation.tsx",
+   "target": "components/ui/pill-navigation.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/pill-navigation",
+ "registry": "https://easyui.site/r/pill-navigation.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/PillNavigation.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Minimal shared-pill navigation continuity with fluid submenus",
+ "badges": [
+  "Layout Springs",
+  "Submenu Dropdown",
+  "Accessible",
+  "Minimal"
+ ],
+ "createdAt": "2026-08-28"
+}

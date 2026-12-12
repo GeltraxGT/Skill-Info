@@ -1,0 +1,47 @@
+{
+ "slug": "ios-search-bar",
+ "name": "iOS-style Search Bar",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A minimalist search pill that smoothly expands on focus and reveals quick-clear controls with spring animation.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "ios-search-bar.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/IOSSearchBar.tsx",
+   "target": "components/ui/ios-search-bar.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/ios-search-bar",
+ "registry": "https://easyui.site/r/ios-search-bar.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/IOSSearchBar.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Spring expanding search pill & tactile clear button",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Search",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

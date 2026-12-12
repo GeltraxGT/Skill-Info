@@ -1,0 +1,48 @@
+{
+ "slug": "intro-loader",
+ "name": "Intro Loader",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An Apple-inspired multilingual welcome splash and intro loader that rapidly cycles localized greetings with fluid blur transitions, progress tracking, and accessible skip controls.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "intro-loader.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/IntroLoader.tsx",
+   "target": "components/ui/intro-loader.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/intro-loader",
+ "registry": "https://easyui.site/r/intro-loader.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/IntroLoader.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Apple-style multilingual greeting welcome splash",
+ "badges": [
+  "Apple Welcome",
+  "Multilingual",
+  "Splash Screen",
+  "Fluid Blur",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-28"
+}

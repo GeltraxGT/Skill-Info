@@ -1,0 +1,24 @@
+{
+ "slug": "sunrise-horizon-background",
+ "name": "Sunrise Horizon",
+ "category": "Background Gradient",
+ "description": "Warm dawn sky with peach horizon bands, a soft sun glow, and cool teal lift at the base — editorial hero sections and landing pages.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "SunriseHorizonBackground",
+  "SunriseHorizonBackgroundProps"
+ ],
+ "files": [
+  "sunrise-horizon-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/sunrise-horizon-background.tsx",
+ "source_path": "components/background-gradient/sunrise-horizon-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

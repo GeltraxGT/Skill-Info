@@ -1,0 +1,47 @@
+{
+ "slug": "glass-navbar",
+ "name": "Glass Navbar",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A modern, responsive glassmorphic navbar with smooth spring navigation pills, mobile menu drawer, and keyboard accessibility.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "glass-navbar.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/GlassNavbar.tsx",
+   "target": "components/ui/glass-navbar.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/glass-navbar",
+ "registry": "https://easyui.site/r/glass-navbar.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/GlassNavbar.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Refined glass navigation with spring physics",
+ "badges": [
+  "Glassmorphism",
+  "Responsive",
+  "Spring Physics",
+  "Tailwind"
+ ],
+ "createdAt": "2026-08-19"
+}

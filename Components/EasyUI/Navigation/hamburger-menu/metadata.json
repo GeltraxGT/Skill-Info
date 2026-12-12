@@ -1,0 +1,46 @@
+{
+ "slug": "hamburger-menu",
+ "name": "Hamburger Menu",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An iconic three-line menu toggle that transforms smoothly into a symmetrical close symbol.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "hamburger-menu.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/HamburgerMenu.tsx",
+   "target": "components/ui/hamburger-menu.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/hamburger-menu",
+ "registry": "https://easyui.site/r/hamburger-menu.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/HamburgerMenu.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Architectural line morphing & symmetrical spring motion",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Micro-interaction",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

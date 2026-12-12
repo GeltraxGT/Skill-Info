@@ -1,0 +1,47 @@
+{
+ "slug": "settle-modal",
+ "name": "SettleModal",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A modal whose content has a tiny scale/settle instead of a generic fade. The panel scales 0.94 -> 1.02 -> 1.0 with a small y travel, then the inner content layers its own gentle settle on top.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "settle-modal.tsx",
+  "utils.ts",
+  "AccessibleDialog.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SettleModal.tsx",
+   "target": "components/ui/settle-modal.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/AccessibleDialog.tsx",
+   "target": "lib/AccessibleDialog.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/settle-modal",
+ "registry": "https://easyui.site/r/settle-modal.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SettleModal.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Content scales and settles, never fades",
+ "badges": [
+  "Scale Settle",
+  "Layered Motion",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

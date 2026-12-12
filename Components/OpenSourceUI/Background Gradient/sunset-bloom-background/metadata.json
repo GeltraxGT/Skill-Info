@@ -1,0 +1,24 @@
+{
+ "slug": "sunset-bloom-background",
+ "name": "Sunset Bloom",
+ "category": "Background Gradient",
+ "description": "Golden-hour aurora with orange, rose, amber, and sun yellow blooms — events, photography, and warm brand storytelling.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "SunsetBloomBackground",
+  "SunsetBloomBackgroundProps"
+ ],
+ "files": [
+  "sunset-bloom-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/sunset-bloom-background.tsx",
+ "source_path": "components/background-gradient/sunset-bloom-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "terrazzo-fragment-background",
+ "name": "Terrazzo Fragment",
+ "category": "Background Gradient",
+ "description": "Stone terrazzo base with scattered rose, teal, amber, and clay fragments — interior brands, cafés, and design studios.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "TerrazzoFragmentBackground",
+  "TerrazzoFragmentBackgroundProps"
+ ],
+ "files": [
+  "terrazzo-fragment-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/terrazzo-fragment-background.tsx",
+ "source_path": "components/background-gradient/terrazzo-fragment-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

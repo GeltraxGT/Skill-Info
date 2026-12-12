@@ -1,0 +1,45 @@
+{
+ "slug": "floating-action-dock",
+ "name": "Floating Action Dock",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A floating quick-action toolbar inspired by macOS dock physics with smooth magnification and subtle tooltips.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "floating-action-dock.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/FloatingActionDock.tsx",
+   "target": "components/ui/floating-action-dock.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/floating-action-dock",
+ "registry": "https://easyui.site/r/floating-action-dock.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/FloatingActionDock.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Magnification curve with physical spring feedback",
+ "badges": [
+  "Pointer Physics",
+  "Magnification Curve",
+  "Tooltips"
+ ],
+ "createdAt": "2026-08-12"
+}

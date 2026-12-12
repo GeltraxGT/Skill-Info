@@ -1,0 +1,48 @@
+{
+ "slug": "glass",
+ "name": "Glass",
+ "category": "Effects",
+ "description": "A headless React liquid-glass lens that refracts the live DOM. Apple-style Liquid Glass that works in Chrome, Safari, and Firefox. Zero runtime dependencies.",
+ "dependencies": [],
+ "peer_dependencies": {
+  "react": ">=18",
+  "react-dom": ">=18"
+ },
+ "exports": [
+  "Glass",
+  "GlassAnimation",
+  "GlassDiv",
+  "GlassMotionValue",
+  "GlassOptics",
+  "GlassProps",
+  "GlassSurfaceLens",
+  "GlassValue",
+  "animateGlassValue",
+  "cubicBezier",
+  "deriveGlass",
+  "glassEase",
+  "glassValue",
+  "rubberBand",
+  "useLensWobble"
+ ],
+ "files": [
+  "dist/index.js",
+  "dist/index.d.ts",
+  "package.json",
+  "UPSTREAM-README.md",
+  "src/displacement.ts",
+  "src/signal.ts",
+  "src/glassWebGL.ts",
+  "src/GlassSurface.tsx",
+  "src/GlassMaterial.tsx",
+  "src/Glass.tsx",
+  "src/interaction.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@samasante/liquid-glass",
+ "repository": "https://github.com/samasante/liquid-glass",
+ "package": "@samasante/liquid-glass@0.1.1",
+ "install_command": "npm i @samasante/liquid-glass",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.1.1"
+}

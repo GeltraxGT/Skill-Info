@@ -1,0 +1,47 @@
+{
+ "slug": "slide-pagination",
+ "name": "SlidePagination",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A pagination control where the active indicator slides between pages rather than instantly switching. The active background uses shared layoutId so the indicator visibly travels from one item to the next.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "slide-pagination.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SlidePagination.tsx",
+   "target": "components/ui/slide-pagination.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/slide-pagination",
+ "registry": "https://easyui.site/r/slide-pagination.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SlidePagination.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Active indicator slides between pages",
+ "badges": [
+  "Shared Layout",
+  "Indicator Travel",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

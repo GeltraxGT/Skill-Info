@@ -1,0 +1,46 @@
+{
+ "slug": "smart-comparison",
+ "name": "Smart Comparison",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive feature matrix and SaaS tier comparison component featuring live difference filtering, collapsible specification categories, search indexing, and mobile card toggle.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "smart-comparison.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SmartComparison.tsx",
+   "target": "components/ui/smart-comparison.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/smart-comparison",
+ "registry": "https://easyui.site/r/smart-comparison.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SmartComparison.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive tier comparison matrix with difference filtering",
+ "badges": [
+  "Feature Matrix",
+  "SaaS Pricing",
+  "Diff Filter"
+ ],
+ "createdAt": "2026-08-19"
+}

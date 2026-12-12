@@ -1,0 +1,46 @@
+{
+ "slug": "scroll-progress-nav",
+ "name": "Scroll Progress Navigation",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A floating table-of-contents navigation pill that tracks scroll depth, dynamically morphs between resting and floating states, highlights active sections, and enables smooth scrolling.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "scroll-progress-nav.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ScrollProgressNav.tsx",
+   "target": "components/ui/scroll-progress-nav.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/scroll-progress-nav",
+ "registry": "https://easyui.site/r/scroll-progress-nav.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ScrollProgressNav.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Floating progress navigation pill tracking scroll depth and active document headings",
+ "badges": [
+  "Navigation",
+  "Scroll Physics",
+  "Floating"
+ ],
+ "createdAt": "2026-08-21"
+}

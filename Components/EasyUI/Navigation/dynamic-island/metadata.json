@@ -1,0 +1,41 @@
+{
+ "slug": "dynamic-island",
+ "name": "Dynamic Island",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A physical morphing island component that smoothly transitions between a compact indicator, interactive summary, profile card, and social dock with spring physics.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "dynamic-island.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DynamicIsland.tsx",
+   "target": "components/ui/dynamic-island.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/dynamic-island",
+ "registry": "https://easyui.site/r/dynamic-island.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DynamicIsland.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Continuous physical morphing island with spring layout physics",
+ "badges": [
+  "Navigation",
+  "Layout Morphing",
+  "Spring Physics",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-05"
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "morphing-dialog",
+ "name": "Morphing Dialog",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An expandable card trigger that fluidly morphs into a centered dialog without jarring popup animations.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "morphing-dialog.tsx",
+  "utils.ts",
+  "motion-tokens.ts",
+  "AccessibleDialog.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MorphingDialog.tsx",
+   "target": "components/ui/morphing-dialog.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/AccessibleDialog.tsx",
+   "target": "lib/AccessibleDialog.tsx",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/morphing-dialog",
+ "registry": "https://easyui.site/r/morphing-dialog.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MorphingDialog.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Seamless shared layoutId card to modal transition",
+ "badges": [
+  "Shared Layout",
+  "Spring Physics",
+  "Zero Layout Shift"
+ ],
+ "createdAt": "2026-08-14"
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "now-playing-bar",
+ "name": "Now Playing Bar",
+ "category": "Audio",
+ "description": "Compact dark player bar with artwork, track info, transport controls, and a scrubber. The footer bar every music app eventually needs.",
+ "dependencies": [
+  "lucide-react",
+  "next"
+ ],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "NowPlayingBar",
+  "NowPlayingBarProps"
+ ],
+ "files": [
+  "now-playing-bar.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/audio/now-playing-bar.tsx",
+ "source_path": "components/audio/now-playing-bar.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

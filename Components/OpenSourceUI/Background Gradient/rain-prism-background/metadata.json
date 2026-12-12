@@ -1,0 +1,24 @@
+{
+ "slug": "rain-prism-background",
+ "name": "Rain Prism",
+ "category": "Background Gradient",
+ "description": "Moody rainfall with angled streaks and a soft prism band across the scene — music, film, and reflective editorial layouts.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "RainPrismBackground",
+  "RainPrismBackgroundProps"
+ ],
+ "files": [
+  "rain-prism-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/rain-prism-background.tsx",
+ "source_path": "components/background-gradient/rain-prism-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

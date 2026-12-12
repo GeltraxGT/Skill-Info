@@ -1,0 +1,24 @@
+{
+ "slug": "dark-rose-noir-background",
+ "name": "Dark Rose Noir",
+ "category": "Background Gradient",
+ "description": "Elegant noir with restrained rose and crimson bloom accents — fashion, beauty, and premium dark branding.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "DarkRoseNoirBackground",
+  "DarkRoseNoirBackgroundProps"
+ ],
+ "files": [
+  "dark-rose-noir-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/dark-rose-noir-background.tsx",
+ "source_path": "components/background-gradient/dark-rose-noir-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

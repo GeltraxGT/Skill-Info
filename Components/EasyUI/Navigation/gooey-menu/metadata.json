@@ -1,0 +1,40 @@
+{
+ "slug": "gooey-menu",
+ "name": "Gooey Menu",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A tactile liquid dropdown menu with organic SVG metaball fusion filter and spring-driven extrusion animation.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "gooey-menu.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/GooeyMenu.tsx",
+   "target": "components/ui/gooey-menu.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/gooey-menu",
+ "registry": "https://easyui.site/r/gooey-menu.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/GooeyMenu.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Liquid gooey spring dropdown menu with SVG filter physics",
+ "badges": [
+  "SVG Filter",
+  "Framer Motion",
+  "Metaball",
+  "Spring Physics"
+ ],
+ "createdAt": "2026-08-31"
+}

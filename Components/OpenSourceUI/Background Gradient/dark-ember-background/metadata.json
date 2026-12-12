@@ -1,0 +1,24 @@
+{
+ "slug": "dark-ember-background",
+ "name": "Dark Ember",
+ "category": "Background Gradient",
+ "description": "Warm noir base with amber, ember orange, and rose glow pools — luxury dining, nightlife, and editorial dark modes.",
+ "dependencies": [],
+ "internal_imports": [
+  "@/lib/cn"
+ ],
+ "exports": [
+  "DarkEmberBackground",
+  "DarkEmberBackgroundProps"
+ ],
+ "files": [
+  "dark-ember-background.tsx"
+ ],
+ "examples": [],
+ "source": "https://github.com/bidyut10/opensourceui/blob/adb50a4b54e8f70c0560a048a72e76b8df59f481/components/background-gradient/dark-ember-background.tsx",
+ "source_path": "components/background-gradient/dark-ember-background.tsx",
+ "install_command": null,
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "adb50a4b54e8f70c0560a048a72e76b8df59f481"
+}

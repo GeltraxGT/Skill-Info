@@ -1,0 +1,46 @@
+{
+ "slug": "directional-tooltip",
+ "name": "DirectionalTooltip",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A tooltip that appears from the direction it originates \u2014 it starts a small distance outside the trigger in its preferred direction and springs inward, so it feels like it materializes from the trigger.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "directional-tooltip.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DirectionalTooltip.tsx",
+   "target": "components/ui/directional-tooltip.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/directional-tooltip",
+ "registry": "https://easyui.site/r/directional-tooltip.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DirectionalTooltip.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Appears from its origin direction",
+ "badges": [
+  "Directional",
+  "Spring In",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

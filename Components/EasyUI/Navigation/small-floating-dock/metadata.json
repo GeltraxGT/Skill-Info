@@ -1,0 +1,46 @@
+{
+ "slug": "small-floating-dock",
+ "name": "Small Floating Dock",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A minimal, gesture-responsive floating dock for quick access to 3-5 primary actions.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "small-floating-dock.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SmallFloatingDock.tsx",
+   "target": "components/ui/small-floating-dock.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/small-floating-dock",
+ "registry": "https://easyui.site/r/small-floating-dock.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SmallFloatingDock.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Hover proximity scale & tactile action pills",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Navigation",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-24"
+}

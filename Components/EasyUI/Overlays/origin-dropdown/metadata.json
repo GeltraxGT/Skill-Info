@@ -1,0 +1,47 @@
+{
+ "slug": "origin-dropdown",
+ "name": "OriginDropdown",
+ "category": "Overlays",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A dropdown with origin-aware expansion \u2014 the menu materializes from the chosen side with a slight scale and an inward translation, so its perceived origin is the trigger edge closest to the menu.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "origin-dropdown.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/OriginDropdown.tsx",
+   "target": "components/ui/origin-dropdown.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/origin-dropdown",
+ "registry": "https://easyui.site/r/origin-dropdown.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/OriginDropdown.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Origin-aware expansion",
+ "badges": [
+  "Origin-Aware",
+  "Spring In",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}
