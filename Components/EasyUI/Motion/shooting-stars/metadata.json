@@ -1,0 +1,41 @@
+{
+ "slug": "shooting-stars",
+ "name": "Shooting Stars",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A high-performance deep-space cosmos background featuring multi-depth twinkling celestial stars, glowing atmospheric nebula clouds, and cinematic shooting stars with luminous head flares, tapered fading trails, ember stardust, and click-to-summon interactivity.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "shooting-stars.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ShootingStars.tsx",
+   "target": "components/ui/shooting-stars.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/shooting-stars",
+ "registry": "https://easyui.site/r/shooting-stars.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ShootingStars.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Deep space canvas cosmos with glowing shooting stars, radiant twinkling starfield, and interactive stardust",
+ "badges": [
+  "Canvas",
+  "Space",
+  "Stars",
+  "Interactive",
+  "Background"
+ ],
+ "createdAt": "2026-09-20"
+}

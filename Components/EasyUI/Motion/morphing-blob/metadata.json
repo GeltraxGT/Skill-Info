@@ -1,0 +1,39 @@
+{
+ "slug": "morphing-blob",
+ "name": "Morphing Blob",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An ambient, accessible SVG blob background that continuously morphs with spring physics and subtly follows the cursor for a fluid, interactive visual effect.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "morphing-blob.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MorphingBlob.tsx",
+   "target": "components/ui/morphing-blob.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/morphing-blob",
+ "registry": "https://easyui.site/r/morphing-blob.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MorphingBlob.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Fluid spring-physics blob with cursor interaction",
+ "badges": [
+  "Motion",
+  "SVG",
+  "Interactive"
+ ],
+ "createdAt": "2026-09-09T12:15:29.957Z"
+}

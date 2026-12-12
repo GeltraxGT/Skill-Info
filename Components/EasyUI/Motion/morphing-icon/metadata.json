@@ -1,0 +1,39 @@
+{
+ "slug": "morphing-icon",
+ "name": "Morphing Icon",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An animated micro-interaction wrapper that smoothly morphs between two icon states with coordinated rotation, scale, and cross-fade transitions.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "morphing-icon.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MorphingIcon.tsx",
+   "target": "components/ui/morphing-icon.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/morphing-icon",
+ "registry": "https://easyui.site/r/morphing-icon.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MorphingIcon.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Smooth cross-fade rotation morphing between two icons or states.",
+ "badges": [
+  "Framer Motion",
+  "Micro-interactions",
+  "Icon Transition"
+ ],
+ "createdAt": "2026-09-16"
+}

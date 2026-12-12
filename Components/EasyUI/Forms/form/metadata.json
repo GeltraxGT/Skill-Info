@@ -1,0 +1,47 @@
+{
+ "slug": "form",
+ "name": "Form",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A modular, composable form system with accessible inputs, textareas, custom selects, checkboxes, radio groups, switches, and animated validation messages.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "form.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Form.tsx",
+   "target": "components/ui/form.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/form",
+ "registry": "https://easyui.site/r/form.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Form.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Composable, accessible form primitives and controls",
+ "badges": [
+  "Forms",
+  "Accessible",
+  "Spring Motion",
+  "Tailwind"
+ ],
+ "createdAt": "2026-08-19"
+}

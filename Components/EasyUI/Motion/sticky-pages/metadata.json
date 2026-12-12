@@ -1,0 +1,38 @@
+{
+ "slug": "sticky-pages",
+ "name": "Sticky Pages",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A pure static full-page sticky stacking scroll component where pages slide up and stack cleanly one over another without any tilting or distortion, before releasing smoothly into natural page scrolling.",
+ "dependencies": [],
+ "files": [
+  "sticky-pages.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StickyPages.tsx",
+   "target": "components/ui/sticky-pages.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/sticky-pages",
+ "registry": "https://easyui.site/r/sticky-pages.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StickyPages.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Static sticky full-page stacking scroll sections with clean physical shadows and natural release",
+ "badges": [
+  "CSS Sticky",
+  "Stacking",
+  "Scroll",
+  "New"
+ ],
+ "createdAt": "2026-09-20"
+}

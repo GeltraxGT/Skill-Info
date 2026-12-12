@@ -1,0 +1,33 @@
+{
+ "slug": "thinking-orb",
+ "name": "Thinking Orb",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "Minimalist monochrome spherical particle vortex with orbital physics, pure black-and-white luminous styling, and 9 cognitive state deformations.",
+ "dependencies": [],
+ "files": [
+  "thinking-orb.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ThinkingOrb.tsx",
+   "target": "components/ui/thinking-orb.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/thinking-orb",
+ "registry": "https://easyui.site/r/thinking-orb.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ThinkingOrb.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Minimalist monochrome particle vortex for AI interfaces",
+ "badges": [
+  "HTML5 Canvas",
+  "Monochrome",
+  "Orbital Physics",
+  "Reduced Motion",
+  "AI Indicator"
+ ],
+ "createdAt": "2026-09-11"
+}

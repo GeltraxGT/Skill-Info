@@ -1,0 +1,33 @@
+{
+ "slug": "model-picker",
+ "name": "Model Picker",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A searchable AI model selector that adapts from a desktop popover to a mobile bottom sheet.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "model-picker.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ModelPicker.tsx",
+   "target": "components/ui/model-picker.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/model-picker",
+ "registry": "https://easyui.site/r/model-picker.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ModelPicker.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "A responsive, keyboard-friendly AI model selector",
+ "badges": [
+  "Accessible",
+  "Responsive",
+  "Framer Motion"
+ ],
+ "createdAt": "2026-11-23"
+}

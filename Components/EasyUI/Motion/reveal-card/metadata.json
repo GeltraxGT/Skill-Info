@@ -1,0 +1,39 @@
+{
+ "slug": "reveal-card",
+ "name": "Reveal Card",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A high-definition product card with smooth cursor-driven 3D perspective rotation, dynamic glare, and revealed content.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "reveal-card.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/RevealCard.tsx",
+   "target": "components/ui/reveal-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/reveal-card",
+ "registry": "https://easyui.site/r/reveal-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/RevealCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "3D cursor physics tilt with interactive glare reveal",
+ "badges": [
+  "3D Tilt",
+  "Dynamic Glare",
+  "Micro-interaction"
+ ],
+ "createdAt": "2026-08-06"
+}

@@ -1,0 +1,40 @@
+{
+ "slug": "evil-eye",
+ "name": "Evil Eye",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A hanging navy amulet disc with concentric sky-blue and white rings that swings with realistic inertia in response to the pointer, painted as a layered SVG and driven by a single spring pipeline.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "evil-eye.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/EvilEye.tsx",
+   "target": "components/ui/evil-eye.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/evil-eye",
+ "registry": "https://easyui.site/r/evil-eye.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/EvilEye.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Pointer-driven hanging amulet with layered spring physics",
+ "badges": [
+  "Spring Physics",
+  "Pointer Tracking",
+  "Layered Motion",
+  "Painted SVG"
+ ],
+ "createdAt": "2026-08-31"
+}

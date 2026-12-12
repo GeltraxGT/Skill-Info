@@ -1,0 +1,40 @@
+{
+ "slug": "density-lens",
+ "name": "Density Lens",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive floating lens that tracks pointer movement to reveal high-density data, magnified details, or alternative views.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "density-lens.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DensityLens.tsx",
+   "target": "components/ui/density-lens.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/density-lens",
+ "registry": "https://easyui.site/r/density-lens.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DensityLens.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Cursor-tracking magnification & detail inspection lens",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Inspection",
+  "Interactive"
+ ],
+ "createdAt": "2026-08-24"
+}

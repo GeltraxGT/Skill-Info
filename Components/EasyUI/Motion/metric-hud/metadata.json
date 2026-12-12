@@ -1,0 +1,46 @@
+{
+ "slug": "metric-hud",
+ "name": "Metric HUD",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive developer telemetry card featuring hardware-accelerated SVG sparklines, pointer-scrubbing point inspection, spring-animated time range morphing, and delta indicators.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "metric-hud.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MetricHUD.tsx",
+   "target": "components/ui/metric-hud.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/metric-hud",
+ "registry": "https://easyui.site/r/metric-hud.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MetricHUD.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive telemetry & sparkline HUD with live scrubbing",
+ "badges": [
+  "SVG Sparklines",
+  "Telemetry HUD",
+  "Pointer Scrubbing"
+ ],
+ "createdAt": "2026-08-19"
+}

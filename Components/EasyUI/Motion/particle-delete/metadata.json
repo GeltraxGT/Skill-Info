@@ -1,0 +1,34 @@
+{
+ "slug": "particle-delete",
+ "name": "Particle Delete",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "Premium physics-driven particle dissolution delete animation that rasterizes components into thousands of authentic tiny pixels and disperses them smoothly before state removal.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "particle-delete.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ParticleDelete.tsx",
+   "target": "components/ui/particle-delete.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/particle-delete",
+ "registry": "https://easyui.site/r/particle-delete.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ParticleDelete.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Physics-driven pixel particle dissolution delete animation",
+ "badges": [
+  "HTML5 Canvas",
+  "Spring Physics",
+  "High-DPI",
+  "Accessible"
+ ],
+ "createdAt": "2026-08-21"
+}

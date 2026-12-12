@@ -1,0 +1,34 @@
+{
+ "slug": "wallet-balance",
+ "name": "Wallet Balance",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive wallet balance component where branded cards tuck neatly into an embossed leather pouch with spring physics. Tap the eye button to reveal or mask balances with smooth blur-crossfade transitions.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "wallet-balance.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/WalletBalance.tsx",
+   "target": "components/ui/wallet-balance.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/wallet-balance",
+ "registry": "https://easyui.site/r/wallet-balance.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/WalletBalance.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive payment cards tucked into a leather pouch with eye-toggle balance obscuring",
+ "badges": [
+  "Wallet",
+  "Spring Physics",
+  "Privacy Eye",
+  "Motion"
+ ],
+ "createdAt": "2026-10-14"
+}

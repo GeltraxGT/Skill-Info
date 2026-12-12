@@ -1,0 +1,47 @@
+{
+ "slug": "mac-os-folder-cards",
+ "name": "macOS Folder Cards",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An authentic porcelain-white macOS Finder folder icon that unrolls interactive cards with fluid Apple spring physics.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "mac-os-folder-cards.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MacOSFolderCards.tsx",
+   "target": "components/ui/mac-os-folder-cards.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/mac-os-folder-cards",
+ "registry": "https://easyui.site/r/mac-os-folder-cards.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MacOSFolderCards.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "macOS folder icon with fluid spring card reveal",
+ "badges": [
+  "macOS Folder",
+  "Spring Morphing",
+  "Expandable",
+  "Minimal"
+ ],
+ "createdAt": "2026-08-28"
+}

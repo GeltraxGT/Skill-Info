@@ -1,0 +1,38 @@
+{
+ "slug": "dot-shader",
+ "name": "Dot Shader",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A GPU-accelerated interactive dot matrix background shader with magnetic cursor repulsion, proximity illumination glow, dynamic lens scaling, and ambient wave motion.",
+ "dependencies": [],
+ "files": [
+  "dot-shader.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DotShader.tsx",
+   "target": "components/ui/dot-shader.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/dot-shader",
+ "registry": "https://easyui.site/r/dot-shader.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DotShader.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive GPU dot matrix background with cursor proximity shader dynamics",
+ "badges": [
+  "WebGL",
+  "GLSL Shader",
+  "Interactive",
+  "Background"
+ ],
+ "createdAt": "2026-09-20"
+}

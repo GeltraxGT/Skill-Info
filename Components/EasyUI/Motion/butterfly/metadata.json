@@ -1,0 +1,32 @@
+{
+ "slug": "butterfly",
+ "name": "Butterfly",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A split-medium butterfly with fine SVG line-art wings on one side and live frame-rasterized ASCII character wings on the other, driven by a natural flap, glide, and perch flight cycle.",
+ "dependencies": [],
+ "files": [
+  "butterfly.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Butterfly.tsx",
+   "target": "components/ui/butterfly.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/butterfly",
+ "registry": "https://easyui.site/r/butterfly.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Butterfly.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Half line-art, half live ASCII butterfly with natural wing physics",
+ "badges": [
+  "SVG",
+  "ASCII",
+  "Reduced Motion",
+  "Interactive"
+ ],
+ "createdAt": "2026-11-26"
+}

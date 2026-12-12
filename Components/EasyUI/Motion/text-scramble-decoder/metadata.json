@@ -1,0 +1,39 @@
+{
+ "slug": "text-scramble-decoder",
+ "name": "Text Scramble Decoder",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A controlled text reveal that resolves scrambled glyphs into readable copy without changing the text semantics.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  "text-scramble-decoder.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/TextScrambleDecoder.tsx",
+   "target": "components/ui/text-scramble-decoder.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/text-scramble-decoder",
+ "registry": "https://easyui.site/r/text-scramble-decoder.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/TextScrambleDecoder.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Controlled technical typography reveal",
+ "badges": [
+  "Typography",
+  "Reduced Motion",
+  "Interactive"
+ ],
+ "createdAt": "2026-08-28"
+}

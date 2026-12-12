@@ -1,0 +1,39 @@
+{
+ "slug": "story-card",
+ "name": "Story Cards",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A responsive, accessible story cards carousel for React applications built with Tailwind CSS and Framer Motion.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "story-card.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StoryCard.tsx",
+   "target": "components/ui/story-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/story-card",
+ "registry": "https://easyui.site/r/story-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StoryCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Responsive interactive story cards carousel",
+ "badges": [
+  "Motion",
+  "Tailwind",
+  "Interactive"
+ ],
+ "createdAt": "2026-09-12T10:03:04.539Z"
+}

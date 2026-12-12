@@ -1,0 +1,41 @@
+{
+ "slug": "breadcrumb",
+ "name": "Breadcrumb",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A navigation trail with a gliding hover pill, smooth expansion for collapsed trails with automatic focus transfer, and light/dark theme adaptation.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "breadcrumb.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/breadcrumb.tsx",
+   "target": "components/ui/breadcrumb.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/breadcrumb",
+ "registry": "https://easyui.site/r/breadcrumb.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/breadcrumb.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Gliding hover pill with animated trail expansion",
+ "badges": [
+  "Spring Hover",
+  "Smart Collapse",
+  "Focus Transfer",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

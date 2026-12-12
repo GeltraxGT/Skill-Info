@@ -1,0 +1,39 @@
+{
+ "slug": "airport-matrix-clock",
+ "name": "Airport Matrix Clock",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A live world clock that renders local times and city names as crisp dot-matrix characters with restrained, character-level rolling transitions.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "airport-matrix-clock.tsx",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AirportMatrixClock.tsx",
+   "target": "components/ui/airport-matrix-clock.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/airport-matrix-clock",
+ "registry": "https://easyui.site/r/airport-matrix-clock.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AirportMatrixClock.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "World time, one rolling matrix character at a time",
+ "badges": [
+  "Live Time",
+  "Dot Matrix",
+  "Reduced Motion"
+ ],
+ "createdAt": "2026-10-05"
+}

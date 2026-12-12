@@ -1,0 +1,46 @@
+{
+ "slug": "schedule-planner",
+ "name": "Schedule Planner",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A responsive, interactive calendar task scheduler with Day, Week, and Month views, drag-and-drop time blocks, reorderable agenda list, and weekly task overview.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "schedule-planner.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SchedulePlanner.tsx",
+   "target": "components/ui/schedule-planner.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/schedule-planner",
+ "registry": "https://easyui.site/r/schedule-planner.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SchedulePlanner.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive calendar scheduler with drag-and-drop time blocks & agenda",
+ "badges": [
+  "Motion",
+  "Tailwind",
+  "Interactive"
+ ],
+ "createdAt": "2026-11-29T07:41:12.926Z"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "ai-image-reveal",
+ "name": "AI Image Reveal",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A particle cloud gathers into a finished image, then resolves from a noisy mosaic into a sharp result.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "ai-image-reveal.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AIImageReveal.tsx",
+   "target": "components/ui/ai-image-reveal.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/ai-image-reveal",
+ "registry": "https://easyui.site/r/ai-image-reveal.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AIImageReveal.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Reveal generated images through a particle mosaic",
+ "badges": [
+  "Canvas",
+  "Framer Motion",
+  "Reduced Motion",
+  "AI UI"
+ ],
+ "createdAt": "2026-11-20"
+}

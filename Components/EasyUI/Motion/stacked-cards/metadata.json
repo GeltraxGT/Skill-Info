@@ -1,0 +1,40 @@
+{
+ "slug": "stacked-cards",
+ "name": "Stacked Cards",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A responsive, scroll-driven stacking cards component built with Tailwind CSS and Framer Motion. Cards start aligned in a column and stack gracefully on scroll without hijacking page scrolling.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "stacked-cards.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StackedCards.tsx",
+   "target": "components/ui/stacked-cards.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/stacked-cards",
+ "registry": "https://easyui.site/r/stacked-cards.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StackedCards.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Scroll-driven sticky stacking cards",
+ "badges": [
+  "Motion",
+  "Tailwind",
+  "Scroll-Driven",
+  "Sticky"
+ ],
+ "createdAt": "2026-09-12T11:29:47.829Z"
+}

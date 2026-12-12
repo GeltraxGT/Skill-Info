@@ -1,0 +1,47 @@
+{
+ "slug": "date-picker",
+ "name": "Date Picker",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A date picker (and date range picker) whose popover pops from the trigger edge with a spring, flips above when there is no room below, lands the selection pill, then closes and hands focus back to the trigger.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "date-picker.tsx",
+  "utils.ts",
+  "calendar.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/date-picker.tsx",
+   "target": "components/ui/date-picker.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/components/ui/calendar.tsx",
+   "target": "components/ui/calendar.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/date-picker",
+ "registry": "https://easyui.site/r/date-picker.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/date-picker.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Origin-aware popover with a spring landing",
+ "badges": [
+  "Spring In",
+  "Flip Up",
+  "Keyboard Friendly",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-10-11"
+}

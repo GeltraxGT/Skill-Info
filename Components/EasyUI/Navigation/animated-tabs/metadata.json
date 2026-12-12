@@ -1,0 +1,45 @@
+{
+ "slug": "animated-tabs",
+ "name": "Animated Tabs",
+ "category": "Navigation",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A tabbed switcher with physical pill indicator sliding smoothly between active items with content cross-fades.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "animated-tabs.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AnimatedTabs.tsx",
+   "target": "components/ui/animated-tabs.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/animated-tabs",
+ "registry": "https://easyui.site/r/animated-tabs.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AnimatedTabs.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Layout-spring sliding active pill indicator",
+ "badges": [
+  "Layout Springs",
+  "Accessible",
+  "Keyboard Friendly"
+ ],
+ "createdAt": "2026-08-10"
+}

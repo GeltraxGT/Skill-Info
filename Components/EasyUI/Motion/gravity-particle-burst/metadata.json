@@ -1,0 +1,39 @@
+{
+ "slug": "gravity-particle-burst",
+ "name": "Gravity Particle Burst",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A pointer-triggered canvas particle burst with velocity, gravity, friction, and short-lived physical follow-through.",
+ "dependencies": [
+  "lucide-react"
+ ],
+ "files": [
+  "gravity-particle-burst.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/GravityParticleBurst.tsx",
+   "target": "components/ui/gravity-particle-burst.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/gravity-particle-burst",
+ "registry": "https://easyui.site/r/gravity-particle-burst.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/GravityParticleBurst.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Pointer-driven gravity particle feedback",
+ "badges": [
+  "Canvas",
+  "Pointer Physics",
+  "Reduced Motion"
+ ],
+ "createdAt": "2026-08-28"
+}

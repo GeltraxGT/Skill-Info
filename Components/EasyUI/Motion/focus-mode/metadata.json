@@ -1,0 +1,46 @@
+{
+ "slug": "focus-mode",
+ "name": "Focus Mode",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An atmospheric focus-mode interaction that isolates selected cards or sections by smoothly dimming surrounding distractions with zero layout shift, tactile spring scaling, and Escape key dismissal.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "focus-mode.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/FocusMode.tsx",
+   "target": "components/ui/focus-mode.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/focus-mode",
+ "registry": "https://easyui.site/r/focus-mode.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/FocusMode.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Atmospheric UI isolation dimming background distractions without layout shifts",
+ "badges": [
+  "Focus Mode",
+  "Motion Physics",
+  "Overlays"
+ ],
+ "createdAt": "2026-08-21"
+}

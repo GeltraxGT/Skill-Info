@@ -1,0 +1,37 @@
+{
+ "slug": "dot-field",
+ "name": "Dot Field",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "High-performance lightweight static Canvas dot matrix background with dynamic gradient coloring and responsive density scaling.",
+ "dependencies": [],
+ "files": [
+  "dot-field.tsx",
+  "dot-field.css"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DotField.tsx",
+   "target": "components/ui/dot-field.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/components/ui/DotField.css",
+   "target": "components/ui/dot-field.css",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/dot-field",
+ "registry": "https://easyui.site/r/dot-field.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DotField.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Lightweight static Canvas particle matrix background",
+ "badges": [
+  "HTML5 Canvas",
+  "Static Visual",
+  "Zero Overhead"
+ ],
+ "createdAt": "2026-08-08"
+}

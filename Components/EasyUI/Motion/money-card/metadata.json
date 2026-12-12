@@ -1,0 +1,35 @@
+{
+ "slug": "money-card",
+ "name": "Money Card",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An interactive financial wallet card featuring animated live balance updates, quick-send contact shortcuts, recent transaction history, and responsive modal sheets for sending, receiving, and viewing activity.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "money-card.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/MoneyCard.tsx",
+   "target": "components/ui/money-card.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/money-card",
+ "registry": "https://easyui.site/r/money-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/MoneyCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive financial wallet card with quick-send contacts and animated transfer sheets",
+ "badges": [
+  "Financial Card",
+  "Quick Send",
+  "Interactive Sheet",
+  "Motion"
+ ],
+ "createdAt": "2026-10-14"
+}

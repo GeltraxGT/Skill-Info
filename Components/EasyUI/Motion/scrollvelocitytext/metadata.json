@@ -1,0 +1,38 @@
+{
+ "slug": "scrollvelocitytext",
+ "name": "Scroll Velocity Text",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A direction-aware kinetic typography component that smoothly expands letter-spacing and scale on downward scroll, and winds back on upward scroll, with zero per-frame React re-renders.",
+ "dependencies": [],
+ "files": [
+  "scrollvelocitytext.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/Scrollvelocitytext.tsx",
+   "target": "components/ui/scrollvelocitytext.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/scrollvelocitytext",
+ "registry": "https://easyui.site/r/scrollvelocitytext.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/Scrollvelocitytext.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Direction-aware kinetic text that expands and contracts with scroll",
+ "badges": [
+  "Kinetic Typography",
+  "Scroll Driven",
+  "Accessibility",
+  "Zero Overhead"
+ ],
+ "createdAt": "2026-09-20"
+}

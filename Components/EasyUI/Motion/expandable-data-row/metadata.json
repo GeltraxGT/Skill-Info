@@ -1,0 +1,46 @@
+{
+ "slug": "expandable-data-row",
+ "name": "Expandable Data Row",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A polished table component with fluid accordion row unfolding, revealing deep metadata, audit activity feeds, and quick actions, with automatic card restructuring on mobile viewports.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "expandable-data-row.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ExpandableDataRow.tsx",
+   "target": "components/ui/expandable-data-row.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/expandable-data-row",
+ "registry": "https://easyui.site/r/expandable-data-row.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ExpandableDataRow.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Smooth unfolding table row with deep metadata and responsive mobile conversion",
+ "badges": [
+  "Tables",
+  "Accordion Motion",
+  "Responsive"
+ ],
+ "createdAt": "2026-08-21"
+}

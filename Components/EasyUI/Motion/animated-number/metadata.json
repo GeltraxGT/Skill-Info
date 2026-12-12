@@ -1,0 +1,39 @@
+{
+ "slug": "animated-number",
+ "name": "Animated Number Morph",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "An Apple-grade smooth rolling digit counter that independently morphs individual numerical columns with physics-based springs, locale commas, currencies, and compact notation.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "animated-number.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/AnimatedNumber.tsx",
+   "target": "components/ui/animated-number.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/animated-number",
+ "registry": "https://easyui.site/r/animated-number.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/AnimatedNumber.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Independent column digit rolling physics for metrics and financial dashboards",
+ "badges": [
+  "Metrics",
+  "Motion Physics",
+  "Typography"
+ ],
+ "createdAt": "2026-08-21"
+}

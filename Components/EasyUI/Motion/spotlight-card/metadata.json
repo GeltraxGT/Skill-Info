@@ -1,0 +1,39 @@
+{
+ "slug": "spotlight-card",
+ "name": "Spotlight Card",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A dark elevated surface that illuminates border and inner surfaces dynamically based on mouse pointer coordinates.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "spotlight-card.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SpotlightCard.tsx",
+   "target": "components/ui/spotlight-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/spotlight-card",
+ "registry": "https://easyui.site/r/spotlight-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SpotlightCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Radial pointer tracking over dark layered surface",
+ "badges": [
+  "Shader Feel",
+  "Pointer Physics",
+  "Dark Elevation"
+ ],
+ "createdAt": "2026-08-15"
+}

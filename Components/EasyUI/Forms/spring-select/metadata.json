@@ -1,0 +1,47 @@
+{
+ "slug": "spring-select",
+ "name": "SpringSelect",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A select dropdown whose menu follows the trigger with a tiny spring. The chevron rotates a hair past 180\u00b0 before settling, and the panel slides down with a subtle overshoot.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "spring-select.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SpringSelect.tsx",
+   "target": "components/ui/spring-select.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/spring-select",
+ "registry": "https://easyui.site/r/spring-select.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SpringSelect.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Menu follows the trigger with a tiny spring",
+ "badges": [
+  "Origin Spring",
+  "Keyboard",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

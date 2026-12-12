@@ -1,0 +1,37 @@
+{
+ "slug": "speed-warp",
+ "name": "Speed Warp",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A 3D perspective canvas starfield simulation that projects relativistic light streaks toward the viewer, creating an intense hyperspace or warp drive velocity effect.",
+ "dependencies": [],
+ "files": [
+  "speed-warp.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SpeedWarp.tsx",
+   "target": "components/ui/speed-warp.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/speed-warp",
+ "registry": "https://easyui.site/r/speed-warp.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SpeedWarp.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "High-velocity 3D perspective starfield tunnel with canvas streaks.",
+ "badges": [
+  "Canvas",
+  "Background Effect",
+  "3D Perspective"
+ ],
+ "createdAt": "2026-09-16"
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "package-box",
+ "name": "Package Box",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A pure CSS 3D cardboard package box featuring interactive tape-splitting physics, flap-folding choreography, and an animated packing slip that rises out and turns to face the viewer.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "package-box.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/PackageBox.tsx",
+   "target": "components/ui/package-box.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/package-box",
+ "registry": "https://easyui.site/r/package-box.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/PackageBox.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Interactive 3D package box with flap folding and rising document motion",
+ "badges": [
+  "3D Physics",
+  "Motion",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-15"
+}

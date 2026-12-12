@@ -1,0 +1,40 @@
+{
+ "slug": "profile-card",
+ "name": "Profile Card",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A premium dark social profile card with a painted blue cover-art panel, action row, and a detail panel with avatar, verified name, bio, follower stats, and outbound website link.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "profile-card.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/ProfileCard.tsx",
+   "target": "components/ui/profile-card.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/profile-card",
+ "registry": "https://easyui.site/r/profile-card.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/ProfileCard.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Dark social profile card with painted blue cover art",
+ "badges": [
+  "Spring Tap",
+  "Tailwind",
+  "Painted Artwork",
+  "Responsive"
+ ],
+ "createdAt": "2026-08-31"
+}

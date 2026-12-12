@@ -1,0 +1,39 @@
+{
+ "slug": "nimbu-mirchi",
+ "name": "Nimbu Mirchi",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A hanging lemon-and-green-chilli charm that swings with realistic inertia in response to the pointer, built from layered physical springs rather than a single rigid illustration.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "nimbu-mirchi.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/NimbuMirchi.tsx",
+   "target": "components/ui/nimbu-mirchi.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/nimbu-mirchi",
+ "registry": "https://easyui.site/r/nimbu-mirchi.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/NimbuMirchi.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Pointer-driven hanging charm with layered spring physics",
+ "badges": [
+  "Spring Physics",
+  "Pointer Tracking",
+  "Layered Motion"
+ ],
+ "createdAt": "2026-08-31"
+}

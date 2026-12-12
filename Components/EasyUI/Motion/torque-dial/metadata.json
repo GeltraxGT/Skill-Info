@@ -1,0 +1,46 @@
+{
+ "slug": "torque-dial",
+ "name": "Torque Dial",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A rotational control dial with realistic physical angular momentum, velocity tracking, and exponential friction deceleration.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "torque-dial.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/TorqueDial.tsx",
+   "target": "components/ui/torque-dial.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/torque-dial",
+ "registry": "https://easyui.site/r/torque-dial.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/TorqueDial.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Rotational control knob with physical spin momentum",
+ "badges": [
+  "Framer Motion",
+  "Physics Simulation",
+  "Precision Control",
+  "Forms"
+ ],
+ "createdAt": "2026-08-24"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "draw-checkbox",
+ "name": "DrawCheckbox",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A checkbox whose checkmark draws itself (path length animation) and settles with a tiny overshoot. The box scales from 0.9 -> 1.04 -> 1.0 for a tactile snap feel.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "draw-checkbox.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DrawCheckbox.tsx",
+   "target": "components/ui/draw-checkbox.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/draw-checkbox",
+ "registry": "https://easyui.site/r/draw-checkbox.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DrawCheckbox.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Checkmark draws itself, then settles",
+ "badges": [
+  "Path Draw",
+  "Overshoot",
+  "Indeterminate",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

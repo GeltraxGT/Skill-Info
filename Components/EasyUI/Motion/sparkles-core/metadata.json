@@ -1,0 +1,40 @@
+{
+ "slug": "sparkles-core",
+ "name": "Sparkles Core",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A high-performance, zero-dependency particle sparkle canvas with multi-shape geometry (circles, radiant diamond stars, cross starlets), organic twinkling, interactive cursor repulsion/attraction, click particle bursts, and fluid SSR safety.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "sparkles-core.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/SparklesCore.tsx",
+   "target": "components/ui/sparkles-core.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/sparkles-core",
+ "registry": "https://easyui.site/r/sparkles-core.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/SparklesCore.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Zero-dependency GPU canvas particle sparkles with celestial stars, organic twinkle, and cursor reactions",
+ "badges": [
+  "Canvas",
+  "Particles",
+  "Interactive",
+  "Background"
+ ],
+ "createdAt": "2026-09-20"
+}

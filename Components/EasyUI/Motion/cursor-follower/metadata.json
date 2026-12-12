@@ -1,0 +1,40 @@
+{
+ "slug": "cursor-follower",
+ "name": "Cursor Follower",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A smooth spring-based cursor follower with customizable physics, velocity scaling, and custom child icons or badges.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "cursor-follower.tsx",
+  "utils.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/CursorFollower.tsx",
+   "target": "components/ui/cursor-follower.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/cursor-follower",
+ "registry": "https://easyui.site/r/cursor-follower.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/CursorFollower.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Spring-damped pointer follower with custom icon content",
+ "badges": [
+  "Framer Motion",
+  "Spring Physics",
+  "Interactive",
+  "Micro-Animation"
+ ],
+ "createdAt": "2026-09-09"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "lock-input",
+ "name": "LockInput",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A text input whose focus state subtly \"locks\" into place \u2014 a focus ring scales in from the center and the border tweens to active, giving the impression that the input snaps closed on itself.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "lock-input.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/LockInput.tsx",
+   "target": "components/ui/lock-input.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/lock-input",
+ "registry": "https://easyui.site/r/lock-input.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/LockInput.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Focus state that \"locks\" into place",
+ "badges": [
+  "Focus Lock",
+  "Spring Ring",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}

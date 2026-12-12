@@ -1,0 +1,35 @@
+{
+ "slug": "photo-box",
+ "name": "Photo Box",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "Tactile Japanese stationery-inspired photo box featuring frosted glass translucency, sliding paper box mechanics, fanning polaroid prints, and full-bleed image zoom.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "photo-box.tsx"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/PhotoBox.tsx",
+   "target": "components/ui/photo-box.tsx",
+   "type": "registry:ui"
+  }
+ ],
+ "source": "https://easyui.site/components/photo-box",
+ "registry": "https://easyui.site/r/photo-box.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/PhotoBox.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Frosted paper box with fanning polaroids and tactile zoom inspection",
+ "badges": [
+  "Polaroid",
+  "Stationery",
+  "Glassmorphism",
+  "Motion",
+  "Interactive"
+ ],
+ "createdAt": "2026-10-14"
+}

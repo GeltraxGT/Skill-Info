@@ -1,0 +1,47 @@
+{
+ "slug": "depth-corridor",
+ "name": "Depth Corridor",
+ "category": "Motion",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A 3D spatial layer stack with receding perspective depth, progressive focal blurs, and pointer parallax motion.",
+ "dependencies": [
+  "framer-motion",
+  "lucide-react"
+ ],
+ "files": [
+  "depth-corridor.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/DepthCorridor.tsx",
+   "target": "components/ui/depth-corridor.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/depth-corridor",
+ "registry": "https://easyui.site/r/depth-corridor.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/DepthCorridor.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "CSS 3D perspective tunnel with progressive depth blur",
+ "badges": [
+  "Framer Motion",
+  "3D Perspective",
+  "Parallax",
+  "Motion"
+ ],
+ "createdAt": "2026-08-24"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "stretch-switch",
+ "name": "StretchSwitch",
+ "category": "Forms",
+ "category_source": "upstream meta",
+ "type": "component",
+ "description": "A toggle switch whose thumb stretches slightly while dragging or pressing, then snaps naturally to its destination via a snappy spring.",
+ "dependencies": [
+  "framer-motion"
+ ],
+ "files": [
+  "stretch-switch.tsx",
+  "utils.ts",
+  "motion-tokens.ts"
+ ],
+ "upstream_files": [
+  {
+   "path": "src/components/ui/StretchSwitch.tsx",
+   "target": "components/ui/stretch-switch.tsx",
+   "type": "registry:ui"
+  },
+  {
+   "path": "src/lib/utils.ts",
+   "target": "lib/utils.ts",
+   "type": "registry:lib"
+  },
+  {
+   "path": "src/lib/motion-tokens.ts",
+   "target": "lib/motion-tokens.ts",
+   "type": "registry:lib"
+  }
+ ],
+ "source": "https://easyui.site/components/stretch-switch",
+ "registry": "https://easyui.site/r/stretch-switch.json",
+ "github": "https://github.com/Surajmaurya1/easyui/blob/main/src/components/ui/StretchSwitch.tsx",
+ "license": "MIT",
+ "example": "upstream",
+ "tagline": "Thumb stretches on press, then snaps",
+ "badges": [
+  "Stretch Physics",
+  "Spring Snap",
+  "Accessible",
+  "Light & Dark"
+ ],
+ "createdAt": "2026-09-03"
+}
