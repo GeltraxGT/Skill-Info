@@ -1,0 +1,4 @@
+<!-- TextWordSpacing (stroke) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 3H21M16 9H21M3 15H8M3 21H12M3 3H12M3 9H5M9 9H12M12 15H21"/>
+</svg>
