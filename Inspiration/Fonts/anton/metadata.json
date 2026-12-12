@@ -1,0 +1,93 @@
+{
+ "slug": "anton",
+ "name": "Anton",
+ "category": "Sans, Display",
+ "version": "2.116",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Vernon Adams"
+ ],
+ "publisher": null,
+ "tags": [
+  "Headlines",
+  "Banners",
+  "Books",
+  "Apps",
+  "Tight"
+ ],
+ "axes": [],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/TPY5PBRHOSXJ53WNSUYZQYX4FZUMAYNF/YHKM2QXXZHS7MS6DJUZXTGRXMIGWH7K5/PCXT6E5YCQO6SSVLT6UZPPGT7QKGXOUS"
+  }
+ ],
+ "description": "<div>Anton is a reworking of a traditional advertising sans serif typeface.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=anton@400&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/anton",
+ "page_url": "https://www.fontshare.com/fonts/anton",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/anton/",
+ "zip_size": 419694,
+ "formats": {
+  "css": 1,
+  "eot": 1,
+  "md": 1,
+  "otf": 1,
+  "ttf": 1,
+  "txt": 1,
+  "woff": 1,
+  "woff2": 1
+ },
+ "files": [
+  {
+   "path": "Fonts/OTF/Anton-Regular.otf",
+   "size": 133548,
+   "sha256": "50f6dc34be501507f2abd1f13c16c67c900508dc065f0515824e9316459d7b67"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Anton-Regular.eot",
+   "size": 133746,
+   "sha256": "0a2c682eaef01e1c02959a9c6ceee0c41aa5fe8c5dc9937888e866c36fcf2669"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Anton-Regular.woff2",
+   "size": 69228,
+   "sha256": "4d5112c08009d75be704be1696a9bf5ddaa095ad5b6bbe161ee3412f8432b75b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Anton-Regular.woff",
+   "size": 89248,
+   "sha256": "387f3c25b5e3306a6e679fbe10534df1443b8f6db8e509d583f926c46075a4d0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Anton-Regular.ttf",
+   "size": 178980,
+   "sha256": "3a9d0cbfd5f2085a7a0eda48d82f4511216d1ef5221fd968219a191f42f8d386"
+  },
+  {
+   "path": "Fonts/WEB/css/anton.css",
+   "size": 457,
+   "sha256": "06432e385c4c9a5c1439c91cdfb512d75b1663d1f5b7b9442d3dab73d572adb7"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 480,
+   "sha256": "706b05129e42c1e6bb17772d5c189498a8d08fd7dc684f0eeb24367e9ad24800"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4206,
+   "sha256": "f4860a47abb1af05e4c783bc72ed658a3183b83223d9f0c58695c497cf58b835"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/anton/"
+}

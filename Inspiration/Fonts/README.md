@@ -1,8 +1,8 @@
-# Fontshare fonts — index (binaries local-only)
+# Fontshare fonts — index + 36 OFL families in repo
 
 All 100 families / 926 styles from [Fontshare](https://www.fontshare.com) (Indian Type Foundry), indexed 2026-12-12 via `scripts/pull-fontshare.py`.
 
-> **No font binaries in this repo.** 64 families are under the **ITF Free Font License (FFL) v2.0**: free for personal/commercial use including self-hosting on your own site/app, but the font files may not be modified or redistributed — the licence explicitly names distribution "through another font website, font library, marketplace, **repository**, download service…". 36 families are **SIL OFL 1.1** (redistribution allowed with the licence); they are kept local too for consistency. Use the CSS import below (served by Fontshare's CDN) or download your own copy from the family page.
+> **64 families are index-only here.** They are under the **ITF Free Font License (FFL) v2.0**: free for personal/commercial use including self-hosting on your own site/app, but the font files may not be modified or redistributed — the licence explicitly names distribution "through another font website, font library, marketplace, **repository**, download service…". 36 families are **SIL OFL 1.1** (redistribution allowed with the licence) and are published in this folder as `Inspiration/Fonts/<slug>/` — complete package (OTF, variable TTF, WEB woff2/woff/eot/ttf + css, `License/OFL.txt`, `metadata.json`). For ITF families use the CSS import below (served by Fontshare's CDN) or download your own copy from the family page.
 
 Local mirror (this machine only, never publish): `~/workspace/Fonts-Local/Fontshare/<slug>/` — complete package per family (OTF, variable TTF, WEB woff2/woff/eot/ttf + css, `License/FFL.txt` or `License/OFL.txt`, `metadata.json`).
 
@@ -19,7 +19,7 @@ Aktura is a medieval-style blackletter font.
 - **Designer(s):** Gaetan Baehr · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/aktura · **Download (zip):** https://api.fontshare.com/v2/fonts/download/aktura
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/aktura/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/aktura/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=aktura@400&display=swap');
@@ -36,7 +36,7 @@ Alpino is humanist sans with a small x-height optimised for magazine design and 
 - **Designer(s):** Alisa Nowak, Jérémie Hornus · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/alpino · **Download (zip):** https://api.fontshare.com/v2/fonts/download/alpino
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/alpino/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/alpino/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=alpino@1,100,300,400,500,700,900&display=swap');
@@ -53,7 +53,7 @@ Joana Correia’s Amulya is a friendly-looking typeface and an outstanding human
 - **Designer(s):** Joana Correia · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/amulya · **Download (zip):** https://api.fontshare.com/v2/fonts/download/amulya
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/amulya/` (53 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/amulya/` (53 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=amulya@1,2,300,301,400,401,500,501,700,701&display=swap');
@@ -70,7 +70,7 @@ Joana Correia’s Amulya is a friendly-looking typeface and an outstanding human
 - **Designer(s):** Vernon Adams · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/anton · **Download (zip):** https://api.fontshare.com/v2/fonts/download/anton
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/anton/` (8 files)
+- **In this repo:** `Inspiration/Fonts/anton/` (9 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=anton@400&display=swap');
@@ -87,7 +87,7 @@ Joana Correia’s Amulya is a friendly-looking typeface and an outstanding human
 - **Designer(s):** Omnibus-Type · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/archivo · **Download (zip):** https://api.fontshare.com/v2/fonts/download/archivo
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/archivo/` (103 files)
+- **In this repo:** `Inspiration/Fonts/archivo/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=archivo@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -104,7 +104,7 @@ Array is a small family of electronic display style fonts.
 - **Designer(s):** Frode Helland · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/array · **Download (zip):** https://api.fontshare.com/v2/fonts/download/array
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/array/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/array/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=array@400,401,600,601,700,701&display=swap');
@@ -121,7 +121,7 @@ Array is a small family of electronic display style fonts.
 - **Designer(s):** Omnibus-Type · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/asap · **Download (zip):** https://api.fontshare.com/v2/fonts/download/asap
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/asap/` (53 files)
+- **In this repo:** `Inspiration/Fonts/asap/` (54 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=asap@1,2,400,401,500,501,600,601,700,701&display=swap');
@@ -138,7 +138,7 @@ Author is a family of humanist sans serif fonts.
 - **Designer(s):** Satya Rajpurohit · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/author · **Download (zip):** https://api.fontshare.com/v2/fonts/download/author
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/author/` (73 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/author/` (73 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=author@1,2,200,201,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -155,7 +155,7 @@ Author is a family of humanist sans serif fonts.
 - **Designer(s):** Displaay, Martin Vácha, Daniel Quisek · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/azeret-mono · **Download (zip):** https://api.fontshare.com/v2/fonts/download/azeret-mono
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/azeret-mono/` (103 files)
+- **In this repo:** `Inspiration/Fonts/azeret-mono/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=azeret-mono@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -172,7 +172,7 @@ Author is a family of humanist sans serif fonts.
 - **Designer(s):** Lam Bao, Tony Le, Vietanh Nguyen · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/beVietnam-pro · **Download (zip):** https://api.fontshare.com/v2/fonts/download/beVietnam-pro
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/beVietnam-pro/` (103 files)
+- **In this repo:** `Inspiration/Fonts/beVietnam-pro/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=beVietnam-pro@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -189,7 +189,7 @@ Author is a family of humanist sans serif fonts.
 - **Designer(s):** Ryoichi Tsunekawa, Dharma Type · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/bebas-neue · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bebas-neue
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bebas-neue/` (8 files)
+- **In this repo:** `Inspiration/Fonts/bebas-neue/` (9 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bebas-neue@400&display=swap');
@@ -206,7 +206,7 @@ Bespoke Sans is family of humanist sans serif fonts.
 - **Designer(s):** Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bespoke-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bespoke-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bespoke-sans/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bespoke-sans/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bespoke-sans@1,2,300,301,400,401,500,501,700,701,800,801&display=swap');
@@ -223,7 +223,7 @@ Bespoke Serif is family of serif fonts intended for use in text sizes: this is a
 - **Designer(s):** Jeremie Hornus, Theo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bespoke-serif · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bespoke-serif
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bespoke-serif/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bespoke-serif/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bespoke-serif@1,2,300,301,400,401,500,501,700,701,800,801&display=swap');
@@ -240,7 +240,7 @@ Bespoke Slab is family of humanist slab serif fonts.
 - **Designer(s):** Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bespoke-slab · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bespoke-slab
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bespoke-slab/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bespoke-slab/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bespoke-slab@1,2,300,301,400,401,500,501,700,701,800,801&display=swap');
@@ -257,7 +257,7 @@ Bespoke Sans Stencil is family of humanist sans serif fonts that look like stenc
 - **Designer(s):** Jérémie Hornus, Théo Guillard, Morgane Pambrun, Alisa Nowak, Joachim Vu · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bespoke-stencil · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bespoke-stencil
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bespoke-stencil/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bespoke-stencil/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bespoke-stencil@1,2,300,301,400,401,500,501,700,701,800,801&display=swap');
@@ -274,7 +274,7 @@ Bevellier is a family of condensed and simplified sans serif fonts.
 - **Designer(s):** Arya Purohit, Barbara Bigosinska · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bevellier · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bevellier
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bevellier/` (93 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bevellier/` (93 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bevellier@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,900,901&display=swap');
@@ -291,7 +291,7 @@ Bonny is a family of decorative serif fonts, designed for display typography.
 - **Designer(s):** Barbara Bigosinska · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/bonny · **Download (zip):** https://api.fontshare.com/v2/fonts/download/bonny
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/bonny/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/bonny/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=bonny@1,100,300,400,500,700&display=swap');
@@ -308,7 +308,7 @@ Boska is a high-contrast ‘modern’, or Didone-style font family, with a calli
 - **Designer(s):** Barbara Bigosinska · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/boska · **Download (zip):** https://api.fontshare.com/v2/fonts/download/boska
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/boska/` (73 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/boska/` (73 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=boska@1,2,200,201,300,301,400,401,500,501,700,701,900,901&display=swap');
@@ -325,7 +325,7 @@ Boxing is an extended ‘western’ font.
 - **Designer(s):** Ruosi Huang · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/boxing · **Download (zip):** https://api.fontshare.com/v2/fonts/download/boxing
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/boxing/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/boxing/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=boxing@400&display=swap');
@@ -342,7 +342,7 @@ Britney is a quirky display family with very high contrast and double strokes on
 - **Designer(s):** Diana Ovezea & Sabina Chipară · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/britney · **Download (zip):** https://api.fontshare.com/v2/fonts/download/britney
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/britney/` (28 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/britney/` (28 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=britney@1,300,400,700,1000&display=swap');
@@ -359,7 +359,7 @@ Cabinet Grotesk is a family of contemporary fonts.
 - **Designer(s):** ITF · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/cabinet-grotesk · **Download (zip):** https://api.fontshare.com/v2/fonts/download/cabinet-grotesk
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/cabinet-grotesk/` (48 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/cabinet-grotesk/` (48 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@1,100,200,300,400,500,700,800,900&display=swap');
@@ -376,7 +376,7 @@ A new geometric sans for larger-size type in display applications, Chillax is a 
 - **Designer(s):** Manushi Parikh · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/chillax · **Download (zip):** https://api.fontshare.com/v2/fonts/download/chillax
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/chillax/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/chillax/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=chillax@1,200,300,400,500,600,700&display=swap');
@@ -393,7 +393,7 @@ Chubbo is a family of expressive slab serif fonts.
 - **Designer(s):** Rafał Buchner · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/chubbo · **Download (zip):** https://api.fontshare.com/v2/fonts/download/chubbo
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/chubbo/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/chubbo/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=chubbo@1,2,200,201,300,301,400,401,500,501,700,701&display=swap');
@@ -410,7 +410,7 @@ Clash Grotesk Display is a family of sans serif fonts for use in large sizes.
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/clash-display · **Download (zip):** https://api.fontshare.com/v2/fonts/download/clash-display
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/clash-display/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/clash-display/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=clash-display@1,200,300,400,500,600,700&display=swap');
@@ -427,7 +427,7 @@ Clash Grotesk is a family of sans serif fonts, with a twist.
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/clash-grotesk · **Download (zip):** https://api.fontshare.com/v2/fonts/download/clash-grotesk
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/clash-grotesk/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/clash-grotesk/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=clash-grotesk@1,200,300,400,500,600,700&display=swap');
@@ -444,7 +444,7 @@ Comico is an informal handwriting font.
 - **Designer(s):** Frode Helland · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/comico · **Download (zip):** https://api.fontshare.com/v2/fonts/download/comico
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/comico/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/comico/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=comico@400&display=swap');
@@ -461,7 +461,7 @@ Comico is an informal handwriting font.
 - **Designer(s):** Jacques Le Bailly · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/crimson-pro · **Download (zip):** https://api.fontshare.com/v2/fonts/download/crimson-pro
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/crimson-pro/` (93 files)
+- **In this repo:** `Inspiration/Fonts/crimson-pro/` (94 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=crimson-pro@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -478,7 +478,7 @@ Comico is an informal handwriting font.
 - **Designer(s):** Impallari Type · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/dancing-script · **Download (zip):** https://api.fontshare.com/v2/fonts/download/dancing-script
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/dancing-script/` (18 files)
+- **In this repo:** `Inspiration/Fonts/dancing-script/` (19 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=dancing-script@1,400,700&display=swap');
@@ -495,7 +495,7 @@ Comico is an informal handwriting font.
 - **Designer(s):** Tyler Finck, Etcetera Type Co · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/epilogue · **Download (zip):** https://api.fontshare.com/v2/fonts/download/epilogue
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/epilogue/` (103 files)
+- **In this repo:** `Inspiration/Fonts/epilogue/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=epilogue@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -512,7 +512,7 @@ Named after a city in Tamil Nadu, Erode is a serif typeface for the Latin script
 - **Designer(s):** Nikhil Ranganathan · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/erode · **Download (zip):** https://api.fontshare.com/v2/fonts/download/erode
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/erode/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/erode/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=erode@1,2,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -529,7 +529,7 @@ Alisa Nowak’s Excon is a versatile six-weight family of sans serif fonts; it i
 - **Designer(s):** Alisa Nowak · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/excon · **Download (zip):** https://api.fontshare.com/v2/fonts/download/excon
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/excon/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/excon/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=excon@1,100,300,400,500,700,900&display=swap');
@@ -546,7 +546,7 @@ Expose is a constructed sans typeface for headlines and general editorial work.
 - **Designer(s):** Lukas Schneider · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/expose · **Download (zip):** https://api.fontshare.com/v2/fonts/download/expose
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/expose/` (28 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/expose/` (28 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=expose@1,400,500,700,900&display=swap');
@@ -563,7 +563,7 @@ Expose is a constructed sans typeface for headlines and general editorial work.
 - **Designer(s):** Familjen STHLM AB · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/familjen-grotesk · **Download (zip):** https://api.fontshare.com/v2/fonts/download/familjen-grotesk
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/familjen-grotesk/` (53 files)
+- **In this repo:** `Inspiration/Fonts/familjen-grotesk/` (54 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=familjen-grotesk@1,2,400,401,500,501,600,601,700,701&display=swap');
@@ -580,7 +580,7 @@ Expose is a constructed sans typeface for headlines and general editorial work.
 - **Designer(s):** Carrois Apostrophe · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/fira-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/fira-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/fira-sans/` (103 files)
+- **In this repo:** `Inspiration/Fonts/fira-sans/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=fira-sans@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -597,7 +597,7 @@ Gambarino is a condensed, single-weight serif face for headlines.
 - **Designer(s):** Théo Guillard · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/gambarino · **Download (zip):** https://api.fontshare.com/v2/fonts/download/gambarino
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/gambarino/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/gambarino/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=gambarino@400&display=swap');
@@ -614,7 +614,7 @@ Gambetta is a family of serif fonts designed for use in text.
 - **Designer(s):** Paul Troppmar · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/gambetta · **Download (zip):** https://api.fontshare.com/v2/fonts/download/gambetta
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/gambetta/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/gambetta/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=gambetta@1,2,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -631,7 +631,7 @@ Gambetta is a family of serif fonts designed for use in text.
 - **Designer(s):** Frode Helland · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/general-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/general-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/general-sans/` (73 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/general-sans/` (73 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=general-sans@1,2,200,201,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -648,7 +648,7 @@ Gambetta is a family of serif fonts designed for use in text.
 - **Designer(s):** Manushi Parikh · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/hind · **Download (zip):** https://api.fontshare.com/v2/fonts/download/hind
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/hind/` (33 files)
+- **In this repo:** `Inspiration/Fonts/hind/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=hind@1,300,400,500,600,700&display=swap');
@@ -665,7 +665,7 @@ Hoover is a family of five monolinear slab serif fonts.
 - **Designer(s):** Gaetan Baehr · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/hoover · **Download (zip):** https://api.fontshare.com/v2/fonts/download/hoover
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/hoover/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/hoover/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=hoover@1,100,300,400,500,700&display=swap');
@@ -682,7 +682,7 @@ Hoover is a family of five monolinear slab serif fonts.
 - **Designer(s):** JetBrains, Philipp Nurullin, Konstantin Bulenkov · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/jet-brains-mono · **Download (zip):** https://api.fontshare.com/v2/fonts/download/jet-brains-mono
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/jet-brains-mono/` (93 files)
+- **In this repo:** `Inspiration/Fonts/jet-brains-mono/` (94 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=jet-brains-mono@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');
@@ -699,7 +699,7 @@ Hoover is a family of five monolinear slab serif fonts.
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/kalam · **Download (zip):** https://api.fontshare.com/v2/fonts/download/kalam
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/kalam/` (23 files)
+- **In this repo:** `Inspiration/Fonts/kalam/` (24 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=kalam@1,300,400,700&display=swap');
@@ -716,7 +716,7 @@ Hoover is a family of five monolinear slab serif fonts.
 - **Designer(s):** Joana Correia · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/karma · **Download (zip):** https://api.fontshare.com/v2/fonts/download/karma
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/karma/` (33 files)
+- **In this repo:** `Inspiration/Fonts/karma/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=karma@1,300,400,500,600,700&display=swap');
@@ -733,7 +733,7 @@ Hoover is a family of five monolinear slab serif fonts.
 - **Designer(s):** Satya Rajpurohit · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/khand · **Download (zip):** https://api.fontshare.com/v2/fonts/download/khand
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/khand/` (33 files)
+- **In this repo:** `Inspiration/Fonts/khand/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=khand@1,300,400,500,600,700&display=swap');
@@ -750,7 +750,7 @@ Kihim in a single-weight display typeface.
 - **Designer(s):** Rocky Malaviya · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/kihim · **Download (zip):** https://api.fontshare.com/v2/fonts/download/kihim
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/kihim/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/kihim/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=kihim@400&display=swap');
@@ -767,7 +767,7 @@ Kohinoor One is the world’s thinnest font ever produced.
 - **Designer(s):** Satya Rajpurohit · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/kohinoor-zerone · **Download (zip):** https://api.fontshare.com/v2/fonts/download/kohinoor-zerone
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/kohinoor-zerone/` (13 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/kohinoor-zerone/` (13 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=kohinoor-zerone@100,200&display=swap');
@@ -784,7 +784,7 @@ Kola is a technoid stencil-style sans serif font.
 - **Designer(s):** Jean-Baptiste Morizot · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/kola · **Download (zip):** https://api.fontshare.com/v2/fonts/download/kola
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/kola/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/kola/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=kola@400&display=swap');
@@ -801,7 +801,7 @@ Kola is a technoid stencil-style sans serif font.
 - **Designer(s):** TypeTogether · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/literata · **Download (zip):** https://api.fontshare.com/v2/fonts/download/literata
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/literata/` (93 files)
+- **In this repo:** `Inspiration/Fonts/literata/` (94 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=literata@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -818,7 +818,7 @@ Kola is a technoid stencil-style sans serif font.
 - **Designer(s):** Cyreal, Olga Karpushina, Alexei Vanyashin · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/lora · **Download (zip):** https://api.fontshare.com/v2/fonts/download/lora
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/lora/` (53 files)
+- **In this repo:** `Inspiration/Fonts/lora/` (54 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=lora@1,2,400,401,500,501,600,601,700,701&display=swap');
@@ -835,7 +835,7 @@ Kola is a technoid stencil-style sans serif font.
 - **Designer(s):** Mikhail Sharanda · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/manrope · **Download (zip):** https://api.fontshare.com/v2/fonts/download/manrope
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/manrope/` (43 files)
+- **In this repo:** `Inspiration/Fonts/manrope/` (44 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=manrope@1,200,300,400,500,600,700,800&display=swap');
@@ -852,7 +852,7 @@ Melodrama is a family of five sans serif fonts whose letterforms feature very hi
 - **Designer(s):** Shaily Patel · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/melodrama · **Download (zip):** https://api.fontshare.com/v2/fonts/download/melodrama
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/melodrama/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/melodrama/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=melodrama@1,300,400,500,600,700&display=swap');
@@ -869,7 +869,7 @@ Melodrama is a family of five sans serif fonts whose letterforms feature very hi
 - **Designer(s):** Eben Sorkin, Sorkin Type · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/merriweather-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/merriweather-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/merriweather-sans/` (73 files)
+- **In this repo:** `Inspiration/Fonts/merriweather-sans/` (74 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=merriweather-sans@1,2,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');
@@ -886,7 +886,7 @@ Melodrama is a family of five sans serif fonts whose letterforms feature very hi
 - **Designer(s):** Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/montserrat · **Download (zip):** https://api.fontshare.com/v2/fonts/download/montserrat
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/montserrat/` (103 files)
+- **In this repo:** `Inspiration/Fonts/montserrat/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=montserrat@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -903,7 +903,7 @@ Neco is a family of serif fonts, designed for use in headlines as well as smalle
 - **Designer(s):** Jitka Janečková · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/neco · **Download (zip):** https://api.fontshare.com/v2/fonts/download/neco
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/neco/` (53 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/neco/` (53 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=neco@1,2,400,401,500,501,700,701,900,901&display=swap');
@@ -920,7 +920,7 @@ New Title is a typeface family for film titles and credits sequences.
 - **Designer(s):** Julie Soudanne, Jérémie Hornus · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/new-title · **Download (zip):** https://api.fontshare.com/v2/fonts/download/new-title
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/new-title/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/new-title/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=new-title@1,200,300,400,500,700&display=swap');
@@ -937,7 +937,7 @@ Nippo is a sans with an instantly-recognisable source of inspiration from the wo
 - **Designer(s):** Manushi Parikh · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/nippo · **Download (zip):** https://api.fontshare.com/v2/fonts/download/nippo
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/nippo/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/nippo/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=nippo@1,200,300,400,500,700&display=swap');
@@ -954,7 +954,7 @@ Nippo is a sans with an instantly-recognisable source of inspiration from the wo
 - **Designer(s):** Vernon Adams, Cyreal, Jacques Le Bailly · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/nunito · **Download (zip):** https://api.fontshare.com/v2/fonts/download/nunito
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/nunito/` (93 files)
+- **In this repo:** `Inspiration/Fonts/nunito/` (94 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=nunito@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -971,7 +971,7 @@ Nippo is a sans with an instantly-recognisable source of inspiration from the wo
 - **Designer(s):** Vernon Adams, Kalapi Gajjar, Cyreal · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/oswald · **Download (zip):** https://api.fontshare.com/v2/fonts/download/oswald
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/oswald/` (38 files)
+- **In this repo:** `Inspiration/Fonts/oswald/` (39 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=oswald@1,200,300,400,500,600,700&display=swap');
@@ -988,7 +988,7 @@ Nippo is a sans with an instantly-recognisable source of inspiration from the wo
 - **Designer(s):** On Brand Investments Pty Ltd, Rodrigo Fuenzalida · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/outfit · **Download (zip):** https://api.fontshare.com/v2/fonts/download/outfit
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/outfit/` (53 files)
+- **In this repo:** `Inspiration/Fonts/outfit/` (54 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=outfit@1,100,200,300,400,500,600,700,800,900&display=swap');
@@ -1005,7 +1005,7 @@ Pally is a highly-informal sans serif design.
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/pally · **Download (zip):** https://api.fontshare.com/v2/fonts/download/pally
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/pally/` (23 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/pally/` (23 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=pally@1,400,500,700&display=swap');
@@ -1022,7 +1022,7 @@ Ranging in weight from Light through ExtraBold, the Panchang family has six wide
 - **Designer(s):** Barbara Bigosinska, Hitesh Malaviya · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/panchang · **Download (zip):** https://api.fontshare.com/v2/fonts/download/panchang
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/panchang/` (43 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/panchang/` (43 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=panchang@1,200,300,400,500,600,700,800&display=swap');
@@ -1039,7 +1039,7 @@ Paquito is a small family of serif fonts for use in display sizes.
 - **Designer(s):** Juanjo Lopez · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/paquito · **Download (zip):** https://api.fontshare.com/v2/fonts/download/paquito
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/paquito/` (23 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/paquito/` (23 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=paquito@1,400,500,700&display=swap');
@@ -1056,7 +1056,7 @@ Pencerio is a new take on a formal style of handwriting.
 - **Designer(s):** Manushi Parikh · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/pencerio · **Download (zip):** https://api.fontshare.com/v2/fonts/download/pencerio
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/pencerio/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/pencerio/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=pencerio@50&display=swap');
@@ -1073,7 +1073,7 @@ Pencerio is a new take on a formal style of handwriting.
 - **Designer(s):** Satya Rajpurohit · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/pilcrow-rounded · **Download (zip):** https://api.fontshare.com/v2/fonts/download/pilcrow-rounded
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/pilcrow-rounded/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/pilcrow-rounded/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=pilcrow-rounded@1,400,500,600,700,900&display=swap');
@@ -1090,7 +1090,7 @@ Plein is a family of humanist-style sans serif fonts.
 - **Designer(s):** Inga Plönnigs · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/plein · **Download (zip):** https://api.fontshare.com/v2/fonts/download/plein
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/plein/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/plein/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=plein@1,2,300,301,400,401,500,501,700,701,900,901&display=swap');
@@ -1107,7 +1107,7 @@ Plein is a family of humanist-style sans serif fonts.
 - **Designer(s):** Tokotype · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/plus-jakarta-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/plus-jakarta-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/plus-jakarta-sans/` (83 files)
+- **In this repo:** `Inspiration/Fonts/plus-jakarta-sans/` (84 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=plus-jakarta-sans@1,2,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');
@@ -1124,7 +1124,7 @@ Plein is a family of humanist-style sans serif fonts.
 - **Designer(s):** Jonny Pinhorn, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/poppins · **Download (zip):** https://api.fontshare.com/v2/fonts/download/poppins
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/poppins/` (103 files)
+- **In this repo:** `Inspiration/Fonts/poppins/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=poppins@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -1141,7 +1141,7 @@ Pramukh Rounded is a very condensed sans serif typeface in which all strokes end
 - **Designer(s):** Aarya Purohit, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/pramukh-rounded · **Download (zip):** https://api.fontshare.com/v2/fonts/download/pramukh-rounded
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/pramukh-rounded/` (93 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/pramukh-rounded/` (93 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=pramukh-rounded@1,2,200,201,300,301,350,351,400,401,600,601,700,701,800,801,900,901&display=swap');
@@ -1158,7 +1158,7 @@ Pramukh Rounded is a very condensed sans serif typeface in which all strokes end
 - **Designer(s):** Pablo Impallari, Rodrigo Fuenzalida, Dan Williams, USWDS · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/public-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/public-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/public-sans/` (103 files)
+- **In this repo:** `Inspiration/Fonts/public-sans/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=public-sans@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -1175,7 +1175,7 @@ Pramukh Rounded is a very condensed sans serif typeface in which all strokes end
 - **Designer(s):** Andrew Paglinawan · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/quicksand · **Download (zip):** https://api.fontshare.com/v2/fonts/download/quicksand
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/quicksand/` (33 files)
+- **In this repo:** `Inspiration/Fonts/quicksand/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=quicksand@1,300,400,500,600,700&display=swap');
@@ -1192,7 +1192,7 @@ Quilon is a high-contrast sans serif family.
 - **Designer(s):** Jonny Pinhorn · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/quilon · **Download (zip):** https://api.fontshare.com/v2/fonts/download/quilon
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/quilon/` (28 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/quilon/` (28 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=quilon@1,400,500,600,700&display=swap');
@@ -1209,7 +1209,7 @@ Quilon is a high-contrast sans serif family.
 - **Designer(s):** Shiva Nallaperumal, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/rajdhani · **Download (zip):** https://api.fontshare.com/v2/fonts/download/rajdhani
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/rajdhani/` (33 files)
+- **In this repo:** `Inspiration/Fonts/rajdhani/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=rajdhani@1,300,400,500,600,700&display=swap');
@@ -1226,7 +1226,7 @@ Ranade is a family of sans serif fonts designed in the neo-grotesk style.
 - **Designer(s):** Easha Ranade, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/ranade · **Download (zip):** https://api.fontshare.com/v2/fonts/download/ranade
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/ranade/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/ranade/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=ranade@1,2,100,101,300,301,400,401,500,501,700,701&display=swap');
@@ -1243,7 +1243,7 @@ Recia is Carlos De Toro’s debut typeface with ITF.
 - **Designer(s):** Carlos de Toro · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/recia · **Download (zip):** https://api.fontshare.com/v2/fonts/download/recia
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/recia/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/recia/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=recia@1,2,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -1260,7 +1260,7 @@ Recia is Carlos De Toro’s debut typeface with ITF.
 - **Designer(s):** MCKL, Jeremy Mickel · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/red-hat-display · **Download (zip):** https://api.fontshare.com/v2/fonts/download/red-hat-display
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/red-hat-display/` (83 files)
+- **In this repo:** `Inspiration/Fonts/red-hat-display/` (84 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=red-hat-display@1,2,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -1277,7 +1277,7 @@ Rosaline is a casual script face, inspired by brush-lettering.
 - **Designer(s):** Jérémie Hornus · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/rosaline · **Download (zip):** https://api.fontshare.com/v2/fonts/download/rosaline
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/rosaline/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/rosaline/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=rosaline@400&display=swap');
@@ -1294,7 +1294,7 @@ Rosaline is a casual script face, inspired by brush-lettering.
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/roundo · **Download (zip):** https://api.fontshare.com/v2/fonts/download/roundo
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/roundo/` (38 files)
+- **In this repo:** `Inspiration/Fonts/roundo/` (39 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=roundo@1,200,300,400,500,600,700&display=swap');
@@ -1311,7 +1311,7 @@ Rowan is a family of serif fonts intended for setting long passages of text for 
 - **Designer(s):** Inga Plönnigs · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/rowan · **Download (zip):** https://api.fontshare.com/v2/fonts/download/rowan
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/rowan/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/rowan/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=rowan@1,2,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -1328,7 +1328,7 @@ RX100 is a monospaced sans serif font.
 - **Designer(s):** Anurag Gautam, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/rx-100 · **Download (zip):** https://api.fontshare.com/v2/fonts/download/rx-100
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/rx-100/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/rx-100/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=rx-100@400&display=swap');
@@ -1345,7 +1345,7 @@ RX100 is a monospaced sans serif font.
 - **Designer(s):** Deni Anggara · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/satoshi · **Download (zip):** https://api.fontshare.com/v2/fonts/download/satoshi
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/satoshi/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/satoshi/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=satoshi@1,2,300,301,400,401,500,501,700,701,900,901&display=swap');
@@ -1362,7 +1362,7 @@ Segment is an LCD-style display font from Frode Helland, an Oslo based designer.
 - **Designer(s):** Frode Helland · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/segment · **Download (zip):** https://api.fontshare.com/v2/fonts/download/segment
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/segment/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/segment/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=segment@400&display=swap');
@@ -1379,7 +1379,7 @@ Sentient is a serif family for texts intended for immersive reading.
 - **Designer(s):** Noopur Choksi · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/sentient · **Download (zip):** https://api.fontshare.com/v2/fonts/download/sentient
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/sentient/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/sentient/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=sentient@1,2,200,201,300,301,400,401,500,501,700,701&display=swap');
@@ -1396,7 +1396,7 @@ Sharpie is an informal family of script fonts.
 - **Designer(s):** Théo Guillard · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/sharpie · **Download (zip):** https://api.fontshare.com/v2/fonts/download/sharpie
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/sharpie/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/sharpie/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=sharpie@1,300,400,700,800,900&display=swap');
@@ -1413,7 +1413,7 @@ Sharpie is an informal family of script fonts.
 - **Designer(s):** Jonathan Barnbrook, Julián Moncada · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/sora · **Download (zip):** https://api.fontshare.com/v2/fonts/download/sora
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/sora/` (93 files)
+- **In this repo:** `Inspiration/Fonts/sora/` (94 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=sora@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801&display=swap');
@@ -1430,7 +1430,7 @@ Sharpie is an informal family of script fonts.
 - **Designer(s):** Florian Karsten · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/space-grotesk · **Download (zip):** https://api.fontshare.com/v2/fonts/download/space-grotesk
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/space-grotesk/` (33 files)
+- **In this repo:** `Inspiration/Fonts/space-grotesk/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=space-grotesk@1,300,400,500,600,700&display=swap');
@@ -1447,7 +1447,7 @@ Sharpie is an informal family of script fonts.
 - **Designer(s):** Eben Sorkin, Mirko Velimirović · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/spline-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/spline-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/spline-sans/` (33 files)
+- **In this repo:** `Inspiration/Fonts/spline-sans/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=spline-sans@1,300,400,500,600,700&display=swap');
@@ -1464,7 +1464,7 @@ Stardom is a singe weight serif display typeface designed to be used at extreme 
 - **Designer(s):** Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/stardom · **Download (zip):** https://api.fontshare.com/v2/fonts/download/stardom
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/stardom/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/stardom/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=stardom@400&display=swap');
@@ -1481,7 +1481,7 @@ Striper is a decorative sans serif font.
 - **Designer(s):** Jitka Janečková · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/striper · **Download (zip):** https://api.fontshare.com/v2/fonts/download/striper
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/striper/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/striper/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=striper@400&display=swap');
@@ -1498,7 +1498,7 @@ Styro is a family of modernist-style stencil fonts.
 - **Designer(s):** Aarya Purohit, Indian Type Foundry · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/styro · **Download (zip):** https://api.fontshare.com/v2/fonts/download/styro
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/styro/` (48 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/styro/` (48 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=styro@1,200,300,400,500,600,700,800,900&display=swap');
@@ -1515,7 +1515,7 @@ Supreme is a large family of constructed-style sans serif fonts.
 - **Designer(s):** Jérémie Hornus, Ilya Naumoff · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/supreme · **Download (zip):** https://api.fontshare.com/v2/fonts/download/supreme
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/supreme/` (83 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/supreme/` (83 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=supreme@1,2,100,101,200,201,300,301,400,401,500,501,700,701,800,801&display=swap');
@@ -1532,7 +1532,7 @@ Switzer is a Latin-script typeface with 18 styles; nine of those are italics.
 - **Designer(s):** Jérémie Hornus · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/switzer · **Download (zip):** https://api.fontshare.com/v2/fonts/download/switzer
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/switzer/` (103 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/switzer/` (103 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=switzer@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -1549,7 +1549,7 @@ Synonym is a family of six humanist sans serif fonts.
 - **Designer(s):** Hugo Dumont · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/synonym · **Download (zip):** https://api.fontshare.com/v2/fonts/download/synonym
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/synonym/` (38 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/synonym/` (38 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=synonym@1,200,300,400,500,600,700&display=swap');
@@ -1566,7 +1566,7 @@ Tabular is a family of ten monospace sans serif fonts; there are five weights, e
 - **Designer(s):** Jérémie Hornus, Julie Soudanne · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/tabular · **Download (zip):** https://api.fontshare.com/v2/fonts/download/tabular
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/tabular/` (63 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/tabular/` (63 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=tabular@1,2,300,301,400,401,500,501,600,601,700,701&display=swap');
@@ -1583,7 +1583,7 @@ Tanker is a single-weight, uppercase-only, condensed sans serif.
 - **Designer(s):** Ruosi Huang · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/tanker · **Download (zip):** https://api.fontshare.com/v2/fonts/download/tanker
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/tanker/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/tanker/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=tanker@400&display=swap');
@@ -1600,7 +1600,7 @@ Technor is a seven-weight family of constructed sans serif fonts.
 - **Designer(s):** Jean-Baptiste Morizot · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/technor · **Download (zip):** https://api.fontshare.com/v2/fonts/download/technor
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/technor/` (43 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/technor/` (43 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=technor@1,200,300,400,500,600,700,900&display=swap');
@@ -1617,7 +1617,7 @@ Technor is a seven-weight family of constructed sans serif fonts.
 - **Designer(s):** Manushi Parikh · **Publisher:** Indian Type Foundry
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/teko · **Download (zip):** https://api.fontshare.com/v2/fonts/download/teko
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/teko/` (33 files)
+- **In this repo:** `Inspiration/Fonts/teko/` (34 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=teko@1,300,400,500,600,700&display=swap');
@@ -1634,7 +1634,7 @@ Telma is a family of informal script fonts.
 - **Designer(s):** Jitka Janečková · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/telma · **Download (zip):** https://api.fontshare.com/v2/fonts/download/telma
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/telma/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/telma/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=telma@1,300,400,500,700,900&display=swap');
@@ -1651,7 +1651,7 @@ Trench Slab is part of the Trench superfamily, which also includes Trench Round,
 - **Designer(s):** Shiva Nallaperumal · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/trench-slab · **Download (zip):** https://api.fontshare.com/v2/fonts/download/trench-slab
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/trench-slab/` (33 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/trench-slab/` (33 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=trench-slab@1,300,400,500,600,700&display=swap');
@@ -1668,7 +1668,7 @@ Trench Slab is part of the Trench superfamily, which also includes Trench Round,
 - **Designer(s):** Wei Huang · **Publisher:** —
 - **Licence:** SIL Open Font License (OFL) 1.1 — redistribution allowed with licence + copyright notice
 - **Page:** https://www.fontshare.com/fonts/work-sans · **Download (zip):** https://api.fontshare.com/v2/fonts/download/work-sans
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/work-sans/` (103 files)
+- **In this repo:** `Inspiration/Fonts/work-sans/` (104 files, OFL)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=work-sans@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');
@@ -1685,7 +1685,7 @@ Zina is a stately and elegant inline serif face for display use.
 - **Designer(s):** Théo Guillard · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/zina · **Download (zip):** https://api.fontshare.com/v2/fonts/download/zina
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/zina/` (8 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/zina/` (8 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=zina@400&display=swap');
@@ -1702,7 +1702,7 @@ Zodiak is a family of fonts with sturdy serifs.
 - **Designer(s):** Jérémie Hornus, Gaetan Baehr, Jean-Baptiste Morizot, Alisa Nowak, Theo Guillard · **Publisher:** Indian Type Foundry
 - **Licence:** ITF Free Font License (FFL) v2.0 — use freely, do not redistribute files
 - **Page:** https://www.fontshare.com/fonts/zodiak · **Download (zip):** https://api.fontshare.com/v2/fonts/download/zodiak
-- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/zodiak/` (73 files)
+- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/zodiak/` (73 files)
 
 ```css
 @import url('https://api.fontshare.com/v2/css?f[]=zodiak@1,2,100,101,300,301,400,401,700,701,800,801,900,901&display=swap');
