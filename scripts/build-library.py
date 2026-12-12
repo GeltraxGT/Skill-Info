@@ -968,78 +968,184 @@ def fmt_size(n):
     return f"{n} B"
 
 
+
+CATEGORY_BLURB = {
+    "Code/Frontend-UI": "Web/desktop UI: React, CSS, components, design systems, accessibility",
+    "Code/Backend": "APIs, servers, databases, auth, payments",
+    "Code/Mobile": "iOS, Android, Flutter, React Native",
+    "Code/DevOps-Cloud": "Docker, Kubernetes, CI/CD, cloud, observability",
+    "Code/Testing-QA": "Unit/E2E testing, QA, debugging, verification",
+    "Code/Security": "AppSec, audits, threat modeling, hardening",
+    "Code/Data-AI-ML": "ML, LLMs, RAG, data engineering and analysis",
+    "Code/Languages-Frameworks": "Language/framework patterns, refactoring, architecture, game dev",
+    "Agents-Workflows": "Agent harnesses, orchestration, prompting, skill authoring, automation",
+    "Video": "Video editing/generation, Remotion, HyperFrames, ffmpeg, captions",
+    "Animations": "UI/motion animation, easing, transitions, micro-interactions",
+    "Design": "Brand, graphics, illustration, typography, non-UI design",
+    "Product-Business": "Product, marketing, sales, finance, operations",
+    "Research-Writing": "Research, writing, documentation, knowledge work",
+    "Life-Productivity": "Travel, health, shopping, scheduling, personal productivity",
+}
+
+LIBRARY_SHORT = {
+    "Motion Brew": "Animated React components (cards, charts, galleries) via public MCP",
+    "Velora": "Animated components + landing-page blocks (Colorlib)",
+    "React Bits": "Text/animation/background components — index only, licence gate",
+    "shadcn-ui": "shadcn/ui registry components + upstream examples",
+    "coss-ui": "coss ui components + examples (incl. chat set)",
+    "Keyline Icons": "2,525 icons x 8 style variants, SVG + TSX each",
+    "EasyUI": "Micro-animated React components with examples",
+    "PinUI": "Physics-y components + Blocx blocks",
+    "OpenSourceUI": "Copy-paste React components across 31 categories",
+    "PanelUI": "React web + React Native components and blocks",
+    "Liquid-Glass": "Headless liquid-glass lens refracting the live DOM",
+    "Toolcraft": "Toolcraft UI primitives, runtime and starter",
+    "Penpot": "Penpot design-tool index (monorepo not vendored)",
+}
+
+
+def anchor(heading):
+    """GitHub markdown anchor for a heading's text."""
+    a = heading.lower()
+    a = re.sub(r"[^a-z0-9 _-]", "", a)
+    return "#" + a.replace(" ", "-")
+
+
+def cat_anchor(cat, count):
+    return anchor("%s (%s skills)" % (cat, count))
+
+
+def licence_gates_md():
+    return [
+        "| Source | In this repo | Why |",
+        "|---|---|---|",
+        "| React Bits (424) | Index, metadata, install commands — **no source** | MIT + Commons Clause forbids redistributing the components themselves |",
+        "| Fontshare ITF families (64) | Index, CSS imports, download links — **no font files** | ITF Free Font License forbids redistribution via a repository |",
+        "| Fontshare OFL families (36) | **Full packages** with `License/OFL.txt` | SIL OFL 1.1 allows redistribution with licence |",
+        "| Muse system skills (57) | Appendix listing only | Muse built-ins, no redistribution licence |",
+        "| Penpot (38) | Index entries with paths | MPL-2.0 design-tool monorepo, not vendored |",
+        "| Inspo archive (832 sites) | Site index, palettes, structure | Screenshots are third-party site captures, kept local-only |",
+        "| Inspiration screens/pins | Curated reference images with source links | Third-party design work, inspiration only — credit creators, do not reuse commercially |",
+        "| Everything else | Full source with licence/attribution | MIT or similarly permissive |",
+        "",
+    ]
+
+
 def write_know(entries, system, summary, libraries=None, extras=None):
     libraries = libraries or []
     extras = extras or {}
     by_cat = defaultdict(list)
     for e in entries:
         by_cat[e["category"]].append(e)
+    total_items = sum(lib["total"] for lib in libraries)
+    fonts = extras.get("fonts") or {}
+    inspo = extras.get("inspo") or {}
     out = []
-    out.append("# know.md — every skill in this library\n")
+    out.append("# know.md \u2014 the complete index\n")
     out.append(
-        f"This repo holds **{summary['total_skills']} skills** "
-        f"({summary['total_files']:,} files, "
-        f"{fmt_size(summary['total_bytes'])}), deduped from "
-        f"{summary['total_instances_scanned']} installed copies found across "
-        "the owner's workspaces, plus the ECC reference collection. Each "
-        "skill lives in exactly one category folder and keeps its original "
-        "internal structure (`SKILL.md`, `references/`, `scripts/`, "
-        "`assets/`…), so a downloaded folder works standalone: drop it into "
-        "your agent's skills directory (for example `.agents/skills/` or "
-        "`~/.claude/skills/`) and the agent picks it up by its `SKILL.md` "
-        "description.\n")
+        "Everything in this repo, explained: every skill (what it does, "
+        "how it works, what it contains, where it came from), every "
+        "component and icon library item, every font family, and every "
+        "inspiration collection. If it is in Skill-Info, it is listed "
+        "here; if it is licence-gated out of the repo, it is listed here "
+        "too, with the reason.\n")
+    out.append("| | Count |")
+    out.append("|---|---:|")
+    out.append(f"| Agent skills | {summary['total_skills']} |")
+    out.append(f"| Component + icon items ({len(libraries)} libraries) "
+               f"| {total_items:,} |")
+    if fonts:
+        out.append(f"| Fontshare families indexed "
+                   f"| {fonts.get('total_families')} "
+                   f"({fonts.get('total_styles')} styles) |")
+    if inspo:
+        out.append(f"| Inspo archive sites indexed | {inspo.get('total')} |")
+    out.append(f"| Muse system skills (appendix only) | {len(system)} |")
+    out.append("")
+    out.append("## Contents\n")
+    out.append("**Skills** \u2014 " + " \u00b7 ".join(
+        f"[{cat}]({cat_anchor(cat, summary['categories'][cat])}) "
+        f"({summary['categories'][cat]})" for cat in CATEGORIES) + "\n")
+    if libraries:
+        out.append("**Components** \u2014 " + " \u00b7 ".join(
+            f"[{lib['library']}]"
+            "(" + anchor("Components: %s (%s items)" % (lib['library'], lib['total'])) + ") "
+            f"({lib['total']:,})" for lib in libraries) + "\n")
+    out.append(
+        "**Inspiration** \u2014 [Brand guidelines & screens]"
+        "(#inspiration-brand-guidelines--screens) \u00b7 "
+        "[Fontshare fonts](#inspiration-fontshare-fonts-36-ofl-in-repo-64-index-only) \u00b7 "
+        "[Inspo archive](#inspiration-inspo-archive-index-only)\n")
+    out.append(
+        "**Provenance & connections** \u2014 "
+        "[Skills added in round 3](#skills-added-in-round-3) \u00b7 "
+        "[mattpocock/skills](#skills-from-mattpocockskills) \u00b7 "
+        "[ShapeFS MCP](#shapefs-shape-mcp) \u00b7 "
+        "[Inspo MCP](#inspo-mcp) \u00b7 "
+        "[Appendix: Muse system skills]"
+        "(#appendix-muse-system-skills-not-in-this-repo)\n")
     out.append("## How to download\n")
     out.append(
-        "- **Whole library:** `git clone https://github.com/GeltraxGT/Skill-Info.git` "
-        "or use GitHub's *Code → Download ZIP*.\n"
-        "- **One category or one skill (sparse checkout):**\n\n"
-        "  ```bash\n"
-        "  git clone --filter=blob:none --sparse https://github.com/GeltraxGT/Skill-Info.git\n"
-        "  cd Skill-Info\n"
-        "  git sparse-checkout set Code/Frontend-UI Animations   # folders you want\n"
-        "  ```\n\n"
-        "- **One skill folder in the browser:** open the folder on GitHub and "
-        "use a folder-download tool, or sparse-checkout just that path, e.g. "
+        "```bash\n"
+        "# everything\n"
+        "git clone https://github.com/GeltraxGT/Skill-Info.git\n\n"
+        "# just the folders you want (sparse checkout)\n"
+        "git clone --filter=blob:none --sparse https://github.com/GeltraxGT/Skill-Info.git\n"
+        "cd Skill-Info\n"
+        "git sparse-checkout set Code/Frontend-UI Animations Components\n"
+        "```\n\n"
+        "Or GitHub's *Code \u2192 Download ZIP*. One skill or component: "
+        "sparse-checkout just its path, e.g. "
         "`git sparse-checkout set Video/remotion-best-practices`.\n")
-    out.append("## Category index\n")
+    out.append("## How to read the entries\n")
+    out.append(
+        f"Skills ({summary['total_skills']}, "
+        f"{summary['total_files']:,} files, "
+        f"{fmt_size(summary['total_bytes'])}) were deduped from "
+        f"{summary['total_instances_scanned']} installed copies across the "
+        "owner's workspaces plus the ECC reference collection. Each skill "
+        "has one primary category home and keeps its original internal "
+        "structure (`SKILL.md`, `references/`, `scripts/`, `assets/`\u2026), "
+        "so a downloaded folder works standalone: drop it into your "
+        "agent's skills directory (`.agents/skills/`, `~/.claude/skills/`\u2026) "
+        "and the agent picks it up by its `SKILL.md` description. "
+        "**Also fits** lists other categories a skill belongs to; "
+        "**Source** is where the canonical copy came from; **Also found "
+        "in** lists duplicate installs deduped away. Nested sub-skills "
+        "inside a bundle are separate entries, not duplicated inside the "
+        "parent folder.\n\n"
+        "Components are arranged `Components/<Library>/<Category>/<item>/`; "
+        "each item folder holds its source (where the licence allows), a "
+        "README with example usage, props and dependencies, and "
+        "`metadata.json`. The tables below give every item's path, "
+        "dependencies and one-line description.\n")
+    out.append("## Licence gates\n")
+    out.append(
+        "Not everything could be copied into a public repo. The gates "
+        "below are deliberate and recorded per library; everything else "
+        "ships with source and attribution.\n")
+    out.extend(licence_gates_md())
+    out.append("## Skill categories\n")
     out.append("| Category | Skills | What belongs here |")
     out.append("|---|---:|---|")
-    blurb = {
-        "Code/Frontend-UI": "Web/desktop UI: React, CSS, components, design systems, accessibility",
-        "Code/Backend": "APIs, servers, databases, auth, payments",
-        "Code/Mobile": "iOS, Android, Flutter, React Native",
-        "Code/DevOps-Cloud": "Docker, Kubernetes, CI/CD, cloud, observability",
-        "Code/Testing-QA": "Unit/E2E testing, QA, debugging, verification",
-        "Code/Security": "AppSec, audits, threat modeling, hardening",
-        "Code/Data-AI-ML": "ML, LLMs, RAG, data engineering and analysis",
-        "Code/Languages-Frameworks": "Language/framework patterns, refactoring, architecture, game dev",
-        "Agents-Workflows": "Agent harnesses, orchestration, prompting, skill authoring, automation",
-        "Video": "Video editing/generation, Remotion, HyperFrames, ffmpeg, captions",
-        "Animations": "UI/motion animation, easing, transitions, micro-interactions",
-        "Design": "Brand, graphics, illustration, typography, non-UI design",
-        "Product-Business": "Product, marketing, sales, finance, operations",
-        "Research-Writing": "Research, writing, documentation, knowledge work",
-        "Life-Productivity": "Travel, health, shopping, scheduling, personal productivity",
-    }
     for cat in CATEGORIES:
-        out.append(f"| [{cat}](#{cat.lower().replace('/', '').replace(' ', '-')}) "
-                   f"| {summary['categories'][cat]} | {blurb[cat]} |")
+        out.append(f"| [{cat}]({cat_anchor(cat, summary['categories'][cat])}) "
+                   f"| {summary['categories'][cat]} | {CATEGORY_BLURB[cat]} |")
     out.append("")
     if libraries:
-        lib_line = ", ".join(
-            f"{lib['library']} {lib['total']}" for lib in libraries)
-        out.append(
-            f"Plus component/icon libraries under `Components/` "
-            f"({lib_line}), each listed in its own section near the end "
-            "of this file, plus brand-guideline reference material in "
-            "`Inspiration/`.\n")
-    out.append(
-        "Cross-tags under a skill name list other categories it also fits; "
-        "the folder shown is its one primary home. *Source* is where the "
-        "canonical copy came from; *also found in* lists duplicate installs "
-        "that were deduped away. Nested sub-skills inside a bundle are "
-        "separate entries in this library and are not duplicated inside the "
-        "parent folder.\n")
+        out.append("## Component libraries\n")
+        out.append("| Library | Items | What it is | Licence |")
+        out.append("|---|---:|---|---|")
+        for lib in libraries:
+            folder = LIBRARY_INFO.get(lib.get("library"), {}).get(
+                "folder", lib.get("library", ""))
+            lic = clean_md(lib.get("license", ""), 90)
+            out.append(
+                f"| [{lib['library']}]"
+                "(" + anchor("Components: %s (%s items)" % (lib['library'], lib['total'])) + ") "
+                f"| {lib['total']:,} | "
+                f"{LIBRARY_SHORT.get(lib['library'], '')} | {lic} |")
+        out.append("")
 
     round3_status = {}
     for sk in (extras.get("round3") or {}).get("skills", []):
@@ -1153,7 +1259,7 @@ def write_know(entries, system, summary, libraries=None, extras=None):
 
     insp = extras.get("inspiration")
     if insp:
-        out.append("## Inspiration: brand guidelines\n")
+        out.append("## Inspiration: brand guidelines & screens\n")
         out.append(
             "Reference boards for brand-guideline work in `Inspiration/` "
             "(third-party brand work, inspiration only \u2014 do not reuse "
@@ -1348,37 +1454,33 @@ def write_readme(entries, summary, libraries=None, extras=None):
     libraries = libraries or []
     extras = extras or {}
     by_cat = Counter(e["category"] for e in entries)
+    total_items = sum(lib["total"] for lib in libraries)
+    fonts = extras.get("fonts") or {}
+    inspo = extras.get("inspo") or {}
     lines = []
     lines.append("# Skill-Info\n")
     lines.append(
-        f"**{summary['total_skills']} agent skills, categorized and ready to "
-        f"download** — {summary['total_files']:,} files, "
-        f"{fmt_size(summary['total_bytes'])}. Collected from the owner's "
-        "workspaces (custom skills, UI skill bundles, video workspaces) plus "
-        "the ECC reference collection, deduped to one canonical copy per "
-        "skill. Each skill folder is self-contained: copy it into your "
-        "agent's skills directory and it works as-is.\n")
-    if libraries:
-        lib_bits = []
-        for lib in libraries:
-            info = LIBRARY_INFO.get(lib.get("library"), {})
-            folder = info.get("folder", lib.get("library", ""))
-            lib_bits.append(
-                f"[{lib['library']}](Components/{folder}/README.md) "
-                f"{lib['total']}")
-        lines.append(
-            "Plus component and icon libraries under `Components/` "
-            f"({'; '.join(lib_bits)}), each item with source (where the "
-            "license allows redistribution), example usage, props and "
-            "dependencies in its README. Index: "
-            "[Components/README.md](Components/README.md). Brand-"
-            "guideline reference boards live in "
-            "[Inspiration/](Inspiration/README.md).\n")
-    lines.append("📖 **[know.md](know.md)** describes every skill: what it "
-                 "does, how it works, what it contains, and where it came "
-                 "from. Machine-readable inventory: "
-                 "[docs/manifest.json](docs/manifest.json).\n")
-    lines.append("## Download\n")
+        "**One downloadable library: agent skills, UI components, icons, "
+        "fonts and design inspiration.** Collected from the owner's "
+        "workspaces and upstream sources, deduped, categorized, and "
+        "documented item by item in **[know.md](know.md)**.\n")
+    lines.append("| | Count | Where |")
+    lines.append("|---|---:|---|")
+    lines.append(f"| Agent skills | {summary['total_skills']} | "
+                 "category folders below |")
+    lines.append(f"| Component + icon items | {total_items:,} | "
+                 "[Components/](Components/README.md) |")
+    if fonts:
+        lines.append(f"| Fontshare families | {fonts.get('total_families')} "
+                     f"({fonts.get('total_styles')} styles) | "
+                     "[Inspiration/Fonts/](Inspiration/Fonts/README.md) |")
+    if inspo:
+        lines.append(f"| Inspo archive sites indexed | {inspo.get('total')} | "
+                     "[Inspiration/Inspo/](Inspiration/Inspo/README.md) |")
+    lines.append("| Inspiration screens & pins | 93 images + overviews | "
+                 "[Inspiration/](Inspiration/README.md) |")
+    lines.append("")
+    lines.append("## Quick start\n")
     lines.append(
         "```bash\n"
         "# everything\n"
@@ -1388,107 +1490,140 @@ def write_readme(entries, summary, libraries=None, extras=None):
         "cd Skill-Info\n"
         "git sparse-checkout set Code/Frontend-UI Video Animations Components\n"
         "```\n\n"
-        "Or use GitHub's *Code → Download ZIP* for the whole library.\n")
-    lines.append("## Structure\n")
-    lines.append("```")
-    tree = {}
-    for cat in CATEGORIES:
-        parts = cat.split("/")
-        node = tree
-        for p in parts:
-            node = node.setdefault(p, {})
-    def render(node, prefix, path):
-        items = sorted(node.items())
-        for idx, (name, sub) in enumerate(items):
-            last = idx == len(items) - 1
-            full = f"{path}/{name}" if path else name
-            count = by_cat.get(full)
-            label = name + "/" + (f"  ({count} skills)" if count else "")
-            lines.append(prefix + ("└── " if last else "├── ") + label)
-            render(sub, prefix + ("    " if last else "│   "), full)
-    lines.append("Skill-Info/")
-    render(tree, "", "")
-    for i in range(len(lines) - 1, -1, -1):
-        if lines[i].startswith("└──"):
-            lines[i] = "├──" + lines[i][3:]
-            break
-    if libraries:
-        total_items = sum(lib["total"] for lib in libraries)
-        lines.append(f"├── Components/     component + icon libraries "
-                     f"({total_items} items)")
-        for li, lib in enumerate(libraries):
-            info = LIBRARY_INFO.get(lib.get("library"), {})
-            folder = info.get("folder", lib.get("library", ""))
-            last_lib = li == len(libraries) - 1
-            branch = "└──" if last_lib else "├──"
-            lines.append(f"│   {branch} {folder}/  ({lib['total']} items)")
-            comp_items = list(lib.get("categories", {}).items())
-            for idx, (cat, count) in enumerate(comp_items):
-                sub = "└──" if idx == len(comp_items) - 1 else "├──"
-                stem = "    " if last_lib else "│   "
-                lines.append(f"│   {stem}   {sub} {cat}/  ({count})")
-    if extras.get("inspiration"):
-        n = extras["inspiration"].get("total_images", 0)
-        bits = [f"brand-guideline boards ({n} images) + maxxing playbook"]
-        if extras.get("fonts"):
-            bits.append(
-                f"Fonts/ {extras['fonts'].get('total_families')} "
-                "Fontshare families (36 OFL in repo, 64 ITF index-only)")
-        if extras.get("inspo"):
-            bits.append(
-                f"Inspo/ index of {extras['inspo'].get('total')} sites "
-                "(screenshots local-only)")
-        lines.append("├── Inspiration/    " + "; ".join(bits))
-    lines.append("├── know.md          every skill + component explained")
-    lines.append("├── docs/           manifest.json + components-*.json")
-    lines.append("└── scripts/         build + push tooling")
-    lines.append("```\n")
-    lines.append("## Notes\n")
+        "Or GitHub's *Code \u2192 Download ZIP*. **Use a skill:** copy its "
+        "folder into your agent's skills directory (`.agents/skills/`, "
+        "`~/.claude/skills/`\u2026) \u2014 it is self-contained and works "
+        "as-is. **Use a component:** copy the item folder into your "
+        "project and follow its README (example, props, dependencies). "
+        "**Find anything:** [know.md](know.md) explains every skill, "
+        "component, font and collection; `docs/` holds the "
+        "machine-readable manifests.\n")
+    lines.append("## Skills\n")
     lines.append(
-        "- **Muse system skills** are listed in know.md's appendix only; "
-        "they are Muse built-ins and are not redistributed here.\n"
-        "- **ECC skills** come from the ECC reference collection "
-        "(MIT License, © Affaan Mustafa); per-skill license info is in "
-        "know.md where a LICENSE file ships with the skill.\n"
-        "- Duplicate installs of the same skill were deduped to one "
-        "canonical copy; alternates are recorded in know.md/manifest.\n"
-        "- Nested sub-skills inside bundles (e.g. pstack) are separate "
-        "entries, not duplicated inside the parent folder.\n"
-        "- Regenerate the library with `python3 scripts/build-library.py` "
-        "(categorization overrides live in "
-        "`scripts/category-overrides.json`).\n")
-    for lib in libraries:
-        info = LIBRARY_INFO.get(lib.get("library"), {})
-        folder = info.get("folder", lib.get("library", ""))
+        f"{summary['total_skills']} skills "
+        f"({summary['total_files']:,} files, "
+        f"{fmt_size(summary['total_bytes'])}), deduped to one canonical "
+        "copy each. Full descriptions, contents and provenance in "
+        "[know.md](know.md#skill-categories).\n")
+    lines.append("| Category | Skills | What belongs here |")
+    lines.append("|---|---:|---|")
+    for cat in CATEGORIES:
         lines.append(
-            f"- **{lib['library']}** ({lib['total']} items, "
-            f"{lib.get('license', 'see library README')}) under "
-            f"`Components/{folder}/`. Refresh with "
-            f"`{info.get('refresh', 'its pull script')}`, then re-run "
-            "`python3 scripts/build-library.py`.\n")
+            f"| [{cat}](know.md{cat_anchor(cat, by_cat.get(cat, 0))}) "
+            f"| {by_cat.get(cat, 0)} | {CATEGORY_BLURB[cat]} |")
+    lines.append("")
+    if libraries:
+        lines.append("## Components & icons\n")
+        lines.append(
+            f"{total_items:,} items across {len(libraries)} libraries, "
+            "arranged `Components/<Library>/<Category>/<item>/`, each "
+            "with source (where the licence allows), example usage, "
+            "props and dependencies. Index: "
+            "[Components/README.md](Components/README.md).\n")
+        lines.append("| Library | Items | What it is | Licence |")
+        lines.append("|---|---:|---|---|")
+        for lib in libraries:
+            folder = LIBRARY_INFO.get(lib.get("library"), {}).get(
+                "folder", lib.get("library", ""))
+            lic = clean_md(lib.get("license", ""), 90)
+            lines.append(
+                f"| [{lib['library']}](Components/{folder}/README.md) "
+                f"| {lib['total']:,} | "
+                f"{LIBRARY_SHORT.get(lib['library'], '')} | {lic} |")
+        lines.append("")
+    lines.append("## Inspiration\n")
+    lines.append("| Collection | Contents |")
+    lines.append("|---|---|")
+    lines.append("| [Brand guidelines](Inspiration/README.md) | Arbiter "
+                 "guideline boards, nine-brand collage, font posters, and "
+                 "`brand-guideline-maxxing.md` \u2014 the deep extraction "
+                 "+ reusable template |")
+    lines.append("| [Uizze screens](Inspiration/Uizze/README.md) | "
+                 "12 mobile apps (36 screens) + 12 web design packs "
+                 "(24 screens) with palette/type specs |")
+    lines.append("| [Pinterest pins](Inspiration/Pinterest/README.md) | "
+                 "16 phone-UI + 17 web-UI pins with source links |")
+    if fonts:
+        lines.append("| [Fontshare fonts](Inspiration/Fonts/README.md) | "
+                     f"{fonts.get('total_families')} families indexed; "
+                     "36 OFL families in full, 64 ITF index-only |")
+    if inspo:
+        lines.append("| [Inspo archive](Inspiration/Inspo/README.md) | "
+                     f"{inspo.get('total')} production sites indexed "
+                     "(palette, fonts, structure); screenshots local-only |")
+    lines.append("")
+    lines.append("## Licence gates\n")
+    lines.append(
+        "Some sources cannot be redistributed in a public repo, so they "
+        "are indexed instead of copied. Everything else ships with "
+        "source and attribution.\n")
+    lines.extend(licence_gates_md())
+    lines.append("## Repo map\n")
+    lines.append("```")
+    lines.append("Skill-Info/")
+    lines.append("├── Code/                 Frontend-UI, Backend, Mobile, DevOps-Cloud,")
+    lines.append("│                         Testing-QA, Security, Data-AI-ML, Languages-Frameworks")
+    lines.append("├── Agents-Workflows/     agent harnesses, orchestration, skill authoring")
+    lines.append("├── Video/  Animations/  Design/  Product-Business/")
+    lines.append("├── Research-Writing/  Life-Productivity/")
+    lines.append(f"├── Components/           {len(libraries)} libraries, {total_items:,} items")
+    lines.append("├── Inspiration/          brand boards, Uizze/Pinterest screens,")
+    lines.append("│                         Fonts/, Inspo/ archive index")
+    lines.append("├── know.md               complete index of everything")
+    lines.append("├── docs/                 manifest.json + per-library manifests")
+    lines.append("└── scripts/              pull-*.py refreshers + build + push")
+    lines.append("```\n")
+    lines.append("## Maintaining\n")
+    lines.append(
+        "Everything here is generated. Refresh a source with its pull "
+        "script, then rebuild \u2014 never edit README.md or know.md by "
+        "hand, they are regenerated (categorization overrides live in "
+        "`scripts/category-overrides.json`). Pull scripts fetch as data "
+        "only: no install commands are run and no third-party code is "
+        "executed; secret-scanned before every push.\n")
+    lines.append("| Refresh | Command |")
+    lines.append("|---|---|")
+    seen = set()
+    for lib in libraries:
+        refresh = LIBRARY_INFO.get(lib.get("library"), {}).get("refresh")
+        if refresh and refresh not in seen:
+            seen.add(refresh)
+            lines.append(f"| {lib['library']} | `{refresh}` |")
+    lines.append("| Fontshare fonts | `python3 scripts/pull-fontshare.py` |")
+    lines.append("| Inspo archive | `python3 scripts/pull-inspo.py` |")
+    lines.append("| Rebuild docs + library | `python3 scripts/build-library.py` |")
+    lines.append("")
+    lines.append("## Connected MCPs\n")
     if extras.get("shapefs_connected"):
         lines.append(
-            "- **ShapeFS** file-workspace MCP is connected to Muse as "
-            "`custom.shapefs` (OAuth, read tools only; writes blocked "
-            "until approved) and verified 2026-12-12. Details in "
-            "know.md.\n")
+            "- **ShapeFS** file-workspace MCP \u2014 connected to Muse "
+            "as `custom.shapefs` (OAuth, 15 read tools allowed, writes "
+            "blocked until approved), verified 2026-12-12. "
+            "Details in [know.md](know.md#shapefs-shape-mcp).")
     if extras.get("inspo_connected"):
         lines.append(
-            "- **Inspo** design-archive MCP is connected to Muse as "
-            "`custom.inspo` (public hosted MCP, 15 read-only tools) "
-            "and verified 2026-12-12; archive index in "
-            "`Inspiration/Inspo/`, screenshots local-only. Details "
-            "in know.md.\n")
-    if extras.get("fonts"):
-        lines.append(
-            "- **Fontshare fonts** (`Inspiration/Fonts/`): the 36 SIL "
-            "OFL families are published in full with licence; the 64 "
-            "ITF Free Font License families are index-only (that "
-            "licence forbids redistributing font files) — download "
-            "your own copy from fontshare.com.\n")
+            "- **Inspo** design-archive MCP \u2014 connected to Muse "
+            "as `custom.inspo` (public hosted MCP, 15 read-only tools), "
+            "verified 2026-12-12. "
+            "Details in [know.md](know.md#inspo-mcp).")
+    lines.append(
+        "- **Motion Brew** MCP \u2014 public, read-only; the 101 "
+        "components above were pulled through it.")
+    lines.append("")
+    lines.append("## Credits\n")
+    lines.append(
+        "Skills keep their original authorship and licences (per-skill "
+        "info in know.md); ECC skills are MIT \u00a9 Affaan Mustafa. "
+        "Component libraries credit their authors in each library "
+        "README (Motion Brew \u00a9 Md Eftakher, Velora/Colorlib, "
+        "React Bits \u00a9 David Haz, shadcn, coss, Keyline, EasyUI, "
+        "PinUI, OpenSourceUI, PanelUI, liquid-glass, Toolcraft, Penpot). "
+        "Inspiration images are third-party design work collected as "
+        "reference only \u2014 follow the source links and credit the "
+        "creators. Muse system skills are listed in know.md's appendix "
+        "only and are not redistributed here.\n")
     with open(os.path.join(OUT, "README.md"), "w") as fh:
         fh.write("\n".join(lines))
-
 
 
 def write_components_index(libraries):
