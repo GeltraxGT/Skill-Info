@@ -1,0 +1,5 @@
+<!-- ChevronsRight (sharp-duotone) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round">
+  <path d="M5.7071 17.2929L11 12L5.7071 6.7071" stroke-opacity="0.4"/>
+  <path d="M12.7071 17.2929L18 12L12.7071 6.7071"/>
+</svg>
