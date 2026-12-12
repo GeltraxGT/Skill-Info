@@ -1,0 +1,397 @@
+{
+ "slug": "asap",
+ "name": "Asap",
+ "category": "Sans",
+ "version": "3.001",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Omnibus-Type"
+ ],
+ "publisher": null,
+ "tags": [
+  "friendly",
+  "Packaging",
+  "Soft",
+  "Posters"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 400.0,
+   "range_right": 700.0,
+   "range_default": 460.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/Q2EO34XIDTBT75WATAS3SHTP5JAFHYMN/5CPHJPXTXXKLEEJDQHWX3G2ZPLRIXXKZ/FO5IE4XSJOTKDC2TVBO4IELT7AVCHIUX"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6YTDAQ774L3D5CM44QL56XOF6K32MGZ5/7TGM7OF25QRNWONVSATKKZQOEIUHMKM4/LBAD6RQF7N6LQ2KE5BSERRSSGHUGP4ZA"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WQOFJE3ZY7IZ4FOEBO6PVWG3DGN2IZZI/DAJ3BIYP7HKDUNWYSY524A2VNCF574BS/XZNPIEAYHCKUGLWZVXI6JBE62D3KJCMF"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZNFBGO7Y7QXXOXZUQT5WIXCMM5I4UWNP/7YZTTXCIXW7MIQYO6XRPQIQIE6LJ2OBM/34SEBD6JU6CWQLVHU7GJWKULKNSZXNR6"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/CXVNZVBAHHDFZLCZTWGZEPO4Q5M35TG5/7D4IMYOBHEMPFM7FR5NJI65CQTXNT4FM/CEYO3KWEK42QAW4ZH4DROKN5HCDLRKUR"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HEI3SUOZDSNVSKJ3VAM54FQIVTQYJH3N/FHOFUHZ5XGYKHMAOUCRFAFHHDEKTT2FR/MULC5TJ73UKTYDKVW6PLRYEBLTUWBV25"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/UO3XUHGOVVVGOJCSPSEINBDLU5NCJIAA/UKQ7GGS4GG4X2JAR4PCLMSRGXJM46EWY/TZQBU56TS2GWF3F5BR4JPJ5BVK2J4ISG"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WVRBG32BQUEC35TFI6V3KV2GSIPPCVVQ/RTPRKPJM55AFANRSGF3ESDXAKW6M4Q57/YJIKW2BXJFVRPCVR4GF6P3NLMQOLBPOV"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/OZD5HI3MQDDPXAN7ULOICPCKALHF3LHW/LWJ5OOAV7NGXICLD3AO3KELI2SILLTI3/KYMJKPCW2NZWR3MJSTUKJKW6KKLOVPMM"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/SOOWDG3WD462GS5FHAH374BRZJ3DZXG5/A5Y4HLX3QOSZV5CY2YWW37QKYRYWS4R5/PYBMPZEI6EA5CM52SYDSJHQ5YMH3Y6BF"
+  }
+ ],
+ "description": "<div>Asap is a contemporary sans-serif family with subtle rounded corners.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=asap@1,2,400,401,500,501,600,601,700,701&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/asap",
+ "page_url": "https://www.fontshare.com/fonts/asap",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/asap/",
+ "zip_size": 2712286,
+ "formats": {
+  "css": 1,
+  "eot": 10,
+  "md": 1,
+  "otf": 8,
+  "ttf": 12,
+  "txt": 1,
+  "woff": 10,
+  "woff2": 10
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Asap-VariableItalic.ttf",
+   "size": 265780,
+   "sha256": "22d5c46ef129f55fbf99f1c24b1ebaf3b15be1f6020f9c6e8510f739e2c7657d"
+  },
+  {
+   "path": "Fonts/TTF/Asap-Variable.ttf",
+   "size": 245664,
+   "sha256": "a57c8bfe4969bdc57903aac09d0b3d3081b1b00be5079b20e3e864d78a943073"
+  },
+  {
+   "path": "Fonts/OTF/Asap-BoldItalic.otf",
+   "size": 62708,
+   "sha256": "fd561dc5587aead76f95ec64458da1dd3ca45f5fed60381c92ce742192dd5b38"
+  },
+  {
+   "path": "Fonts/OTF/Asap-Bold.otf",
+   "size": 60592,
+   "sha256": "c7600f45cbe92d7ccb9f7e050e50da47bb790f616b36c16df56f3e29c80802c7"
+  },
+  {
+   "path": "Fonts/OTF/Asap-SemiBoldItalic.otf",
+   "size": 72588,
+   "sha256": "1cbfc595ffae0f8ccae9c9f1aaa347ffd8137dc4253e96722072d55de08f40f7"
+  },
+  {
+   "path": "Fonts/OTF/Asap-SemiBold.otf",
+   "size": 68468,
+   "sha256": "00f36aedfffa3e525f9acd71076d69c0c15147e38ef231a6b3e5232bbdc15a04"
+  },
+  {
+   "path": "Fonts/OTF/Asap-MediumItalic.otf",
+   "size": 72644,
+   "sha256": "ab0b8d15d3a29eae7cd8040868f7a5856e675fd2b17bef72273dff3c511e030d"
+  },
+  {
+   "path": "Fonts/OTF/Asap-Medium.otf",
+   "size": 69052,
+   "sha256": "84e5814ae61261be765b6f15d5af87e09134e1e21accdf1fd55e8fa014b1d3de"
+  },
+  {
+   "path": "Fonts/OTF/Asap-Italic.otf",
+   "size": 63100,
+   "sha256": "a2548494d8bd47e8a9aa49760081d0cc18418f31c3be0c784256bcc6f79149d9"
+  },
+  {
+   "path": "Fonts/OTF/Asap-Regular.otf",
+   "size": 60928,
+   "sha256": "5aa9dc091e942940a2210bf2f947d8627df74643476abc8af12e9fe336403704"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-VariableItalic.eot",
+   "size": 265948,
+   "sha256": "401622ce6ca0a9043d0a9f3e229ebf0c155ce4cf74d3bc6ec876dcd100117814"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-VariableItalic.woff2",
+   "size": 64124,
+   "sha256": "45c3cb78691553bf3e67148d8c24687f6365175ff9cb88aa7125441bf77af599"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-VariableItalic.woff",
+   "size": 56764,
+   "sha256": "3c2606bdd12ce4138ec56bfe991b89eb6051e3a4928a5820ee78df4871f43322"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-VariableItalic.ttf",
+   "size": 265780,
+   "sha256": "22d5c46ef129f55fbf99f1c24b1ebaf3b15be1f6020f9c6e8510f739e2c7657d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Variable.eot",
+   "size": 245836,
+   "sha256": "1e8c6842a74729c986f720e508171df53b68bc9b84fa86e96d18ea1be48ddeef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Variable.woff2",
+   "size": 56588,
+   "sha256": "378e5ba876c3c6e22de8a44c1c6baae97907f13697e2341a4fd1f9127b4c36b8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Variable.woff",
+   "size": 51944,
+   "sha256": "4a30543e2919c4e530a690a2a56b4c4911df643acf4739d1ac9a09a349c43a4f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Variable.ttf",
+   "size": 245664,
+   "sha256": "a57c8bfe4969bdc57903aac09d0b3d3081b1b00be5079b20e3e864d78a943073"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-BoldItalic.eot",
+   "size": 62896,
+   "sha256": "865157076e25fdc4d92a59d5fc59519c79414c34011d824850fdd9c076b12d79"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-BoldItalic.woff2",
+   "size": 35344,
+   "sha256": "d5a66d99beb0a3633539a92fdb7ec7e57f943b61986d52eb5db7f4051e984c95"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-BoldItalic.woff",
+   "size": 45636,
+   "sha256": "56548a119c3e1f809bdc87abdeb44ec6199fffc3b62c393eadd796b3de6bd384"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-BoldItalic.ttf",
+   "size": 151428,
+   "sha256": "7f1c751823312dc992bc4d2c650aec8977e3d532a140bb084149d10e88f10a8b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Bold.eot",
+   "size": 60752,
+   "sha256": "86c1f90a23486a154e60c74ebf86e66a2a4afff2952326f434e336404a8af331"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Bold.woff2",
+   "size": 32152,
+   "sha256": "c8f3bf3f286b6e4e269d748e9fd30a3653494cdd6c5cc538fd4e2feace093342"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Bold.woff",
+   "size": 42304,
+   "sha256": "a02bd476847beba30101108c55a8dbb74eaa7a49286d6bf56a36ef0aa98102f3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Bold.ttf",
+   "size": 141576,
+   "sha256": "0dd6f13ba64d3b6b823537db7e76bb7b34a2056950d54dd25953e38dd8d45dfd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBoldItalic.eot",
+   "size": 72792,
+   "sha256": "c6ce51ed3b1e04da3dfd0da6e740dae7eecb0e3baecd6eb1b1d28c085562626d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBoldItalic.woff2",
+   "size": 41036,
+   "sha256": "190f7fd2586dc2f5194ab1398a066dd35d538f98dcfc6f8eb1978679ecf57c3d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBoldItalic.woff",
+   "size": 51444,
+   "sha256": "db7f8a50134acf3f2dab3aa3e4fc89f98b7f1789c07ccbea390b85a75c6a84ea"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBoldItalic.ttf",
+   "size": 150700,
+   "sha256": "cb096e692457acb3415f8ddf92e91a601ccc439a10f409db1d1186d40aae1b04"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBold.eot",
+   "size": 68660,
+   "sha256": "5d6ef77635ef3b498f62ba847fb7f59e9ea7747d4d8cc48b8887b6e54dd863ce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBold.woff2",
+   "size": 36708,
+   "sha256": "bf913713649d15fe5977ae7c5e032de314e23692fb76b3a55d330147388b91a0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBold.woff",
+   "size": 46960,
+   "sha256": "af7a79b0676d4b3a3a3b77c5d8521dbeb39440469ceeae1d96150265b35e906f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-SemiBold.ttf",
+   "size": 141804,
+   "sha256": "ffadc2d00e296761f65199a916a2318eda156fca857dedc1f1f0ec22072dafac"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-MediumItalic.eot",
+   "size": 72840,
+   "sha256": "da6b7a7ea6c1787fa607b229d7a13f6b15fafad3daec0bd079b04350b7459afc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-MediumItalic.woff2",
+   "size": 40792,
+   "sha256": "f40e9c63068661cd2c1141cb34b31ad5ffc098a1fd0c41e4a989fcdab0f8f8b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-MediumItalic.woff",
+   "size": 51352,
+   "sha256": "65a3faee44f17500003bbd958b5ac25e8732f87c70e3b65ee1aa4a54b5e96d7d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-MediumItalic.ttf",
+   "size": 150612,
+   "sha256": "ca50efff8606eee0f55edb1b13cab0f04660dc5289732a7878a10b02ba0129c9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Medium.eot",
+   "size": 69236,
+   "sha256": "eecfb6a97d74e4606281e3b152886ca742e683c15ae1c6fe68ba9e32127110da"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Medium.woff2",
+   "size": 36980,
+   "sha256": "efbec9c7ab06516d2656712fcf5960ea90fac24329a6932fe57aca3ad167371e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Medium.woff",
+   "size": 47040,
+   "sha256": "444128c8f73eb951daa1267d7aa7bda24d6a17779b315a24735b5af82d72930f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Medium.ttf",
+   "size": 142864,
+   "sha256": "7c3868be5dbf122a0696d28fab5b1d0f46eee5231c1af3b89588ccf37c01e1cc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Italic.eot",
+   "size": 63268,
+   "sha256": "e26d546db9082fcb3528a1a77ecdfe600d2c7269d46839429f2914acabf55fed"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Italic.woff2",
+   "size": 35180,
+   "sha256": "bbbb33fa81c6a4950ee1082b8196535a92b2e015c4b4212db696ef705c365b0d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Italic.woff",
+   "size": 45556,
+   "sha256": "e98830bd7458a7d2b0f30d5ca4a51b0e432ede61bf76c2659a8602febb4c9b09"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Italic.ttf",
+   "size": 151160,
+   "sha256": "d360b23c0da7819d310f9b5d7721d2d7a17e49195bf693e57bfc295537e44f4d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Regular.eot",
+   "size": 61100,
+   "sha256": "c4c11a07c8222ab66c43fd8b9edcb7043518a0f005785c8c966cfc2f1dc72ca6"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Regular.woff2",
+   "size": 32208,
+   "sha256": "ec882acf440f432a0869a50b04faa210086c59dc3a9ec00535e9d2c0b7f8b0d8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Regular.woff",
+   "size": 42208,
+   "sha256": "72961c764dd7d62c0e0b58e2bc009675441ec33f6ac019fd47a380f54e489b50"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Asap-Regular.ttf",
+   "size": 145256,
+   "sha256": "3c75575c1935a62bbdd2fed90c8e3f043e55c5d852f6b9b1ad847026d7507775"
+  },
+  {
+   "path": "Fonts/WEB/css/asap.css",
+   "size": 3649,
+   "sha256": "f62b03463efba3869905c619802848eaa38798fef002e29626291d5ff498e245"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 888,
+   "sha256": "ec7dc22cb2bbc32a1bb587ba07057e03ce880583d10d331ced518b1f00ffeb8f"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4202,
+   "sha256": "bc532d5928e240f9d0b01de008551c88d1b0ea6cc40f56ab5efe253ac06f6b12"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/asap/"
+}
