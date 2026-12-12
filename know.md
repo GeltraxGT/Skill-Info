@@ -1,6 +1,6 @@
 # know.md — every skill in this library
 
-This repo holds **674 skills** (7,922 files, 112.8 MB), deduped from 897 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
+This repo holds **675 skills** (7,924 files, 112.8 MB), deduped from 898 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
 
 ## How to download
 
@@ -19,7 +19,7 @@ This repo holds **674 skills** (7,922 files, 112.8 MB), deduped from 897 install
 
 | Category | Skills | What belongs here |
 |---|---:|---|
-| [Code/Frontend-UI](#codefrontend-ui) | 153 | Web/desktop UI: React, CSS, components, design systems, accessibility |
+| [Code/Frontend-UI](#codefrontend-ui) | 154 | Web/desktop UI: React, CSS, components, design systems, accessibility |
 | [Code/Backend](#codebackend) | 32 | APIs, servers, databases, auth, payments |
 | [Code/Mobile](#codemobile) | 47 | iOS, Android, Flutter, React Native |
 | [Code/DevOps-Cloud](#codedevops-cloud) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
@@ -35,9 +35,11 @@ This repo holds **674 skills** (7,922 files, 112.8 MB), deduped from 897 install
 | [Research-Writing](#research-writing) | 32 | Research, writing, documentation, knowledge work |
 | [Life-Productivity](#life-productivity) | 3 | Travel, health, shopping, scheduling, personal productivity |
 
+Plus **101 Motion Brew React components** under `Components/` (Cards, Forms, Navigation, Buttons, Charts, Text, Galleries, Backgrounds, Feedback), listed in the Components section near the end of this file.
+
 Cross-tags under a skill name list other categories it also fits; the folder shown is its one primary home. *Source* is where the canonical copy came from; *also found in* lists duplicate installs that were deduped away. Nested sub-skills inside a bundle are separate entries in this library and are not duplicated inside the parent folder.
 
-## Code/Frontend-UI (153 skills)
+## Code/Frontend-UI (154 skills)
 
 ### accessibility
 
@@ -1286,6 +1288,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** App_UIs — `App_UIs/.agents/skills/mobile-native` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/mobile-native`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/mobile-native`; ui-skills: `ui-skills/emil-skills/skills/mobile-native`
+
+### motion-brew
+
+**Path:** `Code/Frontend-UI/motion-brew/` · **Size:** 2 files, 5 KB
+
+**What it does:** Use Motion Brew animated React components (101 cards, forms, navigation, buttons, charts, text effects, galleries, backgrounds and feedback components built with Motion, GSAP, Three.js and Tailwind CSS v4) through its public MCP server or the local Components library in skillInfor. Use when the user mentions Motion Brew, or wants an animated card, menu, tab bar, chart, text effect, carousel, background, toast, OTP input, tilt or magnetic interaction in a React project and a ready self-contained component would fit.
+
+**How it works:** Use this skill when a React project needs an animated component and Motion Brew may already have it. The catalogue holds 101 components across Cards, Forms, Navigation, Buttons, Charts, Text, Galleries, Backgrounds and Feedback. Key sections in its SKILL.md: Find a component; Add a component to a project; Refresh the local library; Available connectors; Websites; Alternatives for better results.
+
+**Contents:** root: SKILL.md, skill.yaml
+
+**Source:** custom-skills — `custom-skills/local-motion-brew`
 
 ### naming-convention
 
@@ -8154,6 +8168,168 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** root: README.md, SKILL.md
 
 **Source:** ECC — `build-anything/ECC/skills/visa-doc-translate`
+
+## Components: Motion Brew (101 components)
+
+Animated React components from [Motion Brew](https://motion-brew.com), pulled 2026-12-12 through its public MCP server and arranged under `Components/` by category. Each component is one self-contained `.tsx` file (animated icons and the `cn()` helper inside) with a README (props, usage, packages) and `metadata.json` beside it. Needs React 18 or 19 and Tailwind CSS v4, plus the npm packages listed per component. MIT License, © Md Eftakher; see `Components/LICENSE-Motion-Brew.md` and the index in `Components/README.md`. Refresh with `python3 scripts/pull-motion-brew.py`.
+
+| Category | Components |
+|---|---:|
+| Components/Cards | 33 |
+| Components/Forms | 12 |
+| Components/Navigation | 9 |
+| Components/Buttons | 7 |
+| Components/Charts | 14 |
+| Components/Text | 10 |
+| Components/Galleries | 7 |
+| Components/Backgrounds | 7 |
+| Components/Feedback | 2 |
+
+### Components/Cards (33 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| AddCard | `Components/Cards/add-card/` | Motion | clsx, motion, tailwind-merge | An empty state for payments: a white card that asks for a first payment card. |
+| AuraCard | `Components/Cards/aura-card/` | Motion | clsx, motion, tailwind-merge | A feature card on a live two colour gradient: a main pool flows in the lower left and a second colour drifts in from the lower right, blending into it under a moving film grain (on the colour only) while the top stays clear for the title and copy. |
+| AvatarTestimonial | `Components/Cards/avatar-testimonial/` | Motion | clsx, lucide-react, motion, tailwind-merge | A testimonial card driven by a row of avatars. |
+| BillList | `Components/Cards/bill-list/` | Motion | clsx, motion, tailwind-merge | A white card of upcoming bills and subscriptions. |
+| BookingCard | `Components/Cards/booking-card/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white booking card for a trial class, a demo call or any slot someone reserves. |
+| BrandBridge | `Components/Cards/brand-bridge/` | Motion | clsx, motion, tailwind-merge | A feature card for any site or app. |
+| ColumnCard | `Components/Cards/column-card/` | Motion | clsx, motion, tailwind-merge | A tall white card with a small live pill, a headline, a short line of body text and a few big rounded columns standing in a soft gray stage over faint guide lines, each carrying its value inside at the top, with a dot legend and the total in a footer. |
+| ContactCard | `Components/Cards/contact-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A Contact link that lives inside a sentence ("Not just a simple Contact button."), set in the sentence's own size, weight and colour with just an arrow after it. |
+| ContourFeatureCard | `Components/Cards/contour-feature-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card: a browser window with a small dashboard rises in front of a live topographic map. |
+| DecayCard | `Components/Cards/decay-card/` | Motion | clsx, motion, tailwind-merge | A full-bleed image card with its text laid over the picture. |
+| EventCard | `Components/Cards/event-card/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A minimal white card with the details of one event: a small kind line over the title, then the date and a time whose clock hands sweep round to the start when the card comes into view. |
+| FluxCard | `Components/Cards/flux-card/` | Motion | clsx, motion, tailwind-merge | A feature card on a pixelated gradient. |
+| GlobeCard | `Components/Cards/globe-card/` | Motion + Three.js | clsx, lucide-react, motion, tailwind-merge, three | A feature card, for a team or about page or anywhere else, with a dotted 3D globe rising from its bottom edge over a soft colored glow. |
+| GradientCard | `Components/Cards/gradient-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A metric card on a live mesh gradient. |
+| IntegrationHub | `Components/Cards/integration-hub/` | Motion | clsx, lucide-react, motion, tailwind-merge | A ring of app tiles wired into one hub in the middle. |
+| LiquidCard | `Components/Cards/liquid-card/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A tall card with a huge icon bleeding off its right edge, used as a glass container. |
+| LiquidMetalCard | `Components/Cards/liquid-metal-card/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A white image card that melts into a second picture under a flood of black liquid metal. |
+| MetalCardStack | `Components/Cards/metal-card-stack/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of metal payment cards that feel like the real thing: brushed metal with a fine grain, bevelled edges that catch the light, a visible card edge underneath, an embossed number and a light sheen that slides across the surface as the front card tilts toward the pointer. |
+| OrbitCard | `Components/Cards/orbit-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A feature card for a community, a network or a user count. |
+| ParticleCard | `Components/Cards/particle-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card whose hero visual is made of particles. |
+| PixelFeatureCard | `Components/Cards/pixel-feature-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | A product feature card: a phone with a small app screen stands in front of a field of dithered pixel clouds. |
+| PricingCard | `Components/Cards/pricing-card/` | Motion | clsx, lucide-react, motion, tailwind-merge | One plan as a white card resting in a soft grey shell, like a print in a mount, with a label strip along the top of the shell. |
+| ProfileCard | `Components/Cards/profile-card/` | Motion | clsx, motion, tailwind-merge | A white profile card for a creator. |
+| ReactionCard | `Components/Cards/reaction-card/` | Motion | clsx, motion, tailwind-merge | A white post card with three reaction buttons, each with its own pop-up of choices in the spirit of a social feed. |
+| RecapCard | `Components/Cards/recap-card/` | Motion | clsx, motion, tailwind-merge | A white summary card that reads like a sentence. |
+| RoadmapCard | `Components/Cards/roadmap-card/` | Motion | clsx, motion, tailwind-merge | A white card that walks through the phases of a product roadmap like stories. |
+| RollingCardStack | `Components/Cards/rolling-card-stack/` | Motion | clsx, lucide-react, motion, tailwind-merge | A deck of metric cards that rolls forward like a rolodex. |
+| ScoreCard | `Components/Cards/score-card/` | Motion | clsx, motion, tailwind-merge | A white chart card with a big score and a few pill bars. |
+| TeamMemberCard | `Components/Cards/team-member-card/` | Motion | clsx, motion, tailwind-merge | A white card for a person on the team. |
+| TeamMorph | `Components/Cards/team-morph/` | Motion | clsx, motion, tailwind-merge | A presence pill that morphs into a team card. |
+| TestimonialStack | `Components/Cards/testimonial-stack/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A stack of white testimonial cards that you swipe through like a deck. |
+| TiltCard | `Components/Cards/tilt-card/` | Motion | clsx, motion, tailwind-merge | A card that tilts in 3D toward the cursor on a spring, lifts slightly, and catches a glare highlight that slides opposite the tilt. |
+| WalletCard | `Components/Cards/wallet-card/` | Motion | clsx, motion, tailwind-merge | A balance card with a currency switch and quick actions. |
+
+### Components/Forms (12 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| AmountSlider | `Components/Forms/amount-slider/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white card for picking an amount. |
+| AuthCard | `Components/Forms/auth-card/` | Motion | clsx, motion, tailwind-merge | One white card for signing in and signing up. |
+| FileDrop | `Components/Forms/file-drop/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | A white upload card with a drag and drop zone. |
+| MessageComposer | `Components/Forms/message-composer/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white rich text composer for a chat or a comment thread. |
+| MorphSearch | `Components/Forms/morph-search/` | Motion | clsx, lucide-react, motion, tailwind-merge | A search pill that turns into a white card on focus. |
+| OtpCode | `Components/Forms/otp-code/` | Motion | clsx, motion, tailwind-merge | A white card that asks for a one time code sent to an email address or a phone. |
+| PaymentForm | `Components/Forms/payment-form/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A white card for adding a payment card. |
+| PromptInput | `Components/Forms/prompt-input/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A white composer for an AI assistant. |
+| RollingStepper | `Components/Forms/rolling-stepper/` | Motion | clsx, lucide-react, motion, tailwind-merge | A number stepper whose digits roll like an odometer. |
+| SearchModal | `Components/Forms/search-modal/` | Motion | clsx, motion, tailwind-merge | A search field with a card that drops down once it is used. |
+| VerifyFlow | `Components/Forms/verify-flow/` | Motion + GSAP | @gsap/react, clsx, gsap, lucide-react, motion, tailwind-merge | A verification card in three stages: connect, check, verified. |
+| VoicePrompt | `Components/Forms/voice-prompt/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A composer for an AI assistant that you can talk to. |
+
+### Components/Navigation (9 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| AccountMenu | `Components/Navigation/account-menu/` | Motion | clsx, motion, tailwind-merge | A profile pill that morphs into a full account card. |
+| ActionMenu | `Components/Navigation/action-menu/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A dropdown of actions and links with a crafted feel. |
+| BlurAccordion | `Components/Navigation/blur-accordion/` | Motion | clsx, motion, tailwind-merge | An accordion whose panels open on a spring and smear with a vertical motion blur while they move. |
+| ContextMenu | `Components/Navigation/context-menu/` | Motion | clsx, motion, tailwind-merge | Wraps any content and opens a white menu at the pointer when it is right clicked, springing out of that corner while its rows rise in. |
+| LiquidTabs | `Components/Navigation/liquid-tabs/` | Motion | clsx, motion, tailwind-merge | Icon tabs over a white panel, where the chosen tab is a white bump that grows out of the panel's top edge, joined to it by soft inward curves so the tab and the panel read as one piece. |
+| PillTabs | `Components/Navigation/pill-tabs/` | Motion | clsx, motion, tailwind-merge | Tabs on a tinted track with a white pill that slides to the active tab. |
+| ProfileMenu | `Components/Navigation/profile-menu/` | Motion | clsx, motion, tailwind-merge | A white profile menu card for a workspace app. |
+| SidebarNav | `Components/Navigation/sidebar-nav/` | Motion | clsx, motion, tailwind-merge | A white app sidebar that folds between a full rail of icons and labels and a slim rail of icons only. |
+| TabBar | `Components/Navigation/tab-bar/` | Motion | clsx, motion, tailwind-merge | A white, fully rounded mobile bottom navigation in three styles. |
+
+### Components/Buttons (7 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| BellToggle | `Components/Buttons/bell-toggle/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | A pill toggle for notifications. |
+| DownloadButton | `Components/Buttons/download-button/` | Motion + GSAP | @gsap/react, clsx, gsap, motion, tailwind-merge | An ink pill that shows a download from start to finish. |
+| FuseButton | `Components/Buttons/fuse-button/` | Motion | clsx, lucide-react, motion, tailwind-merge | An action button whose done state carries an undo on a burning fuse. |
+| HoldToConfirm | `Components/Buttons/hold-to-confirm/` | Motion | clsx, lucide-react, motion, tailwind-merge | A button you hold to confirm. |
+| MagneticButton | `Components/Buttons/magnetic-button/` | Motion | clsx, motion, tailwind-merge | A button that leans toward the cursor on a spring. |
+| ReceiptButton | `Components/Buttons/receipt-button/` | GSAP | @gsap/react, clsx, gsap, tailwind-merge | A pay button that turns into a receipt printer. |
+| SlideCommit | `Components/Buttons/slide-commit/` | Motion | clsx, motion, tailwind-merge | A slide-to-confirm pill for actions worth a deliberate gesture: paying, sending, deleting. |
+
+### Components/Charts (14 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| ActivityGrid | `Components/Charts/activity-grid/` | Motion | clsx, motion, tailwind-merge | A white card with a year of daily activity as a heatmap: one column per week, one square per day, in tints and shades of one colour, dark ink by default: light on quiet days, deep on the busiest. |
+| CalendarAgenda | `Components/Charts/calendar-agenda/` | Motion | clsx, lucide-react, motion, tailwind-merge | A day planner card: a week strip on top and the chosen day's events below, each with its time, length and a colored bar. |
+| ChannelMix | `Components/Charts/channel-mix/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white marketing card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the week's sessions on rolling digits and a row of slim ticks that splits them by channel. |
+| DeployStreak | `Components/Charts/deploy-streak/` | Motion | clsx, motion, tailwind-merge | A white card for a team's shipping streak: a title with an animated flame, a big count of days in a row with a deploy and a grid of dots, one per day. |
+| DeviceTraffic | `Components/Charts/device-traffic/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white traffic card: a light gray header with an icon tile, a title and a line of copy, then a white panel that overlaps it with the total visitors on rolling digits and a column per device. |
+| GoalGauge | `Components/Charts/goal-gauge/` | Motion | clsx, motion, tailwind-merge | A half-ring goal meter split by source. |
+| GrowthStream | `Components/Charts/growth-stream/` | Motion | clsx, motion, tailwind-merge | A total built up over time, drawn as nested bands that step wider before each checkpoint. |
+| MetricSplit | `Components/Charts/metric-split/` | Motion | clsx, motion, tailwind-merge | A card that splits a total across three metrics: one rounded bar of proportional segments (solid, light, striped), with each metric's dot, label and odometer number under its segment. |
+| MixChart | `Components/Charts/mix-chart/` | Motion | clsx, motion, tailwind-merge | A white chart card of stacked bars, each bar split into a few vivid segments with small gaps between them. |
+| MonthCalendar | `Components/Charts/month-calendar/` | Motion | clsx, motion, tailwind-merge | A white month calendar. |
+| QuotaGauge | `Components/Charts/quota-gauge/` | Motion | clsx, motion, tailwind-merge | A white card for a plan's credit quota: a three quarter gauge made of radial ticks, like a speedometer, around a bolt. |
+| RangeChart | `Components/Charts/range-chart/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white card that charts a range for each day, like heart rate: a pill from each day's low to high on a soft column track, separate bubbles for outlying readings, and a dashed average line. |
+| SpendingMeter | `Components/Charts/spending-meter/` | Motion | clsx, motion, tailwind-merge | A spending card with a segmented bar. |
+| UsageRing | `Components/Charts/usage-ring/` | Motion | clsx, motion, tailwind-merge | A white card for plan usage: a ring made of short segments around a big percent. |
+
+### Components/Text (10 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| AnnotationText | `Components/Text/annotation-text/` | Motion | clsx, motion, tailwind-merge | Hand-drawn pen marks draw themselves around words when they scroll into view: an underline, a circle, a box or a strike-through, each with a slightly wobbly stroke so it reads as drawn, not ruled. |
+| BackspaceText | `Components/Text/backspace-text/` | Motion | clsx, motion, tailwind-merge | Types a word, holds, backspaces it letter by letter and types the next, on a loop, with a blinking caret. |
+| BinaryText | `Components/Text/binary-text/` | Motion | clsx, motion, tailwind-merge | The text scrambles into 0s and 1s, then decodes left to right back into the real characters. |
+| BlurText | `Components/Text/blur-text/` | Motion | clsx, motion, tailwind-merge | Words (or letters) rise out of a blur one after another as the text scrolls into view, settling sharp and in place. |
+| FlipWords | `Components/Text/flip-words/` | Motion | clsx, motion, tailwind-merge | One word in a sentence flips to the next on a loop. |
+| GradientText | `Components/Text/gradient-text/` | Motion | clsx, motion, tailwind-merge | A slow gradient flows through the letters on a seamless loop, clipped to the glyphs. |
+| HighlightText | `Components/Text/highlight-text/` | Motion | clsx, motion, tailwind-merge | A marker sweeps behind chosen phrases one after another as the paragraph scrolls into view, with a slight hand-held skew. |
+| RotatingText | `Components/Text/rotating-text/` | Motion | clsx, motion, tailwind-merge | Text set on a circle spins slowly around a center badge. |
+| ShimmerText | `Components/Text/shimmer-text/` | Motion | clsx, motion, tailwind-merge | A bright band sweeps across muted text on a loop, the thinking sheen used for AI and loading states. |
+| WaveText | `Components/Text/wave-text/` | Motion | clsx, motion, tailwind-merge | A heading whose words warp like liquid when you touch them. |
+
+### Components/Galleries (7 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| DepthCarousel | `Components/Galleries/depth-carousel/` | Motion | clsx, motion, tailwind-merge | A stack of cards receding into depth along a diagonal, each turned a little toward the viewer. |
+| DuoFlip | `Components/Galleries/duo-flip/` | Motion | clsx, lucide-react, motion, tailwind-merge | A gallery that turns its pictures over with a liquid fold. |
+| InfiniteGallery | `Components/Galleries/infinite-gallery/` | Motion | clsx, motion, tailwind-merge | An endless wall of work you can move in any direction and never reach the edge of. |
+| PrismCarousel | `Components/Galleries/prism-carousel/` | Motion | clsx, motion, tailwind-merge | An endless loop of cards, images or metrics, circling slowly through a soft stage that fills its container, with a liquid glass lens at each edge. |
+| ProjectIndex | `Components/Galleries/project-index/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | An editorial project index: a numbered list of projects beside a large image panel. |
+| RibbonGallery | `Components/Galleries/ribbon-gallery/` | Motion | clsx, lucide-react, motion, tailwind-merge | An endless ribbon of cards wrapped on the inside of a curved screen and tilted across the frame, 20 degrees by default. |
+| TiltCarousel | `Components/Galleries/tilt-carousel/` | Motion | clsx, motion, tailwind-merge | A row of photo cards that moves on by itself: the one in the middle faces you square on and every card beside it turns away in 3D, shrinking, dimming and softening a little more the further out it sits. |
+
+### Components/Backgrounds (7 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| ContourLines | `Components/Backgrounds/contour-lines/` | Motion | clsx, motion, tailwind-merge | A background of live topographic contour lines. |
+| GravityTagPile | `Components/Backgrounds/gravity-tag-pile/` | Motion | clsx, motion, tailwind-merge | Tags drop into the card, bounce, spin and pile up under real physics. |
+| MagneticFlow | `Components/Backgrounds/magnetic-flow/` | GSAP | @gsap/react, clsx, gsap, tailwind-merge | A stack of cards that follows the leader like a snake, then bursts open like the sun. |
+| PixelBlast | `Components/Backgrounds/pixel-blast/` | Motion | clsx, motion, tailwind-merge | A background of dithered pixel clouds. |
+| PixelScroll | `Components/Backgrounds/pixel-scroll/` | Motion | clsx, motion, tailwind-merge | A scroll-driven pixel transition. |
+| PrismFlow | `Components/Backgrounds/prism-flow/` | Motion | clsx, motion, tailwind-merge | A dark background crossed by a soft band of light that bends and drifts like a ribbon caught in slow air. |
+| SpatialGallery | `Components/Backgrounds/spatial-gallery/` | Motion + GSAP | clsx, gsap, motion, tailwind-merge | A WebGL media tunnel that turns a list of images and videos into an endless space you travel through. |
+
+### Components/Feedback (2 components)
+
+| Component | Path | Engine | Dependencies | What it does |
+|---|---|---|---|---|
+| PrivacyBanner | `Components/Feedback/privacy-banner/` | Motion | clsx, lucide-react, motion, tailwind-merge | A white cookie consent card. |
+| ToastStack | `Components/Feedback/toast-stack/` | Motion | clsx, motion, tailwind-merge | Notifications gathered in a neat stack in the middle of their container instead of a screen corner. |
 
 ## Appendix: Muse system skills (not in this repo)
 
