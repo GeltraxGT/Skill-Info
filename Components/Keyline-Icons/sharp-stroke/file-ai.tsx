@@ -1,0 +1,32 @@
+/**
+ * FileAi (sharp-stroke) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { FileAi } from "@keyline-icons/react/sharp"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function FileAi({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="butt" strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8" />
+      <path d="M7.7186 22.3685L9.7525 15.25L10.7525 15.25L12.7864 22.3685M8.5525 19.45L11.9525 19.45M16.2525 14.5L16.2525 23" strokeWidth={1.5} />
+    </svg>
+  );
+}
+
+export default FileAi;
