@@ -1168,20 +1168,22 @@ def write_know(entries, system, summary, libraries=None, extras=None):
 
     fonts = extras.get("fonts")
     if fonts:
-        out.append("## Inspiration: Fontshare fonts (index only)\n")
+        out.append("## Inspiration: Fontshare fonts (36 OFL in repo, 64 index-only)\n")
         out.append(
             f"All **{fonts.get('total_families', fonts.get('total'))} "
             "Fontshare families** "
             f"({fonts.get('total_styles')} styles) indexed in "
             "`Inspiration/Fonts/README.md` with category, styles, "
             "designer/publisher, CSS `@import` snippet, download URL "
-            "and licence per family. **No font binaries in this "
-            "repo**: 64 families are ITF Free Font License, which "
-            "forbids redistributing the font files (repositories "
-            "explicitly named); 36 are SIL OFL. Binaries for all 100 "
-            "live in a private local mirror at "
-            "`~/workspace/Fonts-Local/Fontshare/` — download your own "
-            "copy from [fontshare.com](https://www.fontshare.com). "
+            "and licence per family. **36 SIL OFL families are "
+            "published in full** under `Inspiration/Fonts/<slug>/` "
+            "(complete package + `License/OFL.txt`); 64 ITF Free Font "
+            "License families are index-only — that licence forbids "
+            "redistributing the font files (repositories explicitly "
+            "named). Binaries for all 100 live in a private local "
+            "mirror at `~/workspace/Fonts-Local/Fontshare/` — for ITF "
+            "families download your own copy from "
+            "[fontshare.com](https://www.fontshare.com). "
             "Manifest: `docs/fonts-fontshare.json`. Refresh with "
             "`python3 scripts/pull-fontshare.py`.\n")
         out.append("| Family | Category | What it is | Index |")
@@ -1427,8 +1429,8 @@ def write_readme(entries, summary, libraries=None, extras=None):
         bits = [f"brand-guideline boards ({n} images) + maxxing playbook"]
         if extras.get("fonts"):
             bits.append(
-                f"Fonts/ index of {extras['fonts'].get('total_families')} "
-                "Fontshare families (binaries local-only)")
+                f"Fonts/ {extras['fonts'].get('total_families')} "
+                "Fontshare families (36 OFL in repo, 64 ITF index-only)")
         if extras.get("inspo"):
             bits.append(
                 f"Inspo/ index of {extras['inspo'].get('total')} sites "
@@ -1476,11 +1478,11 @@ def write_readme(entries, summary, libraries=None, extras=None):
             "in know.md.\n")
     if extras.get("fonts"):
         lines.append(
-            "- **Fontshare fonts** are index-only here "
-            "(`Inspiration/Fonts/`): ITF Free Font License forbids "
-            "redistributing font files, so binaries live in a "
-            "private local mirror; download your own copy from "
-            "fontshare.com.\n")
+            "- **Fontshare fonts** (`Inspiration/Fonts/`): the 36 SIL "
+            "OFL families are published in full with licence; the 64 "
+            "ITF Free Font License families are index-only (that "
+            "licence forbids redistributing font files) — download "
+            "your own copy from fontshare.com.\n")
     with open(os.path.join(OUT, "README.md"), "w") as fh:
         fh.write("\n".join(lines))
 

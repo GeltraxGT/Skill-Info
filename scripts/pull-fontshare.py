@@ -4,10 +4,10 @@
 Downloads every family zip from the Fontshare API into a LOCAL-ONLY mirror
 (~/workspace/Fonts-Local/Fontshare/<slug>/), then renders the public index
 (Inspiration/Fonts/README.md) and manifest (docs/fonts-fontshare.json) in
-this repo. Font binaries are NOT written into the repo: 64/100 families are
-under the ITF Free Font License, which forbids redistribution (including via
-a repository); the remaining 36 are SIL OFL 1.1. Keeping all binaries local
-is the safe default — publish OFL binaries later only as a deliberate call.
+this repo. 64/100 families are under the ITF Free Font License, which forbids
+redistribution (including via a repository) — their binaries stay local-only.
+The 36 SIL OFL 1.1 families ARE published into Inspiration/Fonts/<slug>/
+(user decision 2026-12-12), licence file included per OFL terms.
 
 Usage: python3 scripts/pull-fontshare.py [--force] [--workers N]
        [--local DIR]   (default ~/workspace/Fonts-Local/Fontshare,
@@ -25,6 +25,7 @@ import io
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import urllib.request
@@ -44,8 +45,9 @@ LICENSE_SUMMARY = (
     "personal/commercial use incl. self-hosting, but font files may NOT be "
     "modified or redistributed (repository explicitly named), so binaries "
     "stay local-only; 36 families SIL OFL 1.1 — redistribution allowed with "
-    "licence, kept local here too for consistency. Index/metadata only in "
-    "this repo; download your own copy from Fontshare.")
+    "licence, published in Inspiration/Fonts/<slug>/ with License/OFL.txt. "
+    "ITF families: index/metadata only here; download your own copy from "
+    "Fontshare.")
 MAGIC = {".woff2": [b"wOF2"], ".woff": [b"wOFF"],
          ".ttf": [b"\x00\x01\x00\x00", b"true", b"typ1"],
          ".otf": [b"OTTO", b"\x00\x01\x00\x00"]}
@@ -173,22 +175,53 @@ def pull_family(fam, local, force):
             "formats": formats, "problems": problems, "zip_size": len(blob)}
 
 
-def render_index(families, results, fetched):
+def publish_ofl(families, local, index_dir):
+    """Copy SIL OFL families into the repo; prune anything else there."""
+    published = {}
+    keep = set()
+    for fam in families:
+        if fam.get("license_type") != "sil_ofl":
+            continue
+        slug = fam["slug"]; keep.add(slug)
+        src, dest = local / slug, index_dir / slug
+        if dest.exists():
+            shutil.rmtree(dest)
+        shutil.copytree(src, dest)
+        meta_path = dest / "metadata.json"
+        meta = json.loads(meta_path.read_text())
+        meta["local_mirror"] = f"~/workspace/Fonts-Local/Fontshare/{slug}/"
+        meta["repo_path"] = f"Inspiration/Fonts/{slug}/"
+        meta["note"] = ("SIL OFL 1.1 — redistribution allowed with licence; "
+                        "published in Skill-Info with License/OFL.txt.")
+        meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n")
+        n = sum(1 for _ in dest.rglob("*") if _.is_file())
+        b = sum(_.stat().st_size for _ in dest.rglob("*") if _.is_file())
+        published[slug] = {"files": n, "bytes": b}
+    for child in index_dir.iterdir():
+        if child.is_dir() and child.name not in keep:
+            shutil.rmtree(child)
+    return published
+
+
+def render_index(families, results, fetched, published=None):
     total_styles = sum(len(f.get("styles") or []) for f in families)
     lines = [
-        "# Fontshare fonts — index (binaries local-only)", "",
+        "# Fontshare fonts — index + 36 OFL families in repo", "",
         f"All {len(families)} families / {total_styles} styles from "
         "[Fontshare](https://www.fontshare.com) (Indian Type Foundry), "
         f"indexed {fetched} via `scripts/pull-fontshare.py`.", "",
-        "> **No font binaries in this repo.** 64 families are under the "
+        "> **64 families are index-only here.** They are under the "
         "**ITF Free Font License (FFL) v2.0**: free for personal/commercial "
         "use including self-hosting on your own site/app, but the font files "
         "may not be modified or redistributed — the licence explicitly names "
         "distribution \"through another font website, font library, "
         "marketplace, **repository**, download service…\". 36 families are "
-        "**SIL OFL 1.1** (redistribution allowed with the licence); they are "
-        "kept local too for consistency. Use the CSS import below (served by "
-        "Fontshare's CDN) or download your own copy from the family page.", "",
+        "**SIL OFL 1.1** (redistribution allowed with the licence) and are "
+        "published in this folder as `Inspiration/Fonts/<slug>/` — complete "
+        "package (OTF, variable TTF, WEB woff2/woff/eot/ttf + css, "
+        "`License/OFL.txt`, `metadata.json`). For ITF families use the CSS "
+        "import below (served by Fontshare's CDN) or download your own copy "
+        "from the family page.", "",
         "Local mirror (this machine only, never publish): "
         "`~/workspace/Fonts-Local/Fontshare/<slug>/` — complete package per "
         "family (OTF, variable TTF, WEB woff2/woff/eot/ttf + css, "
@@ -219,8 +252,11 @@ def render_index(families, results, fetched):
             f"- **Licence:** {lic} — {lic_note}",
             f"- **Page:** https://www.fontshare.com/fonts/{slug} · "
             f"**Download (zip):** {DOWNLOAD.format(slug=slug)}",
-            f"- **Local mirror:** `~/workspace/Fonts-Local/Fontshare/{slug}/`"
-            + (f" ({len(res.get('files', []))} files)" if res.get("files") else ""),
+            (f"- **In this repo:** `Inspiration/Fonts/{slug}/` "
+             f"({(published or {}).get(slug, {}).get('files', '?')} files, OFL)"
+             if fam.get("license_type") == "sil_ofl" else
+             f"- **Local mirror only:** `~/workspace/Fonts-Local/Fontshare/{slug}/`"
+             + (f" ({len(res.get('files', []))} files)" if res.get("files") else "")),
             "", "```css",
             f"@import url('{CSS.format(slug=slug, codes=css_codes(fam))}');",
             "```", "",
@@ -269,7 +305,12 @@ def main():
 
     index_dir = REPO / "Inspiration/Fonts"
     index_dir.mkdir(parents=True, exist_ok=True)
-    (index_dir / "README.md").write_text(render_index(families, results, fetched))
+    published = publish_ofl(families, local, index_dir)
+    print(f"published OFL families: {len(published)} "
+          f"({sum(v['files'] for v in published.values())} files, "
+          f"{sum(v['bytes'] for v in published.values())/1e6:.1f} MB)")
+    (index_dir / "README.md").write_text(
+        render_index(families, results, fetched, published))
 
     total_files = sum(len(r["files"]) for r in results.values())
     total_bytes = sum(f["size"] for r in results.values() for f in r["files"])
@@ -288,17 +329,22 @@ def main():
                                    if s.get("is_variable")),
             "local_files": total_files,
             "local_bytes": total_bytes,
+            "published_ofl_families": len(published),
+            "published_ofl_files": sum(v["files"] for v in published.values()),
+            "published_ofl_bytes": sum(v["bytes"] for v in published.values()),
         },
         "categories": dict(sorted(collections.Counter(
             f.get("category") for f in families).items())),
         "licenses": dict(sorted(collections.Counter(
             f.get("license_type") for f in families).items())),
-        "local_mirror": "~/workspace/Fonts-Local/Fontshare/ (binaries local-only, not in repo)",
+        "local_mirror": "~/workspace/Fonts-Local/Fontshare/ (all 100 families; ITF FFL binaries local-only, 36 OFL families also published in Inspiration/Fonts/<slug>/)",
         "failed": failed,
         "components": [{
             "slug": f["slug"], "name": f["name"],
             "category": f.get("category"),
-            "path": f"Inspiration/Fonts/README.md#{f['slug']}",
+            "path": (f"Inspiration/Fonts/{f['slug']}/"
+                     if f.get("license_type") == "sil_ofl"
+                     else f"Inspiration/Fonts/README.md#{f['slug']}"),
             "description": description(f),
             "dependencies": [],
         } for f in families],
