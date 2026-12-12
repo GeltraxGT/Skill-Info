@@ -1,0 +1,24 @@
+name: interface_polish
+title: Interface Polish
+description: 'Make interfaces feel right: apply prescriptive polish principles, decide animation deliberately, and run a quick or full review with a verdict. Use when UI feels off, when polishing components, or when reviewing frontend changes.'
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/interface_polish/SKILL.md
+  - inventory revision 1b65e50c1575a7783b354e6aff9af9c08a75a7816bd4e4a13239701a2935db69 (interface_polish)
+  - inventory revision cb4fdda68bfb59f6f8efb5b625dfdcf18ef967aa36264197cbc34d1a7ac88b4c (motion_design)
+  - inventory revision 8a859715ce74b8abc19b1c419fb4c276b8c5467a13c04d8cf7623c9746061610 (local_animate)
+  - inventory revision 1ae7aeff7fcd2975501d55fd551e63cea096fcda4c225b71123286502245dcd5 (local_12_principles_of_animation)
+  - inventory revision 528f293688a7d080e5f21a8f76d34f2f6dd81c5d768ad2085c64ce4ddc30dc80 (local_accessible_animation)
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Over 21 days, no interface_polish-routed motion task resolves to a retired skill name, and motion tasks routed from interface_polish load motion_design, with no dead hand-off reports.
+    window_days: 21
+  needs_review: false
+  rationale: 'Verified by reading the current file: interface_polish Alternatives still names the three retired skills local-animate, local-12-principles-of-animation, and local-accessible-animation. Those three were retired on 2026-10-17 and superseded by motion_design, whose own learning record explicitly flags this later pass: interface_polish Alternatives should be repointed at motion_design. Following a retired hand-off sends an agent to a retired entry instead of the live merged method. This update changes only that hand-off, replacing the three retired bullets with one motion_design bullet covering building, auditing, and reduced-motion gating, and preserves all other instructions, the include_in_prompt choice, and the learning history. No consolidation is triggered: the inventory counts 8 active learned skills, below the 10-skill threshold. The 11 terminal tool failures in this window carry no detail or transcripts and map to no skill gap, and the 0 failed cron runs and healthy delivery record do not support another change.'
+  review_after: 2026-11-17T08:49:29.198753+00:00
+  reviewed_at: 2026-10-27T08:49:29.198753+00:00
+  run_id: sirun_3ac1e186aaf44cf1b7c99485f4706fd4
