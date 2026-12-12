@@ -793,7 +793,10 @@ LIBRARY_INFO = {
                  "metadata, variants, dependencies and the install "
                  "command instead; fetch the code from the registry with "
                  "the `@react-bits` shadcn registry config shown in "
-                 "`Components/React-Bits/README.md`.",
+                 "`Components/React-Bits/README.md`. A private local-only "
+                 "source mirror (all 424, TS-TW/TS variants) lives outside "
+                 "this repo at `~/workspace/React-Bits-Local/` "
+                 "(`pull-local.py` refreshes it) — never publish it.",
         "refresh": "python3 scripts/pull-react-bits.py",
     },
     "shadcn-ui": {

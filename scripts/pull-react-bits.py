@@ -332,7 +332,10 @@ why this folder contains metadata only, not source. Full text:
         "redistribution, so this tree is an index: description, "
         "dependencies, variants, and the install command for every "
         "component. Install components from upstream into your own app "
-        "(explicitly allowed use). Full license: `LICENSE-React-Bits.md`.",
+        "(explicitly allowed use). Full license: `LICENSE-React-Bits.md`. "
+        "A private local-only source mirror (all 424 components, TS-TW/TS "
+        "variants) lives outside this repo at `~/workspace/React-Bits-Local/` "
+        "and refreshes with its `pull-local.py` — never publish it.",
         "",
         "## Setup",
         "",
