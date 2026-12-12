@@ -1,0 +1,734 @@
+{
+ "slug": "fira-sans",
+ "name": "Fira Sans",
+ "category": "Sans",
+ "version": "4.202",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Carrois Apostrophe"
+ ],
+ "publisher": null,
+ "tags": [
+  "Apps",
+  "Magazines",
+  "Screen",
+  "Branding"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 1.0,
+   "range_right": 950.0,
+   "range_default": 665.3000000000001
+  },
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 1.0,
+   "range_right": 925.0,
+   "range_default": 278.20000000000005
+  }
+ ],
+ "styles": [
+  {
+   "label": "Thin",
+   "number": 100,
+   "weight": 100,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/FOCHFTFFUGFJMMCIBUYDRF6HIPAZOKBV/7WXBF6MHOZDQXZQERXQHRH3FXY7RRRLO/GEWXMMBEIAZ6KB3VTJZRRE37BECWWDEQ"
+  },
+  {
+   "label": "Thin Italic",
+   "number": 101,
+   "weight": 100,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/NHMQ76DV6MFIBMI3EUZGL5OP2M6W2HEU/LPZ2622AV24UTV2ZRSKPL6HZTJXY3OZG/MVJ2BH24NPOSOAUZKDMG4AXPDGQ44NKE"
+  },
+  {
+   "label": "Extra Light",
+   "number": 200,
+   "weight": 200,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/YIWR36MRTWITSOSECG6HG6X6IA2Z2G37/L24JOZ6HCBYQCFDDACE6Y2636F6MC5MJ/NFZXTJ6LYZNTQXWDTYQVJCAOMYSPXTJ6"
+  },
+  {
+   "label": "Extra Light Italic",
+   "number": 201,
+   "weight": 200,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XS7CSPMMZ6RIYKK2QWVI7QE66UTFB4QI/67DMYJPN7A2QPJ5W2KUBOLVUDJLZYDYY/5S6OSAEO3APJQKDSDQKMPGMUD7OQ6QA6"
+  },
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/XUT4BRFOKWI36VDG7DNFP4UWLEURTCPP/ETM7NXWFG5WWOIYGN5CAASLSLOAZJSCT/PHAZBAK7CLWJUO5OVWG5T5RJML4B44VX"
+  },
+  {
+   "label": "Light Italic",
+   "number": 301,
+   "weight": 300,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/G4BDPY32W3GR6XRXQRFMDJ5YXDOTZV6K/4M32VCK3IIKVJUOWK7YFXKEAEOLVZ4IA/4FG53VO3SQBVTJRZLNGD2XWK6CJB6IJ3"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/PXZ43LXUMISRBKI3JAZRXIT3KCAQT5LX/6PGI734U44FDBEH63LXBIZUQX34PL45P/MITUNP2IVULQXBXY4CV6OFWPPCE2UU26"
+  },
+  {
+   "label": "Italic",
+   "number": 401,
+   "weight": 400,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZSLXVR2L2HJPLX3QB57ZW6T2ZAWG2R23/Y7NGTJ7OJZZVC5223GMBAUMWS22BR4HP/L22KE76YK6JHRKJQKEVNP36M46MOKUHP"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/HEW5N77AVU7ITXXZXZ7K3WQS3QNPMUYG/HDNHM5F6K2VZGBPCRH5BLOCSEGUBTLOW/D22S3MA4GK4GHKF5XKUQFHGMFXTHXNFE"
+  },
+  {
+   "label": "Medium Italic",
+   "number": 501,
+   "weight": 500,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/2SQQGC4FDVTR2RNGLAQDZA7QFNO67SGJ/QTR5E5JHBGYCVW2L4RKUKG5XBNN4M24M/OA74R7H4QEX4WSJXAJY7O6EZIZGDOIXT"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/52IIN6R3JEJSB45IG7RFUBVJWDYA3I55/BRMRSLAZOTLGR6QBPJIOQIDMAUPTJ2UA/UCTPHJ5G3WFLZTQWAKOCKPRFKL4IR3MG"
+  },
+  {
+   "label": "Semi Bold Italic",
+   "number": 601,
+   "weight": 600,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/L3FI3ZOGZQHELOLGCTCTCAPJB6EB2JS2/BZOUCHTEKYXB7LZFYVPP5TTLJK6MIN5I/7YYJIL3EF4FSTUASHTYS666SZ3I4PCRC"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/L73LLX4MXUIQK452PKOTWP5BWGOH5ZLA/ZY6RUXWZXZFOSODPQHXSWGSDAMXUPWVD/TGKQVOYGQXPA6FMFNCM7EDKIEKBQKBH5"
+  },
+  {
+   "label": "Bold Italic",
+   "number": 701,
+   "weight": 700,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IHQZTVLGX4EJO6PENW3PK264LUDE3QSE/27XNZOGXTGJIRB6XFHMD5MYDHJBUKLP2/CI3E7APIVG7MBYP7I4AVULBOKJQ2QC7R"
+  },
+  {
+   "label": "Extra Bold",
+   "number": 800,
+   "weight": 800,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JMR3XYJXWF4AKNU2M65EAZOBUKB7O4TK/PCNSIY7DQVZVAWOIN2ODARK7V7TYVFX6/HPCHKE6LEPJDBSTOQNKTQIOKCVVYCODJ"
+  },
+  {
+   "label": "Extra Bold Italic",
+   "number": 801,
+   "weight": 800,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/WPX2SN4JDD67OT4MDHA4V65G432BPJ2L/5KUBJOCKUDSKEDHRWZMHFSPNXJJL3KJO/KSKSSB2YWINGVHA333P6FIKWWIYVKOBM"
+  },
+  {
+   "label": "Black",
+   "number": 900,
+   "weight": 900,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/DAWY6ML4VAX2Q542I6KYJTCW6Z5I7VDF/CPKPYLYSIN2CZWSFLOVRD6BJA6QZ7NXQ/SISURBBQHCS5JPLSHQEOEJAMNZULO5M6"
+  },
+  {
+   "label": "Black Italic",
+   "number": 901,
+   "weight": 900,
+   "italic": true,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/6CQCTCZ3WGUJP4TETCX22TCP67NXMDP4/JFARYPAKQEONSBMPIGHRQI7LPGJ45V2L/P4GJS2SUZRRND522M2X7ZXM6GSZPS4EH"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/VCBB5SEBT2CHQNZ46KMJHM4EG3IVGGWB/WTEIGGGGOVAUOYC7B54LCBM5WL52DPSZ/RNOT7GQHAFP5HWLKJHSBV47W2IWTBLAM"
+  },
+  {
+   "label": "Variable Italic",
+   "number": 2,
+   "weight": 0,
+   "italic": true,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/N4ZE6AMEZD75AX46HTBOS6DT7TY2KJSC/VHH34DZTOONXNQNTX47ANIBUJ2VMK5VO/I7EHWKOE5WJT5WSRVQG3KUD2KQ2R4RWX"
+  }
+ ],
+ "description": "<div>Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.</div><div><br></div><div>This…",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=fira-sans@1,2,100,101,200,201,300,301,400,401,500,501,600,601,700,701,800,801,900,901&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/fira-sans",
+ "page_url": "https://www.fontshare.com/fonts/fira-sans",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/fira-sans/",
+ "zip_size": 14965559,
+ "formats": {
+  "css": 1,
+  "eot": 20,
+  "md": 1,
+  "otf": 18,
+  "ttf": 22,
+  "txt": 1,
+  "woff": 20,
+  "woff2": 20
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/FiraSans-VariableItalic.ttf",
+   "size": 650048,
+   "sha256": "d4fd9ada7c5ba2ee49c9be1720f51e5bb462097c9a577db7c32a642f0ba0d317"
+  },
+  {
+   "path": "Fonts/TTF/FiraSans-Variable.ttf",
+   "size": 627672,
+   "sha256": "861f762a113531dfca9a1833cc4e34d5690fe3f9b7b5dc7517efcc454c7a8d2f"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-BlackItalic.otf",
+   "size": 237016,
+   "sha256": "1b451a24936d95edb27196b26e60c1009acca628736d6c8de803ee4645fa15ad"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Black.otf",
+   "size": 226720,
+   "sha256": "359c0440911ec472417ac51af5212ce2141b0e4c6ef3c1a801eb58f1458dd34e"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-ExtraBoldItalic.otf",
+   "size": 237684,
+   "sha256": "90ef424bd274d81b532c8d0f5277230117400b8794a819920625b70eb56dda83"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-ExtraBold.otf",
+   "size": 228768,
+   "sha256": "32cf059f7ee6daba0ea7242e030a2458dff6dbbee3c2dbe9d68999cd28683a85"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-BoldItalic.otf",
+   "size": 237748,
+   "sha256": "263f3acb717028102f2ea549b29d7d4095e155f62561e626e64ea65335f415bb"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Bold.otf",
+   "size": 227560,
+   "sha256": "924e4dde68cdb27b76164c6e27e96fd3cb386a3757d698b6ad1523c846a4871f"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-SemiBoldItalic.otf",
+   "size": 237648,
+   "sha256": "435d0cc592df18980e543eee457ff33d335c2e6e166eb22bb9ac6cf266cf9783"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-SemiBold.otf",
+   "size": 227504,
+   "sha256": "c91f93fc6121dd687144c9e1269a5676abb3ea5245a04055d65eff15798a976f"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-MediumItalic.otf",
+   "size": 238684,
+   "sha256": "256b5df091bd7414aa178166f8ec49a4e615d27586ee31faacdfb3983469afb5"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Medium.otf",
+   "size": 226808,
+   "sha256": "5ecbb905b433b050f2b61217a7342bb612f821de4fc4e9d447eb06dd5f87beb7"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Italic.otf",
+   "size": 233988,
+   "sha256": "868e9af5a68112cd5deb5e90eebffc2bb5f547aa6645a9cdcb3be6f7067dd2ed"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Regular.otf",
+   "size": 223248,
+   "sha256": "d3e646ae3415b8153836cd43d49d3fdf0f2994b93257b844280a3436fe6875ed"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-LightItalic.otf",
+   "size": 235992,
+   "sha256": "7212f8d799b1faa8a7751cf6edf84d1c0b93c28e6b30e60517fed2fce8692060"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Light.otf",
+   "size": 226412,
+   "sha256": "d1200904ef90b972524012d4fac19401c32b3571de7226b13350f4287d7c6b3b"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-ExtraLightItalic.otf",
+   "size": 235436,
+   "sha256": "013d3c84e9fbca94bb4ba25930dcd0c1b3c17e47d24264af65bbc4086f28a919"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-ExtraLight.otf",
+   "size": 226376,
+   "sha256": "9f6a78c8764d16f4b722e70808c4d914bdd8f55f4a177fae8d6e5f103a781fe9"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-ThinItalic.otf",
+   "size": 234776,
+   "sha256": "df7c7a794c8a2afaf82383c292f81ab24914f2b8d5c0f8d4460f777c0b2ff0b3"
+  },
+  {
+   "path": "Fonts/OTF/FiraSans-Thin.otf",
+   "size": 226080,
+   "sha256": "cab58b3c88aea0575c10b8d510f022d8f51a91e94c996a2cc0f7c44d8bf4c3b4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-VariableItalic.eot",
+   "size": 650272,
+   "sha256": "68f31939c1a6a16eab684af426ab08cf87bedc71774eaf2ddc61700b631602f0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-VariableItalic.woff2",
+   "size": 250652,
+   "sha256": "ea57fc156ac331a2967a5320550d7a60eee5eaf7daac7d814a7bf9a295b95056"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-VariableItalic.woff",
+   "size": 130664,
+   "sha256": "ecc9940c97f0f09f290d97b945e37055dbeebf695f2693c4a82e48881d526d27"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-VariableItalic.ttf",
+   "size": 650048,
+   "sha256": "d4fd9ada7c5ba2ee49c9be1720f51e5bb462097c9a577db7c32a642f0ba0d317"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Variable.eot",
+   "size": 627900,
+   "sha256": "8ed6459b23f4e3bf1f3454c70219b88a75021ce51e5da6df0e4c75befb9f0d9e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Variable.woff2",
+   "size": 225908,
+   "sha256": "cd01e1e0b9f84788383f5cf1dfdaca8cfa7813dadfb31e9a74f84242ad25c606"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Variable.woff",
+   "size": 122312,
+   "sha256": "b148384dbb887cbe0c0d30a5fbe68dafe741343cc906b0a2460b2843bb6cebce"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Variable.ttf",
+   "size": 627672,
+   "sha256": "861f762a113531dfca9a1833cc4e34d5690fe3f9b7b5dc7517efcc454c7a8d2f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BlackItalic.eot",
+   "size": 237228,
+   "sha256": "a50290dd0872910411de1a281c34f02fff8dccdbc3b80417ffd58f7a94243671"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BlackItalic.woff2",
+   "size": 110860,
+   "sha256": "e01d4e5c6f12afe7d0c0c0ec070935d816dfaed248d6396211ef48b740293227"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BlackItalic.woff",
+   "size": 130916,
+   "sha256": "ca70fab38fd8e88e02beff70a6f724eed5ac441d354d78e5f9e54033d18576a5"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BlackItalic.ttf",
+   "size": 388280,
+   "sha256": "80515ebd07490bd1f8879d3c00418c4a5b10250954312c1642da43fb2117cc8d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Black.eot",
+   "size": 226920,
+   "sha256": "4f1095ae19b85fa7c0d1d59bdd28008303ac0c85efdf16504a7364b9e5048ecf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Black.woff2",
+   "size": 103100,
+   "sha256": "e34477f3fe4f4cc268b05cb26ac77d981acdb5a190dde9a38565f77a038311f2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Black.woff",
+   "size": 124108,
+   "sha256": "742b8bea3d036ff97b6b27f5acf32d62abb6b53e43cc39f8cd0bf8f8872adc43"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Black.ttf",
+   "size": 368020,
+   "sha256": "99f28d9a2c95aab3bb88924faad699feb62104305155427d01ab6ca091f52ad4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBoldItalic.eot",
+   "size": 237912,
+   "sha256": "6b1a740255f7a3d7b69c43ab0c4a6bc3c018ee39ea70b4dc298010628be3457c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBoldItalic.woff2",
+   "size": 111556,
+   "sha256": "a1d652807dee06b98304f6a895cb6ff62fa05899c877b5dfece22df9c37e6966"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBoldItalic.woff",
+   "size": 131580,
+   "sha256": "46e3aad5b19270fddd9093c0fe483bede63ef85d54cd4065d3f07421318ed65c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBoldItalic.ttf",
+   "size": 387248,
+   "sha256": "547c57aa0aa880e2b6b129f61f4752abd55d811105745de240a37fc3c93b979f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBold.eot",
+   "size": 228984,
+   "sha256": "6aacdac755401a7d76ceb9c37ed35bd0386446745e0a23f8aa23f65dfed13ae2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBold.woff2",
+   "size": 103256,
+   "sha256": "15de07dea20700edecce8f798fda20070ec7e73ad4fa73044e9bce1fa90b1ceb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBold.woff",
+   "size": 124328,
+   "sha256": "5b30e7f6aeee02b51465a25871b0e81605c2adb9b8d2d55421bdf98dec4cee70"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraBold.ttf",
+   "size": 367032,
+   "sha256": "e5d6b511134e6e20418f79e5f030201a08dc96c1532bfaded4e2e68d713be3af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BoldItalic.eot",
+   "size": 237956,
+   "sha256": "19d6a2d101df1d5746b25c8a466cf6a5383f34e376977c527addbf27900c72d2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BoldItalic.woff2",
+   "size": 111788,
+   "sha256": "58926117ded51b07a6b05c2242f5e2de0f52246baa131d0438548e66a87cd82b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BoldItalic.woff",
+   "size": 131440,
+   "sha256": "9991fa615cdb17904e380ff856d5ad4ca4167dbbbcc7dbf0d7a3d6ad5525d095"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-BoldItalic.ttf",
+   "size": 386320,
+   "sha256": "7df3c64d1c46bd9af556b39a0ab762a0dba5505d4fa8fc1034d07c24ae50628d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Bold.eot",
+   "size": 227740,
+   "sha256": "31f8883d95b2a3845269a667cb1d8e5828510653ce0703c3d850a74fb20dd190"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Bold.woff2",
+   "size": 103408,
+   "sha256": "588e32c3be7c2c391966363e7ec5004bf07ba56db26cfeee0602405e06bcceb3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Bold.woff",
+   "size": 124536,
+   "sha256": "974190166f23f2dc29f34912db310d5e990639b6f3b3d141db9b2eddb0beba3d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Bold.ttf",
+   "size": 364540,
+   "sha256": "900210173d7dd649620da7b5317b897a2fd4c304a3af8a2ae2c21995fd1d050b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBoldItalic.eot",
+   "size": 237872,
+   "sha256": "468b365dea07a4136e346b901f12d762cb2a8b4f9eee315f24acf5909b8375b3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBoldItalic.woff2",
+   "size": 111828,
+   "sha256": "5eabd609fceae063d98b3acb55591900d83f95971680e6afdfa896377485bbe2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBoldItalic.woff",
+   "size": 131356,
+   "sha256": "4dd0c9c82e45ec20cba70fdbd9d437c1bab91bb72062aa6d2952cb7e73d78377"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBoldItalic.ttf",
+   "size": 386956,
+   "sha256": "a7bde19112871826097787d85e954a1bd845ec9ba3b2638f9ee5f83cde022adf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBold.eot",
+   "size": 227716,
+   "sha256": "a085af3a7a74ca26429dfe2d7e968830c94ad274b171e0ca1b50c13827e0f58e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBold.woff2",
+   "size": 103620,
+   "sha256": "72799d2eb88fae1150179d92499a195f3c83d9b2929aa7f357bf28a634bf1eec"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBold.woff",
+   "size": 124256,
+   "sha256": "37e68a9696e4620be7aef07929a8d5e6bbd98a93851428f1f0f9b8a67141facc"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-SemiBold.ttf",
+   "size": 365100,
+   "sha256": "4c1d9013fc42d2b29660a15267e0a2baf0b9cbf826c7a601b17d6d8792ac9027"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-MediumItalic.eot",
+   "size": 238900,
+   "sha256": "43df37d2594404240bae57775cb0b3c90d7811e50996391074a45d1015da5a65"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-MediumItalic.woff2",
+   "size": 111992,
+   "sha256": "6d492d3e1f478e750a04571136a0e7b97aad3ce7f34a7e272943fc9abe5e7e84"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-MediumItalic.woff",
+   "size": 131368,
+   "sha256": "b2ead11e61a5dedfe0a567f04c050283a21f60491175c163007b100ec920d48e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-MediumItalic.ttf",
+   "size": 386688,
+   "sha256": "db6e202aefb36ec064c046250e0efc1261a46e08d4d0bfef5a94589ccda3b8e2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Medium.eot",
+   "size": 227012,
+   "sha256": "3bc1161da23a8e0d08cab314838d9b08c44b062213ce5d9ce236bb5197459f18"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Medium.woff2",
+   "size": 103136,
+   "sha256": "ee69982c77c9fe8decab6e0d20b085c88a86fc7298ef575c9605d197f9de98ee"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Medium.woff",
+   "size": 124348,
+   "sha256": "ba85927c2c63c9a1c4d524019b95f34c7d933a667e3fcd6d33183a539c488024"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Medium.ttf",
+   "size": 365392,
+   "sha256": "e8e19073f8f2882051b543974b503f2a864383d5efb7e2dee55cd3cb5cfb5173"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Italic.eot",
+   "size": 234176,
+   "sha256": "a33801609598bf8f2386d28a66f1bba7c0d76754129a5159f18aa14e72f39b5b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Italic.woff2",
+   "size": 109720,
+   "sha256": "83448f881c24d54fd7629ded975578a9d8a65906ae9c698e2c460f358485c686"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Italic.woff",
+   "size": 128564,
+   "sha256": "f78abaf5395fec862c028c6167eff39c4d487fc3bf7722b5df754f53da0cd0f4"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Italic.ttf",
+   "size": 388324,
+   "sha256": "c2bfa2d16d857f9ec02080dbe963e9bb96055a012822a9203a4865defdab4c73"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Regular.eot",
+   "size": 223440,
+   "sha256": "65340953d2a7abd474d936c1b268d9c947e719906e580d5f16bb15f4fb61bc40"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Regular.woff2",
+   "size": 100304,
+   "sha256": "b8a3b7cfdba6a8c6c720d1e4767533a50cb6095bc59bcb48295438d4e18936c8"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Regular.woff",
+   "size": 120280,
+   "sha256": "c4b9a4f7b030b645bd3d964cae98d4b95379a9cca855e15ccf5a4f3a03039d5c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Regular.ttf",
+   "size": 365940,
+   "sha256": "f74458b4cf0bde3190032d06fc9fce48134532f5653ba78719d07f663384329c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-LightItalic.eot",
+   "size": 236204,
+   "sha256": "e0fb312f25789c8f8a3c2ab96fa2f4e70953ba47fdfd3ef159caa2b15a711456"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-LightItalic.woff2",
+   "size": 110268,
+   "sha256": "d424fe6748cc8f8453b63bd494bc1dbb20cb55eee8c86b9053ebe37ac59480ef"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-LightItalic.woff",
+   "size": 129108,
+   "sha256": "bdbb7fb24cb7bd02c15209c2e311f582f374111b90890789b5ab82a72d6bc69f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-LightItalic.ttf",
+   "size": 389956,
+   "sha256": "05120c58dd1d12e1c1efeaef5439ec2788f50b7d84f94413bc4579c23595e75e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Light.eot",
+   "size": 226612,
+   "sha256": "64381c3b5c7b48c3628a67d197faffad5a551368972d52de82aff90ee3822ef2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Light.woff2",
+   "size": 102488,
+   "sha256": "e4d4690a14daa7bc0637c7b4e74fed8c39d935f8e959b524d1c7b9705e2d7b88"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Light.woff",
+   "size": 122856,
+   "sha256": "d536ad84e743f9a8ed696ffd101297acb7e50bb61883d8818185e297b944275a"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Light.ttf",
+   "size": 368384,
+   "sha256": "9dda5ff4db83df4c3a61b46c0cfe9c25760d31644cdb3dcb7c5d2a9177d19ff3"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLightItalic.eot",
+   "size": 235668,
+   "sha256": "99e4ee130238a347a4ca9fae711bbfd7b022767f921253e034cbcbeaacc72650"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLightItalic.woff2",
+   "size": 109256,
+   "sha256": "2556d382226b8bb743633bf9ed773358f2ab74527831ae95f3642f4200297c06"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLightItalic.woff",
+   "size": 128460,
+   "sha256": "852497322459d9f00f20472d9f591ebd697f51ea3120a2b156e679431437e02c"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLightItalic.ttf",
+   "size": 392056,
+   "sha256": "237d5c30a0a4ce9307434031080f8807b6b918f323632b82d34e9f6723ab2413"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLight.eot",
+   "size": 226596,
+   "sha256": "c759183a344bc4603a497a6b36e6284e35090ace285aafb0e3842d555383ed01"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLight.woff2",
+   "size": 101992,
+   "sha256": "b9612e95c39ccebf4b0166f31ebec3ccf118c0fa724c457ea7bf62b8630d55fd"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLight.woff",
+   "size": 122192,
+   "sha256": "a27354105becaba7ad0ac10a11223c2e80007457ec2155d82f96079e82ce5f64"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ExtraLight.ttf",
+   "size": 372892,
+   "sha256": "bdf55ce2712ea02d7fda7556c3f78ab65bcfeac6d601f30ff5729f484e1c0cf9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ThinItalic.eot",
+   "size": 234984,
+   "sha256": "a8acaa5427921a06055b2b7ca6f622b1c7e92001d1a443ed7248ee56336f7918"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ThinItalic.woff2",
+   "size": 109600,
+   "sha256": "b6592424bd898c2390ef9f9e7de5e15ad0f619119e52e8939ee57ed69d27cd75"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ThinItalic.woff",
+   "size": 128496,
+   "sha256": "f9fb09fb6e7d387e2210c68c0ba48cefe0ca498956237192176f5bbc44c96bf7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-ThinItalic.ttf",
+   "size": 391376,
+   "sha256": "2bb6ae78ee4a2811f0e6611317cd0388a7840c6f3acf508e6a9c54dfe6ff12af"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Thin.eot",
+   "size": 226276,
+   "sha256": "16c6ac0ff452258bac9049909e997f77e93ffb05f859b0be6b96d303a3674a4b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Thin.woff2",
+   "size": 101848,
+   "sha256": "9f9130f6ccb44b3aba82c3d5d448f5c6140f395af99fcb1fc215b0ef0dc2a351"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Thin.woff",
+   "size": 122204,
+   "sha256": "f3d7e5fa717643e6aa09b9df49f5fb2eed557324b9dcaaa0fa733fdcfb04100f"
+  },
+  {
+   "path": "Fonts/WEB/fonts/FiraSans-Thin.ttf",
+   "size": 370164,
+   "sha256": "75f541b306a86a9ab3a5a7a303399de6d4741454e1495d48d7565895ef44246e"
+  },
+  {
+   "path": "Fonts/WEB/css/fira-sans.css",
+   "size": 7305,
+   "sha256": "223193c8b1a5b2360da92608cee8483ce3e0e454d99354a2516f56151000235c"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 1326,
+   "sha256": "6a21d67a7df3b4a97e2a23807fd88242cc52d89b0cf899eaf2bc2414890aa73a"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4203,
+   "sha256": "6ef19026f482b76ac1cc231b80e43df884b9840a55e7b0235eb8c5ffb40562ef"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/fira-sans/"
+}

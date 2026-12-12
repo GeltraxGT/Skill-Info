@@ -1,0 +1,266 @@
+{
+ "slug": "hind",
+ "name": "Hind",
+ "category": "Sans",
+ "version": "3.0",
+ "script": "latin",
+ "license_type": "sil_ofl",
+ "license": "SIL Open Font License (OFL) 1.1",
+ "designers": [
+  "Manushi Parikh"
+ ],
+ "publisher": "Indian Type Foundry",
+ "tags": [
+  "Broadcast",
+  "Books",
+  "Banners",
+  "Beauty",
+  "Branding"
+ ],
+ "axes": [
+  {
+   "name": "Weight",
+   "property": "wght",
+   "range_left": 300.0,
+   "range_right": 700.0,
+   "range_default": 620.0
+  }
+ ],
+ "styles": [
+  {
+   "label": "Light",
+   "number": 300,
+   "weight": 300,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/ZWS3YM2OMLV6IQB44HIL42O6JSUFQWUX/BE6VX7TO6BEIRIEAJLWV4TLBT26AMP2T/LXJDQUN2UAA3ADABNHT5CFTOLZA4OM6Y"
+  },
+  {
+   "label": "Regular",
+   "number": 400,
+   "weight": 400,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/GEF7V4GBWOOQJKHOC2HZVVRGZT43SNWY/ESXLFJ6S445LHO6PK6M3EBB3MTQLY3MB/7XENMF5F72TDGE7IC77WAX3YSNKQHF4X"
+  },
+  {
+   "label": "Medium",
+   "number": 500,
+   "weight": 500,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/JZZ2AFP6WP7A7PFBGMX4IKU4DF5MH442/XWZL6GJX4QPP5LWADCJYAWBHEPGZ5DLF/6F4HHRBZ5NPBXT65PL7SDBNVARW23JQU"
+  },
+  {
+   "label": "Semi Bold",
+   "number": 600,
+   "weight": 600,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/IJBLQFDBNF32RBQPCJW5BJRLRLBWZC7W/CGUDNH7KTNKEQNSCRWVXEHM72FF3ZQQO/LATHFSLHJUA5HHM5K6IZXKSVQFM7J7VF"
+  },
+  {
+   "label": "Bold",
+   "number": 700,
+   "weight": 700,
+   "italic": false,
+   "variable": false,
+   "cdn_file": "https://cdn.fontshare.com/wf/7ZK6IYDRKMZBZFY3IDDMJN4QWGQUYOSX/IZPX7B534B2BMHKXZBFFHOIGTDTWR63K/7R6D73ZDYBRNYQDD64PSGICFNG56HQBZ"
+  },
+  {
+   "label": "Variable",
+   "number": 1,
+   "weight": 0,
+   "italic": false,
+   "variable": true,
+   "cdn_file": "https://cdn.fontshare.com/wf/VILTHPETAJHGDOYYADW5AI646YF6R2C6/546YFNFWUXQ2EHCGTQLA6CZSXUHYYQQH/FGXBKQNOVDC2MS4HXHMRT7W4FQ4JNS6Z"
+  }
+ ],
+ "description": "<div>Hind is an open source typeface family developed explicitly for use in User Interface design.",
+ "css_import": "@import url('https://api.fontshare.com/v2/css?f[]=hind@1,300,400,500,600,700&display=swap');",
+ "download_url": "https://api.fontshare.com/v2/fonts/download/hind",
+ "page_url": "https://www.fontshare.com/fonts/hind",
+ "local_mirror": "~/workspace/Fonts-Local/Fontshare/hind/",
+ "zip_size": 556201,
+ "formats": {
+  "css": 1,
+  "eot": 6,
+  "md": 1,
+  "otf": 5,
+  "ttf": 7,
+  "txt": 1,
+  "woff": 6,
+  "woff2": 6
+ },
+ "files": [
+  {
+   "path": "Fonts/TTF/Hind-Variable.ttf",
+   "size": 47184,
+   "sha256": "39da33b0a632a7729c288bf52b554b33603f12ec935fffcf48b5439689ce00fb"
+  },
+  {
+   "path": "Fonts/OTF/Hind-Bold.otf",
+   "size": 19112,
+   "sha256": "5be6f216fac61e5c8a701c10720c3360acbabfd37cc66b1b06ef529805ebfd1d"
+  },
+  {
+   "path": "Fonts/OTF/Hind-SemiBold.otf",
+   "size": 19812,
+   "sha256": "d026e7cc8240987d4e29f9c0293c2798ec7d99181b89b9f9611d41ba9ff549a6"
+  },
+  {
+   "path": "Fonts/OTF/Hind-Medium.otf",
+   "size": 19680,
+   "sha256": "1a156f04b586516f1e10dc1c94641b789d282831878dfdce8814b31494660768"
+  },
+  {
+   "path": "Fonts/OTF/Hind-Regular.otf",
+   "size": 19476,
+   "sha256": "1f46cf4f50cb6bd1874a31abe24650550e5a4d47366dfd99537e9af7efb4cd98"
+  },
+  {
+   "path": "Fonts/OTF/Hind-Light.otf",
+   "size": 19196,
+   "sha256": "969c02653350fd9b89c426b2b9d0ea64c02fe1214170b128864feb3fc5cb2462"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Variable.eot",
+   "size": 47400,
+   "sha256": "08e46905fce0904c45184edad699e2793075a5edcd7ae80700150a35aedf97cb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Variable.woff2",
+   "size": 23456,
+   "sha256": "933e9900d5f6e01af5fcf359f43fba95621401e9c4d4657319142cef22a3e91e"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Variable.woff",
+   "size": 17616,
+   "sha256": "138fc27b3b35904d2ab947a40f8524f9324c6db44f5ab1d5b487d9dc68f2b239"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Variable.ttf",
+   "size": 47184,
+   "sha256": "39da33b0a632a7729c288bf52b554b33603f12ec935fffcf48b5439689ce00fb"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Bold.eot",
+   "size": 19272,
+   "sha256": "eb1557e91366e1b50635a9cc107cf4e1a779d3eb0d7edcae8a962ed11206618b"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Bold.woff2",
+   "size": 13468,
+   "sha256": "88cf8d7758aed89dee807b13646e49b0325072f46022a5638e5f783745f9e1f0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Bold.woff",
+   "size": 16284,
+   "sha256": "f9eb8ba72b535dab9ff93c12972f10dad2e086942c4657f1eacf9bcd8f29a7a2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Bold.ttf",
+   "size": 34372,
+   "sha256": "d34f3c2072f27605a08099a0a0251f394e7c9c87597688c1940ed46afc2fe4f9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-SemiBold.eot",
+   "size": 20004,
+   "sha256": "a5b8aff8bb9bef5c141807229c94df7ee995e68b7bd380ebcc4a0f85157b7963"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-SemiBold.woff2",
+   "size": 14192,
+   "sha256": "743ba7b2f54cc1d74b32400345cd2b95670aad37d7badb52c6ae3b72653a6bed"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-SemiBold.woff",
+   "size": 16972,
+   "sha256": "ba2cb759107bb36fce130a1b6fd0143262415d01ddbe5304246346d0595a7bf2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-SemiBold.ttf",
+   "size": 34952,
+   "sha256": "214bbbfd489f3cb7f06052b84ad5b855720b66367b770a079058a2a0d44e9fad"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Medium.eot",
+   "size": 19864,
+   "sha256": "1ab2616b598939d4a3d8d64cac0447c24327f3d6b9296ffec41a9ea1b7da3faf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Medium.woff2",
+   "size": 14204,
+   "sha256": "5e46db0c762c6b5983987461b58b84e1f2e264808b2bb9618ed8b71c0774bcbf"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Medium.woff",
+   "size": 16972,
+   "sha256": "eb70678a4a58aec4df21f653450bab31676a16f02fce444cb9ac4f4a5080c2b0"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Medium.ttf",
+   "size": 34672,
+   "sha256": "ea143662216493f1c511ffd58489a10af507dade1a1bc6d2cf4da0adf6a0870d"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Regular.eot",
+   "size": 19648,
+   "sha256": "035cab7e642775d4e7e89dcd187fc0f5655fdbdd90006b29ecbe2ebf359f74b9"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Regular.woff2",
+   "size": 14020,
+   "sha256": "ec4244ba9a96046f18645cf21dfaf8efa36c440533b18718b4464955ad3db082"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Regular.woff",
+   "size": 16848,
+   "sha256": "e52e5ac3b4ee4991e274990d6c90eea5c4a4735bd424bfacc66964a082e946c7"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Regular.ttf",
+   "size": 34428,
+   "sha256": "bbbcf516a2adf24d95aae0e196d5f332795994d560a313d3d830fc26d0de8ff2"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Light.eot",
+   "size": 19376,
+   "sha256": "ff331aae447f57acc529f20122530d2b26ed77ced6c675d8c1b7b145917b0960"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Light.woff2",
+   "size": 13764,
+   "sha256": "db6d5b672c43fe56470a80946deea24fcb031fdeac035d33cf970e5799ef44f1"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Light.woff",
+   "size": 16344,
+   "sha256": "a24662c01c06d19219a12df89ea73ce53cac5ba0b6d0d8b00ec2f72493477434"
+  },
+  {
+   "path": "Fonts/WEB/fonts/Hind-Light.ttf",
+   "size": 34768,
+   "sha256": "45abc31f9e536c796280f90075e134e7e49bbb79ab3e9479c441d4427160b4ba"
+  },
+  {
+   "path": "Fonts/WEB/css/hind.css",
+   "size": 2135,
+   "sha256": "c95e893e6a3fe82dcd40dc0fb7bcbd6d044662bc5ad2751e0623abc58b3cbaf1"
+  },
+  {
+   "path": "Fonts/WEB/README.md",
+   "size": 757,
+   "sha256": "49c4a3f9d14dd028fb58f819b209321dd915ca94dbfc4b70b53376fe1429e8a8"
+  },
+  {
+   "path": "License/OFL.txt",
+   "size": 4206,
+   "sha256": "2d4b85d55f275259c1d23bc57e80c2763e8590af397106097ff94d2171fc774a"
+  }
+ ],
+ "problems": [],
+ "fetched": "2026-12-12",
+ "note": "SIL OFL 1.1 — redistribution allowed with licence; published in Skill-Info with License/OFL.txt.",
+ "repo_path": "Inspiration/Fonts/hind/"
+}
