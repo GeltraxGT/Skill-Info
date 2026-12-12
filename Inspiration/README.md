@@ -30,6 +30,22 @@ reusable guideline template/checklist — lives in
   character, best use, licensing caution, and free/close alternatives
   (labelled as approximations).
 
+## Uizze screens (`Uizze/`)
+
+Real product screens from [Uizze](https://uizze.com), collected 2026-12-12:
+**Mobile** — 12 apps × 3 screens (Bluesky, Coursera, Airbnb, Peloton, Tasty,
+BBC, Spotify, Wise, Calm, Etsy, Zoom Workplace, Structured);
+**Web design packs** — 12 packs, 24 screens (Inigo, Tally, Cal.com, REJOUICE,
+XCloud, Casbin Editor, Fileport, Morgen, Excalidraw, Windfinder, Tailwind CSS,
+Moonshine Dashboard) with palette + type specs per pack. Index:
+[`Uizze/README.md`](Uizze/README.md).
+
+## Pinterest pins (`Pinterest/`)
+
+Curated UI pins collected 2026-12-12: **Phone-UI** 16 pins, **Web-UI** 17 pins,
+plus search-grid overview PDFs. Every pin's title + source link is in
+[`Pinterest/README.md`](Pinterest/README.md) — credit the creators.
+
 ## Credit / inspiration only
 
 All images are **third-party brand work collected as reference/inspiration
