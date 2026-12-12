@@ -1,0 +1,37 @@
+{
+ "slug": "navigation-menu",
+ "name": "Navigation Menu",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Navigation Menu, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives"
+ ],
+ "exports": [
+  "NavigationMenu",
+  "NavigationMenuContent",
+  "NavigationMenuIndicator",
+  "NavigationMenuItem",
+  "NavigationMenuLink",
+  "NavigationMenuList",
+  "NavigationMenuPositioner",
+  "NavigationMenuTrigger",
+  "navigationMenuInteractiveItemStyle",
+  "navigationMenuLinkStyle",
+  "navigationMenuTriggerStyle"
+ ],
+ "files": [
+  "navigation-menu.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/navigation-menu",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

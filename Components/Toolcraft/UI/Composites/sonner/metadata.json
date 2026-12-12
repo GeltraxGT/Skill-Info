@@ -1,0 +1,33 @@
+{
+ "slug": "sonner",
+ "name": "Sonner",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Sonner, from the starter kit's component templates.",
+ "dependencies": [
+  "@phosphor-icons/react",
+  "@testing-library/react",
+  "sonner",
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "./sonner",
+  "./spinner"
+ ],
+ "exports": [
+  "Toaster",
+  "ToasterProps",
+  "toast"
+ ],
+ "files": [
+  "sonner.test.tsx",
+  "sonner.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/sonner",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

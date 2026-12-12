@@ -1,0 +1,24 @@
+{
+ "slug": "control-field-help",
+ "name": "Control Field Help",
+ "category": "UI/Control Layout",
+ "description": "Toolcraft UI control layout: Control Field Help, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "./index"
+ ],
+ "exports": [],
+ "files": [
+  "control-field-help.test.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/control-layout/control-field-help",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

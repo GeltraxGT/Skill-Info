@@ -1,0 +1,43 @@
+{
+ "slug": "sidebar-structural",
+ "name": "Sidebar Structural",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Sidebar Structural, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "SidebarContent",
+  "SidebarFooter",
+  "SidebarGroup",
+  "SidebarGroupAction",
+  "SidebarGroupContent",
+  "SidebarGroupLabel",
+  "SidebarHeader",
+  "SidebarInput",
+  "SidebarInset",
+  "SidebarMenu",
+  "SidebarMenuBadge",
+  "SidebarMenuItem",
+  "SidebarMenuSkeleton",
+  "SidebarMenuSub",
+  "SidebarMenuSubButton",
+  "SidebarMenuSubItem",
+  "SidebarSeparator"
+ ],
+ "files": [
+  "sidebar-structural.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/sidebar-structural",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

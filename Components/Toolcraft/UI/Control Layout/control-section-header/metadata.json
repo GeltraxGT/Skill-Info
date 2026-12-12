@@ -1,0 +1,24 @@
+{
+ "slug": "control-section-header",
+ "name": "Control Section Header",
+ "category": "UI/Control Layout",
+ "description": "Toolcraft UI control layout: Control Section Header, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../index"
+ ],
+ "exports": [],
+ "files": [
+  "control-section-header.test.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/control-layout/control-section-header",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "sheet",
+ "name": "Sheet",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Sheet, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "@phosphor-icons/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "Sheet",
+  "SheetClose",
+  "SheetContent",
+  "SheetDescription",
+  "SheetFooter",
+  "SheetHeader",
+  "SheetTitle",
+  "SheetTrigger"
+ ],
+ "files": [
+  "sheet.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/sheet",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

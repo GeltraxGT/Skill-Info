@@ -1,0 +1,27 @@
+{
+ "slug": "resizable",
+ "name": "Resizable",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Resizable, from the starter kit's component templates.",
+ "dependencies": [
+  "react-resizable-panels"
+ ],
+ "internal_imports": [
+  "../../lib/utils"
+ ],
+ "exports": [
+  "ResizableHandle",
+  "ResizablePanel",
+  "ResizablePanelGroup"
+ ],
+ "files": [
+  "resizable.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/resizable",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

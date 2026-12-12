@@ -1,0 +1,56 @@
+{
+ "slug": "sidebar",
+ "name": "Sidebar",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Sidebar, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "@phosphor-icons/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../hooks/use-mobile",
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/browser-transport",
+  "../primitives/sanitize-composed-host-props",
+  "./sheet",
+  "./sidebar-structural"
+ ],
+ "exports": [
+  "Sidebar",
+  "SidebarContent",
+  "SidebarFooter",
+  "SidebarGroup",
+  "SidebarGroupAction",
+  "SidebarGroupContent",
+  "SidebarGroupLabel",
+  "SidebarHeader",
+  "SidebarInput",
+  "SidebarInset",
+  "SidebarMenu",
+  "SidebarMenuAction",
+  "SidebarMenuBadge",
+  "SidebarMenuButton",
+  "SidebarMenuItem",
+  "SidebarMenuSkeleton",
+  "SidebarMenuSub",
+  "SidebarMenuSubButton",
+  "SidebarMenuSubItem",
+  "SidebarProvider",
+  "SidebarRail",
+  "SidebarSeparator",
+  "SidebarTrigger",
+  "useSidebar"
+ ],
+ "files": [
+  "sidebar.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/sidebar",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

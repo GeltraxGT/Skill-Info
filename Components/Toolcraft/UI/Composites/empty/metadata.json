@@ -1,0 +1,32 @@
+{
+ "slug": "empty",
+ "name": "Empty",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Empty, from the starter kit's component templates.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "Empty",
+  "EmptyContent",
+  "EmptyDescription",
+  "EmptyHeader",
+  "EmptyMedia",
+  "EmptyTitle"
+ ],
+ "files": [
+  "empty.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/empty",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

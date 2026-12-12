@@ -1,0 +1,42 @@
+{
+ "slug": "menubar",
+ "name": "Menubar",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Menubar, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "./dropdown-menu"
+ ],
+ "exports": [
+  "Menubar",
+  "MenubarCheckboxItem",
+  "MenubarContent",
+  "MenubarGroup",
+  "MenubarItem",
+  "MenubarLabel",
+  "MenubarMenu",
+  "MenubarPortal",
+  "MenubarRadioGroup",
+  "MenubarRadioItem",
+  "MenubarSeparator",
+  "MenubarShortcut",
+  "MenubarSub",
+  "MenubarSubContent",
+  "MenubarSubTrigger",
+  "MenubarTrigger"
+ ],
+ "files": [
+  "menubar.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/menubar",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

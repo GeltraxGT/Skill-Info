@@ -1,0 +1,27 @@
+{
+ "slug": "badge",
+ "name": "Badge",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Badge, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils"
+ ],
+ "exports": [
+  "Badge",
+  "badgeVariants"
+ ],
+ "files": [
+  "badge.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/badge",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

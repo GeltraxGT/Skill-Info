@@ -1,0 +1,33 @@
+{
+ "slug": "pagination",
+ "name": "Pagination",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Pagination, from the starter kit's component templates.",
+ "dependencies": [
+  "@phosphor-icons/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "Pagination",
+  "PaginationContent",
+  "PaginationEllipsis",
+  "PaginationItem",
+  "PaginationLink",
+  "PaginationNext",
+  "PaginationPrevious"
+ ],
+ "files": [
+  "pagination.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/pagination",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

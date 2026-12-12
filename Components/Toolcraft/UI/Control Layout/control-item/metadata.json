@@ -1,0 +1,25 @@
+{
+ "slug": "control-item",
+ "name": "Control Item",
+ "category": "UI/Control Layout",
+ "description": "Toolcraft UI control layout: Control Item, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "../panel/panel-section",
+  "./index"
+ ],
+ "exports": [],
+ "files": [
+  "control-item.test.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/control-layout/control-item",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "context-menu",
+ "name": "Context Menu",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Context Menu, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "@phosphor-icons/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "ContextMenu",
+  "ContextMenuCheckboxItem",
+  "ContextMenuContent",
+  "ContextMenuGroup",
+  "ContextMenuItem",
+  "ContextMenuLabel",
+  "ContextMenuPortal",
+  "ContextMenuRadioGroup",
+  "ContextMenuRadioItem",
+  "ContextMenuSeparator",
+  "ContextMenuShortcut",
+  "ContextMenuSub",
+  "ContextMenuSubContent",
+  "ContextMenuSubTrigger",
+  "ContextMenuTrigger"
+ ],
+ "files": [
+  "context-menu.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/context-menu",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

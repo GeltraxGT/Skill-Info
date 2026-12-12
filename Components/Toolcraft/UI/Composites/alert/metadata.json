@@ -1,0 +1,30 @@
+{
+ "slug": "alert",
+ "name": "Alert",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Alert, from the starter kit's component templates.",
+ "dependencies": [
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "Alert",
+  "AlertAction",
+  "AlertDescription",
+  "AlertTitle"
+ ],
+ "files": [
+  "alert.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/alert",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "control-section-title",
+ "name": "Control Section Title",
+ "category": "UI/Control Layout",
+ "description": "Toolcraft UI control layout: Control Section Title, from the starter kit's component templates.",
+ "dependencies": [
+  "@phosphor-icons/react"
+ ],
+ "internal_imports": [
+  "../primitives"
+ ],
+ "exports": [
+  "ControlSectionHelp",
+  "ControlSectionTitle"
+ ],
+ "files": [
+  "control-section-title.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/control-layout/control-section-title",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

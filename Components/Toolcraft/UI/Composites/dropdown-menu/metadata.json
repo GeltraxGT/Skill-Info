@@ -1,0 +1,43 @@
+{
+ "slug": "dropdown-menu",
+ "name": "Dropdown Menu",
+ "category": "UI/Composites",
+ "description": "Toolcraft UI composite: Dropdown Menu, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "@phosphor-icons/react"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "DropdownMenu",
+  "DropdownMenuCheckboxItem",
+  "DropdownMenuContent",
+  "DropdownMenuGroup",
+  "DropdownMenuItem",
+  "DropdownMenuLabel",
+  "DropdownMenuPortal",
+  "DropdownMenuRadioGroup",
+  "DropdownMenuRadioItem",
+  "DropdownMenuSeparator",
+  "DropdownMenuShortcut",
+  "DropdownMenuSub",
+  "DropdownMenuSubContent",
+  "DropdownMenuSubText",
+  "DropdownMenuSubTrigger",
+  "DropdownMenuTrigger"
+ ],
+ "files": [
+  "dropdown-menu.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/composites/dropdown-menu",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}
