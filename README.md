@@ -1,12 +1,16 @@
 # Skill-Info
 
-**716 agent skills, categorized and ready to download** — 8,379 files, 118.0 MB. Collected from the owner's workspaces (custom skills, UI skill bundles, video workspaces) plus the ECC reference collection, deduped to one canonical copy per skill. Each skill folder is self-contained: copy it into your agent's skills directory and it works as-is.
+**One downloadable library: agent skills, UI components, icons, fonts and design inspiration.** Collected from the owner's workspaces and upstream sources, deduped, categorized, and documented item by item in **[know.md](know.md)**.
 
-Plus component and icon libraries under `Components/` ([Motion Brew](Components/Motion-Brew/README.md) 101; [Velora](Components/Velora/README.md) 132; [React Bits](Components/React-Bits/README.md) 424; [shadcn-ui](Components/shadcn-ui/README.md) 61; [coss-ui](Components/coss-ui/README.md) 76; [Keyline Icons](Components/Keyline-Icons/README.md) 20200; [EasyUI](Components/EasyUI/README.md) 142; [PinUI](Components/PinUI/README.md) 46; [OpenSourceUI](Components/OpenSourceUI/README.md) 208; [PanelUI](Components/PanelUI/README.md) 240; [Liquid-Glass](Components/Liquid-Glass/README.md) 1; [Toolcraft](Components/Toolcraft/README.md) 110; [Penpot](Components/Penpot/README.md) 38), each item with source (where the license allows redistribution), example usage, props and dependencies in its README. Index: [Components/README.md](Components/README.md). Brand-guideline reference boards live in [Inspiration/](Inspiration/README.md).
+| | Count | Where |
+|---|---:|---|
+| Agent skills | 716 | category folders below |
+| Component + icon items | 21,779 | [Components/](Components/README.md) |
+| Fontshare families | 100 (926 styles) | [Inspiration/Fonts/](Inspiration/Fonts/README.md) |
+| Inspo archive sites indexed | 832 | [Inspiration/Inspo/](Inspiration/Inspo/README.md) |
+| Inspiration screens & pins | 93 images + overviews | [Inspiration/](Inspiration/README.md) |
 
-📖 **[know.md](know.md)** describes every skill: what it does, how it works, what it contains, and where it came from. Machine-readable inventory: [docs/manifest.json](docs/manifest.json).
-
-## Download
+## Quick start
 
 ```bash
 # everything
@@ -18,228 +22,117 @@ cd Skill-Info
 git sparse-checkout set Code/Frontend-UI Video Animations Components
 ```
 
-Or use GitHub's *Code → Download ZIP* for the whole library.
+Or GitHub's *Code → Download ZIP*. **Use a skill:** copy its folder into your agent's skills directory (`.agents/skills/`, `~/.claude/skills/`…) — it is self-contained and works as-is. **Use a component:** copy the item folder into your project and follow its README (example, props, dependencies). **Find anything:** [know.md](know.md) explains every skill, component, font and collection; `docs/` holds the machine-readable manifests.
 
-## Structure
+## Skills
+
+716 skills (8,379 files, 118.0 MB), deduped to one canonical copy each. Full descriptions, contents and provenance in [know.md](know.md#skill-categories).
+
+| Category | Skills | What belongs here |
+|---|---:|---|
+| [Code/Frontend-UI](know.md#codefrontend-ui-159-skills) | 159 | Web/desktop UI: React, CSS, components, design systems, accessibility |
+| [Code/Backend](know.md#codebackend-32-skills) | 32 | APIs, servers, databases, auth, payments |
+| [Code/Mobile](know.md#codemobile-47-skills) | 47 | iOS, Android, Flutter, React Native |
+| [Code/DevOps-Cloud](know.md#codedevops-cloud-20-skills) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
+| [Code/Testing-QA](know.md#codetesting-qa-41-skills) | 41 | Unit/E2E testing, QA, debugging, verification |
+| [Code/Security](know.md#codesecurity-17-skills) | 17 | AppSec, audits, threat modeling, hardening |
+| [Code/Data-AI-ML](know.md#codedata-ai-ml-13-skills) | 13 | ML, LLMs, RAG, data engineering and analysis |
+| [Code/Languages-Frameworks](know.md#codelanguages-frameworks-23-skills) | 23 | Language/framework patterns, refactoring, architecture, game dev |
+| [Agents-Workflows](know.md#agents-workflows-159-skills) | 159 | Agent harnesses, orchestration, prompting, skill authoring, automation |
+| [Video](know.md#video-57-skills) | 57 | Video editing/generation, Remotion, HyperFrames, ffmpeg, captions |
+| [Animations](know.md#animations-41-skills) | 41 | UI/motion animation, easing, transitions, micro-interactions |
+| [Design](know.md#design-24-skills) | 24 | Brand, graphics, illustration, typography, non-UI design |
+| [Product-Business](know.md#product-business-40-skills) | 40 | Product, marketing, sales, finance, operations |
+| [Research-Writing](know.md#research-writing-40-skills) | 40 | Research, writing, documentation, knowledge work |
+| [Life-Productivity](know.md#life-productivity-3-skills) | 3 | Travel, health, shopping, scheduling, personal productivity |
+
+## Components & icons
+
+21,779 items across 13 libraries, arranged `Components/<Library>/<Category>/<item>/`, each with source (where the licence allows), example usage, props and dependencies. Index: [Components/README.md](Components/README.md).
+
+| Library | Items | What it is | Licence |
+|---|---:|---|---|
+| [Motion Brew](Components/Motion-Brew/README.md) | 101 | Animated React components (cards, charts, galleries) via public MCP | MIT |
+| [Velora](Components/Velora/README.md) | 132 | Animated components + landing-page blocks (Colorlib) | MIT |
+| [React Bits](Components/React-Bits/README.md) | 424 | Text/animation/background components — index only, licence gate | MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz) —… |
+| [shadcn-ui](Components/shadcn-ui/README.md) | 61 | shadcn/ui registry components + upstream examples | MIT |
+| [coss-ui](Components/coss-ui/README.md) | 76 | coss ui components + examples (incl. chat set) | MIT |
+| [Keyline Icons](Components/Keyline-Icons/README.md) | 20,200 | 2,525 icons x 8 style variants, SVG + TSX each | MIT |
+| [EasyUI](Components/EasyUI/README.md) | 142 | Micro-animated React components with examples | MIT |
+| [PinUI](Components/PinUI/README.md) | 46 | Physics-y components + Blocx blocks | MIT |
+| [OpenSourceUI](Components/OpenSourceUI/README.md) | 208 | Copy-paste React components across 31 categories | MIT |
+| [PanelUI](Components/PanelUI/README.md) | 240 | React web + React Native components and blocks | MIT |
+| [Liquid-Glass](Components/Liquid-Glass/README.md) | 1 | Headless liquid-glass lens refracting the live DOM | MIT |
+| [Toolcraft](Components/Toolcraft/README.md) | 110 | Toolcraft UI primitives, runtime and starter | MIT |
+| [Penpot](Components/Penpot/README.md) | 38 | Penpot design-tool index (monorepo not vendored) | MPL-2.0 |
+
+## Inspiration
+
+| Collection | Contents |
+|---|---|
+| [Brand guidelines](Inspiration/README.md) | Arbiter guideline boards, nine-brand collage, font posters, and `brand-guideline-maxxing.md` — the deep extraction + reusable template |
+| [Uizze screens](Inspiration/Uizze/README.md) | 12 mobile apps (36 screens) + 12 web design packs (24 screens) with palette/type specs |
+| [Pinterest pins](Inspiration/Pinterest/README.md) | 16 phone-UI + 17 web-UI pins with source links |
+| [Fontshare fonts](Inspiration/Fonts/README.md) | 100 families indexed; 36 OFL families in full, 64 ITF index-only |
+| [Inspo archive](Inspiration/Inspo/README.md) | 832 production sites indexed (palette, fonts, structure); screenshots local-only |
+
+## Licence gates
+
+Some sources cannot be redistributed in a public repo, so they are indexed instead of copied. Everything else ships with source and attribution.
+
+| Source | In this repo | Why |
+|---|---|---|
+| React Bits (424) | Index, metadata, install commands — **no source** | MIT + Commons Clause forbids redistributing the components themselves |
+| Fontshare ITF families (64) | Index, CSS imports, download links — **no font files** | ITF Free Font License forbids redistribution via a repository |
+| Fontshare OFL families (36) | **Full packages** with `License/OFL.txt` | SIL OFL 1.1 allows redistribution with licence |
+| Muse system skills (57) | Appendix listing only | Muse built-ins, no redistribution licence |
+| Penpot (38) | Index entries with paths | MPL-2.0 design-tool monorepo, not vendored |
+| Inspo archive (832 sites) | Site index, palettes, structure | Screenshots are third-party site captures, kept local-only |
+| Inspiration screens/pins | Curated reference images with source links | Third-party design work, inspiration only — credit creators, do not reuse commercially |
+| Everything else | Full source with licence/attribution | MIT or similarly permissive |
+
+## Repo map
 
 ```
 Skill-Info/
-├── Agents-Workflows/  (159 skills)
-├── Animations/  (41 skills)
-├── Code/
-│   ├── Backend/  (32 skills)
-│   ├── Data-AI-ML/  (13 skills)
-│   ├── DevOps-Cloud/  (20 skills)
-│   ├── Frontend-UI/  (159 skills)
-│   ├── Languages-Frameworks/  (23 skills)
-│   ├── Mobile/  (47 skills)
-│   ├── Security/  (17 skills)
-│   └── Testing-QA/  (41 skills)
-├── Design/  (24 skills)
-├── Life-Productivity/  (3 skills)
-├── Product-Business/  (40 skills)
-├── Research-Writing/  (40 skills)
-├── Video/  (57 skills)
-├── Components/     component + icon libraries (21779 items)
-│   ├── Motion-Brew/  (101 items)
-│   │      ├── Cards/  (33)
-│   │      ├── Forms/  (12)
-│   │      ├── Navigation/  (9)
-│   │      ├── Buttons/  (7)
-│   │      ├── Charts/  (14)
-│   │      ├── Text/  (10)
-│   │      ├── Galleries/  (7)
-│   │      ├── Backgrounds/  (7)
-│   │      └── Feedback/  (2)
-│   ├── Velora/  (132 items)
-│   │      ├── 3D/  (2)
-│   │      ├── Backgrounds/  (16)
-│   │      ├── Blocks/CTA Sections/  (3)
-│   │      ├── Blocks/FAQ Sections/  (2)
-│   │      ├── Blocks/Feature Sections/  (5)
-│   │      ├── Blocks/Footers/  (3)
-│   │      ├── Blocks/Hero Sections/  (6)
-│   │      ├── Blocks/Login & Sign-up/  (2)
-│   │      ├── Blocks/Logo Clouds/  (2)
-│   │      ├── Blocks/Navbars/  (2)
-│   │      ├── Blocks/Pricing Sections/  (3)
-│   │      ├── Blocks/Testimonial Sections/  (3)
-│   │      ├── Buttons/  (8)
-│   │      ├── Cards & Layout/  (21)
-│   │      ├── Carousels/  (3)
-│   │      ├── Cursor & Pointer/  (4)
-│   │      ├── Data & Maps/  (3)
-│   │      ├── Effects/  (4)
-│   │      ├── Forms/  (3)
-│   │      ├── Loaders/  (2)
-│   │      ├── Mockups/  (4)
-│   │      ├── Navigation/  (6)
-│   │      ├── Overlays/  (1)
-│   │      ├── Scroll/  (9)
-│   │      ├── Social Proof/  (3)
-│   │      └── Text/  (12)
-│   ├── React-Bits/  (424 items)
-│   │      ├── Text-Animations/  (33)
-│   │      ├── Animations/  (39)
-│   │      ├── Components/  (48)
-│   │      ├── Micro/  (35)
-│   │      ├── Backgrounds/  (68)
-│   │      └── Sounds/  (201)
-│   ├── shadcn-ui/  (61 items)
-│   │      ├── Forms/  (19)
-│   │      ├── Navigation/  (7)
-│   │      ├── Overlays/  (9)
-│   │      ├── Data Display/  (10)
-│   │      ├── Feedback/  (5)
-│   │      ├── Layout/  (6)
-│   │      └── Messaging/  (5)
-│   ├── coss-ui/  (76 items)
-│   │      ├── Forms/  (23)
-│   │      ├── Navigation/  (6)
-│   │      ├── Overlays/  (9)
-│   │      ├── Data Display/  (9)
-│   │      ├── Feedback/  (5)
-│   │      ├── Layout/  (4)
-│   │      └── Chat/  (20)
-│   ├── Keyline-Icons/  (20200 items)
-│   │      ├── stroke/  (2525)
-│   │      ├── two-tone/  (2525)
-│   │      ├── duotone/  (2525)
-│   │      ├── fill/  (2525)
-│   │      ├── sharp-stroke/  (2525)
-│   │      ├── sharp-two-tone/  (2525)
-│   │      ├── sharp-duotone/  (2525)
-│   │      └── sharp-fill/  (2525)
-│   ├── EasyUI/  (142 items)
-│   │      ├── Auth/  (2)
-│   │      ├── Buttons/  (13)
-│   │      ├── Feedback/  (36)
-│   │      ├── Forms/  (14)
-│   │      ├── Motion/  (48)
-│   │      ├── Navigation/  (18)
-│   │      └── Overlays/  (11)
-│   ├── PinUI/  (46 items)
-│   │      ├── Audio & media/  (2)
-│   │      ├── Blocks/Auth/  (2)
-│   │      ├── Blocks/Contact Sections/  (1)
-│   │      ├── Blocks/Footer Sections/  (2)
-│   │      ├── Blocks/Hero Sections/  (4)
-│   │      ├── Blocks/Pricing Sections/  (2)
-│   │      ├── Cards & widgets/  (14)
-│   │      ├── Inputs & controls/  (14)
-│   │      └── Lists & pickers/  (5)
-│   ├── OpenSourceUI/  (208 items)
-│   │      ├── Audio/  (3)
-│   │      ├── Background Gradient/  (26)
-│   │      ├── Background Pattern/  (6)
-│   │      ├── Buttons/  (22)
-│   │      ├── Calender/  (5)
-│   │      ├── Contact/  (1)
-│   │      ├── Docks/  (5)
-│   │      ├── Dropdowns/  (7)
-│   │      ├── Event/  (1)
-│   │      ├── Files/  (2)
-│   │      ├── Folder/  (1)
-│   │      ├── Forms/  (5)
-│   │      ├── Frames/  (5)
-│   │      ├── Gallery/  (10)
-│   │      ├── Inputs/  (14)
-│   │      ├── Loaders/  (3)
-│   │      ├── Mockups/  (6)
-│   │      ├── Notifications/  (10)
-│   │      ├── OTP/  (2)
-│   │      ├── Others/  (5)
-│   │      ├── Pricing/  (2)
-│   │      ├── Profile/  (4)
-│   │      ├── Resources/  (1)
-│   │      ├── Socials/  (10)
-│   │      ├── Table/  (6)
-│   │      ├── Text/  (10)
-│   │      ├── Travel/  (2)
-│   │      ├── Underlines/  (1)
-│   │      ├── Users/  (3)
-│   │      ├── Wallet/  (1)
-│   │      └── Widgets/  (29)
-│   ├── PanelUI/  (240 items)
-│   │      ├── Native/AI components/  (12)
-│   │      ├── Native/Actions/  (12)
-│   │      ├── Native/Blocks/  (4)
-│   │      ├── Native/Charts/  (21)
-│   │      ├── Native/Data/  (9)
-│   │      ├── Native/Feedback and status/  (10)
-│   │      ├── Native/Forms and input/  (28)
-│   │      ├── Native/Layout and structure/  (20)
-│   │      ├── Native/Media and motion/  (15)
-│   │      ├── Native/Navigation/  (9)
-│   │      ├── Native/Overlays/  (7)
-│   │      ├── Web/AI components/  (7)
-│   │      ├── Web/Actions/  (3)
-│   │      ├── Web/Charts/  (21)
-│   │      ├── Web/Data/  (12)
-│   │      ├── Web/Feedback and status/  (5)
-│   │      ├── Web/Forms and input/  (19)
-│   │      ├── Web/Layout and structure/  (8)
-│   │      ├── Web/Media and motion/  (1)
-│   │      ├── Web/Navigation/  (8)
-│   │      └── Web/Overlays/  (9)
-│   ├── Liquid-Glass/  (1 items)
-│   │      └── Effects/  (1)
-│   ├── Toolcraft/  (110 items)
-│   │      ├── Runtime/  (13)
-│   │      ├── Starter/  (1)
-│   │      ├── UI/Composites/  (29)
-│   │      ├── UI/Control Layout/  (4)
-│   │      ├── UI/Controls/  (23)
-│   │      ├── UI/Panel/  (7)
-│   │      └── UI/Primitives/  (33)
-│   └── Penpot/  (38 items)
-│          ├── Frontend-UI/  (16)
-│          ├── Design-Tokens/  (6)
-│          ├── Templates/  (5)
-│          ├── Plugins/  (7)
-│          └── Platform/  (4)
-├── Inspiration/    brand-guideline boards (5 images) + maxxing playbook; Fonts/ 100 Fontshare families (36 OFL in repo, 64 ITF index-only); Inspo/ index of 832 sites (screenshots local-only)
-├── know.md          every skill + component explained
-├── docs/           manifest.json + components-*.json
-└── scripts/         build + push tooling
+├── Code/                 Frontend-UI, Backend, Mobile, DevOps-Cloud,
+│                         Testing-QA, Security, Data-AI-ML, Languages-Frameworks
+├── Agents-Workflows/     agent harnesses, orchestration, skill authoring
+├── Video/  Animations/  Design/  Product-Business/
+├── Research-Writing/  Life-Productivity/
+├── Components/           13 libraries, 21,779 items
+├── Inspiration/          brand boards, Uizze/Pinterest screens,
+│                         Fonts/, Inspo/ archive index
+├── know.md               complete index of everything
+├── docs/                 manifest.json + per-library manifests
+└── scripts/              pull-*.py refreshers + build + push
 ```
 
-## Notes
+## Maintaining
 
-- **Muse system skills** are listed in know.md's appendix only; they are Muse built-ins and are not redistributed here.
-- **ECC skills** come from the ECC reference collection (MIT License, © Affaan Mustafa); per-skill license info is in know.md where a LICENSE file ships with the skill.
-- Duplicate installs of the same skill were deduped to one canonical copy; alternates are recorded in know.md/manifest.
-- Nested sub-skills inside bundles (e.g. pstack) are separate entries, not duplicated inside the parent folder.
-- Regenerate the library with `python3 scripts/build-library.py` (categorization overrides live in `scripts/category-overrides.json`).
+Everything here is generated. Refresh a source with its pull script, then rebuild — never edit README.md or know.md by hand, they are regenerated (categorization overrides live in `scripts/category-overrides.json`). Pull scripts fetch as data only: no install commands are run and no third-party code is executed; secret-scanned before every push.
 
-- **Motion Brew** (101 items, MIT) under `Components/Motion-Brew/`. Refresh with `python3 scripts/pull-motion-brew.py`, then re-run `python3 scripts/build-library.py`.
+| Refresh | Command |
+|---|---|
+| Motion Brew | `python3 scripts/pull-motion-brew.py` |
+| Velora | `python3 scripts/pull-velora.py` |
+| React Bits | `python3 scripts/pull-react-bits.py` |
+| shadcn-ui | `python3 scripts/pull-shadcn-coss.py` |
+| Keyline Icons | `python3 scripts/pull-keyline-icons.py` |
+| EasyUI | `python3 scripts/pull-easyui-pinui.py` |
+| OpenSourceUI | `python3 scripts/pull-opensourceui-panelui.py` |
+| Liquid-Glass | `python3 scripts/pull-liquid-glass-toolcraft.py` |
+| Penpot | `python3 scripts/pull-penpot-index.py` |
+| Fontshare fonts | `python3 scripts/pull-fontshare.py` |
+| Inspo archive | `python3 scripts/pull-inspo.py` |
+| Rebuild docs + library | `python3 scripts/build-library.py` |
 
-- **Velora** (132 items, MIT) under `Components/Velora/`. Refresh with `python3 scripts/pull-velora.py`, then re-run `python3 scripts/build-library.py`.
+## Connected MCPs
 
-- **React Bits** (424 items, MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz) — redistribution of the components themselves forbidden; metadata/index only, no source copied) under `Components/React-Bits/`. Refresh with `python3 scripts/pull-react-bits.py`, then re-run `python3 scripts/build-library.py`.
+- **ShapeFS** file-workspace MCP — connected to Muse as `custom.shapefs` (OAuth, 15 read tools allowed, writes blocked until approved), verified 2026-12-12. Details in [know.md](know.md#shapefs-shape-mcp).
+- **Inspo** design-archive MCP — connected to Muse as `custom.inspo` (public hosted MCP, 15 read-only tools), verified 2026-12-12. Details in [know.md](know.md#inspo-mcp).
+- **Motion Brew** MCP — public, read-only; the 101 components above were pulled through it.
 
-- **shadcn-ui** (61 items, MIT) under `Components/shadcn-ui/`. Refresh with `python3 scripts/pull-shadcn-coss.py`, then re-run `python3 scripts/build-library.py`.
+## Credits
 
-- **coss-ui** (76 items, MIT) under `Components/coss-ui/`. Refresh with `python3 scripts/pull-shadcn-coss.py`, then re-run `python3 scripts/build-library.py`.
-
-- **Keyline Icons** (20200 items, MIT) under `Components/Keyline-Icons/`. Refresh with `python3 scripts/pull-keyline-icons.py`, then re-run `python3 scripts/build-library.py`.
-
-- **EasyUI** (142 items, MIT) under `Components/EasyUI/`. Refresh with `python3 scripts/pull-easyui-pinui.py`, then re-run `python3 scripts/build-library.py`.
-
-- **PinUI** (46 items, MIT) under `Components/PinUI/`. Refresh with `python3 scripts/pull-easyui-pinui.py`, then re-run `python3 scripts/build-library.py`.
-
-- **OpenSourceUI** (208 items, MIT) under `Components/OpenSourceUI/`. Refresh with `python3 scripts/pull-opensourceui-panelui.py`, then re-run `python3 scripts/build-library.py`.
-
-- **PanelUI** (240 items, MIT) under `Components/PanelUI/`. Refresh with `python3 scripts/pull-opensourceui-panelui.py`, then re-run `python3 scripts/build-library.py`.
-
-- **Liquid-Glass** (1 items, MIT) under `Components/Liquid-Glass/`. Refresh with `python3 scripts/pull-liquid-glass-toolcraft.py`, then re-run `python3 scripts/build-library.py`.
-
-- **Toolcraft** (110 items, MIT) under `Components/Toolcraft/`. Refresh with `python3 scripts/pull-liquid-glass-toolcraft.py`, then re-run `python3 scripts/build-library.py`.
-
-- **Penpot** (38 items, MPL-2.0) under `Components/Penpot/`. Refresh with `python3 scripts/pull-penpot-index.py`, then re-run `python3 scripts/build-library.py`.
-
-- **ShapeFS** file-workspace MCP is connected to Muse as `custom.shapefs` (OAuth, read tools only; writes blocked until approved) and verified 2026-12-12. Details in know.md.
-
-- **Inspo** design-archive MCP is connected to Muse as `custom.inspo` (public hosted MCP, 15 read-only tools) and verified 2026-12-12; archive index in `Inspiration/Inspo/`, screenshots local-only. Details in know.md.
-
-- **Fontshare fonts** (`Inspiration/Fonts/`): the 36 SIL OFL families are published in full with licence; the 64 ITF Free Font License families are index-only (that licence forbids redistributing font files) — download your own copy from fontshare.com.
+Skills keep their original authorship and licences (per-skill info in know.md); ECC skills are MIT © Affaan Mustafa. Component libraries credit their authors in each library README (Motion Brew © Md Eftakher, Velora/Colorlib, React Bits © David Haz, shadcn, coss, Keyline, EasyUI, PinUI, OpenSourceUI, PanelUI, liquid-glass, Toolcraft, Penpot). Inspiration images are third-party design work collected as reference only — follow the source links and credit the creators. Muse system skills are listed in know.md's appendix only and are not redistributed here.

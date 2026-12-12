@@ -1,43 +1,97 @@
-# know.md — every skill in this library
+# know.md — the complete index
 
-This repo holds **716 skills** (8,379 files, 118.0 MB), deduped from 946 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
+Everything in this repo, explained: every skill (what it does, how it works, what it contains, where it came from), every component and icon library item, every font family, and every inspiration collection. If it is in Skill-Info, it is listed here; if it is licence-gated out of the repo, it is listed here too, with the reason.
+
+| | Count |
+|---|---:|
+| Agent skills | 716 |
+| Component + icon items (13 libraries) | 21,779 |
+| Fontshare families indexed | 100 (926 styles) |
+| Inspo archive sites indexed | 832 |
+| Muse system skills (appendix only) | 57 |
+
+## Contents
+
+**Skills** — [Code/Frontend-UI](#codefrontend-ui-159-skills) (159) · [Code/Backend](#codebackend-32-skills) (32) · [Code/Mobile](#codemobile-47-skills) (47) · [Code/DevOps-Cloud](#codedevops-cloud-20-skills) (20) · [Code/Testing-QA](#codetesting-qa-41-skills) (41) · [Code/Security](#codesecurity-17-skills) (17) · [Code/Data-AI-ML](#codedata-ai-ml-13-skills) (13) · [Code/Languages-Frameworks](#codelanguages-frameworks-23-skills) (23) · [Agents-Workflows](#agents-workflows-159-skills) (159) · [Video](#video-57-skills) (57) · [Animations](#animations-41-skills) (41) · [Design](#design-24-skills) (24) · [Product-Business](#product-business-40-skills) (40) · [Research-Writing](#research-writing-40-skills) (40) · [Life-Productivity](#life-productivity-3-skills) (3)
+
+**Components** — [Motion Brew](#components-motion-brew-101-items) (101) · [Velora](#components-velora-132-items) (132) · [React Bits](#components-react-bits-424-items) (424) · [shadcn-ui](#components-shadcn-ui-61-items) (61) · [coss-ui](#components-coss-ui-76-items) (76) · [Keyline Icons](#components-keyline-icons-20200-items) (20,200) · [EasyUI](#components-easyui-142-items) (142) · [PinUI](#components-pinui-46-items) (46) · [OpenSourceUI](#components-opensourceui-208-items) (208) · [PanelUI](#components-panelui-240-items) (240) · [Liquid-Glass](#components-liquid-glass-1-items) (1) · [Toolcraft](#components-toolcraft-110-items) (110) · [Penpot](#components-penpot-38-items) (38)
+
+**Inspiration** — [Brand guidelines & screens](#inspiration-brand-guidelines--screens) · [Fontshare fonts](#inspiration-fontshare-fonts-36-ofl-in-repo-64-index-only) · [Inspo archive](#inspiration-inspo-archive-index-only)
+
+**Provenance & connections** — [Skills added in round 3](#skills-added-in-round-3) · [mattpocock/skills](#skills-from-mattpocockskills) · [ShapeFS MCP](#shapefs-shape-mcp) · [Inspo MCP](#inspo-mcp) · [Appendix: Muse system skills](#appendix-muse-system-skills-not-in-this-repo)
 
 ## How to download
 
-- **Whole library:** `git clone https://github.com/GeltraxGT/Skill-Info.git` or use GitHub's *Code → Download ZIP*.
-- **One category or one skill (sparse checkout):**
+```bash
+# everything
+git clone https://github.com/GeltraxGT/Skill-Info.git
 
-  ```bash
-  git clone --filter=blob:none --sparse https://github.com/GeltraxGT/Skill-Info.git
-  cd Skill-Info
-  git sparse-checkout set Code/Frontend-UI Animations   # folders you want
-  ```
+# just the folders you want (sparse checkout)
+git clone --filter=blob:none --sparse https://github.com/GeltraxGT/Skill-Info.git
+cd Skill-Info
+git sparse-checkout set Code/Frontend-UI Animations Components
+```
 
-- **One skill folder in the browser:** open the folder on GitHub and use a folder-download tool, or sparse-checkout just that path, e.g. `git sparse-checkout set Video/remotion-best-practices`.
+Or GitHub's *Code → Download ZIP*. One skill or component: sparse-checkout just its path, e.g. `git sparse-checkout set Video/remotion-best-practices`.
 
-## Category index
+## How to read the entries
+
+Skills (716, 8,379 files, 118.0 MB) were deduped from 946 installed copies across the owner's workspaces plus the ECC reference collection. Each skill has one primary category home and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (`.agents/skills/`, `~/.claude/skills/`…) and the agent picks it up by its `SKILL.md` description. **Also fits** lists other categories a skill belongs to; **Source** is where the canonical copy came from; **Also found in** lists duplicate installs deduped away. Nested sub-skills inside a bundle are separate entries, not duplicated inside the parent folder.
+
+Components are arranged `Components/<Library>/<Category>/<item>/`; each item folder holds its source (where the licence allows), a README with example usage, props and dependencies, and `metadata.json`. The tables below give every item's path, dependencies and one-line description.
+
+## Licence gates
+
+Not everything could be copied into a public repo. The gates below are deliberate and recorded per library; everything else ships with source and attribution.
+
+| Source | In this repo | Why |
+|---|---|---|
+| React Bits (424) | Index, metadata, install commands — **no source** | MIT + Commons Clause forbids redistributing the components themselves |
+| Fontshare ITF families (64) | Index, CSS imports, download links — **no font files** | ITF Free Font License forbids redistribution via a repository |
+| Fontshare OFL families (36) | **Full packages** with `License/OFL.txt` | SIL OFL 1.1 allows redistribution with licence |
+| Muse system skills (57) | Appendix listing only | Muse built-ins, no redistribution licence |
+| Penpot (38) | Index entries with paths | MPL-2.0 design-tool monorepo, not vendored |
+| Inspo archive (832 sites) | Site index, palettes, structure | Screenshots are third-party site captures, kept local-only |
+| Inspiration screens/pins | Curated reference images with source links | Third-party design work, inspiration only — credit creators, do not reuse commercially |
+| Everything else | Full source with licence/attribution | MIT or similarly permissive |
+
+## Skill categories
 
 | Category | Skills | What belongs here |
 |---|---:|---|
-| [Code/Frontend-UI](#codefrontend-ui) | 159 | Web/desktop UI: React, CSS, components, design systems, accessibility |
-| [Code/Backend](#codebackend) | 32 | APIs, servers, databases, auth, payments |
-| [Code/Mobile](#codemobile) | 47 | iOS, Android, Flutter, React Native |
-| [Code/DevOps-Cloud](#codedevops-cloud) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
-| [Code/Testing-QA](#codetesting-qa) | 41 | Unit/E2E testing, QA, debugging, verification |
-| [Code/Security](#codesecurity) | 17 | AppSec, audits, threat modeling, hardening |
-| [Code/Data-AI-ML](#codedata-ai-ml) | 13 | ML, LLMs, RAG, data engineering and analysis |
-| [Code/Languages-Frameworks](#codelanguages-frameworks) | 23 | Language/framework patterns, refactoring, architecture, game dev |
-| [Agents-Workflows](#agents-workflows) | 159 | Agent harnesses, orchestration, prompting, skill authoring, automation |
-| [Video](#video) | 57 | Video editing/generation, Remotion, HyperFrames, ffmpeg, captions |
-| [Animations](#animations) | 41 | UI/motion animation, easing, transitions, micro-interactions |
-| [Design](#design) | 24 | Brand, graphics, illustration, typography, non-UI design |
-| [Product-Business](#product-business) | 40 | Product, marketing, sales, finance, operations |
-| [Research-Writing](#research-writing) | 40 | Research, writing, documentation, knowledge work |
-| [Life-Productivity](#life-productivity) | 3 | Travel, health, shopping, scheduling, personal productivity |
+| [Code/Frontend-UI](#codefrontend-ui-159-skills) | 159 | Web/desktop UI: React, CSS, components, design systems, accessibility |
+| [Code/Backend](#codebackend-32-skills) | 32 | APIs, servers, databases, auth, payments |
+| [Code/Mobile](#codemobile-47-skills) | 47 | iOS, Android, Flutter, React Native |
+| [Code/DevOps-Cloud](#codedevops-cloud-20-skills) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
+| [Code/Testing-QA](#codetesting-qa-41-skills) | 41 | Unit/E2E testing, QA, debugging, verification |
+| [Code/Security](#codesecurity-17-skills) | 17 | AppSec, audits, threat modeling, hardening |
+| [Code/Data-AI-ML](#codedata-ai-ml-13-skills) | 13 | ML, LLMs, RAG, data engineering and analysis |
+| [Code/Languages-Frameworks](#codelanguages-frameworks-23-skills) | 23 | Language/framework patterns, refactoring, architecture, game dev |
+| [Agents-Workflows](#agents-workflows-159-skills) | 159 | Agent harnesses, orchestration, prompting, skill authoring, automation |
+| [Video](#video-57-skills) | 57 | Video editing/generation, Remotion, HyperFrames, ffmpeg, captions |
+| [Animations](#animations-41-skills) | 41 | UI/motion animation, easing, transitions, micro-interactions |
+| [Design](#design-24-skills) | 24 | Brand, graphics, illustration, typography, non-UI design |
+| [Product-Business](#product-business-40-skills) | 40 | Product, marketing, sales, finance, operations |
+| [Research-Writing](#research-writing-40-skills) | 40 | Research, writing, documentation, knowledge work |
+| [Life-Productivity](#life-productivity-3-skills) | 3 | Travel, health, shopping, scheduling, personal productivity |
 
-Plus component/icon libraries under `Components/` (Motion Brew 101, Velora 132, React Bits 424, shadcn-ui 61, coss-ui 76, Keyline Icons 20200, EasyUI 142, PinUI 46, OpenSourceUI 208, PanelUI 240, Liquid-Glass 1, Toolcraft 110, Penpot 38), each listed in its own section near the end of this file, plus brand-guideline reference material in `Inspiration/`.
+## Component libraries
 
-Cross-tags under a skill name list other categories it also fits; the folder shown is its one primary home. *Source* is where the canonical copy came from; *also found in* lists duplicate installs that were deduped away. Nested sub-skills inside a bundle are separate entries in this library and are not duplicated inside the parent folder.
+| Library | Items | What it is | Licence |
+|---|---:|---|---|
+| [Motion Brew](#components-motion-brew-101-items) | 101 | Animated React components (cards, charts, galleries) via public MCP | MIT |
+| [Velora](#components-velora-132-items) | 132 | Animated components + landing-page blocks (Colorlib) | MIT |
+| [React Bits](#components-react-bits-424-items) | 424 | Text/animation/background components — index only, licence gate | MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz) —… |
+| [shadcn-ui](#components-shadcn-ui-61-items) | 61 | shadcn/ui registry components + upstream examples | MIT |
+| [coss-ui](#components-coss-ui-76-items) | 76 | coss ui components + examples (incl. chat set) | MIT |
+| [Keyline Icons](#components-keyline-icons-20200-items) | 20,200 | 2,525 icons x 8 style variants, SVG + TSX each | MIT |
+| [EasyUI](#components-easyui-142-items) | 142 | Micro-animated React components with examples | MIT |
+| [PinUI](#components-pinui-46-items) | 46 | Physics-y components + Blocx blocks | MIT |
+| [OpenSourceUI](#components-opensourceui-208-items) | 208 | Copy-paste React components across 31 categories | MIT |
+| [PanelUI](#components-panelui-240-items) | 240 | React web + React Native components and blocks | MIT |
+| [Liquid-Glass](#components-liquid-glass-1-items) | 1 | Headless liquid-glass lens refracting the live DOM | MIT |
+| [Toolcraft](#components-toolcraft-110-items) | 110 | Toolcraft UI primitives, runtime and starter | MIT |
+| [Penpot](#components-penpot-38-items) | 38 | Penpot design-tool index (monorepo not vendored) | MPL-2.0 |
 
 ## Code/Frontend-UI (159 skills)
 
@@ -11237,7 +11291,7 @@ UI primitives/composites/controls, runtime modules and the starter app from `@pi
 | Technical / developer guide | `Components/Penpot/Platform/` | — | Architecture, developer environment, frontend/backend/common guides, data model and the Penpot file format, integration (webhooks/API access tokens) and configuration. | `Components/Penpot/Platform/README.md` |
 | User guide | `Components/Penpot/Platform/` | — | End-user docs: first steps, designing (flex/grid layouts), design systems, prototyping, dev tools, export/import, plugins/integrations, account/teams. | `Components/Penpot/Platform/README.md` |
 
-## Inspiration: brand guidelines
+## Inspiration: brand guidelines & screens
 
 Reference boards for brand-guideline work in `Inspiration/` (third-party brand work, inspiration only — do not reuse logos or assets commercially). Index: `Inspiration/README.md`. Deep extraction and reusable playbook: `Inspiration/brand-guideline-maxxing.md`.
 
