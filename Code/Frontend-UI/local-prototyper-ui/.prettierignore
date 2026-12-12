@@ -1,0 +1,3 @@
+.factory/**
+apps/docs/.source/**
+packages/cli/__tests__/fixtures/configs/config-invalid/prototyper.json

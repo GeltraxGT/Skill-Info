@@ -1,0 +1,23 @@
+name: local_component_contracts_figma
+title: Figma Component Contracts
+description: Generate Figma variable collections and component sets from contract JSON through the figma connector. Use when building or updating a Figma component from a contract definition.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-component-contracts-figma/skills/cc-figma-component/SKILL.md
+  - /opt/hatch/connectors/figma/CONNECTOR.md
+  - /opt/hatch/connectors/figma/references/canvas-editing.md
+  - skill_search for figma-use and figma-generate-library returned no such skills
+  - inventory revision 2d2e042f234ce06e29e6cf3c1898141c91331860ec258d51b4fcf8d40f7167ad
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Entry loads for Figma component or token tasks resolve prerequisites through the figma connector, with no missing-prerequisite or credential failures attributable to the entry.
+    window_days: 21
+  needs_review: false
+  rationale: 'The local-component-contracts-figma recovered note holds a real, distinct method (contract JSON to Figma variable collections and component sets, with schema and examples on disk), but its entry is the empty recovery stub and its sub-skill text names prerequisite skills (figma-use, figma-generate-library) that do not exist in this product''s catalog, plus a FIGMA_ACCESS_TOKEN env pattern the connector flow forbids. The system figma connector does expose the needed operation: its canvas-editing guide documents use_figma for scripted canvas inspection and mutation. Publishing the note at its inventory revision with an entry that maps prerequisites onto this product (figma connector auth, canvas-editing guide, get_figma_skill for Figma''s own guides) makes the method runnable here and finishes its review.'
+  review_after: 2026-11-05T08:45:52.429976+00:00
+  reviewed_at: 2026-10-15T08:45:52.429976+00:00
+  run_id: sirun_0ba21e3b45e7405f88c60c27970a8520

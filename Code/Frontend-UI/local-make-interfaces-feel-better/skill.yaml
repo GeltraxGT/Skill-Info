@@ -1,0 +1,20 @@
+name: local_make_interfaces_feel_better
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/local-make-interfaces-feel-better/skills/make-interfaces-feel-better/SKILL.md
+  - inventory revision 67f553646c138be7da9447062ae40db1662011f22cf54bb7be245466f26be817
+  measurement:
+    proxy_metric_id: learning_adoption_rate
+    success_criterion: Zero loads of the retired local_make_interfaces_feel_better name; UI-polish tasks that would have matched it resolve to interface_polish instead.
+    window_days: 21
+  rationale: Retirement half of the ui_polish_skill_overlap consolidation. The recovered make-interfaces-feel-better notes are superseded by the merged interface_polish skill, which carries their 19 principles, quick/full review modes, and review format with reconciled values. The underlying bundle stays on disk and the merged doc links its reference files. Proposed again at its inventory revision with skill_improvement.status retired.
+  review_after: 2026-11-05T08:45:52.429976+00:00
+  reviewed_at: 2026-10-15T08:45:52.429976+00:00
+  run_id: sirun_0ba21e3b45e7405f88c60c27970a8520

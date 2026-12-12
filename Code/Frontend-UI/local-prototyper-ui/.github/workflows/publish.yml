@@ -1,0 +1,122 @@
+name: Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: "Dry run (skip actual publish)"
+        type: boolean
+        default: false
+  push:
+    tags:
+      - "v*"
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish to npm
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: NPM
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          registry-url: "https://registry.npmjs.org"
+
+      - uses: oven-sh/setup-bun@v2
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Build publishable packages
+        run: >
+          pnpm turbo build
+          --filter='@prototyperco/ui'
+          --filter='@prototyperco/compose'
+          --filter='@prototyperco/bridge'
+          --filter='@prototyperco/bridge-client'
+          --filter='@prototyperco/mcp'
+          --filter='@prototyperco/machine-mode'
+          --filter='@prototyperco/cli'
+
+      - name: Typecheck
+        run: pnpm turbo typecheck
+
+      - name: Registry build
+        run: pnpm registry:build
+
+      - name: Test UI
+        run: cd packages/ui && pnpm test
+
+      - name: Test Compose
+        run: cd packages/compose && pnpm test
+
+      - name: Test Bridge
+        run: cd packages/bridge && pnpm test
+
+      - name: Test Bridge Client
+        run: cd packages/bridge-client && pnpm test
+
+      - name: Test Docs
+        run: cd apps/docs && pnpm exec vitest run
+
+      - name: Test MCP
+        run: cd packages/mcp && pnpm test
+
+      - name: Test CLI (Node subset)
+        run: >
+          cd packages/cli && pnpm exec vitest run
+          --exclude='__tests__/tui/**'
+          --exclude='__tests__/integration/**'
+
+      - name: Test CLI (Bun)
+        run: cd packages/cli && bun vitest run
+
+      - name: Coverage CLI
+        run: cd packages/cli && pnpm coverage
+
+      - name: Coverage Compose
+        run: cd packages/compose && pnpm coverage
+
+      - name: Coverage MCP
+        run: cd packages/mcp && pnpm coverage
+
+      - name: Publish packages
+        if: ${{ !inputs.dry-run }}
+        run: |
+          pnpm --filter @prototyperco/bridge-client publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/bridge publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/ui publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/compose publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/machine-mode publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/mcp publish --no-git-checks --access public --provenance
+          pnpm --filter @prototyperco/cli publish --no-git-checks --access public --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Dry run
+        if: ${{ inputs.dry-run }}
+        run: |
+          pnpm --filter @prototyperco/bridge-client publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/bridge publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/ui publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/compose publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/machine-mode publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/mcp publish --dry-run --no-git-checks
+          pnpm --filter @prototyperco/cli publish --dry-run --no-git-checks
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

@@ -1,0 +1,200 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-typecheck:
+    name: Lint & Typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck (all packages)
+        run: pnpm turbo typecheck
+
+      - name: Format check
+        run: pnpm format:check
+
+  test-node:
+    name: Test (Node)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build workspace packages
+        run: >
+          pnpm turbo build
+          --filter='@prototyperco/ui'
+          --filter='@prototyperco/compose'
+          --filter='@prototyperco/bridge'
+          --filter='@prototyperco/bridge-client'
+          --filter='@prototyperco/mcp'
+          --filter='@prototyperco/machine-mode'
+
+      - name: Registry build
+        run: pnpm registry:build
+
+      - name: Test UI
+        run: cd packages/ui && pnpm exec vitest run --test-timeout=60000
+
+      - name: Test Compose
+        run: cd packages/compose && pnpm exec vitest run --test-timeout=60000
+
+      - name: Test Bridge
+        run: cd packages/bridge && pnpm test
+
+      - name: Test Bridge Client
+        run: cd packages/bridge-client && pnpm test
+
+      - name: Test CLI (unit + transform)
+        run: >
+          cd packages/cli && pnpm exec vitest run
+          --exclude='__tests__/tui/**'
+          --exclude='__tests__/integration/**'
+          --exclude='__tests__/golden-flow.test.ts'
+          --exclude='__tests__/package-contract.test.ts'
+
+      - name: Test Docs
+        run: cd apps/docs && pnpm exec vitest run
+
+      - name: Test MCP
+        run: cd packages/mcp && pnpm exec vitest run
+
+  test-bun:
+    name: Test (Bun)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build workspace packages
+        run: >
+          pnpm turbo build
+          --filter='@prototyperco/ui'
+          --filter='@prototyperco/compose'
+          --filter='@prototyperco/bridge'
+          --filter='@prototyperco/bridge-client'
+          --filter='@prototyperco/mcp'
+          --filter='@prototyperco/machine-mode'
+
+      - name: Registry build
+        run: pnpm registry:build
+
+      - name: CLI build
+        run: cd packages/cli && pnpm build
+
+      - name: Test CLI (all tests including TUI + integration)
+        run: cd packages/cli && bun vitest run
+
+  coverage:
+    name: Coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build workspace packages
+        run: >
+          pnpm turbo build
+          --filter='@prototyperco/ui'
+          --filter='@prototyperco/compose'
+          --filter='@prototyperco/bridge'
+          --filter='@prototyperco/bridge-client'
+          --filter='@prototyperco/mcp'
+          --filter='@prototyperco/machine-mode'
+
+      - name: Registry build
+        run: pnpm registry:build
+
+      - name: CLI build
+        run: cd packages/cli && pnpm build
+
+      - name: Coverage CLI
+        run: cd packages/cli && pnpm coverage
+
+      - name: Coverage Compose
+        run: cd packages/compose && pnpm coverage
+
+      - name: Coverage MCP
+        run: cd packages/mcp && pnpm coverage
+
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: [lint-typecheck, test-node, test-bun, coverage]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build publishable packages
+        run: >
+          pnpm turbo build
+          --filter='@prototyperco/ui'
+          --filter='@prototyperco/compose'
+          --filter='@prototyperco/bridge'
+          --filter='@prototyperco/bridge-client'
+          --filter='@prototyperco/mcp'
+          --filter='@prototyperco/machine-mode'
+          --filter='@prototyperco/cli'
