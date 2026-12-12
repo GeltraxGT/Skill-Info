@@ -1,0 +1,958 @@
+{
+ "library": "coss-ui",
+ "source": "https://github.com/cosscom/ui",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+ "total": 76,
+ "total_examples": 531,
+ "categories": {
+  "Forms": 23,
+  "Navigation": 6,
+  "Overlays": 9,
+  "Data Display": 9,
+  "Feedback": 5,
+  "Layout": 4,
+  "Chat": 20
+ },
+ "shared_files": [
+  "_shared/chat-demo/chat-demo-composer.tsx",
+  "_shared/chat-demo/chat-demo-emoji.ts",
+  "_shared/chat-demo/chat-demo-message-info.tsx",
+  "_shared/chat-demo/chat-demo-message.tsx",
+  "_shared/chat-demo/chat-demo-receipts.ts",
+  "_shared/chat-demo/chat-demo-reply-focus.tsx",
+  "_shared/chat-demo/chat-demo-scenarios.tsx",
+  "_shared/chat-demo/chat-demo-state.ts",
+  "_shared/chat-demo/chat-demo.tsx",
+  "_shared/chat/hooks/use-chat-popup-dismissal.ts",
+  "_shared/chat/hooks/use-chat-scroll.ts",
+  "_shared/chat/lib/split-chat-message-preview.ts",
+  "_shared/hooks/use-composer-editor.ts",
+  "_shared/hooks/use-copy-to-clipboard.ts",
+  "_shared/hooks/use-media-query.ts",
+  "_shared/lib/composer-clipboard.ts",
+  "_shared/lib/composer-document.ts",
+  "_shared/lib/composer-editor.ts",
+  "_shared/lib/composer-query.ts",
+  "_shared/lib/utils.ts",
+  "_shared/styles/globals.css"
+ ],
+ "excluded": [],
+ "components": [
+  {
+   "slug": "autocomplete",
+   "name": "Autocomplete",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/autocomplete",
+   "description": "An input that suggests options as you type.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 16,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/autocomplete.tsx"
+  },
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/button",
+   "description": "A button or a component that looks like a button.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "examples_count": 40,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/button.tsx"
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/calendar",
+   "description": "A date picker component with range and multi-select support.",
+   "dependencies": [
+    "@daypicker/react",
+    "lucide-react"
+   ],
+   "examples_count": 34,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/calendar.tsx"
+  },
+  {
+   "slug": "checkbox",
+   "name": "Checkbox",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/checkbox",
+   "description": "A control allowing the user to toggle between checked and not checked.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/checkbox.tsx"
+  },
+  {
+   "slug": "checkbox-group",
+   "name": "Checkbox Group",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/checkbox-group",
+   "description": "Provides shared state to a series of checkboxes.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/checkbox-group.tsx"
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/combobox",
+   "description": "An input combined with a list of predefined items to select.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 20,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/combobox.tsx"
+  },
+  {
+   "slug": "composer",
+   "name": "Composer",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/composer",
+   "description": "A composer for chat and AI assistant interfaces, with a growing input, persistent actions, and optional mentions or slash commands.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 13,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/composer.tsx"
+  },
+  {
+   "slug": "field",
+   "name": "Field",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/field",
+   "description": "A component that provides labelling and validation for form controls.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 18,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/field.tsx"
+  },
+  {
+   "slug": "fieldset",
+   "name": "Fieldset",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/fieldset",
+   "description": "A native fieldset element with a legend.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/fieldset.tsx"
+  },
+  {
+   "slug": "form",
+   "name": "Form",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/form",
+   "description": "A form wrapper component that simplifies validation and submission.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/form.tsx"
+  },
+  {
+   "slug": "input",
+   "name": "Input",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/input",
+   "description": "A native input element.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 19,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/input.tsx"
+  },
+  {
+   "slug": "input-group",
+   "name": "Input Group",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/input-group",
+   "description": "A flexible component for grouping inputs with addons, buttons, and other elements.",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "examples_count": 28,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/input-group.tsx"
+  },
+  {
+   "slug": "label",
+   "name": "Label",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/label",
+   "description": "Renders an accessible label associated with controls.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/label.tsx"
+  },
+  {
+   "slug": "number-field",
+   "name": "Number Field",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/number-field",
+   "description": "A numeric input element with increment and decrement buttons, and a scrub area.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 11,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/number-field.tsx"
+  },
+  {
+   "slug": "otp-field",
+   "name": "OTP Field",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/otp-field",
+   "description": "A segmented input for one-time passwords and verification codes.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 9,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/otp-field.tsx"
+  },
+  {
+   "slug": "radio-group",
+   "name": "Radio Group",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/radio-group",
+   "description": "A set of checkable buttons where no more than one of the buttons can be checked at a time.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 10,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/radio-group.tsx"
+  },
+  {
+   "slug": "segmented-control",
+   "name": "Segmented Control",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/segmented-control",
+   "description": "A visual pattern for presenting related choices, navigation destinations, filters, or content views.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 3,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/segmented-control.tsx"
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/select",
+   "description": "A common form component for choosing a predefined value in a dropdown menu.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "examples_count": 24,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/select.tsx"
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/slider",
+   "description": "An input where the user selects a value from within a given range.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 23,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/slider.tsx"
+  },
+  {
+   "slug": "switch",
+   "name": "Switch",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/switch",
+   "description": "A control that indicates whether a setting is on or off.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 9,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/switch.tsx"
+  },
+  {
+   "slug": "textarea",
+   "name": "Textarea",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/textarea",
+   "description": "A native textarea element.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 15,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/textarea.tsx"
+  },
+  {
+   "slug": "toggle",
+   "name": "Toggle",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/toggle",
+   "description": "A two-state button that can be toggled on or off.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "examples_count": 8,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toggle.tsx"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "Toggle Group",
+   "category": "Forms",
+   "path": "Components/coss-ui/Forms/toggle-group",
+   "description": "Provides a shared state to a series of toggle buttons.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "examples_count": 9,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toggle-group.tsx"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/breadcrumb",
+   "description": "Displays the path to the current resource using a hierarchy of links.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 7,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/breadcrumb.tsx"
+  },
+  {
+   "slug": "command",
+   "name": "Command",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/command",
+   "description": "A command palette component built with Dialog and Autocomplete for searching and executing commands.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/command.tsx"
+  },
+  {
+   "slug": "pagination",
+   "name": "Pagination",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/pagination",
+   "description": "A pagination with page navigation, next and previous links.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 3,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/pagination.tsx"
+  },
+  {
+   "slug": "sidebar",
+   "name": "Sidebar",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/sidebar",
+   "description": "A composable, collapsible app sidebar with provider, header, content groups, menus and a mobile sheet variant.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority",
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/sidebar.tsx"
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/tabs",
+   "description": "A component for toggling between related panels on the same page.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 15,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/tabs.tsx"
+  },
+  {
+   "slug": "toolbar",
+   "name": "Toolbar",
+   "category": "Navigation",
+   "path": "Components/coss-ui/Navigation/toolbar",
+   "description": "A container for grouping a set of buttons and controls.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toolbar.tsx"
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "Alert Dialog",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/alert-dialog",
+   "description": "A dialog that requires user response to proceed.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/alert-dialog.tsx"
+  },
+  {
+   "slug": "context-menu",
+   "name": "Context Menu",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/context-menu",
+   "description": "A menu that appears at the pointer on right click or long press.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 8,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/context-menu.tsx"
+  },
+  {
+   "slug": "dialog",
+   "name": "Dialog",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/dialog",
+   "description": "A popup that opens on top of the entire page.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/dialog.tsx"
+  },
+  {
+   "slug": "drawer",
+   "name": "Drawer",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/drawer",
+   "description": "A panel that slides in from the edge of the screen with swipe gestures, snap points, and nested drawer support.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 15,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/drawer.tsx"
+  },
+  {
+   "slug": "menu",
+   "name": "Menu",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/menu",
+   "description": "A list of actions in a dropdown, enhanced with keyboard navigation.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 9,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/menu.tsx"
+  },
+  {
+   "slug": "popover",
+   "name": "Popover",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/popover",
+   "description": "An accessible popup anchored to a button.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/popover.tsx"
+  },
+  {
+   "slug": "preview-card",
+   "name": "Preview Card",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/preview-card",
+   "description": "A popup that appears when a link is hovered, showing a preview for sighted users.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/preview-card.tsx"
+  },
+  {
+   "slug": "sheet",
+   "name": "Sheet",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/sheet",
+   "description": "A flyout that opens from the side of the screen, based on the dialog component.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 3,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/sheet.tsx"
+  },
+  {
+   "slug": "tooltip",
+   "name": "Tooltip",
+   "category": "Overlays",
+   "path": "Components/coss-ui/Overlays/tooltip",
+   "description": "A popup that appears when an element is hovered or focused, showing a hint for sighted users.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/tooltip.tsx"
+  },
+  {
+   "slug": "avatar",
+   "name": "Avatar",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/avatar",
+   "description": "An image element with a fallback for representing the user.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 21,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/avatar.tsx"
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/badge",
+   "description": "A badge or a component that looks like a badge.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "examples_count": 20,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/badge.tsx"
+  },
+  {
+   "slug": "card",
+   "name": "Card",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/card",
+   "description": "A content container for grouping related information.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 11,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/card.tsx"
+  },
+  {
+   "slug": "empty",
+   "name": "Empty",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/empty",
+   "description": "A container for displaying empty state information.",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/empty.tsx"
+  },
+  {
+   "slug": "frame",
+   "name": "Frame",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/frame",
+   "description": "A framed container for grouping related information.",
+   "dependencies": [],
+   "examples_count": 4,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/frame.tsx"
+  },
+  {
+   "slug": "group",
+   "name": "Group",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/group",
+   "description": "A component for visually grouping a series of controls.",
+   "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+   ],
+   "examples_count": 22,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/group.tsx"
+  },
+  {
+   "slug": "kbd",
+   "name": "Kbd",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/kbd",
+   "description": "A component for displaying keyboard keys and shortcuts.",
+   "dependencies": [],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/kbd.tsx"
+  },
+  {
+   "slug": "meter",
+   "name": "Meter",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/meter",
+   "description": "A graphical display of a numeric value within a range.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/meter.tsx"
+  },
+  {
+   "slug": "table",
+   "name": "Table",
+   "category": "Data Display",
+   "path": "Components/coss-ui/Data Display/table",
+   "description": "A simple table component for displaying tabular data.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 8,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/table.tsx"
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "Feedback",
+   "path": "Components/coss-ui/Feedback/alert",
+   "description": "A callout for displaying important information.",
+   "dependencies": [
+    "class-variance-authority"
+   ],
+   "examples_count": 7,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/alert.tsx"
+  },
+  {
+   "slug": "progress",
+   "name": "Progress",
+   "category": "Feedback",
+   "path": "Components/coss-ui/Feedback/progress",
+   "description": "Displays the status of a task that takes a long time.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 3,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/progress.tsx"
+  },
+  {
+   "slug": "skeleton",
+   "name": "Skeleton",
+   "category": "Feedback",
+   "path": "Components/coss-ui/Feedback/skeleton",
+   "description": "A loading state skeleton for your components.",
+   "dependencies": [],
+   "examples_count": 2,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/skeleton.tsx"
+  },
+  {
+   "slug": "spinner",
+   "name": "Spinner",
+   "category": "Feedback",
+   "path": "Components/coss-ui/Feedback/spinner",
+   "description": "An indicator that can be used to show a loading state.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/spinner.tsx"
+  },
+  {
+   "slug": "toast",
+   "name": "Toast",
+   "category": "Feedback",
+   "path": "Components/coss-ui/Feedback/toast",
+   "description": "A temporary notification that appears on screen to inform users.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 13,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/toast.tsx"
+  },
+  {
+   "slug": "accordion",
+   "name": "Accordion",
+   "category": "Layout",
+   "path": "Components/coss-ui/Layout/accordion",
+   "description": "A set of collapsible panels with headings and content.",
+   "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/accordion.tsx"
+  },
+  {
+   "slug": "collapsible",
+   "name": "Collapsible",
+   "category": "Layout",
+   "path": "Components/coss-ui/Layout/collapsible",
+   "description": "A collapsible panel controlled by a button trigger.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/collapsible.tsx"
+  },
+  {
+   "slug": "scroll-area",
+   "name": "Scroll Area",
+   "category": "Layout",
+   "path": "Components/coss-ui/Layout/scroll-area",
+   "description": "A native scroll container with custom scrollbars.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/scroll-area.tsx"
+  },
+  {
+   "slug": "separator",
+   "name": "Separator",
+   "category": "Layout",
+   "path": "Components/coss-ui/Layout/separator",
+   "description": "A separator element accessible to screen readers.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/components/separator.tsx"
+  },
+  {
+   "slug": "chat-bubble",
+   "name": "Chat Bubble",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-bubble",
+   "description": "Chat Bubble \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-bubble.tsx"
+  },
+  {
+   "slug": "chat-collapsible-message",
+   "name": "Chat Collapsible Message",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-collapsible-message",
+   "description": "Chat Collapsible Message \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-collapsible-message.tsx"
+  },
+  {
+   "slug": "chat-conversation",
+   "name": "Chat Conversation",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-conversation",
+   "description": "Chat Conversation \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-conversation.tsx"
+  },
+  {
+   "slug": "chat-date-pill",
+   "name": "Chat Date Pill",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-date-pill",
+   "description": "Chat Date Pill \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-date-pill.tsx"
+  },
+  {
+   "slug": "chat-delivery-indicator",
+   "name": "Chat Delivery Indicator",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-delivery-indicator",
+   "description": "Chat Delivery Indicator \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-delivery-indicator.tsx"
+  },
+  {
+   "slug": "chat-jump-to-latest-button",
+   "name": "Chat Jump To Latest Button",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-jump-to-latest-button",
+   "description": "Chat Jump To Latest Button \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-jump-to-latest-button.tsx"
+  },
+  {
+   "slug": "chat-members",
+   "name": "Chat Members",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-members",
+   "description": "Chat Members \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-members.tsx"
+  },
+  {
+   "slug": "chat-message",
+   "name": "Chat Message",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message",
+   "description": "Chat Message \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message.tsx"
+  },
+  {
+   "slug": "chat-message-actions",
+   "name": "Chat Message Actions",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message-actions",
+   "description": "Chat Message Actions \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-actions.tsx"
+  },
+  {
+   "slug": "chat-message-bubble",
+   "name": "Chat Message Bubble",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message-bubble",
+   "description": "Chat Message Bubble \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "motion"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-bubble.tsx"
+  },
+  {
+   "slug": "chat-message-info",
+   "name": "Chat Message Info",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message-info",
+   "description": "Chat Message Info \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-info.tsx"
+  },
+  {
+   "slug": "chat-message-layout",
+   "name": "Chat Message Layout",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message-layout",
+   "description": "Chat Message Layout \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "@base-ui/react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-layout.tsx"
+  },
+  {
+   "slug": "chat-message-text",
+   "name": "Chat Message Text",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-message-text",
+   "description": "Chat Message Text \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-message-text.tsx"
+  },
+  {
+   "slug": "chat-reaction-chip",
+   "name": "Chat Reaction Chip",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-reaction-chip",
+   "description": "Chat Reaction Chip \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "motion"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reaction-chip.tsx"
+  },
+  {
+   "slug": "chat-reaction-picker",
+   "name": "Chat Reaction Picker",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-reaction-picker",
+   "description": "Chat Reaction Picker \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reaction-picker.tsx"
+  },
+  {
+   "slug": "chat-reply-preview",
+   "name": "Chat Reply Preview",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-reply-preview",
+   "description": "Chat Reply Preview \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reply-preview.tsx"
+  },
+  {
+   "slug": "chat-reply-reference",
+   "name": "Chat Reply Reference",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-reply-reference",
+   "description": "Chat Reply Reference \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-reply-reference.tsx"
+  },
+  {
+   "slug": "chat-states",
+   "name": "Chat States",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-states",
+   "description": "Chat States \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-states.tsx"
+  },
+  {
+   "slug": "chat-typing-indicator",
+   "name": "Chat Typing Indicator",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-typing-indicator",
+   "description": "Chat Typing Indicator \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [
+    "motion"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-typing-indicator.tsx"
+  },
+  {
+   "slug": "chat-unread-divider",
+   "name": "Chat Unread Divider",
+   "category": "Chat",
+   "path": "Components/coss-ui/Chat/chat-unread-divider",
+   "description": "Chat Unread Divider \u2014 part of the coss ui chat component set; see `_shared/chat-demo/` for a full assembled conversation.",
+   "dependencies": [],
+   "examples_count": 0,
+   "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/packages/ui/src/chat/chat-unread-divider.tsx"
+  }
+ ]
+}

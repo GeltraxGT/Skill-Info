@@ -1,0 +1,902 @@
+{
+ "library": "shadcn-ui",
+ "source": "https://github.com/shadcn-ui/ui",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+ "total": 61,
+ "total_examples": 237,
+ "categories": {
+  "Forms": 19,
+  "Navigation": 7,
+  "Overlays": 9,
+  "Data Display": 10,
+  "Feedback": 5,
+  "Layout": 6,
+  "Messaging": 5
+ },
+ "shared_files": [
+  "_shared/hooks/use-mobile.ts",
+  "_shared/lib/utils.ts"
+ ],
+ "excluded": [
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/mode-toggle.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-blockquote.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-demo.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-h1.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-h2.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-h3.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-h4.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-inline-code.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-large.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-lead.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-list.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-muted.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-p.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-small.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  },
+  {
+   "path": "apps/v4/registry/new-york-v4/examples/typography-table.tsx",
+   "reason": "docs-only example, no registry:ui component"
+  }
+ ],
+ "components": [
+  {
+   "slug": "button",
+   "name": "Button",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/button",
+   "description": "Displays a button or a component that looks like a button.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 13,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/button.tsx"
+  },
+  {
+   "slug": "button-group",
+   "name": "Button Group",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/button-group",
+   "description": "A container that groups related buttons together with consistent styling.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 11,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/button-group.tsx"
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/calendar",
+   "description": "A calendar component that allows users to select a date or a range of dates.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "react-day-picker"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/calendar.tsx"
+  },
+  {
+   "slug": "checkbox",
+   "name": "Checkbox",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/checkbox",
+   "description": "A control that allows the user to toggle between checked and not checked.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 3,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/checkbox.tsx"
+  },
+  {
+   "slug": "combobox",
+   "name": "Combobox",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/combobox",
+   "description": "Autocomplete input with a list of suggestions.",
+   "dependencies": [
+    "@base-ui/react",
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/combobox.tsx"
+  },
+  {
+   "slug": "field",
+   "name": "Field",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/field",
+   "description": "Combine labels, controls, and help text to compose accessible form fields and grouped inputs.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn"
+   ],
+   "examples_count": 12,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/field.tsx"
+  },
+  {
+   "slug": "form",
+   "name": "Form",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/form",
+   "description": "Form scaffolding built on react-hook-form: Form, FormField, FormItem, FormLabel, FormControl, FormDescription and FormMessage wiring validation state and accessibility attributes together.",
+   "dependencies": [
+    "cn",
+    "radix-ui",
+    "react-hook-form"
+   ],
+   "examples_count": 30,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/form.tsx"
+  },
+  {
+   "slug": "input",
+   "name": "Input",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/input",
+   "description": "A text input component for forms and user data entry with built-in styling and accessibility features.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input.tsx"
+  },
+  {
+   "slug": "input-group",
+   "name": "Input Group",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/input-group",
+   "description": "Add addons, buttons, and helper content to inputs.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn"
+   ],
+   "examples_count": 11,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input-group.tsx"
+  },
+  {
+   "slug": "input-otp",
+   "name": "Input OTP",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/input-otp",
+   "description": "Accessible one-time password component with copy-paste functionality.",
+   "dependencies": [
+    "cn",
+    "input-otp",
+    "lucide-react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/input-otp.tsx"
+  },
+  {
+   "slug": "label",
+   "name": "Label",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/label",
+   "description": "Renders an accessible label associated with controls.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/label.tsx"
+  },
+  {
+   "slug": "native-select",
+   "name": "Native Select",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/native-select",
+   "description": "A styled native HTML select element with consistent design system integration.",
+   "dependencies": [
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/native-select.tsx"
+  },
+  {
+   "slug": "radio-group",
+   "name": "Radio Group",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/radio-group",
+   "description": "A set of checkable buttons\u2014known as radio buttons\u2014where no more than one of the buttons can be checked at a time.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/radio-group.tsx"
+  },
+  {
+   "slug": "select",
+   "name": "Select",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/select",
+   "description": "Displays a list of options for the user to pick from\u2014triggered by a button.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/select.tsx"
+  },
+  {
+   "slug": "slider",
+   "name": "Slider",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/slider",
+   "description": "An input where the user selects a value from within a given range.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/slider.tsx"
+  },
+  {
+   "slug": "switch",
+   "name": "Switch",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/switch",
+   "description": "A control that allows the user to toggle between checked and not checked.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/switch.tsx"
+  },
+  {
+   "slug": "textarea",
+   "name": "Textarea",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/textarea",
+   "description": "Displays a form textarea or a component that looks like a textarea.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/textarea.tsx"
+  },
+  {
+   "slug": "toggle",
+   "name": "Toggle",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/toggle",
+   "description": "A two-state button that can be either on or off.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/toggle.tsx"
+  },
+  {
+   "slug": "toggle-group",
+   "name": "Toggle Group",
+   "category": "Forms",
+   "path": "Components/shadcn-ui/Forms/toggle-group",
+   "description": "A set of two-state buttons that can be toggled on or off.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 7,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/toggle-group.tsx"
+  },
+  {
+   "slug": "breadcrumb",
+   "name": "Breadcrumb",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/breadcrumb",
+   "description": "Displays the path to the current resource using a hierarchy of links.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/breadcrumb.tsx"
+  },
+  {
+   "slug": "command",
+   "name": "Command",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/command",
+   "description": "Command menu for search and quick actions.",
+   "dependencies": [
+    "cmdk",
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/command.tsx"
+  },
+  {
+   "slug": "menubar",
+   "name": "Menubar",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/menubar",
+   "description": "A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/menubar.tsx"
+  },
+  {
+   "slug": "navigation-menu",
+   "name": "Navigation Menu",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/navigation-menu",
+   "description": "A collection of links for navigating websites.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/navigation-menu.tsx"
+  },
+  {
+   "slug": "pagination",
+   "name": "Pagination",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/pagination",
+   "description": "Pagination with page navigation, next and previous links.",
+   "dependencies": [
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/pagination.tsx"
+  },
+  {
+   "slug": "sidebar",
+   "name": "Sidebar",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/sidebar",
+   "description": "A composable, themeable and customizable sidebar component.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 13,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sidebar.tsx"
+  },
+  {
+   "slug": "tabs",
+   "name": "Tabs",
+   "category": "Navigation",
+   "path": "Components/shadcn-ui/Navigation/tabs",
+   "description": "A set of layered sections of content\u2014known as tab panels\u2014that are displayed one at a time.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/tabs.tsx"
+  },
+  {
+   "slug": "alert-dialog",
+   "name": "Alert Dialog",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/alert-dialog",
+   "description": "A modal dialog that interrupts the user with important content and expects a response.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/alert-dialog.tsx"
+  },
+  {
+   "slug": "context-menu",
+   "name": "Context Menu",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/context-menu",
+   "description": "Displays a menu of actions triggered by a right click.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/context-menu.tsx"
+  },
+  {
+   "slug": "dialog",
+   "name": "Dialog",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/dialog",
+   "description": "A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dialog.tsx"
+  },
+  {
+   "slug": "drawer",
+   "name": "Drawer",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/drawer",
+   "description": "A drawer component for React.",
+   "dependencies": [
+    "cn",
+    "vaul"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/drawer.tsx"
+  },
+  {
+   "slug": "dropdown-menu",
+   "name": "Dropdown Menu",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/dropdown-menu",
+   "description": "Displays a menu to the user \u2014 such as a set of actions or functions \u2014 triggered by a button.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx"
+  },
+  {
+   "slug": "hover-card",
+   "name": "Hover Card",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/hover-card",
+   "description": "For sighted users to preview content available behind a link.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/hover-card.tsx"
+  },
+  {
+   "slug": "popover",
+   "name": "Popover",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/popover",
+   "description": "Displays rich content in a portal, triggered by a button.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/popover.tsx"
+  },
+  {
+   "slug": "sheet",
+   "name": "Sheet",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/sheet",
+   "description": "Extends the Dialog component to display content that complements the main content of the screen.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sheet.tsx"
+  },
+  {
+   "slug": "tooltip",
+   "name": "Tooltip",
+   "category": "Overlays",
+   "path": "Components/shadcn-ui/Overlays/tooltip",
+   "description": "A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/tooltip.tsx"
+  },
+  {
+   "slug": "aspect-ratio",
+   "name": "Aspect Ratio",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/aspect-ratio",
+   "description": "Displays content within a desired ratio.",
+   "dependencies": [
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/aspect-ratio.tsx"
+  },
+  {
+   "slug": "avatar",
+   "name": "Avatar",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/avatar",
+   "description": "An image element with a fallback for representing the user.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/avatar.tsx"
+  },
+  {
+   "slug": "badge",
+   "name": "Badge",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/badge",
+   "description": "Displays a badge or a component that looks like a badge.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/badge.tsx"
+  },
+  {
+   "slug": "card",
+   "name": "Card",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/card",
+   "description": "Displays a card with header, content, and footer.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/card.tsx"
+  },
+  {
+   "slug": "carousel",
+   "name": "Carousel",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/carousel",
+   "description": "A carousel with motion and swipe built using Embla.",
+   "dependencies": [
+    "cn",
+    "embla-carousel-react",
+    "lucide-react"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/carousel.tsx"
+  },
+  {
+   "slug": "chart",
+   "name": "Chart",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/chart",
+   "description": "Beautiful charts. Built using Recharts. Copy and paste into your apps.",
+   "dependencies": [
+    "cn",
+    "recharts"
+   ],
+   "examples_count": 6,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/chart.tsx"
+  },
+  {
+   "slug": "empty",
+   "name": "Empty",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/empty",
+   "description": "Use the Empty component to display an empty state.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn"
+   ],
+   "examples_count": 7,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/empty.tsx"
+  },
+  {
+   "slug": "item",
+   "name": "Item",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/item",
+   "description": "A versatile component for displaying content with media, title, description, and actions.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 10,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/item.tsx"
+  },
+  {
+   "slug": "kbd",
+   "name": "Kbd",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/kbd",
+   "description": "Used to display textual user input from keyboard.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 5,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/kbd.tsx"
+  },
+  {
+   "slug": "table",
+   "name": "Table",
+   "category": "Data Display",
+   "path": "Components/shadcn-ui/Data Display/table",
+   "description": "A responsive table component.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/table.tsx"
+  },
+  {
+   "slug": "alert",
+   "name": "Alert",
+   "category": "Feedback",
+   "path": "Components/shadcn-ui/Feedback/alert",
+   "description": "Displays a callout for user attention.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/alert.tsx"
+  },
+  {
+   "slug": "progress",
+   "name": "Progress",
+   "category": "Feedback",
+   "path": "Components/shadcn-ui/Feedback/progress",
+   "description": "Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/progress.tsx"
+  },
+  {
+   "slug": "skeleton",
+   "name": "Skeleton",
+   "category": "Feedback",
+   "path": "Components/shadcn-ui/Feedback/skeleton",
+   "description": "Use to show a placeholder while content is loading.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/skeleton.tsx"
+  },
+  {
+   "slug": "sonner",
+   "name": "Sonner",
+   "category": "Feedback",
+   "path": "Components/shadcn-ui/Feedback/sonner",
+   "description": "An opinionated toast component for React.",
+   "dependencies": [
+    "lucide-react",
+    "next-themes",
+    "sonner"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/sonner.tsx"
+  },
+  {
+   "slug": "spinner",
+   "name": "Spinner",
+   "category": "Feedback",
+   "path": "Components/shadcn-ui/Feedback/spinner",
+   "description": "An indicator that can be used to show a loading state.",
+   "dependencies": [
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 10,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/spinner.tsx"
+  },
+  {
+   "slug": "accordion",
+   "name": "Accordion",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/accordion",
+   "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/accordion.tsx"
+  },
+  {
+   "slug": "collapsible",
+   "name": "Collapsible",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/collapsible",
+   "description": "An interactive component which expands/collapses a panel.",
+   "dependencies": [
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/collapsible.tsx"
+  },
+  {
+   "slug": "direction",
+   "name": "Direction",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/direction",
+   "description": "A provider component that sets the text direction for your application.",
+   "dependencies": [
+    "radix-ui"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/direction.tsx"
+  },
+  {
+   "slug": "resizable",
+   "name": "Resizable",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/resizable",
+   "description": "Accessible resizable panel groups and layouts with keyboard support.",
+   "dependencies": [
+    "cn",
+    "lucide-react",
+    "react-resizable-panels"
+   ],
+   "examples_count": 4,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/resizable.tsx"
+  },
+  {
+   "slug": "scroll-area",
+   "name": "Scroll Area",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/scroll-area",
+   "description": "Augments native scroll functionality for custom, cross-browser styling.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 2,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/scroll-area.tsx"
+  },
+  {
+   "slug": "separator",
+   "name": "Separator",
+   "category": "Layout",
+   "path": "Components/shadcn-ui/Layout/separator",
+   "description": "Visually or semantically separates content.",
+   "dependencies": [
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 1,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/separator.tsx"
+  },
+  {
+   "slug": "attachment",
+   "name": "Attachment",
+   "category": "Messaging",
+   "path": "Components/shadcn-ui/Messaging/attachment",
+   "description": "Displays a file or image attachment with media, metadata, upload state, and actions.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/attachment.tsx"
+  },
+  {
+   "slug": "bubble",
+   "name": "Bubble",
+   "category": "Messaging",
+   "path": "Components/shadcn-ui/Messaging/bubble",
+   "description": "Displays conversational content in a message bubble. Supports variants, alignment, grouping, reactions, and collapsible content.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/bubble.tsx"
+  },
+  {
+   "slug": "marker",
+   "name": "Marker",
+   "category": "Messaging",
+   "path": "Components/shadcn-ui/Messaging/marker",
+   "description": "Displays an inline status, system note, bordered row, or labeled separator in a conversation.",
+   "dependencies": [
+    "class-variance-authority",
+    "cn",
+    "radix-ui"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/marker.tsx"
+  },
+  {
+   "slug": "message",
+   "name": "Message",
+   "category": "Messaging",
+   "path": "Components/shadcn-ui/Messaging/message",
+   "description": "Displays a message in a conversation, with optional avatar, header, footer, and alignment.",
+   "dependencies": [
+    "cn"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/message.tsx"
+  },
+  {
+   "slug": "message-scroller",
+   "name": "Message Scroller",
+   "category": "Messaging",
+   "path": "Components/shadcn-ui/Messaging/message-scroller",
+   "description": "A chat scroll container that anchors turns, opens saved transcripts, follows streamed responses, loads history without jumping, and jumps to any message.",
+   "dependencies": [
+    "@shadcn/react",
+    "cn",
+    "lucide-react"
+   ],
+   "examples_count": 0,
+   "source": "https://github.com/shadcn-ui/ui/blob/c666d3cf934de461faf5ebfb24717cf06ab3bbd5/apps/v4/registry/new-york-v4/ui/message-scroller.tsx"
+  }
+ ]
+}

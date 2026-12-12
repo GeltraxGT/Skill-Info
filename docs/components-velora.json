@@ -1,0 +1,1394 @@
+{
+ "library": "Velora",
+ "source": "https://velora.colorlib.com",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "total": 132,
+ "counts": {
+  "components": 101,
+  "blocks": 31
+ },
+ "categories": {
+  "3D": 2,
+  "Backgrounds": 16,
+  "Blocks/CTA Sections": 3,
+  "Blocks/FAQ Sections": 2,
+  "Blocks/Feature Sections": 5,
+  "Blocks/Footers": 3,
+  "Blocks/Hero Sections": 6,
+  "Blocks/Login & Sign-up": 2,
+  "Blocks/Logo Clouds": 2,
+  "Blocks/Navbars": 2,
+  "Blocks/Pricing Sections": 3,
+  "Blocks/Testimonial Sections": 3,
+  "Buttons": 8,
+  "Cards & Layout": 21,
+  "Carousels": 3,
+  "Cursor & Pointer": 4,
+  "Data & Maps": 3,
+  "Effects": 4,
+  "Forms": 3,
+  "Loaders": 2,
+  "Mockups": 4,
+  "Navigation": 6,
+  "Overlays": 1,
+  "Scroll": 9,
+  "Social Proof": 3,
+  "Text": 12
+ },
+ "examples": {
+  "upstream": 101,
+  "composed": 31
+ },
+ "failed": [],
+ "excluded": [],
+ "components": [
+  {
+   "slug": "aurora-background",
+   "name": "Aurora Background",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/aurora-background",
+   "description": "Velora's signature drifting aurora gradient backdrop.",
+   "dependencies": []
+  },
+  {
+   "slug": "background-beams",
+   "name": "Background Beams",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/background-beams",
+   "description": "Light beams flowing along curved paths behind content.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "background-boxes",
+   "name": "Background Boxes",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/background-boxes",
+   "description": "An isometric grid whose cells light up in brand tints under the pointer.",
+   "dependencies": []
+  },
+  {
+   "slug": "dotted-glow-background",
+   "name": "Dotted Glow Background",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/dotted-glow-background",
+   "description": "Canvas dot grid where drifting glows brighten dots and tint them toward the brand.",
+   "dependencies": []
+  },
+  {
+   "slug": "flickering-grid",
+   "name": "Flickering Grid",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/flickering-grid",
+   "description": "Grid of squares fading in and out on staggered timers.",
+   "dependencies": []
+  },
+  {
+   "slug": "grid-pattern",
+   "name": "Grid & Dot Pattern",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/grid-pattern",
+   "description": "SVG grid and dot backdrops with maskable depth.",
+   "dependencies": []
+  },
+  {
+   "slug": "lamp",
+   "name": "Lamp",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/lamp",
+   "description": "A glowing lamp-line header that expands into view.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "light-rays",
+   "name": "Light Rays",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/light-rays",
+   "description": "God rays fanning down from the top of a section.",
+   "dependencies": []
+  },
+  {
+   "slug": "meteors",
+   "name": "Meteors",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/meteors",
+   "description": "Falling meteor streaks for dark hero and CTA sections.",
+   "dependencies": []
+  },
+  {
+   "slug": "noise-background",
+   "name": "Noise Background",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/noise-background",
+   "description": "Drifting brand-gradient blobs under a static film-grain overlay; wraps its content.",
+   "dependencies": []
+  },
+  {
+   "slug": "particles",
+   "name": "Particles",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/particles",
+   "description": "Drifting, twinkling particle field on a lightweight canvas.",
+   "dependencies": []
+  },
+  {
+   "slug": "retro-grid",
+   "name": "Retro Grid",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/retro-grid",
+   "description": "Perspective grid scrolling forever toward the horizon.",
+   "dependencies": []
+  },
+  {
+   "slug": "ripple",
+   "name": "Ripple",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/ripple",
+   "description": "Concentric rings pulsing outward — calm 'listening' backdrop.",
+   "dependencies": []
+  },
+  {
+   "slug": "shooting-stars",
+   "name": "Shooting Stars",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/shooting-stars",
+   "description": "A twinkling star field with brand-tinted streaks shooting across at random.",
+   "dependencies": []
+  },
+  {
+   "slug": "vortex",
+   "name": "Vortex",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/vortex",
+   "description": "Brand-tinted particles spiralling into the centre, leaving soft fading trails.",
+   "dependencies": []
+  },
+  {
+   "slug": "wavy-background",
+   "name": "Wavy Background",
+   "category": "Backgrounds",
+   "type": "component",
+   "path": "Components/Velora/Backgrounds/wavy-background",
+   "description": "Blurred, translucent ribbons of brand colour flowing sideways on a canvas.",
+   "dependencies": []
+  },
+  {
+   "slug": "animated-gradient-text",
+   "name": "Animated Gradient Text",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/animated-gradient-text",
+   "description": "Brand gradient sweeping continuously through text.",
+   "dependencies": []
+  },
+  {
+   "slug": "flip-words",
+   "name": "Flip Words",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/flip-words",
+   "description": "Cycles words with a springy blur-flip transition.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "hyper-text",
+   "name": "Hyper Text",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/hyper-text",
+   "description": "Scrambles through letters and resolves into the real text.",
+   "dependencies": []
+  },
+  {
+   "slug": "morphing-text",
+   "name": "Morphing Text",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/morphing-text",
+   "description": "Blurs one phrase out as the next resolves in.",
+   "dependencies": []
+  },
+  {
+   "slug": "number-ticker",
+   "name": "Number Ticker",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/number-ticker",
+   "description": "Springs a number up when it enters the viewport.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "sparkles-text",
+   "name": "Sparkles Text",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/sparkles-text",
+   "description": "Twinkling stars orbiting your headline.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "text-highlighter",
+   "name": "Text Highlighter",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/text-highlighter",
+   "description": "Marker-pen sweep that draws in when the phrase scrolls into view.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "text-hover-effect",
+   "name": "Text Hover Effect",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/text-hover-effect",
+   "description": "Giant outlined word that draws in, then glows in brand colours under the pointer.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "text-reveal",
+   "name": "Text Reveal",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/text-reveal",
+   "description": "Word-by-word blur reveal on scroll.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "text-shimmer",
+   "name": "Text Shimmer",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/text-shimmer",
+   "description": "A soft light sweep — great for AI loading states.",
+   "dependencies": []
+  },
+  {
+   "slug": "typewriter",
+   "name": "Typewriter",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/typewriter",
+   "description": "Types, holds and deletes through a list of words.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "word-rotate",
+   "name": "Word Rotate",
+   "category": "Text",
+   "type": "component",
+   "path": "Components/Velora/Text/word-rotate",
+   "description": "Swaps a single word on a quiet vertical roll.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "confetti",
+   "name": "Confetti",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/confetti",
+   "description": "Dependency-free confetti burst, fired from anywhere.",
+   "dependencies": []
+  },
+  {
+   "slug": "magnetic-button",
+   "name": "Magnetic Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/magnetic-button",
+   "description": "Leans toward the cursor and springs back on leave.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "moving-border",
+   "name": "Moving Border",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/moving-border",
+   "description": "A light laps the button's border via offset-path.",
+   "dependencies": []
+  },
+  {
+   "slug": "rainbow-button",
+   "name": "Rainbow Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/rainbow-button",
+   "description": "CTA cycling the brand ramp, with a matching glow beneath.",
+   "dependencies": []
+  },
+  {
+   "slug": "ripple-button",
+   "name": "Ripple Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/ripple-button",
+   "description": "Expands a ripple from the exact point you pressed.",
+   "dependencies": []
+  },
+  {
+   "slug": "shimmer-button",
+   "name": "Shimmer Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/shimmer-button",
+   "description": "CTA button with a continuous light sweep.",
+   "dependencies": []
+  },
+  {
+   "slug": "stateful-button",
+   "name": "Stateful Button",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/stateful-button",
+   "description": "Button that morphs through loading, success and error states while a Promise settles.",
+   "dependencies": []
+  },
+  {
+   "slug": "theme-toggler",
+   "name": "Theme Toggler",
+   "category": "Buttons",
+   "type": "component",
+   "path": "Components/Velora/Buttons/theme-toggler",
+   "description": "Wipes the new theme in as a circle using View Transitions.",
+   "dependencies": []
+  },
+  {
+   "slug": "animated-list",
+   "name": "Animated List",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/animated-list",
+   "description": "Looping feed that springs each item in, newest on top.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "animated-tooltip",
+   "name": "Animated Tooltip",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/animated-tooltip",
+   "description": "Avatar row with springy name tooltips on hover.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "avatar-circles",
+   "name": "Avatar Circles",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/avatar-circles",
+   "description": "Stacked initials avatars with a +N badge — zero images.",
+   "dependencies": []
+  },
+  {
+   "slug": "bento-grid",
+   "name": "Bento Grid",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/bento-grid",
+   "description": "Feature bento with hover-reveal CTAs and rich backgrounds.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "card-hover-effect",
+   "name": "Card Hover Effect",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/card-hover-effect",
+   "description": "Link-card grid with a highlight that glides to whichever card you hover or focus.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "card-stack",
+   "name": "Card Stack",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/card-stack",
+   "description": "Deck that shuffles the top card to the back on a timer.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "compare-slider",
+   "name": "Compare Slider",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/compare-slider",
+   "description": "Before/after wipe with a keyboard-accessible divider.",
+   "dependencies": []
+  },
+  {
+   "slug": "direction-aware-hover",
+   "name": "Direction Aware Hover",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/direction-aware-hover",
+   "description": "Overlay enters from the edge the cursor actually crossed.",
+   "dependencies": []
+  },
+  {
+   "slug": "dock",
+   "name": "Dock",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/dock",
+   "description": "macOS-style dock with cursor magnification.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "draggable-card",
+   "name": "Draggable Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/draggable-card",
+   "description": "Scattered photo cards you can fling around with inertia, tilt and bounds.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "evervault-card",
+   "name": "Evervault Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/evervault-card",
+   "description": "Card that reveals shuffling brand-tinted characters through a mask following the pointer.",
+   "dependencies": []
+  },
+  {
+   "slug": "expandable-card",
+   "name": "Expandable Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/expandable-card",
+   "description": "Expands into a centred panel with shared-layout transitions.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "file-tree",
+   "name": "File Tree",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/file-tree",
+   "description": "Collapsible tree for documenting project structure.",
+   "dependencies": []
+  },
+  {
+   "slug": "focus-cards",
+   "name": "Focus Cards",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/focus-cards",
+   "description": "Image grid where the hovered card stays sharp while the others blur and step back.",
+   "dependencies": []
+  },
+  {
+   "slug": "glare-card",
+   "name": "Glare Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/glare-card",
+   "description": "Sheet of light tracking the cursor, like a foil trading card.",
+   "dependencies": []
+  },
+  {
+   "slug": "layout-grid",
+   "name": "Layout Grid",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/layout-grid",
+   "description": "Bento grid of image tiles that expand in place to reveal rich content.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "marquee",
+   "name": "Marquee",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/marquee",
+   "description": "Seamless scrolling loop — horizontal, vertical, hover-pause.",
+   "dependencies": []
+  },
+  {
+   "slug": "orbiting-circles",
+   "name": "Orbiting Circles",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/orbiting-circles",
+   "description": "Items evenly distributed on rotating orbital rings.",
+   "dependencies": []
+  },
+  {
+   "slug": "spotlight-card",
+   "name": "Spotlight Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/spotlight-card",
+   "description": "A radial glow that follows the cursor across the card.",
+   "dependencies": []
+  },
+  {
+   "slug": "tilt-card",
+   "name": "Tilt Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/tilt-card",
+   "description": "3D perspective tilt that tracks the cursor.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "wobble-card",
+   "name": "Wobble Card",
+   "category": "Cards & Layout",
+   "type": "component",
+   "path": "Components/Velora/Cards & Layout/wobble-card",
+   "description": "Colored card that drifts toward the pointer, with parallax content and grain.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "animated-sidebar",
+   "name": "Animated Sidebar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/animated-sidebar",
+   "description": "Icon rail that expands on hover or focus and turns into a drawer on narrow screens.",
+   "dependencies": []
+  },
+  {
+   "slug": "animated-tabs",
+   "name": "Animated Tabs",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/animated-tabs",
+   "description": "Tabs with a gliding pill and panels stacked like cards that peek behind.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "floating-navbar",
+   "name": "Floating Navbar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/floating-navbar",
+   "description": "Hides on scroll down, returns the moment you scroll up.",
+   "dependencies": []
+  },
+  {
+   "slug": "navbar-menu",
+   "name": "Navbar Menu",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/navbar-menu",
+   "description": "Hover-driven menu whose pill and panel morph between items.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "resizable-navbar",
+   "name": "Resizable Navbar",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/resizable-navbar",
+   "description": "Full-width navbar that shrinks into a floating, blurred pill once you scroll.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "sticky-banner",
+   "name": "Sticky Banner",
+   "category": "Navigation",
+   "type": "component",
+   "path": "Components/Velora/Navigation/sticky-banner",
+   "description": "Dismissible announcement bar pinned above the header.",
+   "dependencies": []
+  },
+  {
+   "slug": "file-drop",
+   "name": "File Drop",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/Velora/Forms/file-drop",
+   "description": "Upload zone that lifts and glows while a file is over it.",
+   "dependencies": []
+  },
+  {
+   "slug": "stepper",
+   "name": "Stepper",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/Velora/Forms/stepper",
+   "description": "Progress indicator for multi-step forms and checkouts.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "vanish-input",
+   "name": "Vanish Input",
+   "category": "Forms",
+   "type": "component",
+   "path": "Components/Velora/Forms/vanish-input",
+   "description": "Search field whose placeholder cycles while empty.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "animated-modal",
+   "name": "Animated Modal",
+   "category": "Overlays",
+   "type": "component",
+   "path": "Components/Velora/Overlays/animated-modal",
+   "description": "Native dialog whose panel springs in with a tilt over a blurred backdrop.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "loaders",
+   "name": "Loaders",
+   "category": "Loaders",
+   "type": "component",
+   "path": "Components/Velora/Loaders/loaders",
+   "description": "Five tiny CSS loading indicators — dots, pulse, orbit, bars and spinner.",
+   "dependencies": []
+  },
+  {
+   "slug": "multi-step-loader",
+   "name": "Multi Step Loader",
+   "category": "Loaders",
+   "type": "component",
+   "path": "Components/Velora/Loaders/multi-step-loader",
+   "description": "Full-screen overlay that ticks through a list of steps, keeping the active one centred.",
+   "dependencies": []
+  },
+  {
+   "slug": "animated-testimonials",
+   "name": "Animated Testimonials",
+   "category": "Social Proof",
+   "type": "component",
+   "path": "Components/Velora/Social Proof/animated-testimonials",
+   "description": "Crossfades portraits behind a rotating quote.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "logo-cloud",
+   "name": "Logo Cloud",
+   "category": "Social Proof",
+   "type": "component",
+   "path": "Components/Velora/Social Proof/logo-cloud",
+   "description": "Customer logos muted until hovered, so they read as texture.",
+   "dependencies": []
+  },
+  {
+   "slug": "tweet-card",
+   "name": "Tweet Card",
+   "category": "Social Proof",
+   "type": "component",
+   "path": "Components/Velora/Social Proof/tweet-card",
+   "description": "Static social-proof card — props, not an API call.",
+   "dependencies": []
+  },
+  {
+   "slug": "container-scroll",
+   "name": "Container Scroll",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/container-scroll",
+   "description": "Screenshot panel that rotates flat as it scrolls into view.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "hero-parallax",
+   "name": "Hero Parallax",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/hero-parallax",
+   "description": "Hero copy over three card rows that slide apart as a tilted block flattens.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "macbook-scroll",
+   "name": "Macbook Scroll",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/macbook-scroll",
+   "description": "A CSS-drawn laptop pins in place and opens its lid as the screenshot scales up.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "parallax-grid",
+   "name": "Parallax Grid",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/parallax-grid",
+   "description": "Gallery columns drifting at different rates for depth.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "scroll-progress",
+   "name": "Scroll Progress",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/scroll-progress",
+   "description": "Gradient page-progress bar pinned to the top.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "scroll-velocity",
+   "name": "Scroll Velocity",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/scroll-velocity",
+   "description": "Marquee whose speed and direction follow your scrolling.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "sticky-scroll",
+   "name": "Sticky Scroll",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/sticky-scroll",
+   "description": "Copy scrolls past a pinned panel that swaps per section.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "timeline",
+   "name": "Timeline",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/timeline",
+   "description": "Vertical timeline with sticky labels and a gradient beam that fills as you scroll.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "tracing-beam",
+   "name": "Tracing Beam",
+   "category": "Scroll",
+   "type": "component",
+   "path": "Components/Velora/Scroll/tracing-beam",
+   "description": "Gradient line that draws itself down long-form content.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "animated-beam",
+   "name": "Animated Beam",
+   "category": "Effects",
+   "type": "component",
+   "path": "Components/Velora/Effects/animated-beam",
+   "description": "Draws an animated connection between any two elements.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "blur-fade",
+   "name": "Blur Fade",
+   "category": "Effects",
+   "type": "component",
+   "path": "Components/Velora/Effects/blur-fade",
+   "description": "The workhorse entrance — blur, fade and drift into view.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "border-beam",
+   "name": "Border Beam",
+   "category": "Effects",
+   "type": "component",
+   "path": "Components/Velora/Effects/border-beam",
+   "description": "A beam of light traveling around any border.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "glowing-effect",
+   "name": "Glowing Effect",
+   "category": "Effects",
+   "type": "component",
+   "path": "Components/Velora/Effects/glowing-effect",
+   "description": "Border glow that follows the pointer around a card's edge as it comes near.",
+   "dependencies": []
+  },
+  {
+   "slug": "3d-card",
+   "name": "3D Card",
+   "category": "3D",
+   "type": "component",
+   "path": "Components/Velora/3D/3d-card",
+   "description": "Perspective card that turns toward the pointer while its layers lift to different depths.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "3d-pin",
+   "name": "3D Pin",
+   "category": "3D",
+   "type": "component",
+   "path": "Components/Velora/3D/3d-pin",
+   "description": "Card that tilts back as a glowing pin rises with a label chip and rippling rings.",
+   "dependencies": []
+  },
+  {
+   "slug": "3d-marquee",
+   "name": "3D Marquee",
+   "category": "Carousels",
+   "type": "component",
+   "path": "Components/Velora/Carousels/3d-marquee",
+   "description": "A tilted 3D grid of images whose columns scroll up and down in an endless loop.",
+   "dependencies": []
+  },
+  {
+   "slug": "apple-cards-carousel",
+   "name": "Apple Cards Carousel",
+   "category": "Carousels",
+   "type": "component",
+   "path": "Components/Velora/Carousels/apple-cards-carousel",
+   "description": "Snap-scrolling row of tall image cards that morph into a full modal story.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "image-slider",
+   "name": "Image Slider",
+   "category": "Carousels",
+   "type": "component",
+   "path": "Components/Velora/Carousels/image-slider",
+   "description": "Full-bleed image slider with crossfade-zoom, autoplay, dots, arrows and swipe.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "following-pointer",
+   "name": "Following Pointer",
+   "category": "Cursor & Pointer",
+   "type": "component",
+   "path": "Components/Velora/Cursor & Pointer/following-pointer",
+   "description": "Swaps the cursor for an arrow and a name tag that trail the pointer inside a region.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "lens",
+   "name": "Lens",
+   "category": "Cursor & Pointer",
+   "type": "component",
+   "path": "Components/Velora/Cursor & Pointer/lens",
+   "description": "Circular magnifier that follows the pointer or arrow keys to zoom into an image.",
+   "dependencies": []
+  },
+  {
+   "slug": "pointer-highlight",
+   "name": "Pointer Highlight",
+   "category": "Cursor & Pointer",
+   "type": "component",
+   "path": "Components/Velora/Cursor & Pointer/pointer-highlight",
+   "description": "Draws an outline around a phrase on scroll, then glides a pointer icon to its corner.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "smooth-cursor",
+   "name": "Smooth Cursor",
+   "category": "Cursor & Pointer",
+   "type": "component",
+   "path": "Components/Velora/Cursor & Pointer/smooth-cursor",
+   "description": "Dot-and-ring custom cursor; the ring trails on a spring and grows over links and buttons.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "data-grid",
+   "name": "Data Grid",
+   "category": "Data & Maps",
+   "type": "component",
+   "path": "Components/Velora/Data & Maps/data-grid",
+   "description": "Sortable, searchable, filterable table with selection, column toggles and pagination, built on TanStack Table.",
+   "dependencies": [
+    "@tanstack/react-table@^8.21.3",
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "globe",
+   "name": "Globe",
+   "category": "Data & Maps",
+   "type": "component",
+   "path": "Components/Velora/Data & Maps/globe",
+   "description": "Dotted canvas globe with markers, great-circle arcs, drag and keyboard rotation.",
+   "dependencies": []
+  },
+  {
+   "slug": "world-map",
+   "name": "World Map",
+   "category": "Data & Maps",
+   "type": "component",
+   "path": "Components/Velora/Data & Maps/world-map",
+   "description": "Dotted SVG world map with markers, pulsing hubs and animated connection arcs.",
+   "dependencies": []
+  },
+  {
+   "slug": "browser-mockup",
+   "name": "Browser Mockup",
+   "category": "Mockups",
+   "type": "component",
+   "path": "Components/Velora/Mockups/browser-mockup",
+   "description": "Browser window frame for product screenshots.",
+   "dependencies": []
+  },
+  {
+   "slug": "code-block",
+   "name": "Code Block",
+   "category": "Mockups",
+   "type": "component",
+   "path": "Components/Velora/Mockups/code-block",
+   "description": "Code panel with tabs, line numbers, highlighted lines and a copy button.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "iphone-mockup",
+   "name": "iPhone Mockup",
+   "category": "Mockups",
+   "type": "component",
+   "path": "Components/Velora/Mockups/iphone-mockup",
+   "description": "iPhone frame with dynamic island — pure CSS.",
+   "dependencies": []
+  },
+  {
+   "slug": "terminal",
+   "name": "Terminal",
+   "category": "Mockups",
+   "type": "component",
+   "path": "Components/Velora/Mockups/terminal",
+   "description": "A terminal window that types its lines in view.",
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "slug": "hero-aurora",
+   "name": "Aurora hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-aurora",
+   "description": "Centered hero with a drifting aurora, dotted backdrop, announcement pill and staggered copy.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hero-globe",
+   "name": "Globe split hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-globe",
+   "description": "Split hero with copy, CTAs and live stats beside an interactive dotted globe with arcs.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hero-screenshot",
+   "name": "Product screenshot hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-screenshot",
+   "description": "Centered headline above a dashboard in a browser frame with a border beam and a logo row.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hero-split-phone",
+   "name": "Phone split hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-split-phone",
+   "description": "App launch hero with an email capture on the left and an app screen in an iPhone frame.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hero-waves",
+   "name": "Wavy hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-waves",
+   "description": "Bold centered hero over flowing waves, with a rotating headline word and avatar social proof.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "hero-grid-minimal",
+   "name": "Developer tool hero",
+   "category": "Hero Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Hero Sections/hero-grid-minimal",
+   "description": "Minimal hero on a retro grid with a typed headline accent, an install terminal and two CTAs.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "features-bento",
+   "name": "Bento feature grid",
+   "category": "Feature Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Feature Sections/features-bento",
+   "description": "Five-card bento grid with live visuals: integration beams, orbiting icons, a chart, a tag marquee and a globe.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "features-icon-grid",
+   "name": "Icon feature grid",
+   "category": "Feature Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Feature Sections/features-icon-grid",
+   "description": "Heading and six icon feature cards in a three-column grid, each border lit by a cursor-following glow.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "features-tabs",
+   "name": "Tabbed product tour",
+   "category": "Feature Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Feature Sections/features-tabs",
+   "description": "Product tour with animated tabs; each tab pairs short copy and a checklist with a Tailwind-built app mock.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "features-split-screenshot",
+   "name": "Alternating screenshot rows",
+   "category": "Feature Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Feature Sections/features-split-screenshot",
+   "description": "Two alternating rows of copy with a checklist beside a browser-framed dashboard mock, sides swapped.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "features-steps",
+   "name": "Numbered steps",
+   "category": "Feature Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Feature Sections/features-steps",
+   "description": "How-it-works section with four numbered steps on a gradient connector line, each with a small UI visual.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "pricing-three-tiers",
+   "name": "Three-tier pricing",
+   "category": "Pricing Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Pricing Sections/pricing-three-tiers",
+   "description": "Three plan cards with a monthly/yearly switch, a savings badge and a highlighted middle plan.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "pricing-single-plan",
+   "name": "Single plan pricing",
+   "category": "Pricing Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Pricing Sections/pricing-single-plan",
+   "description": "One all-inclusive plan card beside a benefit list and short reassurance answers.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "pricing-comparison",
+   "name": "Pricing comparison table",
+   "category": "Pricing Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Pricing Sections/pricing-comparison",
+   "description": "Grouped feature comparison table with a sticky plan header, and per-plan tabs on mobile.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "testimonials-marquee",
+   "name": "Testimonial marquee",
+   "category": "Testimonial Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Testimonial Sections/testimonials-marquee",
+   "description": "Two rows of review cards scrolling in opposite directions, with faded edges and pause on hover or focus.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "testimonials-featured",
+   "name": "Featured testimonial",
+   "category": "Testimonial Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Testimonial Sections/testimonials-featured",
+   "description": "One rotating quote with crossfading portraits, framed by a beam card over a row of counting stats.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "testimonials-grid",
+   "name": "Testimonial grid",
+   "category": "Testimonial Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Testimonial Sections/testimonials-grid",
+   "description": "Masonry wall of social posts and quote cards, led by a wide case-study quote with a headline metric.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cta-vortex",
+   "name": "Vortex CTA band",
+   "category": "CTA Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/CTA Sections/cta-vortex",
+   "description": "Dark rounded call-to-action band over a brand-tinted particle vortex, with two actions and fine print.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cta-split-image",
+   "name": "Split CTA with product visual",
+   "category": "CTA Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/CTA Sections/cta-split-image",
+   "description": "Two-column CTA card with a benefit list and a dashboard mock-up, traced by an animated border beam.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "cta-newsletter",
+   "name": "Newsletter sign-up",
+   "category": "CTA Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/CTA Sections/cta-newsletter",
+   "description": "Newsletter card over a glowing dot grid with a labelled email field, subscriber avatars and a privacy note.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "logos-marquee",
+   "name": "Logo marquee",
+   "category": "Logo Clouds",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Logo Clouds/logos-marquee",
+   "description": "A “Trusted by” line over a scrolling strip of grayscale logos that take their colour on hover.",
+   "dependencies": []
+  },
+  {
+   "slug": "logos-grid",
+   "name": "Logo grid",
+   "category": "Logo Clouds",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Logo Clouds/logos-grid",
+   "description": "Bordered grid of customer logos with a cursor spotlight per cell, beside a heading and stories link.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "faq-accordion",
+   "name": "Centered FAQ accordion",
+   "category": "FAQ Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/FAQ Sections/faq-accordion",
+   "description": "Centered heading over an accordion of eight questions, closed by a contact row.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "faq-two-column",
+   "name": "Two-column FAQ",
+   "category": "FAQ Sections",
+   "type": "block",
+   "path": "Components/Velora/Blocks/FAQ Sections/faq-two-column",
+   "description": "Sticky intro and contact card on the left, an accordion of questions on the right.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "navbar-floating",
+   "name": "Floating pill navbar",
+   "category": "Navbars",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Navbars/navbar-floating",
+   "description": "Full-width navbar that shrinks into a blurred floating pill on scroll, with a CTA and mobile menu.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "navbar-mega",
+   "name": "Mega menu navbar",
+   "category": "Navbars",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Navbars/navbar-mega",
+   "description": "Top bar with a keyboard-accessible Product mega menu, search, sign-in and a slide-over mobile menu.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "footer-columns",
+   "name": "Link columns footer",
+   "category": "Footers",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Footers/footer-columns",
+   "description": "Footer with logo, tagline and social links, four link columns and a copyright bar with legal links.",
+   "dependencies": []
+  },
+  {
+   "slug": "footer-wordmark",
+   "name": "Giant wordmark footer",
+   "category": "Footers",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Footers/footer-wordmark",
+   "description": "Minimal footer that ends in an oversized outlined wordmark lighting up in brand colours under the pointer.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "footer-newsletter",
+   "name": "Newsletter footer",
+   "category": "Footers",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Footers/footer-newsletter",
+   "description": "Footer with a newsletter sign-up row, link columns and a live “All systems normal” status badge.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "auth-login-split",
+   "name": "Split login page",
+   "category": "Login & Sign-up",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Login & Sign-up/auth-login-split",
+   "description": "Login form with password reveal, remember-me and social sign-in beside an aurora testimonial panel.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  },
+  {
+   "slug": "auth-signup-card",
+   "name": "Sign-up card",
+   "category": "Login & Sign-up",
+   "type": "block",
+   "path": "Components/Velora/Blocks/Login & Sign-up/auth-signup-card",
+   "description": "Centered sign-up card over a grid and light beams, with live password rules, terms and social sign-up.",
+   "dependencies": [
+    "lucide-react"
+   ]
+  }
+ ]
+}

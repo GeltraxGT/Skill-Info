@@ -1,25 +1,25 @@
 {
  "generated": "scripts/build-library.py",
  "summary": {
-  "total_skills": 675,
-  "total_instances_scanned": 898,
-  "total_files": 7924,
-  "total_bytes": 112792304,
+  "total_skills": 698,
+  "total_instances_scanned": 925,
+  "total_files": 7989,
+  "total_bytes": 112971227,
   "categories": {
-   "Code/Frontend-UI": 154,
+   "Code/Frontend-UI": 156,
    "Code/Backend": 32,
    "Code/Mobile": 47,
    "Code/DevOps-Cloud": 20,
-   "Code/Testing-QA": 37,
+   "Code/Testing-QA": 39,
    "Code/Security": 17,
    "Code/Data-AI-ML": 13,
    "Code/Languages-Frameworks": 21,
-   "Agents-Workflows": 139,
+   "Agents-Workflows": 155,
    "Video": 57,
    "Animations": 40,
    "Design": 23,
    "Product-Business": 40,
-   "Research-Writing": 32,
+   "Research-Writing": 35,
    "Life-Productivity": 3
   },
   "system_skills_appendix": 57,
@@ -1124,6 +1124,24 @@
    "bytes": 4948,
    "contents": {
     "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "ask-matt",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/ask-matt",
+   "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/ask-matt",
+   "alternates": [],
+   "files": 3,
+   "bytes": 17009,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -2327,6 +2345,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "code-review",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/code-review",
+   "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/code-review",
+   "alternates": [],
+   "files": 2,
+   "bytes": 6806,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "code-tour",
    "category": "Research-Writing",
    "tags": [],
@@ -2341,6 +2377,24 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "codebase-design",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/codebase-design",
+   "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/codebase-design",
+   "alternates": [],
+   "files": 4,
+   "bytes": 11800,
+   "contents": {
+    "(root files)": 3,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -3789,6 +3843,25 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "diagnosing-bugs",
+   "category": "Code/Testing-QA",
+   "tags": [],
+   "path": "Code/Testing-QA/diagnosing-bugs",
+   "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/diagnosing-bugs",
+   "alternates": [],
+   "files": 3,
+   "bytes": 10083,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1,
+    "scripts": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "diary-study-plan",
    "category": "Research-Writing",
    "tags": [],
@@ -4036,6 +4109,24 @@
     "(root files)": 1
    },
    "license": "MIT",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "domain-modeling",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/domain-modeling",
+   "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/domain-modeling",
+   "alternates": [],
+   "files": 4,
+   "bytes": 9012,
+   "contents": {
+    "(root files)": 3,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -5058,16 +5149,57 @@
    "tags": [],
    "path": "Agents-Workflows/grill-me",
    "description": "A relentless interview to sharpen a plan or design.",
-   "source_root": "ui-skills",
-   "source_path": "ui-skills/PanelUI/.agents/skills/grill-me",
-   "alternates": [],
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/grill-me",
+   "alternates": [
+    {
+     "root": "ui-skills",
+     "path": "ui-skills/PanelUI/.agents/skills/grill-me"
+    }
+   ],
    "files": 2,
-   "bytes": 284,
+   "bytes": 294,
    "contents": {
     "(root files)": 1,
     "agents": 1
    },
-   "license": "MIT",
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "grill-with-docs",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/grill-with-docs",
+   "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/grill-with-docs",
+   "alternates": [],
+   "files": 2,
+   "bytes": 392,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "grilling",
+   "category": "Code/Testing-QA",
+   "tags": [],
+   "path": "Code/Testing-QA/grilling",
+   "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/grilling",
+   "alternates": [],
+   "files": 2,
+   "bytes": 2034,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -5129,6 +5261,24 @@
     "agents": 1
    },
    "license": "MIT",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "handoff",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/handoff",
+   "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/handoff",
+   "alternates": [],
+   "files": 2,
+   "bytes": 1277,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -5641,6 +5791,42 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "implement",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/implement",
+   "description": "Implement a piece of work based on a spec or set of tickets.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/implement",
+   "alternates": [],
+   "files": 2,
+   "bytes": 814,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "implement-spec",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/implement-spec",
+   "description": "Implement the result of /to-spec and /to-tickets in code.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/implement-spec",
+   "alternates": [],
+   "files": 2,
+   "bytes": 3153,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "improve-animations",
    "category": "Animations",
    "tags": [],
@@ -5666,6 +5852,24 @@
    "bytes": 19643,
    "contents": {
     "(root files)": 3
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "improve-codebase-architecture",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/improve-codebase-architecture",
+   "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/improve-codebase-architecture",
+   "alternates": [],
+   "files": 3,
+   "bytes": 12774,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -8901,6 +9105,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "pr",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/pr",
+   "description": "Use when writing a PR body.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/pr",
+   "alternates": [],
+   "files": 3,
+   "bytes": 4866,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "prediction-market-oracle-research",
    "category": "Research-Writing",
    "tags": [],
@@ -9664,10 +9886,14 @@
    "category": "Code/Frontend-UI",
    "tags": [],
    "path": "Code/Frontend-UI/prototype",
-   "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
-   "source_root": "App_UIs",
-   "source_path": "App_UIs/.agents/skills/prototype",
+   "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/prototype",
    "alternates": [
+    {
+     "root": "App_UIs",
+     "path": "App_UIs/.agents/skills/prototype"
+    },
     {
      "root": "Videos_Editer-with-Muse",
      "path": "Videos_Editer-with-Muse/.agents/skills/prototype"
@@ -9681,10 +9907,11 @@
      "path": "ui-skills/emil-skills/skills/prototype"
     }
    ],
-   "files": 2,
-   "bytes": 15800,
+   "files": 4,
+   "bytes": 15652,
    "contents": {
-    "(root files)": 2
+    "(root files)": 3,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -10726,6 +10953,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "research",
+   "category": "Research-Writing",
+   "tags": [],
+   "path": "Research-Writing/research",
+   "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/research",
+   "alternates": [],
+   "files": 2,
+   "bytes": 926,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "research-ops",
    "category": "Research-Writing",
    "tags": [],
@@ -10809,6 +11054,24 @@
    "contents": {
     "references": 5,
     "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "retro",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/retro",
+   "description": "Conduct a retrospective on a coding session.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/retro",
+   "alternates": [],
+   "files": 2,
+   "bytes": 4525,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
@@ -11209,6 +11472,24 @@
     "(root files)": 1
    },
    "license": "MIT",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "setup-matt-pocock-skills",
+   "category": "Code/Frontend-UI",
+   "tags": [],
+   "path": "Code/Frontend-UI/setup-matt-pocock-skills",
+   "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/setup-matt-pocock-skills",
+   "alternates": [],
+   "files": 7,
+   "bytes": 21771,
+   "contents": {
+    "(root files)": 6,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -11977,6 +12258,10 @@
    "source_path": "custom-skills/local-pstack/skills/tdd",
    "alternates": [
     {
+     "root": "custom-skills",
+     "path": "custom-skills/tdd"
+    },
+    {
      "root": "skills",
      "path": "skills/pstack/skills/tdd"
     }
@@ -12015,6 +12300,10 @@
    "source_root": "custom-skills",
    "source_path": "custom-skills/local-pstack/skills/teach",
    "alternates": [
+    {
+     "root": "custom-skills",
+     "path": "custom-skills/teach"
+    },
     {
      "root": "skills",
      "path": "skills/pstack/skills/teach"
@@ -12286,6 +12575,60 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "to-questionnaire",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/to-questionnaire",
+   "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/to-questionnaire",
+   "alternates": [],
+   "files": 2,
+   "bytes": 3070,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "to-spec",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/to-spec",
+   "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/to-spec",
+   "alternates": [],
+   "files": 2,
+   "bytes": 3178,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "to-tickets",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/to-tickets",
+   "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/to-tickets",
+   "alternates": [],
+   "files": 2,
+   "bytes": 5921,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "token-budget-advisor",
    "category": "Agents-Workflows",
    "tags": [],
@@ -12317,6 +12660,24 @@
     "(root files)": 1
    },
    "license": "MIT (ECC upstream)",
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "triage",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/triage",
+   "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/triage",
+   "alternates": [],
+   "files": 4,
+   "bytes": 19302,
+   "contents": {
+    "(root files)": 3,
+    "agents": 1
+   },
+   "license": null,
    "nested_skills_excluded": []
   },
   {
@@ -12933,6 +13294,42 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "wait-what",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/wait-what",
+   "description": "Stop. That last message did not land: re-pitch it.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/wait-what",
+   "alternates": [],
+   "files": 2,
+   "bytes": 554,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "wayfinder",
+   "category": "Agents-Workflows",
+   "tags": [],
+   "path": "Agents-Workflows/wayfinder",
+   "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/wayfinder",
+   "alternates": [],
+   "files": 2,
+   "bytes": 12400,
+   "contents": {
+    "(root files)": 1,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "wear-compose-m3",
    "category": "Code/Mobile",
    "tags": [],
@@ -13026,6 +13423,24 @@
    "nested_skills_excluded": []
   },
   {
+   "name": "wizard",
+   "category": "Code/Frontend-UI",
+   "tags": [],
+   "path": "Code/Frontend-UI/wizard",
+   "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/wizard",
+   "alternates": [],
+   "files": 3,
+   "bytes": 13777,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
    "name": "workspace-surface-audit",
    "category": "Agents-Workflows",
    "tags": [],
@@ -13068,6 +13483,26 @@
    "bytes": 42776,
    "contents": {
     "(root files)": 1
+   },
+   "license": null,
+   "nested_skills_excluded": []
+  },
+  {
+   "name": "writing-for-agents",
+   "category": "Agents-Workflows",
+   "tags": [
+    "Research-Writing"
+   ],
+   "path": "Agents-Workflows/writing-for-agents",
+   "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+   "source_root": "custom-skills",
+   "source_path": "custom-skills/writing-for-agents",
+   "alternates": [],
+   "files": 3,
+   "bytes": 13617,
+   "contents": {
+    "(root files)": 2,
+    "agents": 1
    },
    "license": null,
    "nested_skills_excluded": []
