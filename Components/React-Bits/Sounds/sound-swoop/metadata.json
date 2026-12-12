@@ -1,0 +1,24 @@
+{
+  "slug": "sound-swoop",
+  "name": "SoundSwoop",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A fast, deep swoop with a tonal edge.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSwoop-TS",
+  "files": [
+    "swoop.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSwoop-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

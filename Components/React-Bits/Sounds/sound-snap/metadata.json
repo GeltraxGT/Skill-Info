@@ -1,0 +1,24 @@
+{
+  "slug": "sound-snap",
+  "name": "SoundSnap",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A quick pull and crisp snap onto a grid or slot.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSnap-TS",
+  "files": [
+    "snap.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSnap-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

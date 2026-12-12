@@ -1,0 +1,24 @@
+{
+  "slug": "sound-swish",
+  "name": "SoundSwish",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A short, airy swipe for sliding panels.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSwish-TS",
+  "files": [
+    "swish.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSwish-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

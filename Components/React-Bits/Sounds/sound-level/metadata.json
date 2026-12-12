@@ -1,0 +1,24 @@
+{
+  "slug": "sound-level",
+  "name": "SoundLevel",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A tiny tuned detent for volume and value steps.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundLevel-TS",
+  "files": [
+    "level.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundLevel-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

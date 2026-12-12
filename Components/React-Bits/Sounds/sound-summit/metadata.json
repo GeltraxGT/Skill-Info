@@ -1,0 +1,24 @@
+{
+  "slug": "sound-summit",
+  "name": "SoundSummit",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A quick climbing run that blooms when everything is complete.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSummit-TS",
+  "files": [
+    "summit.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSummit-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

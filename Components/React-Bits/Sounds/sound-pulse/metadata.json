@@ -1,0 +1,24 @@
+{
+  "slug": "sound-pulse",
+  "name": "SoundPulse",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A calm, breathing pulse while something loads.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundPulse-TS",
+  "files": [
+    "pulse.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundPulse-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

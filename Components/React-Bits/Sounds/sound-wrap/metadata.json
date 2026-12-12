@@ -1,0 +1,24 @@
+{
+  "slug": "sound-wrap",
+  "name": "SoundWrap",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A falling pair of beeps when recording stops.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundWrap-TS",
+  "files": [
+    "wrap.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundWrap-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

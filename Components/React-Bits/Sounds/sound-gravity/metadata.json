@@ -1,0 +1,24 @@
+{
+  "slug": "sound-gravity",
+  "name": "SoundGravity",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A heavy pitch dive with a deep landing.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundGravity-TS",
+  "files": [
+    "gravity.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundGravity-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sound-settle",
+  "name": "SoundSettle",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A single warm note that quietly says done.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSettle-TS",
+  "files": [
+    "settle.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSettle-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sound-roll",
+  "name": "SoundRoll",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A quick spin up for starting playback.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundRoll-TS",
+  "files": [
+    "roll.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundRoll-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

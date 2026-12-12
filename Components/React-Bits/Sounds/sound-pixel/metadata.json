@@ -1,0 +1,24 @@
+{
+  "slug": "sound-pixel",
+  "name": "SoundPixel",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "Tiny 8-bit blips for pixel graphics.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundPixel-TS",
+  "files": [
+    "pixel.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundPixel-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

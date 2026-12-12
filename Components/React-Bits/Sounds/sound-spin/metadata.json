@@ -1,0 +1,24 @@
+{
+  "slug": "sound-spin",
+  "name": "SoundSpin",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A whirling whoosh that circles around.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundSpin-TS",
+  "files": [
+    "spin.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundSpin-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

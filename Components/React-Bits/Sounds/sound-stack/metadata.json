@@ -1,0 +1,24 @@
+{
+  "slug": "sound-stack",
+  "name": "SoundStack",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A soft cascade as items stack together.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundStack-TS",
+  "files": [
+    "stack.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundStack-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

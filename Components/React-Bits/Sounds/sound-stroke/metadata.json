@@ -1,0 +1,24 @@
+{
+  "slug": "sound-stroke",
+  "name": "SoundStroke",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A quick marker stroke for underlines and circles.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundStroke-TS",
+  "files": [
+    "stroke.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundStroke-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}
