@@ -1,0 +1,5 @@
+<!-- WindowHorizontalOpen (sharp-duotone) from @keyline-icons/react 3.5.0, MIT License. See ../LICENSE-Keyline-Icons.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none">
+  <path d="M21 4C21.552 4 22 4.448 22 5V18H23V20H1V18H2V5C2 4.448 2.448 4 3 4H21ZM13 18H20V6H13V18Z" fill="currentColor" fill-opacity="0.4" fill-rule="evenodd" clip-rule="evenodd"/>
+  <path d="M11 13V18H4V13H11ZM11 6V11H4V6H11Z" fill="currentColor"/>
+</svg>
