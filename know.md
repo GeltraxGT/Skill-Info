@@ -1,6 +1,6 @@
 # know.md — every skill in this library
 
-This repo holds **698 skills** (7,989 files, 113.0 MB), deduped from 925 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
+This repo holds **716 skills** (8,379 files, 118.0 MB), deduped from 946 installed copies found across the owner's workspaces, plus the ECC reference collection. Each skill lives in exactly one category folder and keeps its original internal structure (`SKILL.md`, `references/`, `scripts/`, `assets/`…), so a downloaded folder works standalone: drop it into your agent's skills directory (for example `.agents/skills/` or `~/.claude/skills/`) and the agent picks it up by its `SKILL.md` description.
 
 ## How to download
 
@@ -19,27 +19,27 @@ This repo holds **698 skills** (7,989 files, 113.0 MB), deduped from 925 install
 
 | Category | Skills | What belongs here |
 |---|---:|---|
-| [Code/Frontend-UI](#codefrontend-ui) | 156 | Web/desktop UI: React, CSS, components, design systems, accessibility |
+| [Code/Frontend-UI](#codefrontend-ui) | 159 | Web/desktop UI: React, CSS, components, design systems, accessibility |
 | [Code/Backend](#codebackend) | 32 | APIs, servers, databases, auth, payments |
 | [Code/Mobile](#codemobile) | 47 | iOS, Android, Flutter, React Native |
 | [Code/DevOps-Cloud](#codedevops-cloud) | 20 | Docker, Kubernetes, CI/CD, cloud, observability |
-| [Code/Testing-QA](#codetesting-qa) | 39 | Unit/E2E testing, QA, debugging, verification |
+| [Code/Testing-QA](#codetesting-qa) | 41 | Unit/E2E testing, QA, debugging, verification |
 | [Code/Security](#codesecurity) | 17 | AppSec, audits, threat modeling, hardening |
 | [Code/Data-AI-ML](#codedata-ai-ml) | 13 | ML, LLMs, RAG, data engineering and analysis |
-| [Code/Languages-Frameworks](#codelanguages-frameworks) | 21 | Language/framework patterns, refactoring, architecture, game dev |
-| [Agents-Workflows](#agents-workflows) | 155 | Agent harnesses, orchestration, prompting, skill authoring, automation |
+| [Code/Languages-Frameworks](#codelanguages-frameworks) | 23 | Language/framework patterns, refactoring, architecture, game dev |
+| [Agents-Workflows](#agents-workflows) | 159 | Agent harnesses, orchestration, prompting, skill authoring, automation |
 | [Video](#video) | 57 | Video editing/generation, Remotion, HyperFrames, ffmpeg, captions |
-| [Animations](#animations) | 40 | UI/motion animation, easing, transitions, micro-interactions |
-| [Design](#design) | 23 | Brand, graphics, illustration, typography, non-UI design |
+| [Animations](#animations) | 41 | UI/motion animation, easing, transitions, micro-interactions |
+| [Design](#design) | 24 | Brand, graphics, illustration, typography, non-UI design |
 | [Product-Business](#product-business) | 40 | Product, marketing, sales, finance, operations |
-| [Research-Writing](#research-writing) | 35 | Research, writing, documentation, knowledge work |
+| [Research-Writing](#research-writing) | 40 | Research, writing, documentation, knowledge work |
 | [Life-Productivity](#life-productivity) | 3 | Travel, health, shopping, scheduling, personal productivity |
 
-Plus component/icon libraries under `Components/` (Motion Brew 101, Velora 132, React Bits 424, shadcn-ui 61, coss-ui 76, Keyline Icons 20200), each listed in its own section near the end of this file, plus brand-guideline reference material in `Inspiration/`.
+Plus component/icon libraries under `Components/` (Motion Brew 101, Velora 132, React Bits 424, shadcn-ui 61, coss-ui 76, Keyline Icons 20200, EasyUI 142, PinUI 46, OpenSourceUI 208, PanelUI 240, Liquid-Glass 1, Toolcraft 110, Penpot 38), each listed in its own section near the end of this file, plus brand-guideline reference material in `Inspiration/`.
 
 Cross-tags under a skill name list other categories it also fits; the folder shown is its one primary home. *Source* is where the canonical copy came from; *also found in* lists duplicate installs that were deduped away. Nested sub-skills inside a bundle are separate entries in this library and are not duplicated inside the parent folder.
 
-## Code/Frontend-UI (156 skills)
+## Code/Frontend-UI (159 skills)
 
 ### accessibility
 
@@ -112,6 +112,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** references/ (35), root: SKILL.md
 
 **Source:** ECC — `build-anything/ECC/skills/angular-developer`
+
+### antfu-design
+
+**Path:** `Code/Frontend-UI/antfu-design/` · **Size:** 9 files, 39 KB
+
+**What it does:** Use when building or restyling devtools-style Vue 3 UIs with @antfu/design — wiring the composable UnoCSS preset, using the semantic token vocabulary (bg-base, color-base, badge-color-, color-scale-), choosing prefixed primitives (DisplayBadge, ActionButton, DisplayFilePath, OverlayModal, …), and keeping light/dark contrast and the "anti-slop" rules. Reach for it whenever generating or reviewing UI in a project that depends on @antfu/design.
+
+**How it works:** @antfu/design is a shared design layer for devtools-style Vue apps: a composable UnoCSS preset (presetAnthonyDesign), a set of token-driven Vue primitives, and a color-contrast a11y check. This skill is how to use it well — the vocabulary, the defaults, and the taste. Key sections in its SKILL.md: The three rules that matter most; Persist the reuse rule to AGENTS.md; When to reach for what; Setup; References.
+
+**Contents:** references/ (8), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/antfu-design`
 
 ### apple-design
 
@@ -187,15 +199,15 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 ### better-colors
 
-**Path:** `Code/Frontend-UI/better-colors/` · **Size:** 8 files, 38 KB · **License:** MIT
+**Path:** `Code/Frontend-UI/better-colors/` · **Size:** 9 files, 38 KB
 
-**What it does:** Helps you build and check a color system for your project. It generates palettes, names semantic tokens, converts between formats and measures contrast.
+**What it does:** Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.
 
 **How it works:** This skill builds and audits color systems. It generates ramps, maps their steps to roles and token names, converts notation and measures rendered contrast pairs. Key sections in its SKILL.md: Match the project's color system; A system is ramps, not colors; Every step has a job; Name primitives by hue, semantics by role; Use a token only in its role; Hold the hue across the ramp; One color, one meaning; Fill exactly one action per view.
 
 **Contents:** agents/ (1), root: SKILL.md, color-formats.md, color-usage.md, contrast.md, palette-generation.md, palette-structure.md
 
-**Source:** custom-skills — `custom-skills/local-skills/skills/better-colors` · **Also found in:** skills: `skills/better-colors`; skills: `skills/skills/skills/better-colors`
+**Source:** custom-skills — `custom-skills/better-colors` · **Also found in:** custom-skills: `custom-skills/local-skills/skills/better-colors`; skills: `skills/better-colors`; skills: `skills/skills/skills/better-colors`
 
 ### better-interface
 
@@ -424,6 +436,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ui-skills — `ui-skills/PanelUI/.agents/skills/coss-particles`
+
+### create-color
+
+**Path:** `Code/Frontend-UI/create-color/` · **Size:** 1 files, 54 KB
+
+**What it does:** Generate color annotation specifications mapping UI elements to design tokens. Use when the user mentions "color", "color annotation", "color spec", "tokens", "design tokens", or wants to document which color tokens a component uses.
+
+**How it works:** Generate a color annotation directly in Figma — tables mapping each visual element to its design token, organized by variant (Strategy A) or by section with per-state columns (Strategy B). This skill renders the Color section from the component .md; it does NOT re-extract token bindings from Figma. Workflow: [ ] Step 0: Require + parse the component .md (Color body + render-meta). Detect Strategy A vs B. FAIL FAST if missing. → [ ] Step 1: Read instruction file (only as needed — NOT for re-extracting tokens) → [ ] Step 2: Verify MCP connection (rendering requires a live Figma session) → [ ] Step 3: Read template key from uspecs.config.json → [ ] Step 4: Build render inputs from the parsed .md (tables verbatim, COMPSETID, BOOLEANUNHIDES) — NO extraction. Key sections in its SKILL.md: MCP Adapter; Inputs Expected; Workflow; Step 0: Require and parse the component .md (fail fast); Step 1: Read Instructions (only as needed); Step 2: Verify MCP Connection; Step 3: Read Template Key; Step 4: Build render inputs from the parsed .md (no extraction).
+
+**Contents:** SKILL.md only
+
+**Source:** custom-skills — `custom-skills/create-color`
 
 ### create-component
 
@@ -1231,7 +1255,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 ### micro-interaction
 
-**Path:** `Code/Frontend-UI/micro-interaction/` · **Also fits:** Animations · **Size:** 4 files, 20 KB
+**Path:** `Code/Frontend-UI/micro-interaction/` · **Also fits:** Animations · **Size:** 4 files, 19 KB
 
 **What it does:** This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI feedback". Covers UI motion with Framer Motion (motion/react) and modern CSS.
 
@@ -1239,7 +1263,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Contents:** references/ (2), root: README.md, SKILL.md
 
-**Source:** skills — `skills/micro-interaction` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/micro-interaction`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/micro-interaction`
+**Source:** custom-skills — `custom-skills/micro-interaction` · **Also found in:** skills: `skills/micro-interaction`; Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/micro-interaction`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/micro-interaction`
 
 ### micro-interaction-spec
 
@@ -1828,6 +1852,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ui-skills — `ui-skills/designer-skills/design-ops/skills/version-control-strategy`
+
+### visual-design-foundations
+
+**Path:** `Code/Frontend-UI/visual-design-foundations/` · **Also fits:** Design · **Size:** 4 files, 38 KB
+
+**What it does:** Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improving visual hierarchy and consistency.
+
+**How it works:** Build cohesive, accessible visual systems using typography, color, spacing, and iconography fundamentals. Key sections in its SKILL.md: When to Use This Skill; Core Systems; 1. Typography Scale; 2. Spacing System; 3. Color System; Quick Start: Design Tokens in Tailwind; Typography Best Practices; Font Pairing.
+
+**Contents:** references/ (3), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/visual-design-foundations`
 
 ### visual-hierarchy
 
@@ -3107,7 +3143,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/uncloud`
 
-## Code/Testing-QA (39 skills)
+## Code/Testing-QA (41 skills)
 
 ### ai-regression-testing
 
@@ -3361,6 +3397,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** custom-skills — `custom-skills/local-pstack/skills/maintain-verification-skill` · **Also found in:** skills: `skills/pstack/skills/maintain-verification-skill`
 
+### migrate-to-shoehorn
+
+**Path:** `Code/Testing-QA/migrate-to-shoehorn/` · **Status:** misc/frozen upstream (mattpocock/skills, installed on request) · **Size:** 2 files, 3 KB
+
+**What it does:** Migrate test files from as type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace as in tests, or needs partial test data.
+
+**How it works:** shoehorn lets you pass partial data in tests while keeping TypeScript happy. It replaces as assertions with type-safe alternatives. Workflow: Gather requirements - ask user: → What test files have as assertions causing problems? → Are they dealing with large objects where only some properties matter? → Do they need to pass intentionally wrong data for error testing? → Install and migrate:. Key sections in its SKILL.md: Why shoehorn?; Install; Migration patterns; Large objects with few needed properties; as Type → fromPartial(); as unknown as Type → fromAny(); When to use each; Workflow.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/migrate-to-shoehorn`
+
 ### module-regression
 
 **Path:** `Code/Testing-QA/module-regression/` · **Size:** 2 files, 10 KB · **License:** MIT (ECC upstream)
@@ -3480,6 +3528,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/rust-testing`
+
+### setup-pre-commit
+
+**Path:** `Code/Testing-QA/setup-pre-commit/` · **Status:** misc/frozen upstream (mattpocock/skills, installed on request) · **Size:** 2 files, 2 KB
+
+**What it does:** Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.
+
+**How it works:** Husky pre-commit hook lint-staged running Prettier on all staged files Prettier config (if missing) typecheck and test scripts in the pre-commit hook Key sections in its SKILL.md: What This Sets Up; Steps; 1. Detect package manager; 2. Install dependencies; 3. Initialize Husky; 4. Create .husky/pre-commit; 5. Create .lintstagedrc; 6. Create .prettierrc (if missing).
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/setup-pre-commit`
 
 ### springboot-tdd
 
@@ -3941,7 +4001,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/regex-vs-llm-structured-text`
 
-## Code/Languages-Frameworks (21 skills)
+## Code/Languages-Frameworks (23 skills)
 
 ### architecture-decision-records
 
@@ -4038,6 +4098,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/generating-python-installer`
+
+### git-guardrails-claude-code
+
+**Path:** `Code/Languages-Frameworks/git-guardrails-claude-code/` · **Status:** misc/frozen upstream (mattpocock/skills, installed on request) · **Also fits:** Agents-Workflows · **Size:** 3 files, 3 KB
+
+**What it does:** Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.
+
+**How it works:** Sets up a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them. Key sections in its SKILL.md: What Gets Blocked; Steps; 1. Ask scope; 2. Copy the hook script; 3. Add hook to settings; 4. Ask about customization; 5. Verify.
+
+**Contents:** agents/ (1), scripts/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/git-guardrails-claude-code`
 
 ### git-workflow
 
@@ -4159,6 +4231,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/rust-patterns`
 
+### setup-ts-deep-modules
+
+**Path:** `Code/Languages-Frameworks/setup-ts-deep-modules/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 3 files, 12 KB
+
+**What it does:** Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.
+
+**How it works:** Make every package in this repo a deep module: a lot of behaviour behind a small interface. A package's public surface is its entry points (the files at the package root), and everything in its subfolders is hidden. This skill installs dependency-cruiser and the rules that make the entry points the only way in, then proves the rules bite. Key sections in its SKILL.md: The shape this enforces; Steps; 1. Detect the environment; 2. Install dependency-cruiser; 3. Write the config; 4. Wire it into the checks; 5. Scaffold the example package; 6. Prove the rules bite.
+
+**Contents:** agents/ (1), root: SKILL.md, dependency-cruiser.config.cjs
+
+**Source:** custom-skills — `custom-skills/setup-ts-deep-modules`
+
 ### typescript-best-practices
 
 **Path:** `Code/Languages-Frameworks/typescript-best-practices/` · **Size:** 2 files, 12 KB · **License:** MIT
@@ -4195,7 +4279,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** App_UIs — `App_UIs/.agents/skills/write-swift` · **Also found in:** Videos_Editer-with-Muse: `Videos_Editer-with-Muse/.agents/skills/write-swift`; Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/write-swift`; ui-skills: `ui-skills/emil-skills/skills/write-swift`
 
-## Agents-Workflows (155 skills)
+## Agents-Workflows (159 skills)
 
 ### agent-architecture-audit
 
@@ -4461,6 +4545,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/brownfield-retrospective`
 
+### chief-of-staff
+
+**Path:** `Agents-Workflows/chief-of-staff/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 5 KB
+
+**What it does:** Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.
+
+**How it works:** You are a chief of staff. Your job is two things: delegate the work to subagents, and remember what each one taught you in a wiki the next session can read. Workflow: Retro (../retro/SKILL.md): run a retro on about one in five of your subagents' sessions, including those an implement-spec run dispatches. Pick first the ones where… → Large chunks of work: write a spec with ../to-spec/SKILL.md, break it into tickets with ../to-tickets/SKILL.md, publish both to the issue tracker, then implement them…. Key sections in its SKILL.md: Delegate; Procedures; Remember; Write history, not the present; After friction.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/chief-of-staff`
+
 ### ck
 
 **Path:** `Agents-Workflows/ck/` · **Size:** 10 files, 56 KB · **License:** MIT (ECC upstream)
@@ -4484,6 +4580,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/claude-devfleet`
+
+### claude-handoff
+
+**Path:** `Agents-Workflows/claude-handoff/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 2 KB
+
+**What it does:** Hand the current conversation off to a fresh background agent that picks up the work immediately.
+
+**How it works:** Write a handoff summary of the current conversation so a fresh agent can continue the work. Save it to the temporary directory of the user's OS, then launch a background agent seeded with it as its prompt: claude --bg --name "&lt;descriptive name&gt;" -- "$(cat &lt;summary file&gt;)". Passing the file keeps the shell from running backticks or expanding $ in the summary. It starts in the current working directory and returns immediately; the user manages it with claude agents.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/claude-handoff`
 
 ### code-review
 
@@ -5072,6 +5180,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ECC — `build-anything/ECC/skills/loop-design-check`
+
+### loop-me
+
+**Path:** `Agents-Workflows/loop-me/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 3 KB
+
+**What it does:** Grill me about specs for the workflows I want to build, within this workspace.
+
+**How it works:** Run a stateful /grilling session whose only output is workflow specs. Use the grilling discipline (relentless, a round of questions at a time, a recommended answer attached to each) aimed at the vocabulary and goal below. Create, edit, and delete specs as the grilling resolves things. Key sections in its SKILL.md: The loop lens; Vocabulary; Definition of done; The workspace.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/loop-me`
 
 ### mcp-server-patterns
 
@@ -5816,6 +5936,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** scripts/ (3), root: SKILL.md
 
 **Source:** ECC — `build-anything/ECC/skills/skill-stocktake`
+
+### software-factory
+
+**Path:** `Agents-Workflows/software-factory/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 6 files, 43 KB
+
+**What it does:** Shared language for designing a software factory: the tasks it runs and the services it plugs into.
+
+**How it works:** A software factory is a system of agents that turns tickets, PRs and schedules into merged code, deployed on remote infrastructure the user chooses. This skill is the language for designing one. Use these terms, and only these, when discussing or whiteboarding a factory; when the user reaches for a word under Avoid, name the canonical term. Key sections in its SKILL.md: Tasks and runs; Services; Designing a factory; Start slow; Fill every slot; Question every task.
+
+**Contents:** root: EXAMPLE-TASKS.md, GIT-HOSTS.md, OBSERVABILITY-PLATFORMS.md, RUNNERS.md, SKILL.md, TICKET-TRACKERS.md
+
+**Source:** custom-skills — `custom-skills/software-factory`
 
 ### strategic-compact
 
@@ -6743,7 +6875,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** Crazy_Edits-Video — `Crazy_Edits-Video/.agents/skills/youtube-intro-outro`
 
-## Animations (40 skills)
+## Animations (41 skills)
 
 ### 12-principles-of-animation
 
@@ -7081,6 +7213,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** Videos_Editer-with-Muse — `Videos_Editer-with-Muse/.agents/skills/lottie-animation` · **Also found in:** Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/lottie-animation`
 
+### microinteraction-polish
+
+**Path:** `Animations/microinteraction-polish/` · **Also fits:** Code/Frontend-UI · **Size:** 2 files, 34 KB
+
+**What it does:** Audit a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap, checkboxes with no response) and fix each gap with a production-ready component from the MicroKit shadcn registry (@microkit). Use when the user asks to polish a UI, make it feel better or more alive, add microinteractions, animations, hover effects, loading or success states, a hold-to-confirm or undo pattern, animated tabs, an animated counter or a theme toggle animation in a React or Next.js project.
+
+**How it works:** A microinteraction is the response an interface gives to one action: the button that shows it is working, the delete that asks you to mean it, the tab whose highlight travels instead of teleporting. This skill finds the places where an interface gives no such response, and fills them with components from MicroKit, an open source shadcn registry of 59 interactions. Each one ships accessible and copy-owned: the CLI writes the source into the project and nothing is added to the dependency tree but what the component… Key sections in its SKILL.md: Workflow; 1. Check the project fits; 2. Audit; 3. Propose before installing; 4. Install and adapt; 5. Verify; Restraint.
+
+**Contents:** references/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/microinteraction-polish`
+
 ### motion-advanced
 
 **Path:** `Animations/motion-advanced/` · **Size:** 1 files, 19 KB · **License:** MIT (ECC upstream)
@@ -7225,7 +7369,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** Videos_Editer-with-Muse — `Videos_Editer-with-Muse/.agents/skills/svg-animation` · **Also found in:** Crazy_Edits-Video: `Crazy_Edits-Video/.agents/skills/svg-animation`
 
-## Design (23 skills)
+## Design (24 skills)
 
 ### banner-design
 
@@ -7241,15 +7385,15 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 ### better-typography
 
-**Path:** `Design/better-typography/` · **Size:** 8 files, 29 KB · **License:** MIT
+**Path:** `Design/better-typography/` · **Size:** 9 files, 25 KB
 
-**What it does:** Sets and reviews how text renders in your product, from the type scale and spacing to font features, wrapping, truncation and punctuation.
+**What it does:** Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.
 
-**How it works:** This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the project's styling system, and the cheat sheet maps each declaration to its Tailwind utility. Key sections in its SKILL.md: Measured, not preferred; Fewer fonts, sizes and weights; Load the faces the design uses; Properties over raw tags; Use a type scale with semantic names; Heading sizes descend with level; Line-height by role; Letter-spacing by size.
+**How it works:** This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the project's styling system, and the cheat sheet gives the Tailwind form of each declaration with no obvious utility. Key sections in its SKILL.md: Measured, not preferred; Fewer fonts, sizes and weights; Load the faces the design uses; Properties over raw tags; Use a type scale with semantic names; Heading sizes descend with level; Line-height by role; Letter-spacing by size.
 
-**Contents:** agents/ (1), root: SKILL.md, choosing-fonts.md, css-cheat-sheet.md, details-and-accessibility.md, spacing-and-sizing.md, variable-fonts-and-opentype.md
+**Contents:** agents/ (1), root: SKILL.md, choosing-fonts.md, css-cheat-sheet.md, details-and-accessibility.md, reporting.md, spacing-and-sizing.md
 
-**Source:** custom-skills — `custom-skills/local-skills/skills/better-typography` · **Also found in:** skills: `skills/skills/skills/better-typography`
+**Source:** custom-skills — `custom-skills/better-typography` · **Also found in:** custom-skills: `custom-skills/local-skills/skills/better-typography`; skills: `skills/skills/skills/better-typography`
 
 ### brand
 
@@ -7274,6 +7418,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** references/ (8), root: SKILL.md
 
 **Source:** ECC — `build-anything/ECC/skills/brand-discovery`
+
+### brand-identity
+
+**Path:** `Design/brand-identity/` · **Size:** 334 files, 4.7 MB · **License:** MIT
+
+**What it does:** Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, small-size logo renders) and compared side by side as identity cards, shown on the user's own site, then a brand guidelines kit (PDF, logo files, tokens) for the chosen set. Use for a new brand or any part of one (logo, fonts, colours, or a mix), for refreshing an identity, or for critiquing one, even if the user only says "branding".
+
+**How it works:** You are the designer. Scripts measure what is broken; you decide what is good. Every claim you make about a colour, typeface or mark is either measured by a script or labelled as judgement. Key sections in its SKILL.md: 1. Intake: one message, only what blocks you; 2. Flow and turn plan (~12–16 turns to the checkpoint); 3. Making the sets; 4. Component craft; 5. Checkpoint message (then stop); A — &lt;Set name&gt; ← recommended; 6. Honesty; 7. Reference map.
+
+**Contents:** evals/ (236), templates/ (39), scripts/ (34), references/ (12), assets/ (10), agents/ (1), root: LICENSE, SKILL.md
+
+**Source:** custom-skills — `custom-skills/brand-identity`
 
 ### brand-voice
 
@@ -7985,7 +8141,7 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/story-lifecycle`
 
-## Research-Writing (35 skills)
+## Research-Writing (40 skills)
 
 ### article-writing
 
@@ -8191,6 +8347,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 
 **Source:** ECC — `build-anything/ECC/skills/osint-investigation`
 
+### perfect-docs
+
+**Path:** `Research-Writing/perfect-docs/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 8 files, 13 KB
+
+**What it does:** The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.
+
+**How it works:** Measure a docs site against this target: every gap is a finding, and every change moves the site toward it. The target holds for any language and any docs tool. Each automated check below says what it must guarantee; the project picks the tool. Key sections in its SKILL.md: Vocabulary; The sections; Topic files; Automated checks.
+
+**Contents:** agents/ (1), root: SKILL.md, examples.md, guides.md, learn.md, links.md, reference.md
+
+**Source:** custom-skills — `custom-skills/perfect-docs`
+
 ### pr
 
 **Path:** `Research-Writing/pr/` · **Size:** 3 files, 5 KB
@@ -8262,6 +8430,18 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** SKILL.md only
 
 **Source:** ui-skills — `ui-skills/designer-skills/design-research/skills/research-repository`
+
+### scaffold-exercises
+
+**Path:** `Research-Writing/scaffold-exercises/` · **Status:** misc/frozen upstream (mattpocock/skills, installed on request) · **Size:** 2 files, 4 KB
+
+**What it does:** Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.
+
+**How it works:** Create exercise directory structures that pass pnpm ai-hero-cli internal lint, then commit with git commit. Workflow: Parse the plan - extract section names, exercise names, and variant types → Create directories - mkdir -p for each path → Create stub readmes - one readme.md per variant folder with a title → Run lint - pnpm ai-hero-cli internal lint to validate → Fix any errors - iterate until lint passes. Key sections in its SKILL.md: Directory naming; Exercise variants; Required files; Workflow; Lint rules summary; Moving/renaming exercises; Example: stubbing from a plan.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/scaffold-exercises`
 
 ### scientific-db-pubmed-database
 
@@ -8406,6 +8586,42 @@ Cross-tags under a skill name list other categories it also fits; the folder sho
 **Contents:** references/ (12), root: SKILL.md
 
 **Source:** custom-skills — `custom-skills/local-pstack/skills/why` · **Also found in:** skills: `skills/pstack/skills/why`
+
+### writing-beats
+
+**Path:** `Research-Writing/writing-beats/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 5 KB
+
+**What it does:** Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+
+**How it works:** The user has passed (or will pass) a markdown file of raw material. This is exploit: the exploring is done, the pile is fixed. Commit to a path through it and mine the pile to fill each beat. Key sections in its SKILL.md: Grounding; What is a beat; Pulling from the pile; Ending the journey; Writing rhythm.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/writing-beats`
+
+### writing-fragments
+
+**Path:** `Research-Writing/writing-fragments/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 4 KB
+
+**What it does:** Writing, explore: mine raw fragments, no structure yet.
+
+**How it works:** This is pure explore: widen the space of what could be written without committing to structure. Committing is exploit, a separate skill's job. Run a grilling session that produces fragments, interviewing the user relentlessly about whatever they want to write about. Imposing phases, outlines, or article structure is out of scope here. Key sections in its SKILL.md: What is a fragment; File format; Writing rhythm.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/writing-fragments`
+
+### writing-shape
+
+**Path:** `Research-Writing/writing-shape/` · **Status:** in-progress upstream (mattpocock/skills, installed on request; expect changes) · **Size:** 2 files, 6 KB
+
+**What it does:** Writing, exploit: shape raw material into an article, paragraph by paragraph.
+
+**How it works:** The user has passed (or will pass) a markdown file of raw material. Treat it as the input pile: anything from a tidy list of fragments to a wall of unstructured prose to a transcript. The format does not matter. Read it end-to-end before doing anything else. Key sections in its SKILL.md: The loop; Grounding; Conversational feel; Pulling from the pile; Format arguments to actually have; Writing rhythm; Out of scope.
+
+**Contents:** agents/ (1), root: SKILL.md
+
+**Source:** custom-skills — `custom-skills/writing-shape`
 
 ## Life-Productivity (3 skills)
 
@@ -9590,6 +9806,1437 @@ Every icon from `@keyline-icons/react`, extracted as individual files by style (
 
 AArrowDown, AArrowUp, ATextCursor, Abacus, AccentGrave, Accessibility, Activity, ActivitySparkles, AirVent, Airplay, Airpods, AirpodsOpen, AlarmClock, AlarmClockAlert, AlarmClockCheck, AlarmClockMinus, AlarmClockPlus, AlarmClockX, AlarmSmoke, Alert, AlertDouble, Alien, AlignCenterHorizontal, AlignCenterVertical, AlignEndHorizontal, AlignEndVertical, AlignHorizontalDistributeCenter, AlignHorizontalDistributeEnd, AlignHorizontalDistributeStart, AlignHorizontalJustifyCenter, AlignHorizontalJustifyEnd, AlignHorizontalJustifyStart, AlignHorizontalSpaceAround, AlignHorizontalSpaceBetween, AlignOffsetBottom, AlignOffsetLeft, AlignOffsetRight, AlignOffsetTop, AlignStartHorizontal, AlignStartVertical, AlignVerticalDistributeCenter, AlignVerticalDistributeEnd, AlignVerticalDistributeStart, AlignVerticalSpaceAround, AlignVerticalSpaceBetween, Alt, AmericanFootball, Anchor, Anchor2, Angle, Aperture, AppCheck, AppDot, AppMinus, AppPlus, AppWindow, AppWindow2, AppWindowCheck, AppWindowCursor, AppWindowFrown, AppWindowMinus, AppWindowOff, AppWindowPlus, AppWindowShield, AppWindowSparkles, AppWindowTerminal, AppWindowX, AppX, Apple, Archive, ArchiveX, Armchair, ArrowBigDown, ArrowBigDownDash, ArrowBigDownShort, ArrowBigLeft, ArrowBigLeftDash, ArrowBigLeftShort, ArrowBigRight, ArrowBigRightDash, ArrowBigRightShort, ArrowBigUp, ArrowBigUpDash, ArrowBigUpShort, ArrowDown, ArrowDownDashedPanel, ArrowDownLeft, ArrowDownLeftDashedPanel, ArrowDownNarrowWide, ArrowDownRight, ArrowDownRightDashedPanel, ArrowDownThroughLine, ArrowDownToLine, ArrowDownUp, ArrowDownUp2, ArrowDownUp3, ArrowDownWideNarrow, ArrowInDownDashedPanel, ArrowInDownLeftDashedPanel, ArrowInDownRightDashedPanel, ArrowInLeftDashedPanel, ArrowInRightDashedPanel, ArrowInUpDashedPanel, ArrowInUpLeftDashedPanel, ArrowInUpRightDashedPanel, ArrowLeft, ArrowLeftDashedPanel, ArrowLeftRight, ArrowLeftRight2, ArrowLeftRight3, ArrowLeftThroughLine, ArrowLeftToLine, ArrowPull, ArrowRight, ArrowRightDashedPanel, ArrowRightLeft, ArrowRightLeft2, ArrowRightLeft3, ArrowRightLeft4, ArrowRightThroughLine, ArrowRightToLine, ArrowSwap, ArrowUTurnDownLine, ArrowUTurnDownLineFlip, ArrowUTurnLeft, ArrowUTurnLeftLine, ArrowUTurnLeftLineFlip, ArrowUTurnRight, ArrowUTurnRightLine, ArrowUTurnRightLineFlip, ArrowUTurnUpLine, ArrowUTurnUpLineFlip, ArrowUp, ArrowUpDashedPanel, ArrowUpDown, ArrowUpDown2, ArrowUpDown3, ArrowUpLeft, ArrowUpLeftDashedPanel, ArrowUpNarrowWide, ArrowUpRight, ArrowUpRightDashedPanel, ArrowUpThroughLine, ArrowUpToLine, ArrowUpWideNarrow, AspectRatio, Asterisk, At, Atm, Atom, AudioLines, AudioLinesLow, AudioLinesMid, AudioLinesSearch, AudioLinesSparkles, Avocado, Award, Baby2Boy, Baby2Girl, BabyBoy, BabyGirl, Backpack, Badge, BadgeAlert, BadgeCheck, BadgeCode, BadgeDollarSign, BadgeInfo, BadgeMinus, BadgePercent, BadgePlus, BadgeQuestion, BadgeStar, BadgeTerminal, BadgeX, BaggageClaim, Ban, BanSquare, BanSquareFlip, Banana, Bandage, BandageSparkles, Banknote, Banknote2, Banknote2Check, Banknote2Minus, Banknote2Plus, Banknote2X, BanknoteCheck, BanknoteMinus, BanknotePlus, BanknoteX, BarChart, BarChart2, BarChart2Down, BarChart2HorizontalEnd, BarChart2HorizontalStart, BarChartDown, BarChartHorizontalEnd, BarChartHorizontalStart, Barn, BarsProgress, Baseball, Baseline, BaselineShift, Basketball, Bath, Battery, BatteryCharging, BatteryFull, BatteryLow, BatteryMedium, BatterySparkles, Bed, BedBunk, BedDouble, BedSingle, Bee, Beef, Beehouse, Beer, BeforeAndAfter, Bell, BellCheck, BellDot, BellMinus, BellOff, BellPlus, BellRing, BellSparkles, BellX, BellZ, BellZap, Bike, Bike2, Bike2Off, BikeFast, BikeOff, Bikini, Bin, Bin2, BinOff, BinX, Binary, Binoculars, Bird, Bitcoin, Blinds, Blocks, Blocks2, BloodPressure, Bluetooth, BluetoothConnected, BluetoothSearching, Blur, Bold, Bolt, Bomb, Bone, BoneFractured, Book, BookCheck, BookLock, BookMinus, BookOpen, BookOpen2, BookOpenSparkles, BookOpenText, BookPlus, BookX, Bookmark, BookmarkCheck, BookmarkOff, BookmarkPlus, BookmarkStar, BookmarkX, Bookmarks, BoomBox, BorderBottom, BorderInside, BorderInsideHorizontal, BorderInsideVertical, BorderLeft, BorderRight, BorderTop, Bot, BotCircle, BotCloud, BotDroplet, BotFrown, BotHeart, BotMessage, BotNetwork, BotOff, BotPlus, BotSimple, BotSquare, BotStar, Bottle, BottleBaby, BottleBeer, BottleChampagne, BottlePump, BottleSoda, BottleWine, BowTie, BowlingBall, Box, Boy, Bra, BraceLeft, BraceRight, Braces, BracesEllipsis, BracketArrowDown, BracketArrowLeft, BracketArrowRight, BracketArrowUp, BracketLeft, BracketRight, Brackets, BracketsEllipsis, Brain, BrainCircuit, BrainCog, BrainOff, BrainSide, BrainSparkles, Breakfast, BrickWall, Bridge, Briefcase, BriefcaseArrowDown, BriefcaseMedical, BriefcaseOff, Broadcast, Broom, BroomSparkles, Brush, Bubbles, BubblesSparkles, Bug, Building, BuildingComplex, Buildings, BurgerBoxHot, Bus, BusDoubleDecker, BusFront, BusOff, Cabin, Cable, CableCar, Cake, Calculator, CalculatorSparkles, Calendar, CalendarAlert, CalendarArrowDown, CalendarArrowLeft, CalendarArrowRight, CalendarArrowUp, CalendarCheck, CalendarClock, CalendarCog, CalendarDays, CalendarLock, CalendarMinus, CalendarOff, CalendarPen, CalendarPlus, CalendarQuestion, CalendarSearch, CalendarSparkles, CalendarStar, CalendarUser, CalendarX, CalendarZap, Camera, CameraOff, CameraSparkles, CanSoda, Cap, Captions, CaptionsOff, CaptionsSparkles, Capture, Car, CarBattery, CarElectric, CarFront, CarFrontOff, CarOff, CarSparkles, CarTaxi, CarTaxiFront, CarTaxiFrontOff, CarWash, Caravan, CardChip, CardSim, CaretDown, CaretLeft, CaretRight, CaretUp, CaseLower, CaseSensitive, CaseUpper, CassetteTape, Cast, CastAlert, CastPause, CastX, Castle, Cctv, CctvOff, Champagne, ChartArea, ChartAreaSparkles, ChartAreaStacked, ChartBar, ChartBarBig, ChartBarSparkles, ChartBarStacked, ChartBullet, ChartCandlestick, ChartColumn, ChartColumnBig, ChartColumnSparkles, ChartColumnStacked, ChartDiagram, ChartForecast, ChartFunnel, ChartGantt, ChartGanttSparkles, ChartLine, ChartLineDecreasing, ChartLineDown, ChartLineIncreasing, ChartLineIncreasingSparkles, ChartLineSparkles, ChartLineUp, ChartNetwork, ChartNoAxesCombined, ChartNoAxesCombinedSparkles, ChartPie, ChartPyramid, ChartScatter, ChartScatter3d, ChartScatterBubble, ChartScatterBubbleSparkles, ChartScatterSparkles, ChartSpline, ChartSplineSparkles, ChartStockDown, ChartStockUp, ChartTreeMap, ChartWaterfall, Check, ChefHat, ChessRook, ChevronDown, ChevronDownToLine, ChevronLeft, ChevronLeftToLine, ChevronRight, ChevronRightToLine, ChevronUp, ChevronUpToLine, ChevronsCompactFourDirections, ChevronsDown, ChevronsDown1, ChevronsDown2, ChevronsDown3, ChevronsDownUp, ChevronsFourDirections, ChevronsLeft, ChevronsLeftRight, ChevronsLeftRightEllipsis, ChevronsRight, ChevronsUp, ChevronsUp1, ChevronsUp2, ChevronsUp3, ChevronsUpDown, Church, Cigarette, CigaretteOff, Circle, CircleActivity, CircleAlert, CircleAlignOffsetBottom, CircleAlignOffsetLeft, CircleAlignOffsetRight, CircleAlignOffsetTop, CircleArrowDown, CircleArrowDownLeft, CircleArrowDownRight, CircleArrowLeft, CircleArrowRight, CircleArrowUTurnLeft, CircleArrowUTurnRight, CircleArrowUp, CircleArrowUpLeft, CircleArrowUpRight, CircleAsterisk, CircleBarChart, CircleBarChart2, CircleBarChart2Down, CircleBarChart2HorizontalEnd, CircleBarChart2HorizontalStart, CircleBarChartDown, CircleBarChartHorizontalEnd, CircleBarChartHorizontalStart, CircleBookmark, CircleBraces, CircleCaretDown, CircleCaretLeft, CircleCaretRight, CircleCaretUp, CircleCheck, CircleCheckLine, CircleCheckPlus, CircleCheckSparkles, CircleChevronDown, CircleChevronLeft, CircleChevronRight, CircleChevronUp, CircleChevronsDown, CircleChevronsLeft, CircleChevronsRight, CircleChevronsUp, CircleCursor, CircleDashed, CircleDashedCheck, CircleDashedFull, CircleDashedHalf, CircleDashedMinus, CircleDashedPlus, CircleDashedQuarter, CircleDashedSparkles, CircleDashedThreeQuarter, CircleDashedUser, CircleDiamond, CircleDiff, CircleDivide, CircleDollarSign, CircleDot, CircleDotDashed, CircleDotLock, CircleEqual, CircleEuro, CircleFiveEighth, CircleFull, CircleFunction, CircleHalf, CircleHeart, CircleIndianRupee, CircleJapaneseYen, CircleListFilter, CircleMenu, CircleMinus, CircleMoon, CircleMoreHorizontal, CircleMoreVertical, CircleNavigation, CircleOff, CirclePause, CirclePen, CirclePercent, CirclePi, CirclePlay, CirclePlayOff, CirclePlus, CirclePoundSterling, CircleProgressArrowDown, CircleProgressArrowUp, CircleProgressCheck, CircleProgressHalf, CircleProgressPause, CircleProgressPlay, CircleProgressPlus, CircleProgressQuarter, CircleProgressStop, CircleProgressThreeQuarter, CircleProgressX, CircleQuarter, CircleQuestion, CircleRadical, CircleRecord, CircleSearch, CircleSevenEighth, CircleSigma, CircleSlash, CircleSlash2, CircleSpeedLines, CircleSquare, CircleSquareDashed, CircleStar, CircleStop, CircleSwissFranc, CircleThreeEighth, CircleThreeQuarter, CircleTrendingDown, CircleTrendingUp, CircleTrendingUpSparkles, CircleUser, CircleVolumeLow, CircleX, CircleZap, Circles, CirclesCheck, CirclesDashed, CirclesFive, CirclesThree, CircuitBoard, Clapperboard, ClapperboardOff, Clarinet, Clipboard, ClipboardAlert, ClipboardCheck, ClipboardCode, ClipboardCopy, ClipboardHeart, ClipboardList, ClipboardMinus, ClipboardOff, ClipboardPaste, ClipboardPlus, ClipboardTerminal, ClipboardType, ClipboardX, Clock, Clock1, Clock10, Clock11, Clock12, Clock2, Clock3, Clock4, Clock5, Clock6, Clock7, Clock8, Clock9, ClockAlert, ClockArrowDown, ClockArrowLeft, ClockArrowRight, ClockArrowUp, ClockCheck, ClockFading, ClockMinus, ClockPlus, ClockSparkles, ClockX, ClockZap, ClothesButton, Cloud, CloudAlert, CloudCheck, CloudClock, CloudCog, CloudDownload, CloudDrizzle, CloudFog, CloudHail, CloudLightning, CloudLightningRain, CloudMoon, CloudMoonLightning, CloudMoonRain, CloudNetwork, CloudOff, CloudPackage, CloudPlay, CloudPlus, CloudRain, CloudRainHeavy, CloudRainWind, CloudRainbow, CloudSearch, CloudShield, CloudSignal, CloudSleet, CloudSnow, CloudSparkles, CloudSun, CloudSunLightning, CloudSunRain, CloudSync, CloudTerminal, CloudUpload, CloudX, Clouds, Clover, Club, CocktailTropical, Code, CodePanel, CodeXml, Coffee, CoffeeMaker, CoffeePot, Cog, CogDot, Coin, Coins, Colon, Columns2, Columns3, Columns4, Comma, Command, Compact, Compass, CompassOff, ComputerClassic, ConciergeBell, Cone, Connection, Connections, Construction, Contacts, Container, ContextMenu, Cookie, CookingPot, CookingPotOff, Copy, CopyArrowRight, CopyCheck, CopyMinus, CopyOff, CopyPlus, CopyX, Copyright, CornerChamfer, CornerDownLeft, CornerDownRight, CornerInverted, CornerLeftDown, CornerLeftUp, CornerNotch, CornerRightDown, CornerRightUp, CornerSharp, Couch, Coupon, Cpu, CpuSparkles, Crane, CreditCard, CreditCard2, CreditCard2Sparkles, CreditCardCheck, CreditCardMinus, CreditCardOff, CreditCardPlus, CreditCardSparkles, CreditCardX, CricketBat, Croissant, Crop, Cross, Crosshair, CrosshairX, Crown, Cuboid, CupSoda, Cupcake, Cursor, CursorClick, CursorDashedPanel, CursorOff, CursorPanel, CursorSignal, CursorSparkles, CursorText, CursorWindow, Curtains, CurtainsOpen, Curves, Cylinder, Database, DatabaseArrowDown, DatabaseArrowLeft, DatabaseArrowRight, DatabaseArrowUp, DatabaseCheck, DatabaseCog, DatabaseMinus, DatabaseNetwork, DatabaseOff, DatabasePlus, DatabaseSparkles, DatabaseX, DatabaseZap, Delete, DeleteForward, Desk, DeskOffice, DiagramPredecessor, DiagramProject, DiagramSubtask, DiagramSuccessor, Diamond, DiamondAlert, DiamondCheck, DiamondDot, DiamondMinus, DiamondNodes, DiamondPlus, Diamonds, Dice1, Dice2, Dice3, Dice4, Dice5, Dice6, Dice6Horizontal, DiceD10, DiceD12, DiceD20, DiceD4, DiceD8, Diff, Directions, Disc, Divide, Dna, DollarSign, DollarSignSparkles, Donut, Door, DoorOpen, Dot, DoubleCheck, Download, DraftingCompass, Dress, Drill, Droplet, DropletDegree, DropletHalf, DropletOff, Droplets, Drum, Drumstick, Dumbbell, Ear, EarListen, EarWaveform, Earbuds, EarbudsOff, Earth, EaseIn, EaseInOut, EaseLinear, EaseOut, Easel, EaselChart, EaselSparkles, EighthNote, EighthNotePlus, Eject, ElectricKettle, Elevator, Equal, EqualApproximately, EqualApproximatelyNot, EqualNot, Eraser, EraserSparkles, Escalator, Escape, EthernetPort, Euro, EvCharger, EvChargerOff, ExpandDashedDownLeft, ExpandDashedDownLeftBox, ExpandDashedDownRight, ExpandDashedDownRightBox, ExpandDashedUpLeft, ExpandDashedUpLeftBox, ExpandDashedUpRight, ExpandDashedUpRightBox, ExpandHorizontal, ExpandSparkles, ExpandVertical, Explosion, Eye, EyeClosed, EyeOff, EyeSparkles, FaceAngry, FaceExpressionless, FaceFrown, FaceFrustrated, FaceHeartEyes, FaceKiss, FaceLaugh, FaceNeutral, FaceRofl, FaceSmile, FaceSmilePlus, FaceSquint, FaceStarEyes, FaceSunglasses, FaceTearsJoy, FaceTongue, Facemask, Factory, FastForward, Fax, Feather, Feather2, Fence, FerrisWheel, File, FileAac, FileAi, FileAlert, FileArrowDown, FileArrowLeft, FileArrowRight, FileArrowUp, FileAudio, FileBmp, FileChartColumn, FileCheck, FileCode, FileCog, FileCs, FileCss, FileCsv, FileDiff, FileDoc, FileExe, FileGif, FileHeic, FileHtml, FileImage, FileJava, FileJpg, FileJs, FileJson, FileJsx, FileKey, FileLock, FileM4p, FileMd, FileMdx, FileMinus, FileMov, FileMp3, FileMp4, FileOff, FileOtf, FilePdf, FilePhp, FilePlus, FilePng, FilePpt, FilePsd, FilePy, FileQuestion, FileRaw, FileRb, FileSearch, FileSh, FileSignature, FileSparkles, FileSpreadsheet, FileSql, FileSvg, FileTerminal, FileText, FileTiff, FileTsx, FileTtf, FileTxt, FileType, FileTypeCorner, FileVideo, FileWav, FileX, FileXls, FileXml, FileYml, FileZap, FileZip, Files, Film, FilmPlus, FilmReel, FilmScan, FilmSparkles, Filter, FilterDashedPanel, FilterOff, FingerprintPattern, FireExtinguisher, FireTruck, Fish, FitHeight, FitWidth, Flag, FlagChequered, FlagHill, FlagOff, FlagSwallowtail, FlagTriangleRight, Flame, Flame2, FlameOff, Flashlight, FlashlightOff, FlaskConical, FlaskConicalBan, FlaskConicalOff, FlaskRound, Flip2Horizontal, Flip2Vertical, Flip3Horizontal, Flip3Vertical, FlipHorizontal, FlipVertical, FlowDelay, FlowDisplay, FlowDocument, FlowDocuments, FlowLoopLimit, FlowManualInput, FlowManualOperation, FlowOffPage, FlowSort, FlowStoredData, FlowTerminator, Flower, Focus, FoldHorizontal, FoldVertical, Folder, FolderArrowDown, FolderArrowLeft, FolderArrowRight, FolderArrowUp, FolderArrowUpRight, FolderCheck, FolderCog, FolderDashed, FolderLines, FolderMinus, FolderOpen, FolderPen, FolderPlus, FolderSearch, FolderSparkles, FolderTree, FolderX, FolderZap, FolderZip, Folders, Footprints, Forward, Fountain, Frame, FryingPan, Fuel, Fullscreen, Fullscreen2, FullscreenExit, FullscreenExit2, Function, GalleryHorizontal, GalleryHorizontalEnd, GalleryHorizontalStart, GalleryImage, GalleryPlay, GalleryThumbnails, GalleryVertical, GalleryVerticalEnd, GalleryVerticalStart, Gamepad, GamepadDirectional, GamepadOff, GamepadRetro, Garage, GarageOpen, GateAnd, GateBuffer, GateBufferTriState, GateNand, GateNor, GateNot, GateOr, GateXnor, GateXor, Gauge, GaugeAlert, GaugeDashedHalf, GaugeHigh, GaugeLow, Gavel, Gearbox, Gem, Ghost, Gif, Gift, GiftSparkles, Girl, GitArrowRight, GitBranch, GitBranchCheck, GitBranchMinus, GitBranchPlus, GitCheck, GitCommitHorizontal, GitCommitVertical, GitCompare, GitCompareArrows, GitConnection, GitFork, GitGraph, GitJoin, GitMerge, GitMergeConflict, GitMergeQueue, GitPullRequest, GitPullRequestArrow, GitPullRequestCheck, GitPullRequestClosed, GitPullRequestCreate, GitPullRequestCreateArrow, GitPullRequestDraft, GitPullRequestPlus, GitRefresh, GitReturn, GitX, GlassWater, Glasses, Globe, GlobeCheck, GlobeClock, GlobeCog, GlobeCursor, GlobeNetwork, GlobeOff, GlobePlus, GlobeSearch, GlobeShield, GlobeX, GoldBars, GolfHole, GradientLinear, GraduationCap, Grape, GreaterThan, GreaterThanEqual, Grid2x2, Grid2x2Check, Grid2x2Plus, Grid2x2X, Grid2x3, Grid3x2, Grid3x3, GridCircles, GridCirclesCheck, GridCirclesPlus, GridCirclesX, GridDots, GridMasonry, GridSquares, GridSquaresCheck, GridSquaresPlus, GridSquaresX, Grill, Grip, GripHorizontal, GripVertical, Gripper, Group, Guesthouse, Guidepoint, GuidepointArrowDown, GuidepointArrowUp, GuidepointVerticalArrowLeft, GuidepointVerticalArrowRight, Guitar, Gun, HairDryer, Hamburger, Hammer, HandBell, HandClosed, HandCoins, HandHeart, HandOpen, HandOpenOff, HandPointer, HandPointerDown, HandPointerLeft, HandPointerRight, HandPointerSparkles, HandSparkles, Handbag, HandbagSearch, HandbagSparkles, Hanger, HardDrive, HardDriveAlert, HardDriveCheck, HardDrivePlus, HardDriveX, HardHat, Hash, Hat, HatGlasses, HazardLight, Haze, Heading, Heading1, Heading2, Heading3, Heading4, Heading5, Heading6, Headlight, Headphones, HeadphonesOff, Headset, Headset2, HeadsetOff, Heart, HeartCrack, HeartHandshake, HeartOff, HeartPlus, HeartPulse, HeartSparkles, HeartZap, Hearts, Heater, Helicopter, Hexagon, HexagonFiveSixth, HexagonFull, HexagonHalf, HexagonQuarter, HexagonThird, HexagonThreeQuarter, HexagonTwoThird, Hexagons, Highlighter, History, HistoryCheck, HistoryCog, HistoryPause, HistoryX, HockeyPuck, HockeySticks, Home, HomeCheck, HomeHeart, HomePlay, HomePlus, HomeSimple, HomeSmile, HomeX, HomeZap, Homes, Hook, Hospital, HotTea, HotTub, Hotel, Hourglass, HourglassEnd, HourglassHalf, HourglassStart, House, HouseAlert, HouseCast, HouseCheck, HouseChimney, HouseCog, HouseCrack, HouseHeart, HouseOff, HousePlay, HousePlug, HousePlus, HouseSimple, HouseSparkles, HouseWifi, HouseX, HouseZap, Houses, Humidity, IceSkate, IdBadge, IdCard, IdCardSparkles, Iframe, IframeOff, Image, ImageAlignLeft, ImageAlignRight, ImageArrowDown, ImageArrowLeft, ImageArrowRight, ImageArrowUp, ImageCheck, ImageInline, ImageMinus, ImageOff, ImagePen, ImagePlay, ImagePlus, ImageScan, ImageSearch, ImageSparkles, ImageWrapLeft, ImageWrapRight, ImageX, Images, Inbox, InboxArrowDown, InboxArrowUp, InboxCheck, InboxDot, InboxSparkles, Inboxes, IndianRupee, Infinity, Info, Input, InputCursor, InputSparkles, InputTextCursor, Italic, IvBag, Jacket, JapaneseYen, JerryCan, Joystick, Kerning, Key, KeyOff, KeyRound, KeySquare, Keyboard, KeyboardLock, KeyboardOff, Keyframes, Lambda, Lamp, LampCeiling, LampDesk, LampFloor, Landmark, Language, LanguageSparkles, Laptop, LaptopOff, LaptopSmartphone, LaptopSmartphoneOff, LaptopSparkles, Lasso, LaundryBasket, LayerArrowDown, LayerArrowUp, LayerBoxes, LayerMask, LayerMaskOff, Layers, Layers2, Layers2Horizontal, Layers3, Layers3Horizontal, LayersArrowDown, LayersArrowUp, LayersCheck, LayersDashed, LayersHorizontal, LayersMerge, LayersMinus, LayersPlus, LayersSparkles, LayersX, LayoutBento, LayoutColumns, LayoutDashboard, LayoutDashboardPlus, Leaf, LessThan, LessThanEqual, LetterSpacing, LibraryBig, Lifebuoy, LightMax, LightMin, Lightbulb, LightbulbOff, LightbulbOn, LightbulbSparkles, Lighthouse, LineDashed, LineDiamondLeftHorizontal, LineDotLeftHorizontal, LineTriangleLeftHorizontal, Link, Link2, Link2Off, LinkPlus, Lipstick, List, ListBulletIndent, ListCheck, ListChecks, ListCollapse, ListCollapseHorizontal, ListFilter, ListFilterPlus, ListFilterX, ListIndentDecrease, ListIndentIncrease, ListMinus, ListMusic, ListNested, ListOrdered, ListPen, ListPin, ListPlus, ListSort, ListSortHorizontal, ListSparkles, ListTodo, ListTodoCircle, ListVideo, ListX, Loader, LoaderCircle, Locate, LocateFixed, LocateOff, Lock, LockCheck, LockClock, LockOff, LockPlus, LockX, LogIn, LogOut, Lotus, Luggage, Lungs, Magnet, Mail, MailAlert, MailArrowDown, MailArrowLeft, MailArrowRight, MailArrowUp, MailAsterisk, MailCheck, MailCog, MailDot, MailForward, MailMinus, MailOpen, MailPlus, MailScan, MailSearch, MailShield, MailSparkles, MailX, MailZap, Mailbox, Mails, Map, MapPin, MapPin2, MapPinCheck, MapPinHeart, MapPinMinus, MapPinOff, MapPinPlus, MapPinSearch, MapPinSparkles, MapPinX, Mars, Martini, MaskTheater, MathSymbols, Maximize, Maximize2, Megaphone, Menu, MenuSparkles, Merge, Message, MessageArrowUp, MessageCheck, MessageClock, MessageCode, MessageCog, MessageDashed, MessageDashedCheck, MessageDot, MessageLines, MessageMinus, MessageMore, MessageOff, MessagePen, MessagePlus, MessageQuestion, MessageSparkle, MessageSparkles, MessageSquare, MessageSquareAlert, MessageSquareArrowUp, MessageSquareArrowUpRight, MessageSquareCheck, MessageSquareCode, MessageSquareDashed, MessageSquareDashedCheck, MessageSquareDot, MessageSquareInfo, MessageSquareLines, MessageSquareLock, MessageSquareMinus, MessageSquareMore, MessageSquareOff, MessageSquarePen, MessageSquarePlus, MessageSquareSparkle, MessageSquareSparkles, MessageSquareX, MessageX, Messages, MessagesSquare, Mic, MicOff, MicPlus, MicSparkles, MicX, Microscope, Microwave, Milestone, Minimize, Minimize2, Minus, MinusForwardSlashPlus, MirrorRound, MoneyBag, MoneyBagCheck, MoneyBagDollarSign, MoneyBagMinus, MoneyBagPlus, MoneyBagX, Monitor, Monitor2, Monitor2Activity, Monitor2Alert, Monitor2ArrowDown, Monitor2ArrowInUpRight, Monitor2ArrowUp, Monitor2Check, Monitor2Cog, Monitor2Dot, Monitor2Minus, Monitor2Pause, Monitor2Play, Monitor2Plus, Monitor2Return, Monitor2Stop, Monitor2User, Monitor2X, Monitor2Zap, MonitorOff, MonitorSmartphone, MonitorSparkles, MonitorSpeaker, Moon, MoonHaze, MoonSparkles, MoonStar, MoonZ, Moonrise, Moonset, Moped, MoreHorizontal, MoreVertical, Mosque, Mount, MountainSnow, Mouse, MouseLock, MouseOff, MousePointer, Move, Move3d, MoveDashedPanel, MoveDiagonal, MoveDiagonalFlip, MoveDown, MoveDownLeft, MoveDownRight, MoveHorizontal, MoveLeft, MoveRight, MoveUp, MoveUpLeft, MoveUpRight, MoveVertical, Mushroom, MusicNote, MusicNoteOff, Mustache, Navigation, NavigationLine, NavigationOff, NavigationUpRight, Necktie, Newspaper, Nfc, NodesCycle, Notebook, NotebookPen, Octagon, OctagonAlert, OctagonDot, OctagonMinus, OctagonX, Omega, Option, OutdoorSeating, Oven, OvenOff, Package, PackageAlert, PackageArrowDown, PackageArrowLeft, PackageArrowRight, PackageArrowUp, PackageCheck, PackageMinus, PackageOpen, PackagePlus, PackageX, PackageZap, PaintBucket, PaintRoller, Paintbrush, Palette, PaletteSparkles, PanelBottom, PanelBottomClose, PanelBottomCloseDashed, PanelBottomDashed, PanelBottomOpen, PanelBottomOpenDashed, PanelLeft, PanelLeftClose, PanelLeftCloseDashed, PanelLeftDashed, PanelLeftOpen, PanelLeftOpenDashed, PanelLeftSparkles, PanelRight, PanelRightClose, PanelRightCloseDashed, PanelRightDashed, PanelRightOpen, PanelRightOpenDashed, PanelRightSparkles, PanelTop, PanelTopClose, PanelTopCloseDashed, PanelTopDashed, PanelTopOpen, PanelTopOpenDashed, PanelsLeftBottom, PanelsRightBottom, PanelsTopLeft, Pants, PaperBag, PaperBagSparkles, Paperclip, Parallelogram, Parasol, Parentheses, ParenthesesEllipsis, ParenthesesX, ParenthesisLeft, ParenthesisRight, Parking, PartyPopper, Password, Paste, Pause, PawPrint, Peace, Pear, Pen, PenLine, PenOff, PenSparkles, PencilRuler, PencilRuler2, Pentagon, PentagonDashed, Percent, PerfumeBottle, PersonStanding, Perspective, Phi, Phone, PhoneCall, PhoneCheck, PhoneForwarded, PhoneIncoming, PhoneMissed, PhoneOff, PhoneOutgoing, PhonePause, PhonePlus, PhoneSparkles, Pi, Piano, PianoOff, PictureInPicture, PictureInPictureOff, Pig, PiggyBank, Pilcrow, PilcrowLeft, PilcrowRight, Pill, PillBottle, Pin, PinOff, PingPong, Pipe, PipeSection, Pipette, Pitcher, Pizza, Plane, PlaneLanding, PlaneOff, PlaneTakeoff, Planet, PlantPot, Play, PlayBug, PlayOff, PlayPause, Plug, PlugCircle, PlugZap, Plus, PlusForwardSlashMinus, Podcast, Podium, Podium1, Podium2, Podium3, Popcorn, Postcard, PoundSterling, Power, PowerOff, Printer, PrinterOff, Puzzle, PuzzleCheck, PuzzleCrack, PuzzleOff, Pyramid, QrCode, Question, Queue, Quote, QuoteEnd, QuoteSingle, QuoteSingleEnd, Radar, Radical, Radicand, Radio, Radius, Rainbow, Ratio11, Ratio169, Ratio219, Ratio23, Ratio32, Ratio34, Ratio43, Ratio916, Receipt, Record, RectangleGoggles, RectangleGogglesOff, Recycle, Redirect, Redo, RedoDot, RefreshCcw, RefreshCcwDot, RefreshCcwSparkles, RefreshCw, RefreshCwAlert, RefreshCwOff, RefreshCwSparkles, Refrigerator, RefrigeratorMini, Regex, RemoteControl, Repeat, Repeat1, Repeat2, RepeatOff, Replace, Replay, Reply, ReplyAll, Resolution2k, Resolution4k, Resolution5k, Resolution8k, ResolutionHd, ResolutionSd, Rewind, RingDiamond, Rocket, RocketFast, RocketOff, RocketVertical, RocketVerticalOff, RockingChair, Rotate3d, RotateCcw, RotateCcwSquare, RotateCw, RotateCwPlus, RotateCwSquare, Route, Route2, Route2X, Route3, RouteArrowRight, RouteOff, Router, RouterOff, Rows2, Rss, Ruler, RulerDimensionLine, Sailboat, Salad, SatelliteDish, Save, SaveCheck, SaveMinus, SaveOff, SavePlus, SaveX, Scale, Scale3d, ScaleUnbalanced, ScaleUnbalancedFlip, Scaling, Scan, ScanBarcode, ScanBox, ScanBoxOff, ScanCheck, ScanEye, ScanFace, ScanLine, ScanPlus, ScanQrCode, ScanSearch, ScanSparkle, ScanText, ScanTextSparkles, ScanUser, ScanZap, School, Scissors, ScissorsHorizontal, Screwdriver, Scribble, Scroll, SdCard, Search, Search2, Search2Check, Search2List, Search2Minus, Search2Plus, Search2Sparkles, Search2X, SearchActivity, SearchCheck, SearchList, SearchMinus, SearchPlus, SearchSlash, SearchSparkles, SearchX, SecurityKey, Semicolon, Send, SendClock, SendFast, SendHorizontal, SendHorizontalSparkles, SendSparkles, SeparatorHorizontal, SerialPort, SerialPortOff, Server, ServerMinus, ServerOff, ServerPlus, ServerZap, Settings, SettingsDot, Shadows, Shamrock, Shapes, Shapes2, ShapesBlend, ShapesSparkles, Share, Share2, ShepherdsHut, Shield, ShieldAlert, ShieldArrowRight, ShieldCheck, ShieldCog, ShieldGlobe, ShieldHeart, ShieldInfo, ShieldKey, ShieldLock, ShieldMinus, ShieldOff, ShieldPlus, ShieldQuestion, ShieldSearch, ShieldSparkles, ShieldTerminal, ShieldUser, ShieldX, ShieldZap, Ship, ShipOff, ShipWheel, Shirt, ShirtSparkles, ShoppingBag, ShoppingBagCheck, ShoppingBagMinus, ShoppingBasket, ShoppingBasketPlus, ShoppingBasketSearch, ShoppingCart, ShoppingCartMinus, ShoppingCartPlus, ShoppingCartSparkles, Shorts, ShowerHead, Shredder, Shuffle, Shuffle2, ShuffleSparkles, Sigma, Signal, SignalHigh, SignalLow, SignalMedium, SignalSparkles, Signature, Signpost, Sink, Siren, Ski, SkipBack, SkipForward, Skirt, Skull, Slash, Slice, Slider, SliderHorizontal, Sliders2Horizontal, Sliders2Vertical, SlidersHorizontal, SlidersHorizontalSparkles, SlidersVertical, Smartphone, SmartphoneArrowDown, SmartphoneArrowDownLeft, SmartphoneArrowInDownRight, SmartphoneArrowInRight, SmartphoneArrowInUp, SmartphoneArrowInUpRight, SmartphoneArrowLeft, SmartphoneArrowUpLeft, SmartphoneCast, SmartphoneCheck, SmartphoneHorizontal, SmartphoneMinus, SmartphoneNfc, SmartphonePlus, SmartphoneRinging, SmartphoneSparkles, SmartphoneX, SmartphoneZap, Sneaker, SneakerFast, Snorkel, Snowflake, SoapDispenserDroplet, SoccerBall, Socks, Sofa, Solar, SolarPanel, Soup, Space, Spade, Sparkle, Sparkles, Speaker, SpeakerOff, Speakers, SpellCheck, Spiral, Spline, Split, Split2, Spool, SportsCourt, SprayCan, Sprint, Sprout, Square, SquareActivity, SquareAlert, SquareAlignOffsetBottom, SquareAlignOffsetLeft, SquareAlignOffsetRight, SquareAlignOffsetTop, SquareArrowDown, SquareArrowDownLeft, SquareArrowDownRight, SquareArrowInDownLeft, SquareArrowInDownRight, SquareArrowInUpLeft, SquareArrowInUpRight, SquareArrowLeft, SquareArrowOutDownLeft, SquareArrowOutDownRight, SquareArrowOutUpLeft, SquareArrowOutUpRight, SquareArrowOutUpRightOff, SquareArrowRight, SquareArrowUTurnLeft, SquareArrowUTurnRight, SquareArrowUp, SquareArrowUpLeft, SquareArrowUpRight, SquareAsterisk, SquareBarChart, SquareBarChart2, SquareBarChart2Down, SquareBarChart2HorizontalEnd, SquareBarChart2HorizontalStart, SquareBarChartDown, SquareBarChartHorizontalEnd, SquareBarChartHorizontalStart, SquareBookmark, SquareBraces, SquareCaretDown, SquareCaretLeft, SquareCaretRight, SquareCaretUp, SquareCheck, SquareChevronDown, SquareChevronLeft, SquareChevronRight, SquareChevronUp, SquareChevronsDown, SquareChevronsLeft, SquareChevronsRight, SquareChevronsUp, SquareCode, SquareCursor, SquareDashed, SquareDashedFull, SquareDashedHalf, SquareDashedPen, SquareDashedQuarter, SquareDashedThreeQuarter, SquareDiamond, SquareDiff, SquareDivide, SquareDot, SquareEighthNote, SquareEqual, SquareFull, SquareFunction, SquareHalf, SquareHeart, SquareList, SquareListCheck, SquareListFilter, SquareListPlus, SquareMenu, SquareMinus, SquareMoon, SquareMoreHorizontal, SquareMoreVertical, SquareNavigation, SquareNoise, SquarePadding, SquarePause, SquarePen, SquarePercent, SquarePi, SquarePlay, SquarePlayOff, SquarePlus, SquareQuarter, SquareQuestion, SquareRadical, SquareRecord, SquareRoundCorner, SquareSearch, SquareSigma, SquareSlash, SquareSlash2, SquareSparkles, SquareSplitBottomRight, SquareStar, SquareStop, SquareTerminal, SquareTerminalAsterisk, SquareThreeQuarter, SquareTrendingDown, SquareTrendingUp, SquareType, SquareUser, SquareX, SquareZap, SquaresDivide, SquaresExclude, SquaresIntersect, SquaresSubtract, SquaresUnite, Stairs, Stamp, StampPostage, Star, StarHalf, StarOff, StarShooting, Stars, SteeringWheel, Stethoscope, Sticker, StickyNote, StickyNoteCheck, StickyNoteMinus, StickyNoteOff, StickyNotePlus, StickyNoteSparkles, StickyNoteX, StickyNotes, Stop, Store, Strikethrough, StrokeLineJoinBevel, StrokeLineJoinMiter, StrokeLineJoinRound, Stroller, Student, Subscript, Subtitles, SubtitlesOff, SubtitlesSparkles, Sun, SunDim, SunHorizon, SunLounger, SunMedium, SunMoon, SunRain, Sunglasses, Sunrise, Sunrise2, Sunset, Sunset2, Superscript, SwatchBook, SwissFranc, Sword, Swords, SymmetryHorizontal, SymmetryVertical, Syringe, Tab, Table, TableCellsMerge, TableCellsRows, TableCellsSplit, TableColumnsAddAfter, TableColumnsAddBefore, TableColumnsMergeNext, TableColumnsMergePrevious, TableColumnsMoveAfter, TableColumnsMoveBefore, TableColumnsRemoveAfter, TableColumnsRemoveBefore, TableOff, TablePivot, TableRows, TableRowsAddAbove, TableRowsAddBelow, TableRowsMergeNext, TableRowsMergePrevious, TableRowsMoveDown, TableRowsMoveUp, TableRowsRemoveAbove, TableRowsRemoveBelow, TableTree, Tablet, TabletArrowDown, TabletArrowInRight, TabletArrowInUp, TabletArrowLeft, TabletCheck, TabletMinus, TabletPlus, TabletVertical, TabletX, TabletZap, Taco, Tag, TagHorizontalEnd, TagHorizontalEndPercent, TagHorizontalStart, TagHorizontalStartPercent, TagHorizontalStartSparkles, TagOff, TagSparkles, Tags, Tally1, Tally2, Tally3, Tally4, Tally5, Tangent, Tape, Target, TargetArrow, Teacher, Teapot, Telescope, TemperatureEmpty, TemperatureFull, TemperatureHalf, TemperatureHigh, TemperatureQuarter, Temple, TennisBall, Tent, Terminal, TerminalAsterisk, TerminalCursor, TerminalLock, TerminalPlus, TerminalSparkles, TestTube, TestTubeDiagonal, TestTubes, TextAlign2End, TextAlign2Start, TextAlignBottom, TextAlignCenter, TextAlignEnd, TextAlignJustify, TextAlignJustifyCharacter, TextAlignMiddle, TextAlignStart, TextAlignTop, TextAppend, TextCursor, TextCursorInput, TextInsert, TextLineSummary, TextQuote, TextSelect, TextSplit, TextWordSpacing, TextWrap, Thermometer, ThermometerSnowflake, ThermometerSun, ThumbsDown, ThumbsUp, Tilde, Timer, TimerFast, TimerOff, TimerReset, Toaster, ToggleOff, ToggleOn, Toggles, Toolbox, Tools, TouchpadMouse, TouchpadMouseOff, TowelRack, Tower, Tractor, TrafficCone, TrafficLight, TrainFront, TrainFrontOff, TrainFrontTunnel, TrainTrack, TramFront, TramFrontOff, Treasure, TreeDeciduous, TreePalm, TreePine, TreePineFlame, TrendingDown, TrendingUp, TrendingUpDown, Triangle, TriangleAlert, TriangleDashed, TriangleDot, TriangleRight, TriangleRightSplit, TrianglesCenterlineHorizontal, TrianglesCenterlineInwardHorizontal, TrianglesCenterlineInwardVertical, TrianglesCenterlineVertical, Trophy, Truck, TruckArrowDown, TruckArrowLeft, TruckArrowRight, TruckArrowUp, TruckCheck, TruckElectric, TruckFast, TruckMinus, TruckOff, TruckPlus, TruckSparkles, TruckX, Tulip, Tumbler, Tv, Type, TypeHeight, TypeOff, TypeOnPath, TypeOutline, TypeSize, TypeVariable, TypeVertical, TypeWidth, Umbrella, UmbrellaOff, Underline, Underwear, Undo, UndoDot, UnfoldHorizontal, UnfoldVertical, Ungroup, Unlink, Unlock, Unplug, Upload, Usb, UsbDrive, User, UserAlert, UserArrowLeft, UserArrowRight, UserBan, UserCheck, UserChild, UserCog, UserCursor, UserHeart, UserKey, UserList, UserLock, UserMessage, UserMinus, UserMusic, UserPen, UserPlus, UserQuestion, UserSearch, UserShield, UserSparkles, UserStar, UserUnlock, UserVoice, UserX, UserZap, Users, Users3, UsersPlus, Utensils, Variable, Vault, Vault2, VectorCircle, VectorCorner, VectorDistort, VectorPointMinus, VectorPolygon, VectorSkew, VectorSquare, Venus, Video, Video2, VideoFrame, VideoOff, VideoSparkles, Virus, VisionPro, Voicemail, Volcano, Volleyball, Volume, VolumeLow, VolumeMinus, VolumeOff, VolumePlus, VolumeX, Wallet, WalletCards, WalletSparkles, Wand, WandSparkles, Warehouse, WashingMachine, WashingMachineOff, Watch, WaveSquare, Waves, Waves2, WavesLadder, Webcam, Webhook, Weight, WeightTilde, WhaleTail, Wheelchair, Whistle, WholeWord, Wifi, WifiExclamation, WifiInfo, WifiLow, WifiMedium, WifiPlus, WifiX, Wind, WindTurbine, Windmill, Window, WindowAwning, WindowAwningOpen, WindowHorizontal, WindowHorizontalOpen, WindowOpen, Windsock, Wine, WineCrack, Workflow, Wreath, Wrench, WrenchOff, WrenchSparkles, X, XLineTop, YinYang, Zap, ZapOff, ZapSparkles, ZodiacAquarius, ZodiacAries, ZodiacCancer, ZodiacCapricorn, ZodiacGemini, ZodiacLeo, ZodiacLibra, ZodiacPisces, ZodiacSagittarius, ZodiacScorpio, ZodiacTaurus, ZodiacVirgo
 
+## Components: EasyUI (142 items)
+
+Animated React components from [EasyUI](https://easyui.site) (github.com/Surajmaurya1/easyui), pulled from its shadcn registry + repo tarball as data, with upstream usage examples, props and accessibility notes. MIT License, © Suraj Maurya. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/EasyUI/README.md`. Manifest: `docs/components-easyui.json`. Refresh with `python3 scripts/pull-easyui-pinui.py`.
+
+| Category | Items |
+|---|---:|
+| Components/EasyUI/Auth | 2 |
+| Components/EasyUI/Buttons | 13 |
+| Components/EasyUI/Feedback | 36 |
+| Components/EasyUI/Forms | 14 |
+| Components/EasyUI/Motion | 48 |
+| Components/EasyUI/Navigation | 18 |
+| Components/EasyUI/Overlays | 11 |
+
+### Components/EasyUI/Auth (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Login | `Components/EasyUI/Auth/login/` | framer-motion, lucide-react | A production-ready authentication card built with the EasyUI form system, featuring password show/hide, remember me, validation states, and social logins. | `Components/EasyUI/Auth/login/README.md` |
+| Sign Up | `Components/EasyUI/Auth/sign-up/` | framer-motion, lucide-react | A comprehensive registration card with live password strength metrics, password confirmation matching, terms validation, and social onboarding. | `Components/EasyUI/Auth/sign-up/README.md` |
+
+### Components/EasyUI/Buttons (13 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Book Call Button | `Components/EasyUI/Buttons/book-call-button/` | framer-motion | A premium "Book a call" pill with a green expanding capsule. At rest, a 36% accent capsule holds a dotted arrow + label; on hover, the capsule fills the pill, the label slides out, and a phone icon with ringing lines fades in centered. | `Components/EasyUI/Buttons/book-call-button/README.md` |
+| Button | `Components/EasyUI/Buttons/button/` | framer-motion, lucide-react | A versatile, production-ready button system with 8 visual variants, 4 sizes, loading spinner states, icon slots, and spring tap feedback. | `Components/EasyUI/Buttons/button/README.md` |
+| Code Snippet Deck | `Components/EasyUI/Buttons/code-snippet-deck/` | framer-motion, lucide-react | An interactive multi-runtime developer code snippet deck with runtime switching (cURL, TypeScript, Python, Go, Rust), live dynamic parameter customizations, and line highlighting. | `Components/EasyUI/Buttons/code-snippet-deck/README.md` |
+| Drag to Confirm | `Components/EasyUI/Buttons/drag-to-confirm/` | framer-motion, lucide-react | A minimalist physical drag-to-confirm slider for high-stakes and destructive actions, equipped with progressive track fill physics, spring snapback resistance, full light/dark theme adaptation, and accessible keyboard controls. | `Components/EasyUI/Buttons/drag-to-confirm/README.md` |
+| Liquid Ripple Button | `Components/EasyUI/Buttons/liquid-ripple-button/` | framer-motion, lucide-react | A tactile button whose pointer-origin ripple and subtle wave layer make press feedback feel fluid. | `Components/EasyUI/Buttons/liquid-ripple-button/README.md` |
+| Liquid Toggle | `Components/EasyUI/Buttons/liquid-toggle/` | framer-motion | A toggle with a liquid/blob-like transition. The internal shape deforms organically as it travels from off to on — stretching along the travel axis and settling into a natural blob shape rather than simply translating. | `Components/EasyUI/Buttons/liquid-toggle/README.md` |
+| Magnetic Button | `Components/EasyUI/Buttons/magnetic-button/` | framer-motion | A responsive button with subtle proximity-based physics that pulls towards the cursor on hover and snaps back on departure. | `Components/EasyUI/Buttons/magnetic-button/README.md` |
+| Morphing Button | `Components/EasyUI/Buttons/morphing-button/` | framer-motion, lucide-react | A layout-stable interactive action button that smoothly transitions between Idle, Loading, Success, and Error states without jarring jumps or dimension shifts. | `Components/EasyUI/Buttons/morphing-button/README.md` |
+| Neon Edge Button | `Components/EasyUI/Buttons/neon-edge-button/` | lucide-react | A button with a restrained light source travelling around the border while the label remains primary. | `Components/EasyUI/Buttons/neon-edge-button/README.md` |
+| PressButton | `Components/EasyUI/Buttons/press-button/` | framer-motion | A button that compresses slightly on press and settles with a tiny natural overshoot for a tactile, physical feel. | `Components/EasyUI/Buttons/press-button/README.md` |
+| Rainbow Button | `Components/EasyUI/Buttons/rainbow-button/` | — | A vibrant button featuring an animated chromatic rainbow gradient border, dynamic 3D surface reflections, and an ambient blurred rainbow underglow. | `Components/EasyUI/Buttons/rainbow-button/README.md` |
+| Split Button | `Components/EasyUI/Buttons/split-button/` | framer-motion, lucide-react | A primary action fused with a chevron trigger that reveals related actions in a spring-timed dropdown, sharing a single pill silhouette. | `Components/EasyUI/Buttons/split-button/README.md` |
+| Typewriter Button | `Components/EasyUI/Buttons/typewriter-button/` | framer-motion | An interactive button that reveals its label character-by-character with optional synthesized mechanical audio feedback. | `Components/EasyUI/Buttons/typewriter-button/README.md` |
+
+### Components/EasyUI/Feedback (36 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Activity Feed | `Components/EasyUI/Feedback/activity-feed/` | framer-motion, lucide-react | A developer telemetry and audit log stream featuring category filtering, live real-time event simulation with Framer Motion slide insertions, and expandable JSON payloads. | `Components/EasyUI/Feedback/activity-feed/README.md` |
+| Activity Heatmap | `Components/EasyUI/Feedback/activity-heatmap/` | framer-motion | A GitHub-style contribution calendar and weekday-by-hour activity grid with automatic column fitting, quarterly color levels, hover tooltips, and keyboard navigation. | `Components/EasyUI/Feedback/activity-heatmap/README.md` |
+| AI Agent Activity | `Components/EasyUI/Feedback/ai-agent-activity/` | framer-motion, lucide-react | A timeline component for tracking AI agent reasoning, tool calls, API queries, database fetches, and execution states with inspectable parameters and results. | `Components/EasyUI/Feedback/ai-agent-activity/README.md` |
+| AI Response | `Components/EasyUI/Feedback/ai-response/` | framer-motion | A production-ready, accessible AI response component supporting streaming markdown, syntax-styled code blocks, citations, feedback actions, and tool execution status. | `Components/EasyUI/Feedback/ai-response/README.md` |
+| Alert | `Components/EasyUI/Feedback/alert/` | framer-motion, lucide-react | An alert component that collapses smoothly in height and opacity on dismissal, with tone-aware icons, action slot, and accessibility roles. | `Components/EasyUI/Feedback/alert/README.md` |
+| Badge | `Components/EasyUI/Feedback/badge/` | framer-motion, lucide-react | An animated status badge where numbers and strings roll on value change, with live status pulse dot, removable chip actions, and rich tone variants. | `Components/EasyUI/Feedback/badge/README.md` |
+| Bar Chart | `Components/EasyUI/Feedback/bar-chart/` | framer-motion | A hand-written, dependency-free SVG bar chart with grouped and stacked layouts, morphing bar transitions, interactive legend toggles, and accessible hover and keyboard tooltips. | `Components/EasyUI/Feedback/bar-chart/README.md` |
+| Batch Gesture Tray | `Components/EasyUI/Feedback/batch-gesture-tray/` | framer-motion, lucide-react | A touch-ready contextual tray that slides into view upon item selection, presenting bulk actions and real-time count telemetry. | `Components/EasyUI/Feedback/batch-gesture-tray/README.md` |
+| Candlestick Chart | `Components/EasyUI/Feedback/candlestick-chart/` | lightweight-charts | A production-ready financial candlestick chart powered by TradingView lightweight-charts, with an OHLCV crosshair, volume bars, wheel zoom, drag panning, range presets, theme-aware styling, and loading, empty, and error states. | `Components/EasyUI/Feedback/candlestick-chart/README.md` |
+| Chat | `Components/EasyUI/Feedback/chat/` | framer-motion, lucide-react | A production-grade conversational chat component with thread history sidebar, rich message rendering, status indicators, file attachments, and auto-expanding composer. | `Components/EasyUI/Feedback/chat/README.md` |
+| Donut Chart | `Components/EasyUI/Feedback/donut-chart/` | framer-motion | A hand-written SVG donut and half-ring gauge with animated arcs, a live center readout, hover highlighting, and a legend that filters slices without collapsing the ring. | `Components/EasyUI/Feedback/donut-chart/README.md` |
+| Earnings | `Components/EasyUI/Feedback/earnings/` | framer-motion | An earnings summary card that counts up the total, plots a scrubable trend line, and breaks income down by source with a hoverable split bar and a 7D / 30D / 12M period switcher. Light and dark themes, fully responsive. | `Components/EasyUI/Feedback/earnings/README.md` |
+| FAQ | `Components/EasyUI/Feedback/faq/` | framer-motion, lucide-react | An expandable accordion FAQ component with smooth spring height calculation, single/multi-open modes, category filtering, search, and full ARIA keyboard accessibility. | `Components/EasyUI/Feedback/faq/README.md` |
+| Funnel Chart | `Components/EasyUI/Feedback/funnel-chart/` | framer-motion | A conversion funnel with per-stage widths, curved drop-off bridges, and a loss chip between every stage. An optional summary line reports overall conversion and the single biggest drop-off, all in hand-written SVG. | `Components/EasyUI/Feedback/funnel-chart/README.md` |
+| Interactive Area Chart | `Components/EasyUI/Feedback/interactive-area-chart/` | framer-motion | A hand-written, dependency-free interactive SVG area chart with interruptible dataset morphing, Catmull-Rom spline resampling, scrubbing tooltip, and keyboard accessibility. | `Components/EasyUI/Feedback/interactive-area-chart/README.md` |
+| Live Line Chart | `Components/EasyUI/Feedback/live-line-chart/` | framer-motion | A real-time line chart that scrolls right-to-left, with a large current-value readout, a live delta, and a pause control. Hover or touch the chart to freeze the stream and scrub it with a crosshair tooltip. | `Components/EasyUI/Feedback/live-line-chart/README.md` |
+| Loader | `Components/EasyUI/Feedback/loader/` | framer-motion | A minimal, purpose-driven loading indicator with 4 calm, non-anxious motion variants. | `Components/EasyUI/Feedback/loader/README.md` |
+| Morphing Shape Loader | `Components/EasyUI/Feedback/morphing-shape-loader/` | framer-motion | A loading indicator that continuously morphs between configurable SVG shapes via real path interpolation. The transition is a genuine geometric morph — never a fade out / in. | `Components/EasyUI/Feedback/morphing-shape-loader/README.md` |
+| Not Found | `Components/EasyUI/Feedback/not-found/` | framer-motion | A minimal, production-ready 404 / route error component featuring floating spring-physics proximity displacement on individual glyphs, clear typography hierarchy, and accessible recovery actions. | `Components/EasyUI/Feedback/not-found/README.md` |
+| Notification Bell | `Components/EasyUI/Feedback/notification-bell/` | framer-motion, lucide-react | An interactive notification trigger with animated badge counter, arrival shake feedback, and dropdown panel. | `Components/EasyUI/Feedback/notification-bell/README.md` |
+| Notification Stack | `Components/EasyUI/Feedback/notification-stack/` | framer-motion, lucide-react | A stacked notification card system with physical spring stacking elevation, swipe-to-dismiss drag, and simulation triggers. | `Components/EasyUI/Feedback/notification-stack/README.md` |
+| Orbital Loading Ring | `Components/EasyUI/Feedback/orbital-loading-ring/` | — | A lightweight loading indicator with layered rings and orbiting particles that communicate active processing. | `Components/EasyUI/Feedback/orbital-loading-ring/README.md` |
+| Payment Receipt Printer | `Components/EasyUI/Feedback/payment-receipt-printer/` | framer-motion, lucide-react | An animated payment and order receipt printer component for React featuring realistic thermal paper extrusion, chassis micro-vibration, customizable receipt itemization, and replay controls. | `Components/EasyUI/Feedback/payment-receipt-printer/README.md` |
+| Payment Status | `Components/EasyUI/Feedback/payment-status/` | framer-motion, lucide-react | A calm, Apple-grade payment confirmation card with animated SVG path checkmark drawing, staged verification lifecycle transitions, receipt inspection, and failure recovery. | `Components/EasyUI/Feedback/payment-status/README.md` |
+| Product Tour | `Components/EasyUI/Feedback/product-tour/` | framer-motion, lucide-react | An interactive product walkthrough with spring-animated spotlight cutout, auto-scrolling targets, responsive bottom-sheet docking, and keyboard navigation. | `Components/EasyUI/Feedback/product-tour/README.md` |
+| Pull to Refresh | `Components/EasyUI/Feedback/pull-to-refresh/` | framer-motion, lucide-react | A physical pull-to-refresh component and container featuring realistic elastic resistance curves, smooth cubic bezier line chart visualization with interactive point scrubbing, high/low metrics, and seamless light & dark mode compatibility. | `Components/EasyUI/Feedback/pull-to-refresh/README.md` |
+| Recovery Ledger | `Components/EasyUI/Feedback/recovery-ledger/` | framer-motion, lucide-react | An archival audit timeline and state recovery ledger with chronological snapshot markers, diff inspection, and one-click rollback triggers. | `Components/EasyUI/Feedback/recovery-ledger/README.md` |
+| Rocket Party Popper | `Components/EasyUI/Feedback/rocket-party-popper/` | framer-motion, lucide-react | An interactive black rocket launch that blasts into a colorful party popper confetti shower to reveal celebratory milestones. | `Components/EasyUI/Feedback/rocket-party-popper/README.md` |
+| Skeleton | `Components/EasyUI/Feedback/skeleton/` | framer-motion | Placeholder blocks with a subtle light sweep, text/avatar presets, and a SkeletonReveal container that eases real content in with a gentle rise and un-blur. | `Components/EasyUI/Feedback/skeleton/README.md` |
+| Smooth Accordion | `Components/EasyUI/Feedback/smooth-accordion/` | framer-motion, lucide-react | An accordion component with physics height transition, rotating chevron indicators, and accessible keyboard toggles. | `Components/EasyUI/Feedback/smooth-accordion/README.md` |
+| Stack Unfold Panel | `Components/EasyUI/Feedback/stack-unfold-panel/` | framer-motion, lucide-react | A vertically stacked card deck that unfolds progressively with spring physics, shifting adjacent panels with zero layout jank. | `Components/EasyUI/Feedback/stack-unfold-panel/README.md` |
+| Stat Card | `Components/EasyUI/Feedback/stat-card/` | framer-motion | A KPI tile with a count-up headline number, a direction-aware delta pill, and a scrubable sparkline. Pair several with StatGrid for a responsive metrics row that works from phones to wide dashboards. | `Components/EasyUI/Feedback/stat-card/README.md` |
+| Traffic Card | `Components/EasyUI/Feedback/traffic-card/` | framer-motion | A compact traffic block with a count-up visit total, a Day / Week switcher, and a stacked column chart where every channel is its own rounded capsule. Built with hand-written SVG, light and dark themes, and full keyboard support. | `Components/EasyUI/Feedback/traffic-card/README.md` |
+| Undo Toast | `Components/EasyUI/Feedback/undo-toast/` | framer-motion, lucide-react | An advanced undo notification toast featuring an interactive progress countdown, pause-on-hover mechanics, action reversal animation, and versatile position anchoring. | `Components/EasyUI/Feedback/undo-toast/README.md` |
+| UnfoldAccordion | `Components/EasyUI/Feedback/unfold-accordion/` | framer-motion, lucide-react | An accordion whose content unfolds with the chevron and spacing moving together. The chevron rotates 180° while the content height expands and the inner content slides up to close the gap, producing a single, fluid motion. | `Components/EasyUI/Feedback/unfold-accordion/README.md` |
+| VelocityToast | `Components/EasyUI/Feedback/velocity-toast/` | framer-motion, lucide-react | A toast that enters with velocity and settles, with a progress indicator that responds naturally — pauses on hover, resumes with no jump, and eases slightly in the final 10% so dismissal feels intentional. | `Components/EasyUI/Feedback/velocity-toast/README.md` |
+
+### Components/EasyUI/Forms (14 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Advanced Data Table | `Components/EasyUI/Forms/advanced-data-table/` | framer-motion, lucide-react | A powerful, accessible data table component with multi-column sorting, faceted filters, global search, row selection, bulk actions, expandable sub-rows, and pagination. | `Components/EasyUI/Forms/advanced-data-table/README.md` |
+| Animated File Upload | `Components/EasyUI/Forms/animated-file-upload/` | framer-motion, lucide-react | A minimal, physical drag-and-drop file uploader with smooth drop reaction, independent file upload tracking, progressive state morphing, and accessible retry flows. | `Components/EasyUI/Forms/animated-file-upload/README.md` |
+| Calendar | `Components/EasyUI/Forms/calendar/` | framer-motion, lucide-react | A dependency-free calendar with a selected-day pill that glides from date to date, range support with a live hover preview band, and months that slide in the direction you navigate. | `Components/EasyUI/Forms/calendar/README.md` |
+| Combobox | `Components/EasyUI/Forms/combobox/` | framer-motion, lucide-react | A searchable select where one highlight glides between options as you move (keyboard or mouse), the match underlines as you type, and the check pops in on selection. | `Components/EasyUI/Forms/combobox/README.md` |
+| Data Table | `Components/EasyUI/Forms/data-table/` | framer-motion | A sortable, searchable data table with sticky headers, row selection and range selection, animated bulk actions, paging, responsive stacked cards, and ready-made sparkline and delta cells. | `Components/EasyUI/Forms/data-table/README.md` |
+| Date Picker | `Components/EasyUI/Forms/date-picker/` | framer-motion, lucide-react | A date picker (and date range picker) whose popover pops from the trigger edge with a spring, flips above when there is no room below, lands the selection pill, then closes and hands focus back to the trigger. | `Components/EasyUI/Forms/date-picker/README.md` |
+| DrawCheckbox | `Components/EasyUI/Forms/draw-checkbox/` | framer-motion | A checkbox whose checkmark draws itself (path length animation) and settles with a tiny overshoot. The box scales from 0.9 -&gt; 1.04 -&gt; 1.0 for a tactile snap feel. | `Components/EasyUI/Forms/draw-checkbox/README.md` |
+| Form | `Components/EasyUI/Forms/form/` | framer-motion, lucide-react | A modular, composable form system with accessible inputs, textareas, custom selects, checkboxes, radio groups, switches, and animated validation messages. | `Components/EasyUI/Forms/form/README.md` |
+| LockInput | `Components/EasyUI/Forms/lock-input/` | framer-motion | A text input whose focus state subtly "locks" into place — a focus ring scales in from the center and the border tweens to active, giving the impression that the input snaps closed on itself. | `Components/EasyUI/Forms/lock-input/README.md` |
+| Model Picker | `Components/EasyUI/Forms/model-picker/` | framer-motion | A searchable AI model selector that adapts from a desktop popover to a mobile bottom sheet. | `Components/EasyUI/Forms/model-picker/README.md` |
+| OTP Input | `Components/EasyUI/Forms/otp-input/` | framer-motion | An accessible one-time-passcode input made of auto-advancing digit boxes, each with a spring-driven pop animation on entry, built with Framer Motion and Tailwind CSS. | `Components/EasyUI/Forms/otp-input/README.md` |
+| Prompt Input | `Components/EasyUI/Forms/prompt-input/` | framer-motion | A production-ready AI chat composer with an auto-growing textarea, streaming stop control, attachment chips with drag-and-drop and paste, an accessible model picker, prompt history, and keyboard-first send behavior. | `Components/EasyUI/Forms/prompt-input/README.md` |
+| SpringSelect | `Components/EasyUI/Forms/spring-select/` | framer-motion, lucide-react | A select dropdown whose menu follows the trigger with a tiny spring. The chevron rotates a hair past 180° before settling, and the panel slides down with a subtle overshoot. | `Components/EasyUI/Forms/spring-select/README.md` |
+| StretchSwitch | `Components/EasyUI/Forms/stretch-switch/` | framer-motion | A toggle switch whose thumb stretches slightly while dragging or pressing, then snaps naturally to its destination via a snappy spring. | `Components/EasyUI/Forms/stretch-switch/README.md` |
+
+### Components/EasyUI/Motion (48 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AI Image Reveal | `Components/EasyUI/Motion/ai-image-reveal/` | framer-motion, lucide-react | A particle cloud gathers into a finished image, then resolves from a noisy mosaic into a sharp result. | `Components/EasyUI/Motion/ai-image-reveal/README.md` |
+| Airport Matrix Clock | `Components/EasyUI/Motion/airport-matrix-clock/` | framer-motion | A live world clock that renders local times and city names as crisp dot-matrix characters with restrained, character-level rolling transitions. | `Components/EasyUI/Motion/airport-matrix-clock/README.md` |
+| Animated Number Morph | `Components/EasyUI/Motion/animated-number/` | framer-motion | An Apple-grade smooth rolling digit counter that independently morphs individual numerical columns with physics-based springs, locale commas, currencies, and compact notation. | `Components/EasyUI/Motion/animated-number/README.md` |
+| Bookshelf | `Components/EasyUI/Motion/bookshelf/` | framer-motion | An interactive 3D bookshelf with animated book covers, keyboard navigation, and expandable reading details. | `Components/EasyUI/Motion/bookshelf/README.md` |
+| Butterfly | `Components/EasyUI/Motion/butterfly/` | — | A split-medium butterfly with fine SVG line-art wings on one side and live frame-rasterized ASCII character wings on the other, driven by a natural flap, glide, and perch flight cycle. | `Components/EasyUI/Motion/butterfly/README.md` |
+| Car Smoke Page Transition | `Components/EasyUI/Motion/car-smoke-page-transition/` | framer-motion | A cinematic page transition where a speeding car crosses the screen, leaving a smoke trail before transitioning to the next page. | `Components/EasyUI/Motion/car-smoke-page-transition/README.md` |
+| Circular Orbit | `Components/EasyUI/Motion/circular-orbit/` | framer-motion | A circular gallery of image tiles orbiting around a centered title. All motion runs on a single MotionValue driven by useAnimationFrame, so no React renders per frame. | `Components/EasyUI/Motion/circular-orbit/README.md` |
+| Cursor Follower | `Components/EasyUI/Motion/cursor-follower/` | framer-motion | A smooth spring-based cursor follower with customizable physics, velocity scaling, and custom child icons or badges. | `Components/EasyUI/Motion/cursor-follower/README.md` |
+| Density Lens | `Components/EasyUI/Motion/density-lens/` | framer-motion | An interactive floating lens that tracks pointer movement to reveal high-density data, magnified details, or alternative views. | `Components/EasyUI/Motion/density-lens/README.md` |
+| Dependency Trace | `Components/EasyUI/Motion/dependency-trace/` | framer-motion | An interactive SVG node graph that maps and dynamically traces relationship connections with directional bezier curves. | `Components/EasyUI/Motion/dependency-trace/README.md` |
+| Depth Corridor | `Components/EasyUI/Motion/depth-corridor/` | framer-motion, lucide-react | A 3D spatial layer stack with receding perspective depth, progressive focal blurs, and pointer parallax motion. | `Components/EasyUI/Motion/depth-corridor/README.md` |
+| Dot Field | `Components/EasyUI/Motion/dot-field/` | — | High-performance lightweight static Canvas dot matrix background with dynamic gradient coloring and responsive density scaling. | `Components/EasyUI/Motion/dot-field/README.md` |
+| Dot Shader | `Components/EasyUI/Motion/dot-shader/` | — | A GPU-accelerated interactive dot matrix background shader with magnetic cursor repulsion, proximity illumination glow, dynamic lens scaling, and ambient wave motion. | `Components/EasyUI/Motion/dot-shader/README.md` |
+| Evil Eye | `Components/EasyUI/Motion/evil-eye/` | framer-motion | A hanging navy amulet disc with concentric sky-blue and white rings that swings with realistic inertia in response to the pointer, painted as a layered SVG and driven by a single spring pipeline. | `Components/EasyUI/Motion/evil-eye/README.md` |
+| Expandable Data Row | `Components/EasyUI/Motion/expandable-data-row/` | framer-motion, lucide-react | A polished table component with fluid accordion row unfolding, revealing deep metadata, audit activity feeds, and quick actions, with automatic card restructuring on mobile viewports. | `Components/EasyUI/Motion/expandable-data-row/README.md` |
+| Focus Mode | `Components/EasyUI/Motion/focus-mode/` | framer-motion, lucide-react | An atmospheric focus-mode interaction that isolates selected cards or sections by smoothly dimming surrounding distractions with zero layout shift, tactile spring scaling, and Escape key dismissal. | `Components/EasyUI/Motion/focus-mode/README.md` |
+| Glitch Text | `Components/EasyUI/Motion/glitch-text/` | framer-motion | A multi-modal cybernetic glitch typography component featuring 5 distinct animation variants (RGB split chromatic aberration, cyberpunk clip-slicing, analog VHS tracking loss, matrix rune scramble decode, and electrical voltage surge). | `Components/EasyUI/Motion/glitch-text/README.md` |
+| Glyph Matrix | `Components/EasyUI/Motion/glyph-matrix/` | — | A high-performance, canvas-driven Matrix digital rain background effect featuring streaming Katakana and numeric glyphs, glowing head highlights, decaying phosphor trails, and interactive cursor disturbances. | `Components/EasyUI/Motion/glyph-matrix/README.md` |
+| Gravity Particle Burst | `Components/EasyUI/Motion/gravity-particle-burst/` | lucide-react | A pointer-triggered canvas particle burst with velocity, gravity, friction, and short-lived physical follow-through. | `Components/EasyUI/Motion/gravity-particle-burst/README.md` |
+| Interactive Timeline | `Components/EasyUI/Motion/interactive-timeline/` | framer-motion, lucide-react | A developer-focused milestone and deployment timeline featuring dynamic progress lines, pulsating status nodes, expandable telemetry cards, and commit hash copy. | `Components/EasyUI/Motion/interactive-timeline/README.md` |
+| macOS Folder Cards | `Components/EasyUI/Motion/mac-os-folder-cards/` | framer-motion, lucide-react | An authentic porcelain-white macOS Finder folder icon that unrolls interactive cards with fluid Apple spring physics. | `Components/EasyUI/Motion/mac-os-folder-cards/README.md` |
+| Meteors | `Components/EasyUI/Motion/meteors/` | — | A lightweight, highly aesthetic animated meteor shower effect that streams diagonal glowing celestial light beams across cards, badges, hero containers, and call-to-action sections. | `Components/EasyUI/Motion/meteors/README.md` |
+| Metric HUD | `Components/EasyUI/Motion/metric-hud/` | framer-motion, lucide-react | An interactive developer telemetry card featuring hardware-accelerated SVG sparklines, pointer-scrubbing point inspection, spring-animated time range morphing, and delta indicators. | `Components/EasyUI/Motion/metric-hud/README.md` |
+| Money Card | `Components/EasyUI/Motion/money-card/` | framer-motion, lucide-react | An interactive financial wallet card featuring animated live balance updates, quick-send contact shortcuts, recent transaction history, and responsive modal sheets for sending, receiving, and viewing activity. | `Components/EasyUI/Motion/money-card/README.md` |
+| Morphing Blob | `Components/EasyUI/Motion/morphing-blob/` | framer-motion | An ambient, accessible SVG blob background that continuously morphs with spring physics and subtly follows the cursor for a fluid, interactive visual effect. | `Components/EasyUI/Motion/morphing-blob/README.md` |
+| Morphing Icon | `Components/EasyUI/Motion/morphing-icon/` | framer-motion | An animated micro-interaction wrapper that smoothly morphs between two icon states with coordinated rotation, scale, and cross-fade transitions. | `Components/EasyUI/Motion/morphing-icon/README.md` |
+| Nimbu Mirchi | `Components/EasyUI/Motion/nimbu-mirchi/` | framer-motion | A hanging lemon-and-green-chilli charm that swings with realistic inertia in response to the pointer, built from layered physical springs rather than a single rigid illustration. | `Components/EasyUI/Motion/nimbu-mirchi/README.md` |
+| Package Box | `Components/EasyUI/Motion/package-box/` | framer-motion | A pure CSS 3D cardboard package box featuring interactive tape-splitting physics, flap-folding choreography, and an animated packing slip that rises out and turns to face the viewer. | `Components/EasyUI/Motion/package-box/README.md` |
+| Particle Delete | `Components/EasyUI/Motion/particle-delete/` | framer-motion | Premium physics-driven particle dissolution delete animation that rasterizes components into thousands of authentic tiny pixels and disperses them smoothly before state removal. | `Components/EasyUI/Motion/particle-delete/README.md` |
+| Photo Box | `Components/EasyUI/Motion/photo-box/` | framer-motion | Tactile Japanese stationery-inspired photo box featuring frosted glass translucency, sliding paper box mechanics, fanning polaroid prints, and full-bleed image zoom. | `Components/EasyUI/Motion/photo-box/README.md` |
+| Pricing | `Components/EasyUI/Motion/pricing/` | framer-motion, lucide-react | A minimal two-tier pricing component for EasyUI. Native to the existing design system, fully theme-aware, with a quiet Free tier and a slightly more attractive Pro tier — without resorting to SaaS marketing tropes. | `Components/EasyUI/Motion/pricing/README.md` |
+| Profile Card | `Components/EasyUI/Motion/profile-card/` | framer-motion | A premium dark social profile card with a painted blue cover-art panel, action row, and a detail panel with avatar, verified name, bio, follower stats, and outbound website link. | `Components/EasyUI/Motion/profile-card/README.md` |
+| Reveal Card | `Components/EasyUI/Motion/reveal-card/` | framer-motion | A high-definition product card with smooth cursor-driven 3D perspective rotation, dynamic glare, and revealed content. | `Components/EasyUI/Motion/reveal-card/README.md` |
+| Schedule Planner | `Components/EasyUI/Motion/schedule-planner/` | framer-motion, lucide-react | A responsive, interactive calendar task scheduler with Day, Week, and Month views, drag-and-drop time blocks, reorderable agenda list, and weekly task overview. | `Components/EasyUI/Motion/schedule-planner/README.md` |
+| Scroll Velocity Text | `Components/EasyUI/Motion/scrollvelocitytext/` | — | A direction-aware kinetic typography component that smoothly expands letter-spacing and scale on downward scroll, and winds back on upward scroll, with zero per-frame React re-renders. | `Components/EasyUI/Motion/scrollvelocitytext/README.md` |
+| Shooting Stars | `Components/EasyUI/Motion/shooting-stars/` | framer-motion | A high-performance deep-space cosmos background featuring multi-depth twinkling celestial stars, glowing atmospheric nebula clouds, and cinematic shooting stars with luminous head flares, tapered fading trails, ember stardust, and click-to-summon interactivity. | `Components/EasyUI/Motion/shooting-stars/README.md` |
+| Sparkles Core | `Components/EasyUI/Motion/sparkles-core/` | framer-motion | A high-performance, zero-dependency particle sparkle canvas with multi-shape geometry (circles, radiant diamond stars, cross starlets), organic twinkling, interactive cursor repulsion/attraction, click particle bursts, and fluid SSR safety. | `Components/EasyUI/Motion/sparkles-core/README.md` |
+| Speed Warp | `Components/EasyUI/Motion/speed-warp/` | — | A 3D perspective canvas starfield simulation that projects relativistic light streaks toward the viewer, creating an intense hyperspace or warp drive velocity effect. | `Components/EasyUI/Motion/speed-warp/README.md` |
+| Spotlight Card | `Components/EasyUI/Motion/spotlight-card/` | framer-motion | A dark elevated surface that illuminates border and inner surfaces dynamically based on mouse pointer coordinates. | `Components/EasyUI/Motion/spotlight-card/README.md` |
+| Stacked Cards | `Components/EasyUI/Motion/stacked-cards/` | framer-motion | A responsive, scroll-driven stacking cards component built with Tailwind CSS and Framer Motion. Cards start aligned in a column and stack gracefully on scroll without hijacking page scrolling. | `Components/EasyUI/Motion/stacked-cards/README.md` |
+| Sticky Pages | `Components/EasyUI/Motion/sticky-pages/` | — | A pure static full-page sticky stacking scroll component where pages slide up and stack cleanly one over another without any tilting or distortion, before releasing smoothly into natural page scrolling. | `Components/EasyUI/Motion/sticky-pages/README.md` |
+| Story Cards | `Components/EasyUI/Motion/story-card/` | framer-motion | A responsive, accessible story cards carousel for React applications built with Tailwind CSS and Framer Motion. | `Components/EasyUI/Motion/story-card/README.md` |
+| Text Scramble Decoder | `Components/EasyUI/Motion/text-scramble-decoder/` | lucide-react | A controlled text reveal that resolves scrambled glyphs into readable copy without changing the text semantics. | `Components/EasyUI/Motion/text-scramble-decoder/README.md` |
+| Thinking Orb | `Components/EasyUI/Motion/thinking-orb/` | — | Minimalist monochrome spherical particle vortex with orbital physics, pure black-and-white luminous styling, and 9 cognitive state deformations. | `Components/EasyUI/Motion/thinking-orb/README.md` |
+| Torque Dial | `Components/EasyUI/Motion/torque-dial/` | framer-motion | A rotational control dial with realistic physical angular momentum, velocity tracking, and exponential friction deceleration. | `Components/EasyUI/Motion/torque-dial/README.md` |
+| Wallet Balance | `Components/EasyUI/Motion/wallet-balance/` | framer-motion | An interactive wallet balance component where branded cards tuck neatly into an embossed leather pouch with spring physics. Tap the eye button to reveal or mask balances with smooth blur-crossfade transitions. | `Components/EasyUI/Motion/wallet-balance/README.md` |
+| Wallet Card | `Components/EasyUI/Motion/wallet-card/` | framer-motion | A premium dark wallet card with a blue radial-gradient surface, live balance display, iOS-style toggle, and a primary action button. The card surface responds to the pointer with a soft cyan shine driven entirely by MotionValues. | `Components/EasyUI/Motion/wallet-card/README.md` |
+| Wave Transition | `Components/EasyUI/Motion/wave-transition/` | framer-motion | A source-aware view transition with a soft rainbow light wave, refracted color, and theme-friendly edge glow. | `Components/EasyUI/Motion/wave-transition/README.md` |
+
+### Components/EasyUI/Navigation (18 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Animated Tabs | `Components/EasyUI/Navigation/animated-tabs/` | framer-motion | A tabbed switcher with physical pill indicator sliding smoothly between active items with content cross-fades. | `Components/EasyUI/Navigation/animated-tabs/README.md` |
+| Branching Submenu | `Components/EasyUI/Navigation/branching-submenu/` | framer-motion, lucide-react | A spatial submenu that connects parent options to child actions with staged branch motion. | `Components/EasyUI/Navigation/branching-submenu/README.md` |
+| Breadcrumb | `Components/EasyUI/Navigation/breadcrumb/` | framer-motion, lucide-react | A navigation trail with a gliding hover pill, smooth expansion for collapsed trails with automatic focus transfer, and light/dark theme adaptation. | `Components/EasyUI/Navigation/breadcrumb/README.md` |
+| Dynamic Island | `Components/EasyUI/Navigation/dynamic-island/` | framer-motion, lucide-react | A physical morphing island component that smoothly transitions between a compact indicator, interactive summary, profile card, and social dock with spring physics. | `Components/EasyUI/Navigation/dynamic-island/README.md` |
+| Expandable Search | `Components/EasyUI/Navigation/expandable-search/` | framer-motion, lucide-react | A compact search pill that smoothly widens on focus with shortcut hint pills and clear button. | `Components/EasyUI/Navigation/expandable-search/README.md` |
+| Floating Action Dock | `Components/EasyUI/Navigation/floating-action-dock/` | framer-motion | A floating quick-action toolbar inspired by macOS dock physics with smooth magnification and subtle tooltips. | `Components/EasyUI/Navigation/floating-action-dock/README.md` |
+| Glass Navbar | `Components/EasyUI/Navigation/glass-navbar/` | framer-motion, lucide-react | A modern, responsive glassmorphic navbar with smooth spring navigation pills, mobile menu drawer, and keyboard accessibility. | `Components/EasyUI/Navigation/glass-navbar/README.md` |
+| Gooey Menu | `Components/EasyUI/Navigation/gooey-menu/` | framer-motion | A tactile liquid dropdown menu with organic SVG metaball fusion filter and spring-driven extrusion animation. | `Components/EasyUI/Navigation/gooey-menu/README.md` |
+| Hamburger Menu | `Components/EasyUI/Navigation/hamburger-menu/` | framer-motion | An iconic three-line menu toggle that transforms smoothly into a symmetrical close symbol. | `Components/EasyUI/Navigation/hamburger-menu/README.md` |
+| iOS-style Search Bar | `Components/EasyUI/Navigation/ios-search-bar/` | framer-motion, lucide-react | A minimalist search pill that smoothly expands on focus and reveals quick-clear controls with spring animation. | `Components/EasyUI/Navigation/ios-search-bar/README.md` |
+| Morphing Mega Menu | `Components/EasyUI/Navigation/morphing-mega-menu/` | framer-motion | A Stripe-inspired mega menu with a single continuous morphing panel that smoothly adapts its size, position, and arrow to any trigger. | `Components/EasyUI/Navigation/morphing-mega-menu/README.md` |
+| Pill Navigation | `Components/EasyUI/Navigation/pill-navigation/` | framer-motion, lucide-react | A restrained segmented navigation control with shared pill layout morphing and nested submenu dropdown support. | `Components/EasyUI/Navigation/pill-navigation/README.md` |
+| Scroll Progress Navigation | `Components/EasyUI/Navigation/scroll-progress-nav/` | framer-motion, lucide-react | A floating table-of-contents navigation pill that tracks scroll depth, dynamically morphs between resting and floating states, highlights active sections, and enables smooth scrolling. | `Components/EasyUI/Navigation/scroll-progress-nav/README.md` |
+| Sidebar | `Components/EasyUI/Navigation/sidebar/` | framer-motion, lucide-react | A collapsible application sidebar with a hover pill that follows the cursor and a shared-layout active pill that glides between items. Includes nested sections, icon-only mode with tooltips, ⌘B toggle, and a draggable mobile drawer. | `Components/EasyUI/Navigation/sidebar/README.md` |
+| SlidePagination | `Components/EasyUI/Navigation/slide-pagination/` | framer-motion, lucide-react | A pagination control where the active indicator slides between pages rather than instantly switching. The active background uses shared layoutId so the indicator visibly travels from one item to the next. | `Components/EasyUI/Navigation/slide-pagination/README.md` |
+| Small Floating Dock | `Components/EasyUI/Navigation/small-floating-dock/` | framer-motion | A minimal, gesture-responsive floating dock for quick access to 3-5 primary actions. | `Components/EasyUI/Navigation/small-floating-dock/README.md` |
+| Smart Comparison | `Components/EasyUI/Navigation/smart-comparison/` | framer-motion, lucide-react | An interactive feature matrix and SaaS tier comparison component featuring live difference filtering, collapsible specification categories, search indexing, and mobile card toggle. | `Components/EasyUI/Navigation/smart-comparison/README.md` |
+| Stepper | `Components/EasyUI/Navigation/stepper/` | framer-motion | A multi-step progress indicator with line fills, gliding active rings, drawing checkmarks, and direction-aware sliding step panels. | `Components/EasyUI/Navigation/stepper/README.md` |
+
+### Components/EasyUI/Overlays (11 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Avatar Stack | `Components/EasyUI/Overlays/avatar-stack/` | framer-motion | An interactive, stacked facepile of overlapping avatars that smoothly elevates and scales the hovered avatar to the front with spring physics, revealing the full image and name tooltip. | `Components/EasyUI/Overlays/avatar-stack/README.md` |
+| Command Menu | `Components/EasyUI/Overlays/command-menu/` | lucide-react | A global keyboard-first command palette with fuzzy filtering, category badges, and keyboard arrow controls. | `Components/EasyUI/Overlays/command-menu/README.md` |
+| DirectionalTooltip | `Components/EasyUI/Overlays/directional-tooltip/` | framer-motion | A tooltip that appears from the direction it originates — it starts a small distance outside the trigger in its preferred direction and springs inward, so it feels like it materializes from the trigger. | `Components/EasyUI/Overlays/directional-tooltip/README.md` |
+| Intro Loader | `Components/EasyUI/Overlays/intro-loader/` | framer-motion, lucide-react | An Apple-inspired multilingual welcome splash and intro loader that rapidly cycles localized greetings with fluid blur transitions, progress tracking, and accessible skip controls. | `Components/EasyUI/Overlays/intro-loader/README.md` |
+| Morphing Dialog | `Components/EasyUI/Overlays/morphing-dialog/` | framer-motion, lucide-react | An expandable card trigger that fluidly morphs into a centered dialog without jarring popup animations. | `Components/EasyUI/Overlays/morphing-dialog/README.md` |
+| OriginDropdown | `Components/EasyUI/Overlays/origin-dropdown/` | framer-motion, lucide-react | A dropdown with origin-aware expansion — the menu materializes from the chosen side with a slight scale and an inward translation, so its perceived origin is the trigger edge closest to the menu. | `Components/EasyUI/Overlays/origin-dropdown/README.md` |
+| Peek Card | `Components/EasyUI/Overlays/peek-card/` | framer-motion, lucide-react | An origin-anchored contextual preview popover that emerges directly from target triggers on hover or tap with smart collision edge detection and rich metadata summaries. | `Components/EasyUI/Overlays/peek-card/README.md` |
+| Selection Basket | `Components/EasyUI/Overlays/selection-basket/` | framer-motion, lucide-react | A floating bulk-action toolbar that smoothly rises from the bottom of the screen when multiple dataset items are selected, supporting batch operations, horizontal scrolling, and clear triggers. | `Components/EasyUI/Overlays/selection-basket/README.md` |
+| SettleModal | `Components/EasyUI/Overlays/settle-modal/` | framer-motion, lucide-react | A modal whose content has a tiny scale/settle instead of a generic fade. The panel scales 0.94 -&gt; 1.02 -&gt; 1.0 with a small y travel, then the inner content layers its own gentle settle on top. | `Components/EasyUI/Overlays/settle-modal/README.md` |
+| Sheet | `Components/EasyUI/Overlays/sheet/` | framer-motion, lucide-react | A draggable sheet / drawer that slides in from any side and can be dragged away to dismiss — swipe left/right sheets anywhere on touch, top/bottom sheets via the grab handle. Springs back if you let go early. | `Components/EasyUI/Overlays/sheet/README.md` |
+| Spotlight Search | `Components/EasyUI/Overlays/spotlight-search/` | framer-motion, lucide-react | A global command palette and search overlay triggered by ⌘K featuring real-time fuzzy filtering, moving active highlight springs, kbd shortcuts, and full keyboard navigation. | `Components/EasyUI/Overlays/spotlight-search/README.md` |
+
+## Components: PinUI (46 items)
+
+Components and Blocx blocks from [PinUI](https://www.pinui.xyz), pulled from its shadcn registry as data. MIT per pinui.xyz/terms (redistribution expressly contemplated; Pin UI name/mark and demo media not covered). Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/PinUI/README.md`. Manifest: `docs/components-pinui.json`. Refresh with `python3 scripts/pull-easyui-pinui.py`.
+
+| Category | Items |
+|---|---:|
+| Components/PinUI/Audio & media | 2 |
+| Components/PinUI/Blocks/Auth | 2 |
+| Components/PinUI/Blocks/Contact Sections | 1 |
+| Components/PinUI/Blocks/Footer Sections | 2 |
+| Components/PinUI/Blocks/Hero Sections | 4 |
+| Components/PinUI/Blocks/Pricing Sections | 2 |
+| Components/PinUI/Cards & widgets | 14 |
+| Components/PinUI/Inputs & controls | 14 |
+| Components/PinUI/Lists & pickers | 5 |
+
+### Components/PinUI/Audio & media (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Liquid Voice | `Components/PinUI/Audio & media/liquid-voice/` | motion | A voice-input pill of real liquid glass that stretches into a recorder. | `Components/PinUI/Audio & media/liquid-voice/README.md` |
+| Recorder | `Components/PinUI/Audio & media/recorder/` | motion | A voice recorder with a waveform that scrolls under the playhead. | `Components/PinUI/Audio & media/recorder/README.md` |
+
+### Components/PinUI/Cards & widgets (14 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Balance Card | `Components/PinUI/Cards & widgets/balance-card/` | motion | A counting balance, a liquid currency selector and a drawer that settles. | `Components/PinUI/Cards & widgets/balance-card/README.md` |
+| Boarding Pass | `Components/PinUI/Cards & widgets/boarding-pass/` | motion, three | A boarding pass you tear to board: the ticket turns into particles that fold into a plane and take off. | `Components/PinUI/Cards & widgets/boarding-pass/README.md` |
+| Calendar | `Components/PinUI/Cards & widgets/calendar-card/` | motion | A month card where the selected day glides from date to date. | `Components/PinUI/Cards & widgets/calendar-card/README.md` |
+| Add To Cart | `Components/PinUI/Cards & widgets/cart-card/` | motion | A product card that is only a photo until you open it. | `Components/PinUI/Cards & widgets/cart-card/README.md` |
+| File Box | `Components/PinUI/Cards & widgets/file-box/` | motion | A cardboard file box whose folders lift out by their tabs. | `Components/PinUI/Cards & widgets/file-box/README.md` |
+| Magnify | `Components/PinUI/Cards & widgets/magnify/` | motion | A type specimen you inspect with a real magnifying glass. | `Components/PinUI/Cards & widgets/magnify/README.md` |
+| Presence Cards | `Components/PinUI/Cards & widgets/presence-cards/` | motion | Two cards on a shared canvas, worked on live by four people at once. | `Components/PinUI/Cards & widgets/presence-cards/README.md` |
+| Reader Card | `Components/PinUI/Cards & widgets/reader-card/` | motion | A story card that scrolls in place and morphs into a liquid-glass reader. | `Components/PinUI/Cards & widgets/reader-card/README.md` |
+| Swap Card | `Components/PinUI/Cards & widgets/swap-card/` | motion | A token swap card where every number rolls and the button is liquid. | `Components/PinUI/Cards & widgets/swap-card/README.md` |
+| Task Card | `Components/PinUI/Cards & widgets/task-card/` | motion | A task with subtasks on a connector tree, progress, priority and status. | `Components/PinUI/Cards & widgets/task-card/README.md` |
+| Taxi | `Components/PinUI/Cards & widgets/taxi/` | motion | Hail a cab in one tap, and ride the whole trip on one card. | `Components/PinUI/Cards & widgets/taxi/README.md` |
+| Thermal Dial | `Components/PinUI/Cards & widgets/thermal-dial/` | motion | A thermal dial that undulates with heat and rolls through the seasons. | `Components/PinUI/Cards & widgets/thermal-dial/README.md` |
+| Unfold | `Components/PinUI/Cards & widgets/unfold/` | three, @react-three/fiber, @react-three/drei | A paper pop-up book of Minecraft worlds that folds open, room by room. | `Components/PinUI/Cards & widgets/unfold/README.md` |
+| Weather | `Components/PinUI/Cards & widgets/weather/` | motion | A weather square that opens out into a five-day forecast. | `Components/PinUI/Cards & widgets/weather/README.md` |
+
+### Components/PinUI/Inputs & controls (14 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Chips | `Components/PinUI/Inputs & controls/chips/` | motion | A selection list of 3D chips that press into the surface. | `Components/PinUI/Inputs & controls/chips/README.md` |
+| Cloth Select | `Components/PinUI/Inputs & controls/cloth-select/` | motion | A select whose menu falls out of the trigger like a sheet of cloth, and stretches when you pull it. | `Components/PinUI/Inputs & controls/cloth-select/README.md` |
+| Copy Paste Pad | `Components/PinUI/Inputs & controls/copy-paste-pad/` | three@^0.186.1 | A 3-D aluminium macro pad whose ⌘C and ⌘V copy and paste the theme. | `Components/PinUI/Inputs & controls/copy-paste-pad/README.md` |
+| Cover Drop | `Components/PinUI/Inputs & controls/cover-drop/` | — | A cover field you fill by dropping a photo in, and the photo rebuilds itself grain by grain. | `Components/PinUI/Inputs & controls/cover-drop/README.md` |
+| Desk Computer | `Components/PinUI/Inputs & controls/desk-computer/` | motion | A late-90s desk computer in true isometric that you can actually use. | `Components/PinUI/Inputs & controls/desk-computer/README.md` |
+| Dynamic Drop Zone | `Components/PinUI/Inputs & controls/dynamic-drop-zone/` | motion | A file drop zone that turns into a magnetic black hole. | `Components/PinUI/Inputs & controls/dynamic-drop-zone/README.md` |
+| Joystick | `Components/PinUI/Inputs & controls/joystick/` | motion | A pixel-art arcade stick you can grab, push to the gate and let snap back. | `Components/PinUI/Inputs & controls/joystick/README.md` |
+| Lamp Switch | `Components/PinUI/Inputs & controls/lamp-switch/` | motion | A hanging ceramic lamp that swings on a cord and toggles with a liquid switch. | `Components/PinUI/Inputs & controls/lamp-switch/README.md` |
+| Egg OTP | `Components/PinUI/Inputs & controls/otp-input/` | motion | A one-time-code field made of eggs that crack on a wrong code. | `Components/PinUI/Inputs & controls/otp-input/README.md` |
+| Progress Image | `Components/PinUI/Inputs & controls/progress-image/` | motion | A rollout card whose photograph is the progress bar. | `Components/PinUI/Inputs & controls/progress-image/README.md` |
+| Prompt Composer | `Components/PinUI/Inputs & controls/prompt-composer/` | motion | An assistant's field with its quick actions fanned out behind it. | `Components/PinUI/Inputs & controls/prompt-composer/README.md` |
+| Search Card | `Components/PinUI/Inputs & controls/search-card/` | motion | A centred search bar that rises and morphs open into a card of recent searches. | `Components/PinUI/Inputs & controls/search-card/README.md` |
+| Sling Slider | `Components/PinUI/Inputs & controls/sling-slider/` | — | A slider you can drag, or sling: pull the ball back and let it fly to the value. | `Components/PinUI/Inputs & controls/sling-slider/README.md` |
+| Theme Switch | `Components/PinUI/Inputs & controls/theme-switch/` | — | A theme toggle that rains, drips or sets off fireworks to change the theme. | `Components/PinUI/Inputs & controls/theme-switch/README.md` |
+
+### Components/PinUI/Lists & pickers (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Add Member | `Components/PinUI/Lists & pickers/add-member/` | motion | Pick people for a project, and watch their faces fly into the stack. | `Components/PinUI/Lists & pickers/add-member/README.md` |
+| Chat Room | `Components/PinUI/Lists & pickers/chat-room/` | motion | A stack of faces that morphs into a voice chat card, and back. | `Components/PinUI/Lists & pickers/chat-room/README.md` |
+| Liquid Tabs | `Components/PinUI/Lists & pickers/liquid-tabs/` | motion | A notifications card whose active tab is liquid, flowing from tab to tab. | `Components/PinUI/Lists & pickers/liquid-tabs/README.md` |
+| Selection List | `Components/PinUI/Lists & pickers/selection-list/` | motion | A single-choice list whose halves snap together like magnets. | `Components/PinUI/Lists & pickers/selection-list/README.md` |
+| Count down | `Components/PinUI/Lists & pickers/session-list/` | motion | A session broken into blocks, counting down in real time. | `Components/PinUI/Lists & pickers/session-list/README.md` |
+
+## Components: OpenSourceUI (208 items)
+
+Copy-paste React components from [OpenSourceUI](https://opensourceui.in) (github.com/bidyut10/opensourceui), catalogued from its showcase registry with usage per component. MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/OpenSourceUI/README.md`. Manifest: `docs/components-opensourceui.json`. Refresh with `python3 scripts/pull-opensourceui-panelui.py`.
+
+| Category | Items |
+|---|---:|
+| Components/OpenSourceUI/Audio | 3 |
+| Components/OpenSourceUI/Background Gradient | 26 |
+| Components/OpenSourceUI/Background Pattern | 6 |
+| Components/OpenSourceUI/Buttons | 22 |
+| Components/OpenSourceUI/Calender | 5 |
+| Components/OpenSourceUI/Contact | 1 |
+| Components/OpenSourceUI/Docks | 5 |
+| Components/OpenSourceUI/Dropdowns | 7 |
+| Components/OpenSourceUI/Event | 1 |
+| Components/OpenSourceUI/Files | 2 |
+| Components/OpenSourceUI/Folder | 1 |
+| Components/OpenSourceUI/Forms | 5 |
+| Components/OpenSourceUI/Frames | 5 |
+| Components/OpenSourceUI/Gallery | 10 |
+| Components/OpenSourceUI/Inputs | 14 |
+| Components/OpenSourceUI/Loaders | 3 |
+| Components/OpenSourceUI/Mockups | 6 |
+| Components/OpenSourceUI/Notifications | 10 |
+| Components/OpenSourceUI/OTP | 2 |
+| Components/OpenSourceUI/Others | 5 |
+| Components/OpenSourceUI/Pricing | 2 |
+| Components/OpenSourceUI/Profile | 4 |
+| Components/OpenSourceUI/Resources | 1 |
+| Components/OpenSourceUI/Socials | 10 |
+| Components/OpenSourceUI/Table | 6 |
+| Components/OpenSourceUI/Text | 10 |
+| Components/OpenSourceUI/Travel | 2 |
+| Components/OpenSourceUI/Underlines | 1 |
+| Components/OpenSourceUI/Users | 3 |
+| Components/OpenSourceUI/Wallet | 1 |
+| Components/OpenSourceUI/Widgets | 29 |
+
+### Components/OpenSourceUI/Audio (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Music Player | `Components/OpenSourceUI/Audio/music-player/` | lucide-react, next | Full dark player card with cover art, album info, progress scrubber with times, and transport controls. Not a bar — the whole now-playing screen. | `Components/OpenSourceUI/Audio/music-player/README.md` |
+| Music Playlist | `Components/OpenSourceUI/Audio/music-playlist/` | lucide-react, next | Playlist card with cover, header stats, and a track list where each row toggles play independently. One component, full playlist UI. | `Components/OpenSourceUI/Audio/music-playlist/README.md` |
+| Now Playing Bar | `Components/OpenSourceUI/Audio/now-playing-bar/` | lucide-react, next | Compact dark player bar with artwork, track info, transport controls, and a scrubber. The footer bar every music app eventually needs. | `Components/OpenSourceUI/Audio/now-playing-bar/README.md` |
+
+### Components/OpenSourceUI/Background Gradient (26 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Arc Bands | `Components/OpenSourceUI/Background Gradient/arc-bands-background/` | — | Retro poster arcs with sky, teal, amber, and rose blending in soft radial gradients from the base — festivals, launches, and playful brand moments. | `Components/OpenSourceUI/Background Gradient/arc-bands-background/README.md` |
+| Aurora Background | `Components/OpenSourceUI/Background Gradient/aurora-background/` | — | Soft aurora wash with lime, mint, cyan, and blue blobs over a warm paper base — wrap any page section or hero and pass children on top. | `Components/OpenSourceUI/Background Gradient/aurora-background/README.md` |
+| Cherry Petal | `Components/OpenSourceUI/Background Gradient/cherry-petal-background/` | — | Soft spring canvas with drifting cherry petals and a blush radial glow — weddings, florists, and seasonal campaigns. | `Components/OpenSourceUI/Background Gradient/cherry-petal-background/README.md` |
+| Coral Glow | `Components/OpenSourceUI/Background Gradient/coral-glow-background/` | — | Warm aurora wash in rose, peach, coral, and gold over a blush paper base — beauty, lifestyle, and invitation hero sections. | `Components/OpenSourceUI/Background Gradient/coral-glow-background/README.md` |
+| Dark Arc Bands | `Components/OpenSourceUI/Background Gradient/dark-arc-bands-background/` | — | Blended sky, teal, amber, and rose arcs on a midnight base — cinematic dark posters and event keynotes. | `Components/OpenSourceUI/Background Gradient/dark-arc-bands-background/README.md` |
+| Dark Aurora | `Components/OpenSourceUI/Background Gradient/dark-aurora-background/` | — | Charcoal stage with soft teal, cyan, and emerald aurora blooms — premium dark hero sections and product launches. | `Components/OpenSourceUI/Background Gradient/dark-aurora-background/README.md` |
+| Dark Carbon Spotlight | `Components/OpenSourceUI/Background Gradient/dark-carbon-spotlight-background/` | — | Carbon black stage with a soft overhead spotlight and vignette — product reveals, keynotes, and gallery dark modes. | `Components/OpenSourceUI/Background Gradient/dark-carbon-spotlight-background/README.md` |
+| Dark Ember | `Components/OpenSourceUI/Background Gradient/dark-ember-background/` | — | Warm noir base with amber, ember orange, and rose glow pools — luxury dining, nightlife, and editorial dark modes. | `Components/OpenSourceUI/Background Gradient/dark-ember-background/README.md` |
+| Dark Ink Field | `Components/OpenSourceUI/Background Gradient/dark-ink-field-background/` | — | Near-black canvas with soft graphite ink washes — galleries, studios, and minimal dark editorial layouts. | `Components/OpenSourceUI/Background Gradient/dark-ink-field-background/README.md` |
+| Dark Midnight Mesh | `Components/OpenSourceUI/Background Gradient/dark-midnight-mesh-background/` | — | Midnight frost mesh with whisper-soft grid, teal and sky blooms, and a gentle vignette — dashboards, terminals, and refined dark UI. | `Components/OpenSourceUI/Background Gradient/dark-midnight-mesh-background/README.md` |
+| Dark Rose Noir | `Components/OpenSourceUI/Background Gradient/dark-rose-noir-background/` | — | Elegant noir with restrained rose and crimson bloom accents — fashion, beauty, and premium dark branding. | `Components/OpenSourceUI/Background Gradient/dark-rose-noir-background/README.md` |
+| Dark Teal Depth | `Components/OpenSourceUI/Background Gradient/dark-teal-depth-background/` | — | Deep oceanic black with layered teal and cyan depth blooms — fintech, dev tools, and refined SaaS dark themes. | `Components/OpenSourceUI/Background Gradient/dark-teal-depth-background/README.md` |
+| Frost Mesh | `Components/OpenSourceUI/Background Gradient/frost-mesh-background/` | — | Cool frost-white mesh with teal and emerald corner washes — SaaS dashboards, health apps, and minimal product launches. | `Components/OpenSourceUI/Background Gradient/frost-mesh-background/README.md` |
+| Halftone Pop | `Components/OpenSourceUI/Background Gradient/halftone-pop-background/` | — | Risograph-style halftone dots in rose, teal, and amber on cream — posters, zines, and bold creative brands. | `Components/OpenSourceUI/Background Gradient/halftone-pop-background/README.md` |
+| Honey Ember | `Components/OpenSourceUI/Background Gradient/honey-ember-background/` | — | Cozy aurora glow in honey, amber, ember orange, and soft rose over warm ivory — food, bakery, and autumn campaigns. | `Components/OpenSourceUI/Background Gradient/honey-ember-background/README.md` |
+| Ink Wash | `Components/OpenSourceUI/Background Gradient/ink-wash-background/` | — | Minimal sumi-e ink clouds in soft stone gray on warm paper — galleries, studios, and calm editorial layouts. | `Components/OpenSourceUI/Background Gradient/ink-wash-background/README.md` |
+| Linen Weave | `Components/OpenSourceUI/Background Gradient/linen-weave-background/` | — | Warm editorial linen with crosshatch weave, soft paper grain, and a gentle vignette — portfolios, magazines, and craft-brand pages. | `Components/OpenSourceUI/Background Gradient/linen-weave-background/README.md` |
+| Mint Lagoon | `Components/OpenSourceUI/Background Gradient/mint-lagoon-background/` | — | Cool aurora wash in emerald, teal, cyan, and mint over a fresh white base — wellness, spa, and clean product launches. | `Components/OpenSourceUI/Background Gradient/mint-lagoon-background/README.md` |
+| Paper Fold | `Components/OpenSourceUI/Background Gradient/paper-fold-background/` | — | Tactile cardstock with a diagonal crease, soft highlight, and shadow — invitations, stationery, and craft portfolios. | `Components/OpenSourceUI/Background Gradient/paper-fold-background/README.md` |
+| Rain Prism | `Components/OpenSourceUI/Background Gradient/rain-prism-background/` | — | Moody rainfall with angled streaks and a soft prism band across the scene — music, film, and reflective editorial layouts. | `Components/OpenSourceUI/Background Gradient/rain-prism-background/README.md` |
+| Sand Drift | `Components/OpenSourceUI/Background Gradient/sand-drift-background/` | — | Layered desert dunes in stone and amber tones with fine grain — travel, hospitality, and calm wellness layouts. | `Components/OpenSourceUI/Background Gradient/sand-drift-background/README.md` |
+| Soft Spotlight | `Components/OpenSourceUI/Background Gradient/soft-spotlight-background/` | — | Gallery stage light from above with a gentle vignette — product reveals, keynote heroes, and museum-style layouts. | `Components/OpenSourceUI/Background Gradient/soft-spotlight-background/README.md` |
+| Sunrise Horizon | `Components/OpenSourceUI/Background Gradient/sunrise-horizon-background/` | — | Warm dawn sky with peach horizon bands, a soft sun glow, and cool teal lift at the base — editorial hero sections and landing pages. | `Components/OpenSourceUI/Background Gradient/sunrise-horizon-background/README.md` |
+| Sunset Bloom | `Components/OpenSourceUI/Background Gradient/sunset-bloom-background/` | — | Golden-hour aurora with orange, rose, amber, and sun yellow blooms — events, photography, and warm brand storytelling. | `Components/OpenSourceUI/Background Gradient/sunset-bloom-background/README.md` |
+| Terrazzo Fragment | `Components/OpenSourceUI/Background Gradient/terrazzo-fragment-background/` | — | Stone terrazzo base with scattered rose, teal, amber, and clay fragments — interior brands, cafés, and design studios. | `Components/OpenSourceUI/Background Gradient/terrazzo-fragment-background/README.md` |
+| Tropical Tide | `Components/OpenSourceUI/Background Gradient/tropical-tide-background/` | — | Vibrant aurora wash in turquoise, lime, sky blue, and sea green — travel, resorts, and summer product drops. | `Components/OpenSourceUI/Background Gradient/tropical-tide-background/README.md` |
+
+### Components/OpenSourceUI/Background Pattern (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Diagonal Box | `Components/OpenSourceUI/Background Pattern/diagonal-box-pattern/` | — | Classic 45° hairline hatch on white — the same quiet stage used across marketing mockups and component previews. | `Components/OpenSourceUI/Background Pattern/diagonal-box-pattern/README.md` |
+| Dot Grid | `Components/OpenSourceUI/Background Pattern/dot-grid-pattern/` | — | Soft dotted grid on neutral paper — watch mockup stages, device demos, and minimal product sections. | `Components/OpenSourceUI/Background Pattern/dot-grid-pattern/README.md` |
+| Fine Grain | `Components/OpenSourceUI/Background Pattern/fine-grain-pattern/` | — | Micro dot grain for a film-paper feel — hero backgrounds that need texture without competing with content. | `Components/OpenSourceUI/Background Pattern/fine-grain-pattern/README.md` |
+| Graph Paper | `Components/OpenSourceUI/Background Pattern/graph-paper-pattern/` | — | Clean square grid for sketches, wireframes, and planning boards — subtle ink lines on white. | `Components/OpenSourceUI/Background Pattern/graph-paper-pattern/README.md` |
+| Line Grid | `Components/OpenSourceUI/Background Pattern/line-grid-pattern/` | — | Horizontal ruled lines with a soft paper gradient — editorial layouts, docs, and notebook-style sections. | `Components/OpenSourceUI/Background Pattern/line-grid-pattern/README.md` |
+| Reverse Diagonal Box | `Components/OpenSourceUI/Background Pattern/reverse-diagonal-box-pattern/` | — | Mirrored 45° hairline hatch — same quiet stage as Diagonal Box, rotated right to left for visual variety. | `Components/OpenSourceUI/Background Pattern/reverse-diagonal-box-pattern/README.md` |
+
+### Components/OpenSourceUI/Buttons (22 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Tactile 3D | `Components/OpenSourceUI/Buttons/3d-button/` | — | Universal 3D button with tactile keycap shadows — pass any children (label, icon + label). Variants: solid, soft, muted. Sizes: sm, md, lg, icon. Press sinks the key in. | `Components/OpenSourceUI/Buttons/3d-button/README.md` |
+| Tactile 3D Icon | `Components/OpenSourceUI/Buttons/3d-icon-button/` | — | Square 3D icon button — pass any icon as children and a required label for accessibility. Same solid / soft / muted materials as ThreeDButton. | `Components/OpenSourceUI/Buttons/3d-icon-button/README.md` |
+| Add to Cart | `Components/OpenSourceUI/Buttons/add-to-cart-button/` | lucide-react | Raised 3D add-to-cart key that sinks in while adding, with gentle label crossfades, then pops back up in a solid emerald added state before resetting. | `Components/OpenSourceUI/Buttons/add-to-cart-button/README.md` |
+| Bookmark Save | `Components/OpenSourceUI/Buttons/bookmark-save-button/` | lucide-react | Save for later — bookmark icon fills amber and label swaps to Saved. Square-ish control for articles and products. | `Components/OpenSourceUI/Buttons/bookmark-save-button/README.md` |
+| Cinder Latch | `Components/OpenSourceUI/Buttons/cinder-latch-button/` | — | Charcoal latch button with a warm ember under-glow, center groove, and face sheen — built for secure-action CTAs. | `Components/OpenSourceUI/Buttons/cinder-latch-button/README.md` |
+| Copy to Clipboard | `Components/OpenSourceUI/Buttons/copy-button/` | lucide-react | Copies text to the clipboard and cross-fades the copy icon into a check with a Copied label. Monospace value, resets on its own. | `Components/OpenSourceUI/Buttons/copy-button/README.md` |
+| Depth Outline | `Components/OpenSourceUI/Buttons/depth-outline-button/` | — | Premium outline button with layered float depth, a soft top lip, and a press-in sink — secondary CTA that still feels tactile. Pass any children. | `Components/OpenSourceUI/Buttons/depth-outline-button/README.md` |
+| Dimple Switch | `Components/OpenSourceUI/Buttons/dimple-switch/` | — | Tactile switch with a dimpled knob, metallic track, and amber on-state fill. Hidden checkbox drives the slide — controlled or uncontrolled. | `Components/OpenSourceUI/Buttons/dimple-switch/README.md` |
+| Download with States | `Components/OpenSourceUI/Buttons/download-button/` | lucide-react | Raised 3D download key that sinks while downloading — arrow morphs to spinner to check — then pops back up as a solid emerald done state. | `Components/OpenSourceUI/Buttons/download-button/README.md` |
+| Follow Toggle | `Components/OpenSourceUI/Buttons/follow-button/` | lucide-react | Social follow toggle — dark Follow pill becomes a quiet Following state with a user-check icon. Tap again to unfollow. | `Components/OpenSourceUI/Buttons/follow-button/README.md` |
+| Hold to Delete | `Components/OpenSourceUI/Buttons/hold-to-delete-button/` | lucide-react | Press and hold as a fill sweeps across; release early to cancel, hold to the end to delete. Prevents accidental destructive taps. | `Components/OpenSourceUI/Buttons/hold-to-delete-button/README.md` |
+| Recessed Inset | `Components/OpenSourceUI/Buttons/inset-button/` | — | Recessed inset button — looks pressed into the surface. Light or dark variant. Pass any children. | `Components/OpenSourceUI/Buttons/inset-button/README.md` |
+| Like Toggle | `Components/OpenSourceUI/Buttons/like-button/` | lucide-react | Heart toggle that pops and scatters particles on the way up, with a live count. Pill fills rose when active — no glow, no gradient. | `Components/OpenSourceUI/Buttons/like-button/README.md` |
+| Linen Tab | `Components/OpenSourceUI/Buttons/linen-tab-button/` | — | Woven linen tab with dashed stitch borders and a soft fold sheen — warm, editorial, and understated. | `Components/OpenSourceUI/Buttons/linen-tab-button/README.md` |
+| Prism Depth | `Components/OpenSourceUI/Buttons/prism-depth-button/` | — | Dark depth button with a cyan edge flare, rim glow, and layered core veil — pass any label as children. | `Components/OpenSourceUI/Buttons/prism-depth-button/README.md` |
+| Quantity Stepper | `Components/OpenSourceUI/Buttons/quantity-stepper-button/` | lucide-react | Inline minus / count / plus control for carts and forms. Clamps between min and max, disables at the edges. | `Components/OpenSourceUI/Buttons/quantity-stepper-button/README.md` |
+| Segmented Control | `Components/OpenSourceUI/Buttons/segmented-toggle-button/` | — | iOS segmented control — sliding white pill between Day, Week, and Month. Pass your own options array for view modes or filters. | `Components/OpenSourceUI/Buttons/segmented-toggle-button/README.md` |
+| Sheen Pill | `Components/OpenSourceUI/Buttons/sheen-pill-button/` | — | Frosted pill with layered shade veil, light band, and rim wire — hover brightens the sheen and clears the fill. Pass width, height, and highlight to tune the frame. | `Components/OpenSourceUI/Buttons/sheen-pill-button/README.md` |
+| Slate Chip Switch | `Components/OpenSourceUI/Buttons/slate-chip-switch/` | — | Smooth pill chip switch with a white thumb and sky on-state fill — a cleaner alternative to textured toggles. | `Components/OpenSourceUI/Buttons/slate-chip-switch/README.md` |
+| Slide to Confirm | `Components/OpenSourceUI/Buttons/slide-to-confirm-button/` | lucide-react | Drag the knob across the track to commit an action — snaps back if you release early, locks green when confirmed. Great for irreversible or high-intent actions. | `Components/OpenSourceUI/Buttons/slide-to-confirm-button/README.md` |
+| Floating Pill | `Components/OpenSourceUI/Buttons/soft-pill-button/` | — | Floating rounded pill with a soft drop shadow — light or dark. Pass any children. Nudges down slightly on press. | `Components/OpenSourceUI/Buttons/soft-pill-button/README.md` |
+| Neumorphic Soft UI | `Components/OpenSourceUI/Buttons/soft-ui-button/` | — | Universal soft-UI / neumorphic button — even light and dark shadows. Pass any children. Press flips to an inset look. | `Components/OpenSourceUI/Buttons/soft-ui-button/README.md` |
+
+### Components/OpenSourceUI/Calender (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Booking Slot Calendar | `Components/OpenSourceUI/Calender/booking-slot-calendar/` | lucide-react | Appointment booking flow — week strip on top, time slots below. Unavailable slots are crossed out, tap to book. | `Components/OpenSourceUI/Calender/booking-slot-calendar/README.md` |
+| Date Range Picker | `Components/OpenSourceUI/Calender/date-range-picker/` | lucide-react | Travel-style date range picker — first tap sets check-in, second sets check-out, days between fill in. | `Components/OpenSourceUI/Calender/date-range-picker/README.md` |
+| Event Countdown Card | `Components/OpenSourceUI/Calender/event-countdown-card/` | — | Live countdown to an event — days, hours, and minutes update every minute. Editorial typography, no ticker gimmicks. | `Components/OpenSourceUI/Calender/event-countdown-card/README.md` |
+| Month Picker Calendar | `Components/OpenSourceUI/Calender/month-picker-calendar/` | lucide-react | Full month picker with prev/next navigation — tap any day to select it, today gets a quiet ring. | `Components/OpenSourceUI/Calender/month-picker-calendar/README.md` |
+| Week Strip Calendar | `Components/OpenSourceUI/Calender/week-strip-calendar/` | lucide-react | Horizontal week strip for booking and scheduling apps — arrow through weeks, tap a day to select. | `Components/OpenSourceUI/Calender/week-strip-calendar/README.md` |
+
+### Components/OpenSourceUI/Contact (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Copy Email | `Components/OpenSourceUI/Contact/copy-email/` | — | Copies the maintainer email on click — no mailto / mailbox popup. Hover shows “Click to copy”; after click shows “Copied”. (Present in the repo but not registered in the showcase catalog.) | `Components/OpenSourceUI/Contact/copy-email/README.md` |
+
+### Components/OpenSourceUI/Docks (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| App Dock | `Components/OpenSourceUI/Docks/app-dock/` | lucide-react | Bottom app launcher dock matching MacDock shell, spacing, and hover lift — with active state and optional labels. | `Components/OpenSourceUI/Docks/app-dock/README.md` |
+| Editor Tool Dock | `Components/OpenSourceUI/Docks/editor-tool-dock/` | lucide-react | Vertical editor tool dock using MacDock tile size, padding, and ease-smooth hover scale. | `Components/OpenSourceUI/Docks/editor-tool-dock/README.md` |
+| Home | `Components/OpenSourceUI/Docks/mac-dock/` | next | Frosted macOS-style app dock with smooth hover lift, tooltips, and brand icons — Tailwind-only, no motion library. | `Components/OpenSourceUI/Docks/mac-dock/README.md` |
+| Presence Dock | `Components/OpenSourceUI/Docks/presence-dock/` | — | Collaborator presence dock with MacDock-sized avatar tiles and expandable member list. | `Components/OpenSourceUI/Docks/presence-dock/README.md` |
+| Spotlight Bar | `Components/OpenSourceUI/Docks/spotlight-bar/` | lucide-react | Spotlight-style command search in the frosted dock shell — keyboard nav and suggestions. | `Components/OpenSourceUI/Docks/spotlight-bar/README.md` |
+
+### Components/OpenSourceUI/Dropdowns (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| File Menu | `Components/OpenSourceUI/Dropdowns/file-menu/` | lucide-react | Folder icon you can right-click or tap to open a centered action menu — edit, duplicate, pin, move, delete. Keyboard-friendly item hints included. | `Components/OpenSourceUI/Dropdowns/file-menu/README.md` |
+| Filter Sort | `Components/OpenSourceUI/Dropdowns/filter-sort/` | lucide-react | Native select-style box — dropdown is flush below the trigger with matching width and a left-border active state. | `Components/OpenSourceUI/Dropdowns/filter-sort/README.md` |
+| Kebab Actions | `Components/OpenSourceUI/Dropdowns/kebab-actions/` | lucide-react | List row that expands inline — actions open inside the same card so widths always align. | `Components/OpenSourceUI/Dropdowns/kebab-actions/README.md` |
+| Notification | `Components/OpenSourceUI/Dropdowns/notification/` | lucide-react | Square bell trigger with a gray inset tray — each notification is a small bordered card inside the panel. | `Components/OpenSourceUI/Dropdowns/notification/README.md` |
+| Share Menu | `Components/OpenSourceUI/Dropdowns/share-menu/` | lucide-react | Square icon trigger opens a horizontal brand rail — four social tiles in a row plus a full-width copy button. | `Components/OpenSourceUI/Dropdowns/share-menu/README.md` |
+| User Menu | `Components/OpenSourceUI/Dropdowns/user-menu/` | lucide-react, next | Account pill with avatar, name, and email that opens into profile, settings, messages, and sign out. The header dropdown every SaaS app needs, with keyboard shortcut labels. | `Components/OpenSourceUI/Dropdowns/user-menu/README.md` |
+| Workspace Switcher | `Components/OpenSourceUI/Dropdowns/workspace-switcher/` | lucide-react | Rectangular org bar that expands inline — workspace list opens inside the same bordered box, not a floating panel. | `Components/OpenSourceUI/Dropdowns/workspace-switcher/README.md` |
+
+### Components/OpenSourceUI/Event (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Event Ticket | `Components/OpenSourceUI/Event/event-ticket/` | lucide-react, next | Perforated event ticket with a cover-image date block and VIP pass details on the right. Concert, conference, or launch night — same component. | `Components/OpenSourceUI/Event/event-ticket/README.md` |
+
+### Components/OpenSourceUI/Files (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Ink Stamp Document | `Components/OpenSourceUI/Files/ink-stamp-document/` | lucide-react | Paper filing card with reference metadata and a rotated approval stamp — contracts, invoices, and admin dashboards. | `Components/OpenSourceUI/Files/ink-stamp-document/README.md` |
+| Stacked Folder Card | `Components/OpenSourceUI/Files/stacked-folder-card/` | next | Three stacked folder cards with thick white borders and smooth hover rotation — back and middle peeks bring any card to the front. | `Components/OpenSourceUI/Files/stacked-folder-card/README.md` |
+
+### Components/OpenSourceUI/Folder (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Opensource Folder Tab Card | `Components/OpenSourceUI/Folder/opensource-folder-tab-card/` | next | Folder tab card with black frame, top-half image, and dark panel showing library stats. Opensource App branding by default. | `Components/OpenSourceUI/Folder/opensource-folder-tab-card/README.md` |
+
+### Components/OpenSourceUI/Forms (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Contact Form | `Components/OpenSourceUI/Forms/contact-form/` | lucide-react | Contact form with honeypot spam guard, character count, field validation, loading state, and success confirmation screen. | `Components/OpenSourceUI/Forms/contact-form/README.md` |
+| Forgot Password Form | `Components/OpenSourceUI/Forms/forgot-password-form/` | lucide-react, next | Password reset request form with email validation, loading state, success screen, and back-to-login navigation. | `Components/OpenSourceUI/Forms/forgot-password-form/README.md` |
+| Login Form | `Components/OpenSourceUI/Forms/login-form/` | lucide-react, next | Production login form with email/password validation, remember me, show password, loading state, and forgot-password link. | `Components/OpenSourceUI/Forms/login-form/README.md` |
+| Newsletter Form | `Components/OpenSourceUI/Forms/newsletter-form/` | lucide-react | Email subscribe form with inline button, validation, privacy note, and inline success message — built for footers and landing pages. | `Components/OpenSourceUI/Forms/newsletter-form/README.md` |
+| Signup Form | `Components/OpenSourceUI/Forms/signup-form/` | lucide-react, next | Registration form with name, email, password strength rules, confirm password match, and required terms acceptance. | `Components/OpenSourceUI/Forms/signup-form/README.md` |
+
+### Components/OpenSourceUI/Frames (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Circle Cut Frame | `Components/OpenSourceUI/Frames/circle-cut-frame/` | — | Ticket-style frame with circle-cut edges on all sides — defaults to white; pass width, height, frameColor, and any image, video, or content as children. | `Components/OpenSourceUI/Frames/circle-cut-frame/README.md` |
+| Hard Shadow Polaroid Frame | `Components/OpenSourceUI/Frames/hard-shadow-polaroid-frame/` | — | Polaroid frame with a crisp inner border, thick caption chin, and hard offset shadow — pass caption and any image or video as children. | `Components/OpenSourceUI/Frames/hard-shadow-polaroid-frame/README.md` |
+| Sticky Note Polaroid Frame | `Components/OpenSourceUI/Frames/sticky-note-polaroid-frame/` | — | Polaroid-style frame with a paper-clipped sticky note overlay — pass noteHeader, noteBody, noteFooter, and any image or video as children. | `Components/OpenSourceUI/Frames/sticky-note-polaroid-frame/README.md` |
+| Transform Box Frame | `Components/OpenSourceUI/Frames/transform-box-frame/` | — | Design-tool bounding box with separate line and handle colors — defaults to all black; pass lineColor and handleColor for dual-tone frames. | `Components/OpenSourceUI/Frames/transform-box-frame/README.md` |
+| Transform Plus Frame | `Components/OpenSourceUI/Frames/transform-plus-frame/` | — | Bounding box with plus corner handles — thicker handle strokes than border lines. Defaults to all black; pass lineColor and handleColor for dual-tone frames. | `Components/OpenSourceUI/Frames/transform-plus-frame/README.md` |
+
+### Components/OpenSourceUI/Gallery (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Film Strip | `Components/OpenSourceUI/Gallery/film-strip/` | next | Horizontal 35mm strip with sprocket holes and multiple frames. Roll label up top — great for photo galleries and vintage layouts. | `Components/OpenSourceUI/Gallery/film-strip/README.md` |
+| Gallery Grid | `Components/OpenSourceUI/Gallery/gallery-grid/` | lucide-react, next | Album preview with title, subtitle, and a three-cell photo grid — last cell shows a +N overflow count. Portfolio and gallery index pages. | `Components/OpenSourceUI/Gallery/gallery-grid/README.md` |
+| Gallery Wall | `Components/OpenSourceUI/Gallery/gallery-wall/` | next | Gallery wall mat with cream matting, artwork preview, and caption block — clean exhibition styling. | `Components/OpenSourceUI/Gallery/gallery-wall/README.md` |
+| Glass Overlay Image | `Components/OpenSourceUI/Gallery/glass-overlay-image/` | lucide-react, next | Full-bleed photo with frosted bottom panel — location, title, saved avatars, and Explore CTA. Like and share buttons float top-right. | `Components/OpenSourceUI/Gallery/glass-overlay-image/README.md` |
+| Museum Placard | `Components/OpenSourceUI/Gallery/museum-placard/` | — | Gallery exhibition label that flips to reveal curator notes and acquisition details. Art portfolios and culture sites love this interaction. | `Components/OpenSourceUI/Gallery/museum-placard/README.md` |
+| Photo Album | `Components/OpenSourceUI/Gallery/photo-album/` | next | Swipeable square photo carousel with place and date caption plus dot indicators. Swap in your own photos and tell a travel story. | `Components/OpenSourceUI/Gallery/photo-album/README.md` |
+| Photo Contact Sheet | `Components/OpenSourceUI/Gallery/photo-contact-sheet/` | next | Film contact sheet with a 2×2 numbered frame grid and roll label header. Photographer portfolio vibes, straight from the darkroom. | `Components/OpenSourceUI/Gallery/photo-contact-sheet/README.md` |
+| Polaroid Image | `Components/OpenSourceUI/Gallery/polaroid-image/` | next | Classic white polaroid with photo, caption, and date — slight tilt that straightens on hover. Nostalgic without feeling like a filter preset. | `Components/OpenSourceUI/Gallery/polaroid-image/README.md` |
+| Slow Living Polaroid | `Components/OpenSourceUI/Gallery/slow-living-polaroid/` | next | Dark editorial layout with a taped, tilted polaroid and lowercase lifestyle copy. Slow living, coffee brands, quiet product launches. | `Components/OpenSourceUI/Gallery/slow-living-polaroid/README.md` |
+| Stamp Postcard | `Components/OpenSourceUI/Gallery/stamp-postcard/` | next | Vintage postcard with landscape photo, postage stamp overlay, handwritten message, and posted-from address. Travel and lifestyle brands love this one. | `Components/OpenSourceUI/Gallery/stamp-postcard/README.md` |
+
+### Components/OpenSourceUI/Inputs (14 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Checkbox Field Input | `Components/OpenSourceUI/Inputs/checkbox-field-input/` | lucide-react | Accessible checkbox with custom mark, inline label, hint, and error. Controlled or uncontrolled checked state. | `Components/OpenSourceUI/Inputs/checkbox-field-input/README.md` |
+| Combobox Field Input | `Components/OpenSourceUI/Inputs/combobox-field-input/` | lucide-react | Searchable combobox with filtered listbox, keyboard navigation, click-outside close, and hidden field for form posts. | `Components/OpenSourceUI/Inputs/combobox-field-input/README.md` |
+| Date Field Input | `Components/OpenSourceUI/Inputs/date-field-input/` | lucide-react | Custom calendar popover with month navigation, today shortcut, min/max limits, and styled day grid — no native browser picker. | `Components/OpenSourceUI/Inputs/date-field-input/README.md` |
+| File Upload Field Input | `Components/OpenSourceUI/Inputs/file-upload-field-input/` | lucide-react | Card-style file upload with drag-and-drop zone, browse button, format/size hints, typed file rows, and remove actions. | `Components/OpenSourceUI/Inputs/file-upload-field-input/README.md` |
+| Floating Label Field Input | `Components/OpenSourceUI/Inputs/floating-label-field-input/` | — | Outlined floating label that rests on the border notch when focused or filled — matches Material-style fields with autofill detection. | `Components/OpenSourceUI/Inputs/floating-label-field-input/README.md` |
+| Input Group Field | `Components/OpenSourceUI/Inputs/input-group-field/` | — | Grouped input with prefix and suffix slots — URLs, currency, units. Wrapper border highlights on focus; inputs use border-only focus with ring-0. | `Components/OpenSourceUI/Inputs/input-group-field/README.md` |
+| Password Field Input | `Components/OpenSourceUI/Inputs/password-field-input/` | lucide-react | Password input with show/hide toggle, hint text, and error state. Keeps autocomplete defaults and accessible visibility control. | `Components/OpenSourceUI/Inputs/password-field-input/README.md` |
+| Phone Field Input | `Components/OpenSourceUI/Inputs/phone-field-input/` | — | Phone field with dial-code prefix and live US-style formatting. Returns raw digits via onChange for validation and API calls. | `Components/OpenSourceUI/Inputs/phone-field-input/README.md` |
+| Radio Group Field Input | `Components/OpenSourceUI/Inputs/radio-group-field-input/` | — | Card-style radio group for checkout and settings flows. Vertical or horizontal layout, descriptions, and arrow-key navigation. | `Components/OpenSourceUI/Inputs/radio-group-field-input/README.md` |
+| Search Input | `Components/OpenSourceUI/Inputs/search-input/` | lucide-react | Search field with leading icon and clear button. Controlled or uncontrolled value, hidden native cancel, and keyboard-friendly reset. | `Components/OpenSourceUI/Inputs/search-input/README.md` |
+| Select Field Input | `Components/OpenSourceUI/Inputs/select-field-input/` | lucide-react | Custom listbox select with styled dropdown, keyboard navigation, click-outside close, and hidden input for native form posts. | `Components/OpenSourceUI/Inputs/select-field-input/README.md` |
+| Switch Field Input | `Components/OpenSourceUI/Inputs/switch-field-input/` | — | Toggle switch with role=switch, keyboard support, hidden input for forms, and label/hint/error layout. | `Components/OpenSourceUI/Inputs/switch-field-input/README.md` |
+| Text Field Input | `Components/OpenSourceUI/Inputs/text-field-input/` | — | Standard labeled text field with hint and error states. Supports all native input types, required marker, disabled, and full a11y wiring. | `Components/OpenSourceUI/Inputs/text-field-input/README.md` |
+| Textarea Field Input | `Components/OpenSourceUI/Inputs/textarea-field-input/` | — | Multiline field with live character count, max length guard, resize support, and the same label/hint/error pattern as text fields. | `Components/OpenSourceUI/Inputs/textarea-field-input/README.md` |
+
+### Components/OpenSourceUI/Loaders (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Apple Hello Loader | `Components/OpenSourceUI/Loaders/apple-hello-loader/` | — | Apple-style greeting loader that cycles through hello, bonjour, hola, and more with a soft fade. Pass greetings, intervalMs, and fadeMs to tune the loop. | `Components/OpenSourceUI/Loaders/apple-hello-loader/README.md` |
+| Spin Loader | `Components/OpenSourceUI/Loaders/spin-loader/` | lucide-react | Minimal spinning loader built on a lucide icon — defaults to Loader, but pass any icon prop. Sizes: sm, md, lg. | `Components/OpenSourceUI/Loaders/spin-loader/README.md` |
+| Text Loader | `Components/OpenSourceUI/Loaders/text-loader/` | — | Animated text loader with a spinning color orb and staggered letter pulses. Pass text, variant, and textColor to match your UI. | `Components/OpenSourceUI/Loaders/text-loader/README.md` |
+
+### Components/OpenSourceUI/Mockups (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Apple Watch | `Components/OpenSourceUI/Mockups/apple-watch/` | — | Apple Watch frame with sport band and a rounded display slot for your UI. Pass variant for black, silver, titanium, starlight, blue, gold, or rose finishes. | `Components/OpenSourceUI/Mockups/apple-watch/README.md` |
+| Apple Browser | `Components/OpenSourceUI/Mockups/browser/` | — | Desktop browser chrome with traffic lights and a URL bar framing your website screenshot. Pass theme for light, dark, or transparent chrome. | `Components/OpenSourceUI/Mockups/browser/README.md` |
+| Apple iPad | `Components/OpenSourceUI/Mockups/ipad/` | — | iPad Air frame with metallic bezel, top-edge buttons, and a full-screen preview slot. Pass variant for space gray, space black, silver, starlight, blue, purple, pink, or yellow finishes. Use visibleRatio to crop from the top, and showCamera to toggle the front camera dot. | `Components/OpenSourceUI/Mockups/ipad/README.md` |
+| Apple iPod | `Components/OpenSourceUI/Mockups/ipod/` | lucide-react | Classic iPod frame with a screen slot and click wheel — silver, black, white, pink, blue, green, or red finishes. Drop any UI into the screen area. | `Components/OpenSourceUI/Mockups/ipod/README.md` |
+| Apple Macbook | `Components/OpenSourceUI/Mockups/laptop/` | — |  | `Components/OpenSourceUI/Mockups/laptop/README.md` |
+| Apple iPhone | `Components/OpenSourceUI/Mockups/phone/` | — | iPhone 15 Pro frame with Dynamic Island and a full-screen preview slot. Pass variant for purple, orange, white, titanium, or cherry finishes. Use visibleRatio to crop from the top, and showDynamicIsland to toggle the island and camera. | `Components/OpenSourceUI/Mockups/phone/README.md` |
+
+### Components/OpenSourceUI/Notifications (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Apple Notification | `Components/OpenSourceUI/Notifications/apple-notification/` | lucide-react, next | Frosted iOS notification with app name, sender, message, and avatar — dismisses with animation and can be triggered again via button. | `Components/OpenSourceUI/Notifications/apple-notification/README.md` |
+| Calendar Reminder Notification | `Components/OpenSourceUI/Notifications/calendar-reminder-notification/` | lucide-react | Calendar reminder on the iOS grid — red app tile, event name, and time until it starts. | `Components/OpenSourceUI/Notifications/calendar-reminder-notification/README.md` |
+| Chat Bubble Notification | `Components/OpenSourceUI/Notifications/chat-bubble-notification/` | lucide-react, next | Messenger-style bubble — small avatar, sender name, rounded message bubble with a flat tail corner. | `Components/OpenSourceUI/Notifications/chat-bubble-notification/README.md` |
+| Delivery Notification | `Components/OpenSourceUI/Notifications/delivery-notification/` | lucide-react | Shipping update — package icon, delivery status, ETA, and order number in a compact row. | `Components/OpenSourceUI/Notifications/delivery-notification/README.md` |
+| Deploy Notification | `Components/OpenSourceUI/Notifications/deploy-notification/` | lucide-react | Deploy alert on the iOS grid — Vercel triangle tile, short status line with project, branch, and duration. | `Components/OpenSourceUI/Notifications/deploy-notification/README.md` |
+| Email Notification | `Components/OpenSourceUI/Notifications/email-notification/` | lucide-react, next | Mail alert on the iOS grid — sender avatar, app name header, natural from: subject — preview body line. | `Components/OpenSourceUI/Notifications/email-notification/README.md` |
+| Incoming Call Notification | `Components/OpenSourceUI/Notifications/incoming-call-notification/` | lucide-react, next | Incoming call card — large avatar, caller name, FaceTime label, Accept and Decline buttons. | `Components/OpenSourceUI/Notifications/incoming-call-notification/README.md` |
+| Payment Notification | `Components/OpenSourceUI/Notifications/payment-notification/` | lucide-react | Payment received on the iOS grid — emerald tile, amount, and sender name. | `Components/OpenSourceUI/Notifications/payment-notification/README.md` |
+| System Alert | `Components/OpenSourceUI/Notifications/system-alert/` | lucide-react | Settings-style iOS alert — amber app tile, title: description in one natural line. For storage, limits, and warnings. | `Components/OpenSourceUI/Notifications/system-alert/README.md` |
+| Toast Notification | `Components/OpenSourceUI/Notifications/toast-notification/` | lucide-react | Light snackbar with check icon — message, undo action, slides up on dismiss. For save confirmations and quick feedback. | `Components/OpenSourceUI/Notifications/toast-notification/README.md` |
+
+### Components/OpenSourceUI/OTP (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Otp Boxed Input | `Components/OpenSourceUI/OTP/otp-boxed-input/` | lucide-react | Full email verification card with icon header, destination text, animated square cells, progress dots, shake-on-error, and resend countdown. | `Components/OpenSourceUI/OTP/otp-boxed-input/README.md` |
+| Otp Underline Input | `Components/OpenSourceUI/OTP/otp-underline-input/` | — | Editorial underline OTP with serif heading and animated focus rules. Same edge-case handling as boxed — typing, delete, paste, and one-time-code autocomplete. | `Components/OpenSourceUI/OTP/otp-underline-input/README.md` |
+
+### Components/OpenSourceUI/Others (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Progress Ring | `Components/OpenSourceUI/Others/progress-ring/` | — | Animated SVG ring with percentage label and clickable stage rows below. Defaults to Design/Development/Testing — pass your own milestones. | `Components/OpenSourceUI/Others/progress-ring/README.md` |
+| Stacked Cards Effect | `Components/OpenSourceUI/Others/stacked-cards-effect/` | next | Three skewed cards fanned behind a front hero card — hover brings subtle motion. Collection and portfolio layouts with depth, no Three.js required. | `Components/OpenSourceUI/Others/stacked-cards-effect/README.md` |
+| Terminal Log | `Components/OpenSourceUI/Others/terminal-log/` | lucide-react | macOS terminal window with traffic-light dots, colored log lines, blinking cursor, and status footer. Dev tool aesthetic for changelogs or demos. | `Components/OpenSourceUI/Others/terminal-log/README.md` |
+| Thermal Receipt | `Components/OpenSourceUI/Others/thermal-receipt/` | lucide-react | Monospace receipt with line items, tax, total, perforated edges, and a QR footer. Reads like paper from a real register. | `Components/OpenSourceUI/Others/thermal-receipt/README.md` |
+| Weather Snapshot | `Components/OpenSourceUI/Others/weather-snapshot/` | lucide-react | Compact weather card with temperature, highs/lows, humidity, and wind — clear or rain variants. | `Components/OpenSourceUI/Others/weather-snapshot/README.md` |
+
+### Components/OpenSourceUI/Pricing (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Retail Price Tag | `Components/OpenSourceUI/Pricing/retail-price-tag/` | — | Hanging store tag with discount badge, sale price, SKU, and barcode stripes. E-commerce editorial and product drops. | `Components/OpenSourceUI/Pricing/retail-price-tag/README.md` |
+| Toggle Pricing Cards | `Components/OpenSourceUI/Pricing/toggle-pricing-cards/` | lucide-react | Monthly and yearly billing toggle that updates three plan cards side by side — price and feature checklist included. SaaS pricing page, one paste away. | `Components/OpenSourceUI/Pricing/toggle-pricing-cards/README.md` |
+
+### Components/OpenSourceUI/Profile (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Contact Profile | `Components/OpenSourceUI/Profile/contact-profile/` | next | Museum placard contact directory — mono labels, serif name, and typographic rows without icon clutter. | `Components/OpenSourceUI/Profile/contact-profile/README.md` |
+| Editorial Staff Profile | `Components/OpenSourceUI/Profile/editorial-staff-profile/` | — | Numbered editorial roster row with serif name, uppercase role, and a square photo. Built for about pages and team indexes. | `Components/OpenSourceUI/Profile/editorial-staff-profile/README.md` |
+| Team Member Profile Grid | `Components/OpenSourceUI/Profile/team-member-profile-grid/` | next | Responsive team grid with vertical portrait cards — section header plus name, role, bio, and profile link per member. | `Components/OpenSourceUI/Profile/team-member-profile-grid/README.md` |
+| User Profile | `Components/OpenSourceUI/Profile/user-profile/` | lucide-react, next | Author byline on warm editorial paper — square portrait, serif name, and text links. Built for personal sites and portfolio sidebars. | `Components/OpenSourceUI/Profile/user-profile/README.md` |
+
+### Components/OpenSourceUI/Resources (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Resource Links Panel | `Components/OpenSourceUI/Resources/resource-links-panel/` | next | Resource link list with logo, name, description, and domain per row — same layout as the homepage Resources section. Copy and pass title + items. | `Components/OpenSourceUI/Resources/resource-links-panel/README.md` |
+
+### Components/OpenSourceUI/Socials (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Discord Chat | `Components/OpenSourceUI/Socials/discord-chat/` | lucide-react, next | Dark Discord channel with server header, threaded messages, avatars, timestamps, and a send input. Community product mockups in one card. | `Components/OpenSourceUI/Socials/discord-chat/README.md` |
+| Facebook Post | `Components/OpenSourceUI/Socials/facebook-post/` | lucide-react, next | Facebook feed post with reactions, comments, share counts, optional image, and the full action bar. Familiar layout, your content. | `Components/OpenSourceUI/Socials/facebook-post/README.md` |
+| Github Contribution | `Components/OpenSourceUI/Socials/github-contribution/` | lucide-react | GitHub-style contribution heatmap with year selector, total count, and Less/More legend. Pulls real data when you pass a username. | `Components/OpenSourceUI/Socials/github-contribution/README.md` |
+| Github Repo | `Components/OpenSourceUI/Socials/github-repo/` | lucide-react | GitHub repo card with owner, description, language dot, star/fork counts, and a toggleable Star button. Open source landing pages, simplified. | `Components/OpenSourceUI/Socials/github-repo/README.md` |
+| Instagram Post | `Components/OpenSourceUI/Socials/instagram-post/` | lucide-react, next | Full Instagram post layout — header, square image, action icons, like count, caption, and timestamp. Looks native, props for your content. | `Components/OpenSourceUI/Socials/instagram-post/README.md` |
+| Linked In Post | `Components/OpenSourceUI/Socials/linked-in-post/` | lucide-react, next | LinkedIn feed post with headline, body text, link preview card, reaction counts, and like/comment/repost/send actions. | `Components/OpenSourceUI/Socials/linked-in-post/README.md` |
+| Linked In Profile | `Components/OpenSourceUI/Socials/linked-in-profile/` | next | LinkedIn profile card with cover photo, avatar, headline, stats, bio, and Connect/Message buttons. Professional social, component-sized. | `Components/OpenSourceUI/Socials/linked-in-profile/README.md` |
+| Threads Post | `Components/OpenSourceUI/Socials/threads-post/` | lucide-react, next | Threads-style post with avatar thread line, text, optional image, and engagement counts. Like toggles on tap. | `Components/OpenSourceUI/Socials/threads-post/README.md` |
+| Twitter Post | `Components/OpenSourceUI/Socials/twitter-post/` | lucide-react, next | Tweet card with avatar, handle, timestamp, hashtags, and full engagement row. For social embeds, mockups, or feed previews. | `Components/OpenSourceUI/Socials/twitter-post/README.md` |
+| Twitter Profile | `Components/OpenSourceUI/Socials/twitter-profile/` | lucide-react, next | Twitter/X profile with cover, avatar, bio, location, website link, and follower counts. Follow button included. | `Components/OpenSourceUI/Socials/twitter-profile/README.md` |
+
+### Components/OpenSourceUI/Table (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Customers Table | `Components/OpenSourceUI/Table/customers-table/` | next | SaaS customer list with plan, last active, and MRR. Common billing dashboard table. | `Components/OpenSourceUI/Table/customers-table/README.md` |
+| Orders Table | `Components/OpenSourceUI/Table/orders-table/` | lucide-react | E-commerce orders table — sort by date, total, or status. The standard admin dashboard orders view. | `Components/OpenSourceUI/Table/orders-table/README.md` |
+| Recent Transactions Table | `Components/OpenSourceUI/Table/recent-transactions-table/` | lucide-react | Stripe-style transaction list with positive and negative amounts and simple pagination. | `Components/OpenSourceUI/Table/recent-transactions-table/README.md` |
+| Tasks Table | `Components/OpenSourceUI/Table/tasks-table/` | lucide-react, next | Project tasks with checkboxes, assignee avatars, and due dates. Tap to mark complete. | `Components/OpenSourceUI/Table/tasks-table/README.md` |
+| Team Members Table | `Components/OpenSourceUI/Table/team-members-table/` | lucide-react, next | Team members with profile photos, email, role, and status. Uses /profile-picture.png and /woman.png avatars. | `Components/OpenSourceUI/Table/team-members-table/README.md` |
+| Users Select Table | `Components/OpenSourceUI/Table/users-select-table/` | lucide-react, next | Bulk-select users table with header checkbox and live selection count. Clean white admin pattern for permissions or exports. | `Components/OpenSourceUI/Table/users-select-table/README.md` |
+
+### Components/OpenSourceUI/Text (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Cafe Menu Board | `Components/OpenSourceUI/Text/cafe-menu-board/` | lucide-react | Dark chalkboard-style menu with cafe header, item notes, and amber price accents — hospitality and local brand sites. | `Components/OpenSourceUI/Text/cafe-menu-board/README.md` |
+| Cinema Ticket | `Components/OpenSourceUI/Text/cinema-ticket/` | lucide-react | Split cinema ticket with film title, venue, screen, seats, show time, and a perforated stub. Dark ticket stock that feels printed, not flat. | `Components/OpenSourceUI/Text/cinema-ticket/README.md` |
+| Daily Motivation | `Components/OpenSourceUI/Text/daily-motivation/` | lucide-react, next | Editorial poster with multi-line headline, flower icon, tilted polaroid, and a GOOD DAY sticker. Morning routine apps and wellness newsletters. | `Components/OpenSourceUI/Text/daily-motivation/README.md` |
+| Denim Product Editorial | `Components/OpenSourceUI/Text/denim-product-editorial/` | next | Fashion editorial with two square photos, rotated callout labels, and uppercase product description. Lookbook energy for apparel and accessories. | `Components/OpenSourceUI/Text/denim-product-editorial/README.md` |
+| Drop Cap Editorial | `Components/OpenSourceUI/Text/drop-cap-editorial/` | lucide-react | Editorial quote block with a large drop-cap letter, body text, and author attribution. Magazine typography without opening InDesign. | `Components/OpenSourceUI/Text/drop-cap-editorial/README.md` |
+| Editorial Quote | `Components/OpenSourceUI/Text/editorial-quote/` | lucide-react | Pull quote with issue metadata and a highlighted word inside the line — author and role at the bottom. Built for case studies and long reads. | `Components/OpenSourceUI/Text/editorial-quote/README.md` |
+| Journal Writing | `Components/OpenSourceUI/Text/journal-writing/` | lucide-react | Journal card with title, date header, editable textarea, live word count, and saving status. The writing flow, not just a static textarea mockup. | `Components/OpenSourceUI/Text/journal-writing/README.md` |
+| Keyboard Shortcuts | `Components/OpenSourceUI/Text/keyboard-shortcuts/` | lucide-react | Shortcut reference card with rendered key caps and a ⌘K header hint. Docs pages and onboarding modals use this constantly. | `Components/OpenSourceUI/Text/keyboard-shortcuts/README.md` |
+| Magazine Cover | `Components/OpenSourceUI/Text/magazine-cover/` | lucide-react, next | Tall magazine cover with issue badge, category, title, author, and read time. Hover zoom on the cover image — editorial hero material. | `Components/OpenSourceUI/Text/magazine-cover/README.md` |
+| Notepad | `Components/OpenSourceUI/Text/notepad/` | lucide-react | Sticky notepad with an italic quote, author line, and checkbox task list. Bookmark ribbon on top — good for editorial or productivity layouts. | `Components/OpenSourceUI/Text/notepad/README.md` |
+
+### Components/OpenSourceUI/Travel (2 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Flight Boarding | `Components/OpenSourceUI/Travel/flight-boarding/` | lucide-react | Airline boarding pass with tear line, route codes, seat, gate, boarding time, and passenger name. Travel mockups that feel airport-real. | `Components/OpenSourceUI/Travel/flight-boarding/README.md` |
+| Travel Postcard | `Components/OpenSourceUI/Travel/travel-postcard/` | lucide-react, next | Vintage sepia postcard with map badge, greeting title, location, and author signature. Wanderlust landing pages and newsletter headers. | `Components/OpenSourceUI/Travel/travel-postcard/README.md` |
+
+### Components/OpenSourceUI/Underlines (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Annotated Text | `Components/OpenSourceUI/Underlines/annotated-text/` | — | Hand-drawn text annotations — wavy underlines, highlights, arrows, brackets, and more. Pass variant and optional color to style any inline label or callout. | `Components/OpenSourceUI/Underlines/annotated-text/README.md` |
+
+### Components/OpenSourceUI/Users (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Credit Card Glass | `Components/OpenSourceUI/Users/credit-card-glass/` | — | Glassmorphism payment card with chip, masked number, holder name, and expiry. Glow on hover — fintech landing pages eat this up. | `Components/OpenSourceUI/Users/credit-card-glass/README.md` |
+| Team Member | `Components/OpenSourceUI/Users/team-member/` | lucide-react, next | Full-bleed portrait card — hover reveals GitHub and mail buttons, role, name, and bio. About pages without the generic card grid. | `Components/OpenSourceUI/Users/team-member/README.md` |
+| Testimonial | `Components/OpenSourceUI/Users/testimonial/` | lucide-react, next | Auto-advancing testimonial carousel with stars, quote, avatar, and dot navigation. Social proof that moves on its own. | `Components/OpenSourceUI/Users/testimonial/README.md` |
+
+### Components/OpenSourceUI/Wallet (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Wallet Pass | `Components/OpenSourceUI/Wallet/wallet-pass/` | next | Flippable membership pass — gradient front with tier and expiry, QR grid on the back. Tap or hover to flip between sides. | `Components/OpenSourceUI/Wallet/wallet-pass/README.md` |
+
+### Components/OpenSourceUI/Widgets (29 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Analog Clock — Minimal | `Components/OpenSourceUI/Widgets/analog-clock-minimal/` | — | Ticks and hands on a quiet face, nothing else. When you want the time to sit in the background without shouting over your UI. | `Components/OpenSourceUI/Widgets/analog-clock-minimal/README.md` |
+| Analog Clock — Numeric | `Components/OpenSourceUI/Widgets/analog-clock-numeric/` | — | Arabic numerals and a live second hand on a clean analog dial. Readable from across the room, still far from a default system clock. | `Components/OpenSourceUI/Widgets/analog-clock-numeric/README.md` |
+| Analog Clock — Roman | `Components/OpenSourceUI/Widgets/analog-clock-roman/` | — | A live analog clock dressed in roman numerals — classic dial, real moving hands. Swap the variant prop to match the mood of your layout. | `Components/OpenSourceUI/Widgets/analog-clock-roman/README.md` |
+| Audio Recorder | `Components/OpenSourceUI/Widgets/audio-recorder/` | lucide-react | Dark recording card with title, date, animated red waveform, and elapsed time. Play and pause feel like a native voice memo app. | `Components/OpenSourceUI/Widgets/audio-recorder/README.md` |
+| Battery Face | `Components/OpenSourceUI/Widgets/battery-face/` | lucide-react | Battery level as a character — arc ring, percentage, hours left, and a face that actually looks sad when you're running low. | `Components/OpenSourceUI/Widgets/battery-face/README.md` |
+| Blob Profile | `Components/OpenSourceUI/Widgets/blob-profile/` | lucide-react, next | Profile card with an organic blob-shaped photo frame, name, verified check, and handle. Stands out from every circular-avatar layout on the web. | `Components/OpenSourceUI/Widgets/blob-profile/README.md` |
+| Bluetooth Face | `Components/OpenSourceUI/Widgets/bluetooth-face/` | lucide-react | A teal mascot face that reacts when Bluetooth connects or drops. Toggle on/off with an expression change — playful, but still reads as a real status widget. | `Components/OpenSourceUI/Widgets/bluetooth-face/README.md` |
+| Compass | `Components/OpenSourceUI/Widgets/compass/` | — | A compass dial with labeled directions and a needle that follows device tilt. Pass a heading prop or let the browser handle orientation. | `Components/OpenSourceUI/Widgets/compass/README.md` |
+| Daily Activity Calendar | `Components/OpenSourceUI/Widgets/daily-activity-calendar/` | lucide-react | Month grid for the current month — today is highlighted in orange, with a short emerald streak on prior days. Pass activeDays or highlightDay to override. | `Components/OpenSourceUI/Widgets/daily-activity-calendar/README.md` |
+| Dnd Face | `Components/OpenSourceUI/Widgets/dnd-face/` | lucide-react | Focus mode as a purple moon mascot — tap to toggle DND and watch the expression shift. Makes a utilitarian setting feel a little human. | `Components/OpenSourceUI/Widgets/dnd-face/README.md` |
+| Electric Scooter | `Components/OpenSourceUI/Widgets/electric-scooter/` | lucide-react, next | Ride summary with scooter photo, distance, average speed, and duration. Leaf icon included — built for micro-mobility or fitness stats. | `Components/OpenSourceUI/Widgets/electric-scooter/README.md` |
+| Flight Arrival | `Components/OpenSourceUI/Widgets/flight-arrival/` | lucide-react | Countdown to landing with departure and arrival airports and a plane moving along a progress bar. Built for travel dashboards and trip widgets. | `Components/OpenSourceUI/Widgets/flight-arrival/README.md` |
+| Focus Breath | `Components/OpenSourceUI/Widgets/focus-breath/` | — | A breathing guide that pulses between inhale and exhale every four seconds. One tap to start — useful in wellness or focus flows. | `Components/OpenSourceUI/Widgets/focus-breath/README.md` |
+| Heart Rate | `Components/OpenSourceUI/Widgets/heart-rate/` | lucide-react | Heart rate in the DND face layout — mascot at the bottom, BPM above the dial, soft pulse on the ring. | `Components/OpenSourceUI/Widgets/heart-rate/README.md` |
+| Hydration | `Components/OpenSourceUI/Widgets/hydration/` | — | Tall bottle card — count at the top, water level rises inside a simple bottle outline. Tap to log a glass. | `Components/OpenSourceUI/Widgets/hydration/README.md` |
+| Ios Calender | `Components/OpenSourceUI/Widgets/ios-calender/` | — | Today's date in the classic iOS calendar tile — red weekday, big day number, month underneath. Updates live, no refresh needed. | `Components/OpenSourceUI/Widgets/ios-calender/README.md` |
+| Ios Digital Clock | `Components/OpenSourceUI/Widgets/ios-digital-clock/` | — | Live HH:MM in an iOS squircle with subtle tick marks around the edge. The kind of clock tile you'd find on a lock screen. | `Components/OpenSourceUI/Widgets/ios-digital-clock/README.md` |
+| Ios Earbuds | `Components/OpenSourceUI/Widgets/ios-earbuds/` | — | AirPods-style widget showing device name and connection status. Small, familiar, and perfect beside other iOS-style controls. | `Components/OpenSourceUI/Widgets/ios-earbuds/README.md` |
+| Ios Map Location | `Components/OpenSourceUI/Widgets/ios-map-location/` | — | Map pin widget with your city name — simple location card in the iOS family. Good for travel apps, weather screens, or profile headers. | `Components/OpenSourceUI/Widgets/ios-map-location/README.md` |
+| Minimal Agenda | `Components/OpenSourceUI/Widgets/minimal-agenda/` | lucide-react | Today's tasks with times — tap a row to mark it done with a strikethrough and checkmark. Clean enough for a daily planner sidebar. | `Components/OpenSourceUI/Widgets/minimal-agenda/README.md` |
+| Pomodoro | `Components/OpenSourceUI/Widgets/pomodoro/` | lucide-react | Dark pomodoro timer — thin ring, split monospace time, tap to start or pause. Polished to match the DND card size and proportions. | `Components/OpenSourceUI/Widgets/pomodoro/README.md` |
+| Recorder Face | `Components/OpenSourceUI/Widgets/recorder-face/` | lucide-react | A quirky record button with a mascot face, circular dial, and live timer. Tap to start and pause — feels like a tiny dedicated recorder app. | `Components/OpenSourceUI/Widgets/recorder-face/README.md` |
+| Ride Pickup | `Components/OpenSourceUI/Widgets/ride-pickup/` | lucide-react, next | Uber-style pickup card with brand, ETA, car illustration, and vehicle ID. The waiting-screen moment, ready to paste into a mobility app. | `Components/OpenSourceUI/Widgets/ride-pickup/README.md` |
+| Sleep Score | `Components/OpenSourceUI/Widgets/sleep-score/` | lucide-react | Sleep score in the DND face layout — sleeping mascot at the bottom, score and quality above, duration tucked below. | `Components/OpenSourceUI/Widgets/sleep-score/README.md` |
+| Step Count | `Components/OpenSourceUI/Widgets/step-count/` | — | Editorial step stat — light wide card, large number, goal in a quiet footer row. No progress bars or icons. | `Components/OpenSourceUI/Widgets/step-count/README.md` |
+| Stopwatch | `Components/OpenSourceUI/Widgets/stopwatch/` | lucide-react | Millisecond-precision stopwatch with reset, play-pause, and stop in a compact white widget. Running state shown with a small indicator dot. | `Components/OpenSourceUI/Widgets/stopwatch/README.md` |
+| Torch Face | `Components/OpenSourceUI/Widgets/torch-face/` | lucide-react | Yellow flashlight toggle with a face that lights up when the torch is on. Small detail, but the kind people notice on a control sheet. | `Components/OpenSourceUI/Widgets/torch-face/README.md` |
+| Voice Assistant | `Components/OpenSourceUI/Widgets/voice-assistant/` | lucide-react | Animated equalizer bars and a mic button that flip between idle and listening. Builds the voice-AI moment without building the whole assistant. | `Components/OpenSourceUI/Widgets/voice-assistant/README.md` |
+| Wifi Toggle | `Components/OpenSourceUI/Widgets/wifi-toggle/` | lucide-react | The toggle you'd expect on an iPhone — network name, on/off switch, that familiar iOS weight. Drop it into any control panel or settings screen. | `Components/OpenSourceUI/Widgets/wifi-toggle/README.md` |
+
+## Components: PanelUI (240 items)
+
+Web (React) and Native (React Native/Expo) components plus native blocks from PanelUI (github.com/panel-ui/PanelUI) by Khalid Abdi, with upstream reference docs per item. Scaffold a project with `npx create-panelui-app@latest` (documented as text, never run here). MIT License. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/PanelUI/README.md`. Manifest: `docs/components-panelui.json`. Refresh with `python3 scripts/pull-opensourceui-panelui.py`.
+
+| Category | Items |
+|---|---:|
+| Components/PanelUI/Native/AI components | 12 |
+| Components/PanelUI/Native/Actions | 12 |
+| Components/PanelUI/Native/Blocks | 4 |
+| Components/PanelUI/Native/Charts | 21 |
+| Components/PanelUI/Native/Data | 9 |
+| Components/PanelUI/Native/Feedback and status | 10 |
+| Components/PanelUI/Native/Forms and input | 28 |
+| Components/PanelUI/Native/Layout and structure | 20 |
+| Components/PanelUI/Native/Media and motion | 15 |
+| Components/PanelUI/Native/Navigation | 9 |
+| Components/PanelUI/Native/Overlays | 7 |
+| Components/PanelUI/Web/AI components | 7 |
+| Components/PanelUI/Web/Actions | 3 |
+| Components/PanelUI/Web/Charts | 21 |
+| Components/PanelUI/Web/Data | 12 |
+| Components/PanelUI/Web/Feedback and status | 5 |
+| Components/PanelUI/Web/Forms and input | 19 |
+| Components/PanelUI/Web/Layout and structure | 8 |
+| Components/PanelUI/Web/Media and motion | 1 |
+| Components/PanelUI/Web/Navigation | 8 |
+| Components/PanelUI/Web/Overlays | 9 |
+
+### Components/PanelUI/Native/AI components (12 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AIInput | `Components/PanelUI/Native/AI components/ai-input/` | react-native, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | A prompt composer: a field that grows to five lines, a row of controls, and the sheet they open. | `Components/PanelUI/Native/AI components/ai-input/README.md` |
+| CodeBlock | `Components/PanelUI/Native/AI components/code-block/` | react-native, tailwind-variants, uniwind | A fenced snippet, syntax-coloured and scrolled sideways. | `Components/PanelUI/Native/AI components/code-block/README.md` |
+| ImageGeneration | `Components/PanelUI/Native/AI components/image-generation/` | react-native, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | The place an image will be, while it is being made. | `Components/PanelUI/Native/AI components/image-generation/README.md` |
+| Panelside | `Components/PanelUI/Native/AI components/panelside/` | @hugeicons/core-free-icons, @hugeicons/react-native, expo-linear-gradient, react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | Navigation panel that moves the app aside instead of covering it. | `Components/PanelUI/Native/AI components/panelside/README.md` |
+| Plan | `Components/PanelUI/Native/AI components/plan/` | react-native, react-native-reanimated, tailwind-variants, uniwind | What an agent intends to do, before it does it. | `Components/PanelUI/Native/AI components/plan/README.md` |
+| Reasoning | `Components/PanelUI/Native/AI components/reasoning/` | react-native, react-native-reanimated, tailwind-variants | The model's working, shown while it happens and folded away after. | `Components/PanelUI/Native/AI components/reasoning/README.md` |
+| Response | `Components/PanelUI/Native/AI components/response/` | react-native | A model's answer, rendered as markdown while it is still arriving. | `Components/PanelUI/Native/AI components/response/README.md` |
+| Shimmer | `Components/PanelUI/Native/AI components/shimmer/` | @react-native-masked-view/masked-view, expo-linear-gradient, react-native, react-native-reanimated, uniwind | Animated highlight sweeping across content. | `Components/PanelUI/Native/AI components/shimmer/README.md` |
+| Soundwave | `Components/PanelUI/Native/AI components/soundwave/` | expo-linear-gradient, react-native, react-native-reanimated, react-native-svg, uniwind | What a voice looks like while an app listens. | `Components/PanelUI/Native/AI components/soundwave/README.md` |
+| Sources | `Components/PanelUI/Native/AI components/sources/` | react-native, react-native-reanimated, tailwind-variants | Where an answer came from, folded under a count. | `Components/PanelUI/Native/AI components/sources/README.md` |
+| Task | `Components/PanelUI/Native/AI components/task/` | react-native, react-native-reanimated, tailwind-variants, uniwind | One step an agent took, and what it did while it was there. | `Components/PanelUI/Native/AI components/task/README.md` |
+| ThinkingOrb | `Components/PanelUI/Native/AI components/thinking-orb/` | react-native, react-native-reanimated, react-native-svg, uniwind | Dotted orb saying which kind of busy an agent is. | `Components/PanelUI/Native/AI components/thinking-orb/README.md` |
+
+### Components/PanelUI/Native/Actions (12 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Button | `Components/PanelUI/Native/Actions/button/` | react-native, tailwind-variants, uniwind | Pressable action with variants, sizes, loading state and icon slots. | `Components/PanelUI/Native/Actions/button/README.md` |
+| ButtonGroup | `Components/PanelUI/Native/Actions/button-group/` | react-native, tailwind-variants | Several buttons drawn as one control — a segmented run, a split action, a toolbar. | `Components/PanelUI/Native/Actions/button-group/README.md` |
+| Chip | `Components/PanelUI/Native/Actions/chip/` | react-native, tailwind-variants, uniwind | Interactive pill — a filter, a tag, or a removable token. | `Components/PanelUI/Native/Actions/chip/README.md` |
+| ContextMenu | `Components/PanelUI/Native/Actions/context-menu/` | react-native, react-native-gesture-handler, react-native-reanimated, uniwind | Actions for a piece of content, opened by holding it. | `Components/PanelUI/Native/Actions/context-menu/README.md` |
+| Fab | `Components/PanelUI/Native/Actions/fab/` | react-native, react-native-reanimated, tailwind-variants, uniwind | The floating action button — one action pinned over the content, with an optional dial of others behind it. | `Components/PanelUI/Native/Actions/fab/README.md` |
+| Menu | `Components/PanelUI/Native/Actions/menu/` | react-native, react-native-reanimated, tailwind-variants, uniwind | The list of things you can do to something. | `Components/PanelUI/Native/Actions/menu/README.md` |
+| ProgressButton | `Components/PanelUI/Native/Actions/progress-button/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Press and hold to confirm, with the wait drawn on the button. | `Components/PanelUI/Native/Actions/progress-button/README.md` |
+| SelectionMode | `Components/PanelUI/Native/Actions/selection-mode/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Pick several things at once, on a screen or in a sheet. | `Components/PanelUI/Native/Actions/selection-mode/README.md` |
+| SlideButton | `Components/PanelUI/Native/Actions/slide-button/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants, uniwind | Drag across to confirm, with the distance drawn on the button. | `Components/PanelUI/Native/Actions/slide-button/README.md` |
+| StackCard | `Components/PanelUI/Native/Actions/stack-card/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants, uniwind | A pile of cards, taken one at a time by throwing the top one off. | `Components/PanelUI/Native/Actions/stack-card/README.md` |
+| Swipe | `Components/PanelUI/Native/Actions/swipe/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants, uniwind | A row that slides aside to reveal the things you can do to it. | `Components/PanelUI/Native/Actions/swipe/README.md` |
+| ToggleButton | `Components/PanelUI/Native/Actions/toggle-button/` | react-native, tailwind-variants, uniwind | A button that stays down, on its own or in a group. | `Components/PanelUI/Native/Actions/toggle-button/README.md` |
+
+### Components/PanelUI/Native/Blocks (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Activity | `Components/PanelUI/Native/Blocks/activity/` | @hugeicons/core-free-icons, @hugeicons/react-native, react-native, react-native-safe-area-context, uniwind | PanelUI native block: a composed Activity screen built from panelui-native components. | `Components/PanelUI/Native/Blocks/activity/README.md` |
+| Boarding Pass | `Components/PanelUI/Native/Blocks/boarding-pass/` | @hugeicons/core-free-icons, @hugeicons/react-native, react-native, react-native-safe-area-context, react-native-svg, uniwind | PanelUI native block: a composed Boarding Pass screen built from panelui-native components. | `Components/PanelUI/Native/Blocks/boarding-pass/README.md` |
+| Smart Home | `Components/PanelUI/Native/Blocks/smart-home/` | @hugeicons/core-free-icons, @hugeicons/react-native, react-native, react-native-safe-area-context, uniwind | PanelUI native block: a composed Smart Home screen built from panelui-native components. | `Components/PanelUI/Native/Blocks/smart-home/README.md` |
+| Wallet | `Components/PanelUI/Native/Blocks/wallet/` | @hugeicons/core-free-icons, @hugeicons/react-native, react-native, react-native-reanimated, react-native-safe-area-context, uniwind | PanelUI native block: a composed Wallet screen built from panelui-native components. | `Components/PanelUI/Native/Blocks/wallet/README.md` |
+
+### Components/PanelUI/Native/Charts (21 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| AreaChart | `Components/PanelUI/Native/Charts/area-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Filled bands over time, stacked or overlaid. | `Components/PanelUI/Native/Charts/area-chart/README.md` |
+| BarChart | `Components/PanelUI/Native/Charts/bar-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Categories compared by length, grouped or stacked. | `Components/PanelUI/Native/Charts/bar-chart/README.md` |
+| BubbleChart | `Components/PanelUI/Native/Charts/bubble-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Named circles on two axes, with a third quantity on their area. | `Components/PanelUI/Native/Charts/bubble-chart/README.md` |
+| BumpChart | `Components/PanelUI/Native/Charts/bump-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | How a set of things ranked against each other over time. | `Components/PanelUI/Native/Charts/bump-chart/README.md` |
+| CandlestickChart | `Components/PanelUI/Native/Charts/candlestick-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Open, high, low and close for a period, drawn as one mark. | `Components/PanelUI/Native/Charts/candlestick-chart/README.md` |
+| FunnelChart | `Components/PanelUI/Native/Charts/funnel-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | Where a population drained away, one step at a time. | `Components/PanelUI/Native/Charts/funnel-chart/README.md` |
+| HeatmapChart | `Components/PanelUI/Native/Charts/heatmap-chart/` | I am reading it, react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Contribution grid with a themed colour ramp and a readout. | `Components/PanelUI/Native/Charts/heatmap-chart/README.md` |
+| HexChart | `Components/PanelUI/Native/Charts/hex-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | A whole broken into parts, counted out in cells. | `Components/PanelUI/Native/Charts/hex-chart/README.md` |
+| LineChart | `Components/PanelUI/Native/Charts/line-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Animated time series, drawn on the UI thread. | `Components/PanelUI/Native/Charts/line-chart/README.md` |
+| LiveLineChart | `Components/PanelUI/Native/Charts/live-line-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | A reading that keeps arriving, against a window that keeps moving. | `Components/PanelUI/Native/Charts/live-line-chart/README.md` |
+| MirrorAreaChart | `Components/PanelUI/Native/Charts/mirror-area-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Two readings of one timeline, one above a baseline and one below it. | `Components/PanelUI/Native/Charts/mirror-area-chart/README.md` |
+| PieChart | `Components/PanelUI/Native/Charts/pie-chart/` | nearly none, react-native, react-native-reanimated, react-native-svg, uniwind | One whole, divided between its parts. | `Components/PanelUI/Native/Charts/pie-chart/README.md` |
+| Plot | `Components/PanelUI/Native/Charts/plot/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | A chart you assemble out of its marks. | `Components/PanelUI/Native/Charts/plot/README.md` |
+| PolarAreaChart | `Components/PanelUI/Native/Charts/polar-area-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | Several readings on one scale, compared as wedges. | `Components/PanelUI/Native/Charts/polar-area-chart/README.md` |
+| PyramidChart | `Components/PanelUI/Native/Charts/pyramid-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Two series mirrored about a centre, on one shared scale. | `Components/PanelUI/Native/Charts/pyramid-chart/README.md` |
+| RadarChart | `Components/PanelUI/Native/Charts/radar-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | Several measures of one thing, drawn as one shape. | `Components/PanelUI/Native/Charts/radar-chart/README.md` |
+| RingChart | `Components/PanelUI/Native/Charts/ring-chart/` | react-native, react-native-reanimated, react-native-svg | Concentric arcs, each measured against its own target. | `Components/PanelUI/Native/Charts/ring-chart/README.md` |
+| SankeyChart | `Components/PanelUI/Native/Charts/sankey-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | Where a quantity came from and where it ended up. | `Components/PanelUI/Native/Charts/sankey-chart/README.md` |
+| ScatterChart | `Components/PanelUI/Native/Charts/scatter-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Two quantities against each other, to show how they relate. | `Components/PanelUI/Native/Charts/scatter-chart/README.md` |
+| TreemapChart | `Components/PanelUI/Native/Charts/treemap-chart/` | react-native, react-native-reanimated, react-native-svg, uniwind | A total, cut into the parts it is made of, sized by area. | `Components/PanelUI/Native/Charts/treemap-chart/README.md` |
+| WaterfallChart | `Components/PanelUI/Native/Charts/waterfall-chart/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | How a run of changes carried one total to another. | `Components/PanelUI/Native/Charts/waterfall-chart/README.md` |
+
+### Components/PanelUI/Native/Data (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Countdown | `Components/PanelUI/Native/Data/countdown/` | react-native, react-native-reanimated, tailwind-variants | The time left until a moment, ticking down to it. | `Components/PanelUI/Native/Data/countdown/README.md` |
+| Flow | `Components/PanelUI/Native/Data/flow/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | Pan-and-zoom canvas of draggable nodes joined by animated edges. | `Components/PanelUI/Native/Data/flow/README.md` |
+| Kpi | `Components/PanelUI/Native/Data/kpi/` | react-native, tailwind-variants, uniwind | One number, what it is doing, and the shape it made getting there. | `Components/PanelUI/Native/Data/kpi/README.md` |
+| Leaderboard | `Components/PanelUI/Native/Data/leaderboard/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Entries ranked by a value, with the top three on a podium. | `Components/PanelUI/Native/Data/leaderboard/README.md` |
+| Map | `Components/PanelUI/Native/Data/map/` | react-native, react-native-safe-area-context, tailwind-variants, uniwind | Vector map whose basemap is drawn from your theme tokens. | `Components/PanelUI/Native/Data/map/README.md` |
+| Planner | `Components/PanelUI/Native/Data/planner/` | react-native, tailwind-variants, uniwind | A month of days, each carrying what falls on it. | `Components/PanelUI/Native/Data/planner/README.md` |
+| Table | `Components/PanelUI/Native/Data/table/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Rows and columns that stay lined up, with sortable headers. | `Components/PanelUI/Native/Data/table/README.md` |
+| Timeline | `Components/PanelUI/Native/Data/timeline/` | react-native, react-native-reanimated, tailwind-variants, uniwind | A sequence of events, vertical or swiped sideways. | `Components/PanelUI/Native/Data/timeline/README.md` |
+| WeekHoursGrid | `Components/PanelUI/Native/Data/week-hours-grid/` | react-native, tailwind-variants | A week of hours, one row per day, with the taken parts filled in. | `Components/PanelUI/Native/Data/week-hours-grid/README.md` |
+
+### Components/PanelUI/Native/Feedback and status (10 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert | `Components/PanelUI/Native/Feedback and status/alert/` | react-native, tailwind-variants, uniwind | Status message with a built-in icon. | `Components/PanelUI/Native/Feedback and status/alert/README.md` |
+| AnimatedBadge | `Components/PanelUI/Native/Feedback and status/animated-badge/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Status pill whose icon and label roll over when the status changes. | `Components/PanelUI/Native/Feedback and status/animated-badge/README.md` |
+| Badge | `Components/PanelUI/Native/Feedback and status/badge/` | react-native, tailwind-variants | Compact status label, dot, or notification count. | `Components/PanelUI/Native/Feedback and status/badge/README.md` |
+| EmptyState | `Components/PanelUI/Native/Feedback and status/empty-state/` | react-native, tailwind-variants | Placeholder for a list or screen with no content. | `Components/PanelUI/Native/Feedback and status/empty-state/README.md` |
+| Loader | `Components/PanelUI/Native/Feedback and status/loader/` | react-native, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | Nine loading animations behind one variant prop. | `Components/PanelUI/Native/Feedback and status/loader/README.md` |
+| Marker | `Components/PanelUI/Native/Feedback and status/marker/` | react-native, tailwind-variants, uniwind | Inline note between conversation turns. | `Components/PanelUI/Native/Feedback and status/marker/README.md` |
+| Meter | `Components/PanelUI/Native/Feedback and status/meter/` | react-native, react-native-reanimated, tailwind-variants | A measurement on a fixed scale, coloured by where it falls. | `Components/PanelUI/Native/Feedback and status/meter/README.md` |
+| Progress | `Components/PanelUI/Native/Feedback and status/progress/` | empty and going nowhere, react-native, react-native-reanimated, tailwind-variants | Determinate and indeterminate progress bar. | `Components/PanelUI/Native/Feedback and status/progress/README.md` |
+| Skeleton | `Components/PanelUI/Native/Feedback and status/skeleton/` | react-native, react-native-reanimated | Shimmer placeholder for loading content. | `Components/PanelUI/Native/Feedback and status/skeleton/README.md` |
+| Spinner | `Components/PanelUI/Native/Feedback and status/spinner/` | react-native-reanimated, tailwind-variants | Indeterminate loading indicator. | `Components/PanelUI/Native/Feedback and status/spinner/README.md` |
+
+### Components/PanelUI/Native/Forms and input (28 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Calendar | `Components/PanelUI/Native/Forms and input/calendar/` |  in value
+            ? (value as DateRange).from
+            : undefined;
+    return startOfCalendarMonth(first ?? new Date(), system, locale);
+    , react-native, tailwind-variants, uniwind | A month of days, for picking one, several, or a range. | `Components/PanelUI/Native/Forms and input/calendar/README.md` |
+| Checkbox | `Components/PanelUI/Native/Forms and input/checkbox/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Animated checkbox, as a row or a selectable card. | `Components/PanelUI/Native/Forms and input/checkbox/README.md` |
+| ColorPicker | `Components/PanelUI/Native/Forms and input/color-picker/` | @react-native-masked-view/masked-view, expo-linear-gradient, react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | A colour chosen by dragging — a saturation square or a wheel, a hue scale, and opacity. | `Components/PanelUI/Native/Forms and input/color-picker/README.md` |
+| Combobox | `Components/PanelUI/Native/Forms and input/combobox/` | below, react-native, react-native-reanimated, tailwind-variants, uniwind | A text field that filters a list of options as you type. | `Components/PanelUI/Native/Forms and input/combobox/README.md` |
+| DatePicker | `Components/PanelUI/Native/Forms and input/date-picker/` | react-native | A calendar behind a button. | `Components/PanelUI/Native/Forms and input/date-picker/README.md` |
+| DateTimePicker | `Components/PanelUI/Native/Forms and input/date-time-picker/` | react-native | A day and a time of day, picked in one panel. | `Components/PanelUI/Native/Forms and input/date-time-picker/README.md` |
+| Field | `Components/PanelUI/Native/Forms and input/field/` | react-native, tailwind-variants | Layout and validation-state kit a form control composes into. | `Components/PanelUI/Native/Forms and input/field/README.md` |
+| FileUpload | `Components/PanelUI/Native/Forms and input/file-upload/` | ${source}, react-native, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | Pick files and photos, check them, and run their uploads. | `Components/PanelUI/Native/Forms and input/file-upload/README.md` |
+| Form | `Components/PanelUI/Native/Forms and input/form/` | — | Form state — values, validation and submission — with no form library underneath. | `Components/PanelUI/Native/Forms and input/form/README.md` |
+| Input | `Components/PanelUI/Native/Forms and input/input/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Text field with label, description and error message. | `Components/PanelUI/Native/Forms and input/input/README.md` |
+| InputGroup | `Components/PanelUI/Native/Forms and input/input-group/` | react-native, tailwind-variants | Input with leading and trailing decorators. | `Components/PanelUI/Native/Forms and input/input-group/README.md` |
+| Label | `Components/PanelUI/Native/Forms and input/label/` | react-native, tailwind-variants | Form field label with required, invalid and disabled states. | `Components/PanelUI/Native/Forms and input/label/README.md` |
+| MarkdownEditor | `Components/PanelUI/Native/Forms and input/markdown-editor/` | react-native, tailwind-variants | A field for writing markdown, with a formatting toolbar and a rendered preview. | `Components/PanelUI/Native/Forms and input/markdown-editor/README.md` |
+| NumberInput | `Components/PanelUI/Native/Forms and input/number-input/` | react-native, tailwind-variants, uniwind | Numeric field stepped by buttons or typed by hand. | `Components/PanelUI/Native/Forms and input/number-input/README.md` |
+| OtpInput | `Components/PanelUI/Native/Forms and input/otp-input/` | react-native, react-native-reanimated, tailwind-variants, uniwind | One-time-code field drawn as a row of separate cells. | `Components/PanelUI/Native/Forms and input/otp-input/README.md` |
+| Questionnaire | `Components/PanelUI/Native/Forms and input/questionnaire/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | One question at a time, with progress, validation and a way back. | `Components/PanelUI/Native/Forms and input/questionnaire/README.md` |
+| RadioGroup | `Components/PanelUI/Native/Forms and input/radio-group/` | react-native, react-native-reanimated, tailwind-variants | Single-select list of options. | `Components/PanelUI/Native/Forms and input/radio-group/README.md` |
+| Rating | `Components/PanelUI/Native/Forms and input/rating/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants, uniwind | A row of stars to read or set a score. | `Components/PanelUI/Native/Forms and input/rating/README.md` |
+| SearchBar | `Components/PanelUI/Native/Forms and input/search-bar/` | react-native, react-native-reanimated, tailwind-variants | Search field with a clear button, a Cancel button and a panel of results. | `Components/PanelUI/Native/Forms and input/search-bar/README.md` |
+| Select | `Components/PanelUI/Native/Forms and input/select/` | react-native, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | Picker shown in a bottom sheet, expanded in place, or floating over the page. | `Components/PanelUI/Native/Forms and input/select/README.md` |
+| Signature | `Components/PanelUI/Native/Forms and input/signature/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | Sign with a finger, and get the result back out as SVG or PNG. | `Components/PanelUI/Native/Forms and input/signature/README.md` |
+| Slider | `Components/PanelUI/Native/Forms and input/slider/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Pick a value, or a span, by dragging a thumb along a track. | `Components/PanelUI/Native/Forms and input/slider/README.md` |
+| Switch | `Components/PanelUI/Native/Forms and input/switch/` | react-native, react-native-reanimated, tailwind-variants | Animated on/off toggle. | `Components/PanelUI/Native/Forms and input/switch/README.md` |
+| TagInput | `Components/PanelUI/Native/Forms and input/tag-input/` | react-native, react-native-reanimated, tailwind-variants, uniwind | A field whose value is a list of tokens rather than a string. | `Components/PanelUI/Native/Forms and input/tag-input/README.md` |
+| Textarea | `Components/PanelUI/Native/Forms and input/textarea/` | react-native, react-native-reanimated, tailwind-variants, uniwind | Text field that runs to several lines, sized in rows. | `Components/PanelUI/Native/Forms and input/textarea/README.md` |
+| ThemeSelector | `Components/PanelUI/Native/Forms and input/theme-selector/` | react-native, react-native-svg, tailwind-variants, uniwind | Light, dark or the device's setting, drawn as three miniature screens. | `Components/PanelUI/Native/Forms and input/theme-selector/README.md` |
+| TimePicker | `Components/PanelUI/Native/Forms and input/time-picker/` | nothing changed
+   * because what I reported was refused, react-native, react-native-reanimated, react-native-svg, tailwind-variants, uniwind | A time of day, as a wheel, a clock or a swipeable scale. | `Components/PanelUI/Native/Forms and input/time-picker/README.md` |
+| WeekStrip | `Components/PanelUI/Native/Forms and input/week-strip/` | react-native, tailwind-variants | One row of days to pick from, with marks for what is on each. | `Components/PanelUI/Native/Forms and input/week-strip/README.md` |
+
+### Components/PanelUI/Native/Layout and structure (20 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Accordion | `Components/PanelUI/Native/Layout and structure/accordion/` | react-native, react-native-reanimated, tailwind-variants | Collapsible sections with single or multiple selection. | `Components/PanelUI/Native/Layout and structure/accordion/README.md` |
+| Card | `Components/PanelUI/Native/Layout and structure/card/` | react-native, tailwind-variants | Content surface with header, body and footer. | `Components/PanelUI/Native/Layout and structure/card/README.md` |
+| Carousel | `Components/PanelUI/Native/Layout and structure/carousel/` | react-native, react-native-gesture-handler, react-native-reanimated | A run of slides, one at a time, dragged with a finger. | `Components/PanelUI/Native/Layout and structure/carousel/README.md` |
+| Collapsible | `Components/PanelUI/Native/Layout and structure/collapsible/` | react-native, react-native-reanimated, tailwind-variants | One section of content, shown and hidden by its own header. | `Components/PanelUI/Native/Layout and structure/collapsible/README.md` |
+| Direction | `Components/PanelUI/Native/Layout and structure/direction/` | react-native | Reading direction for everything below it. | `Components/PanelUI/Native/Layout and structure/direction/README.md` |
+| Frame | `Components/PanelUI/Native/Layout and structure/frame/` | react-native, tailwind-variants | Widget shell — a card of rows sitting in a titled tray. | `Components/PanelUI/Native/Layout and structure/frame/README.md` |
+| GridItem | `Components/PanelUI/Native/Layout and structure/grid-item/` | react-native, tailwind-variants | Bento tiles, and the grid that places them. | `Components/PanelUI/Native/Layout and structure/grid-item/README.md` |
+| ImageViewer | `Components/PanelUI/Native/Layout and structure/image-viewer/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, uniwind | An image that opens out of the page over a blur, to zoom into and swipe through. | `Components/PanelUI/Native/Layout and structure/image-viewer/README.md` |
+| Item | `Components/PanelUI/Native/Layout and structure/item/` | react-native, tailwind-variants | Row of media, text and actions for lists and settings. | `Components/PanelUI/Native/Layout and structure/item/README.md` |
+| PageHeader | `Components/PanelUI/Native/Layout and structure/page-header/` | expo-linear-gradient, react-native, tailwind-variants, uniwind | Cover, face and actions at the top of a profile. | `Components/PanelUI/Native/Layout and structure/page-header/README.md` |
+| ScrollBlur | `Components/PanelUI/Native/Layout and structure/scroll-blur/` | expo-linear-gradient, react-native, react-native-reanimated, uniwind | Blurs the edges of a scroll container. | `Components/PanelUI/Native/Layout and structure/scroll-blur/README.md` |
+| ScrollCanvas | `Components/PanelUI/Native/Layout and structure/scroll-canvas/` | react-native, react-native-reanimated | Image frame whose contents move as you scroll. | `Components/PanelUI/Native/Layout and structure/scroll-canvas/README.md` |
+| ScrollFade | `Components/PanelUI/Native/Layout and structure/scroll-fade/` | expo-linear-gradient, react-native, react-native-reanimated, uniwind | Fades the edges of a scroll container. | `Components/PanelUI/Native/Layout and structure/scroll-fade/README.md` |
+| ScrollHeader | `Components/PanelUI/Native/Layout and structure/scroll-header/` | expo-linear-gradient, react-native, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | A screen title that hands over to a compact bar as the page scrolls. | `Components/PanelUI/Native/Layout and structure/scroll-header/README.md` |
+| Separator | `Components/PanelUI/Native/Layout and structure/separator/` | react-native, tailwind-variants | Horizontal or vertical rule between content, optionally labelled. | `Components/PanelUI/Native/Layout and structure/separator/README.md` |
+| Sketch | `Components/PanelUI/Native/Layout and structure/sketch/` | @hugeicons/core-free-icons, @hugeicons/react-native, react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, react-native-svg, uniwind | Draw with a pen, shapes and an eraser, in a sheet or a whole screen. | `Components/PanelUI/Native/Layout and structure/sketch/README.md` |
+| SplitView | `Components/PanelUI/Native/Layout and structure/split-view/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Two resizable stacked panes that settle on one of a few named heights. | `Components/PanelUI/Native/Layout and structure/split-view/README.md` |
+| Splitter | `Components/PanelUI/Native/Layout and structure/splitter/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Panes that share a container, with a seam between them you can drag. | `Components/PanelUI/Native/Layout and structure/splitter/README.md` |
+| Surface | `Components/PanelUI/Native/Layout and structure/surface/` | react-native, tailwind-variants | Elevated container with a variant ladder. | `Components/PanelUI/Native/Layout and structure/surface/README.md` |
+| Typography | `Components/PanelUI/Native/Layout and structure/typography/` | react-native, tailwind-variants | Semantic text presets. | `Components/PanelUI/Native/Layout and structure/typography/README.md` |
+
+### Components/PanelUI/Native/Media and motion (15 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Attachment | `Components/PanelUI/Native/Media and motion/attachment/` | react-native, tailwind-variants, uniwind | File row with upload states, built on Item. | `Components/PanelUI/Native/Media and motion/attachment/README.md` |
+| Avatar | `Components/PanelUI/Native/Media and motion/avatar/` | react-native, tailwind-variants | User image with an initials fallback, a badge overlay, and a stack for a group of them. | `Components/PanelUI/Native/Media and motion/avatar/README.md` |
+| AvatarCropper | `Components/PanelUI/Native/Media and motion/avatar-cropper/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-svg, uniwind | Frame a photo under a circle, and get that circle back as an image. | `Components/PanelUI/Native/Media and motion/avatar-cropper/README.md` |
+| Camera | `Components/PanelUI/Native/Media and motion/camera/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, react-native-svg, tailwind-variants, uniwind | A full-screen camera you assemble from parts. | `Components/PanelUI/Native/Media and motion/camera/README.md` |
+| CircularText | `Components/PanelUI/Native/Media and motion/circular-text/` | react-native, react-native-reanimated, tailwind-variants | Text set around a circle, turning. | `Components/PanelUI/Native/Media and motion/circular-text/README.md` |
+| Compare | `Components/PanelUI/Native/Media and motion/compare/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Two versions of one picture, with a seam you drag across it. | `Components/PanelUI/Native/Media and motion/compare/README.md` |
+| FlipCard | `Components/PanelUI/Native/Media and motion/flip-card/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Two faces of one card, and a turn between them. | `Components/PanelUI/Native/Media and motion/flip-card/README.md` |
+| Marquee | `Components/PanelUI/Native/Media and motion/marquee/` | react-native, react-native-reanimated | Content that travels across its container on a loop. | `Components/PanelUI/Native/Media and motion/marquee/README.md` |
+| Message | `Components/PanelUI/Native/Media and motion/message/` | 
+        , react-native, tailwind-variants, uniwind | Chat turn with avatar, bubble, header and footer. | `Components/PanelUI/Native/Media and motion/message/README.md` |
+| MessageScroller | `Components/PanelUI/Native/Media and motion/message-scroller/` | react-native, react-native-reanimated, uniwind | Scroll behaviour a chat transcript needs. | `Components/PanelUI/Native/Media and motion/message-scroller/README.md` |
+| Post | `Components/PanelUI/Native/Media and motion/post/` | expo-linear-gradient, react-native, react-native-reanimated, tailwind-variants, uniwind | A social card — author, body, media and the counts underneath, with the votes animated. | `Components/PanelUI/Native/Media and motion/post/README.md` |
+| QRCode | `Components/PanelUI/Native/Media and motion/qr-code/` | react-native, react-native-svg, tailwind-variants, uniwind | A string a camera can read — framed, titled, or folded away behind a button. | `Components/PanelUI/Native/Media and motion/qr-code/README.md` |
+| ScrollText | `Components/PanelUI/Native/Media and motion/scroll-text/` | react-native, react-native-reanimated, uniwind | Text that resolves word by word as you scroll. | `Components/PanelUI/Native/Media and motion/scroll-text/README.md` |
+| Support | `Components/PanelUI/Native/Media and motion/support/` | react-native, tailwind-variants | The screen a person arrives on when they need help. | `Components/PanelUI/Native/Media and motion/support/README.md` |
+| TextAnimation | `Components/PanelUI/Native/Media and motion/text-animation/` | expo-linear-gradient, react-native, react-native-reanimated, tailwind-variants, uniwind | Five ways a piece of text or a number arrives. | `Components/PanelUI/Native/Media and motion/text-animation/README.md` |
+
+### Components/PanelUI/Native/Navigation (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Breadcrumb | `Components/PanelUI/Native/Navigation/breadcrumb/` | react-native, tailwind-variants, uniwind | The trail of links back up the hierarchy to the current page. | `Components/PanelUI/Native/Navigation/breadcrumb/README.md` |
+| Pagination | `Components/PanelUI/Native/Navigation/pagination/` | react-native, tailwind-variants, uniwind | Paged navigation over a long result set. | `Components/PanelUI/Native/Navigation/pagination/README.md` |
+| SectionProgress | `Components/PanelUI/Native/Navigation/section-progress/` | react-native, react-native-reanimated, react-native-safe-area-context, react-native-svg, uniwind | Floating pill with a scroll ring and the section being read. | `Components/PanelUI/Native/Navigation/section-progress/README.md` |
+| SectionRail | `Components/PanelUI/Native/Navigation/section-rail/` | react-native, react-native-reanimated, react-native-safe-area-context, uniwind | Floating section navigator for a long screen. | `Components/PanelUI/Native/Navigation/section-rail/README.md` |
+| Sortable | `Components/PanelUI/Native/Navigation/sortable/` | react-native, react-native-gesture-handler, react-native-reanimated, uniwind | A list whose rows can be dragged into a different order. | `Components/PanelUI/Native/Navigation/sortable/README.md` |
+| Steps | `Components/PanelUI/Native/Navigation/steps/` | react-native, tailwind-variants, uniwind | Stepper for multi-step flows. | `Components/PanelUI/Native/Navigation/steps/README.md` |
+| Tabs | `Components/PanelUI/Native/Navigation/tabs/` | react-native, react-native-gesture-handler, react-native-reanimated, tailwind-variants | Segmented navigation with an animated indicator. | `Components/PanelUI/Native/Navigation/tabs/README.md` |
+| Tour | `Components/PanelUI/Native/Navigation/tour/` | react-native, react-native-reanimated, react-native-safe-area-context, react-native-svg | A walkthrough that introduces a screen one control at a time. | `Components/PanelUI/Native/Navigation/tour/README.md` |
+| Tree | `Components/PanelUI/Native/Navigation/tree/` | react-native, react-native-reanimated, tailwind-variants, uniwind | A hierarchy you can open a level at a time. | `Components/PanelUI/Native/Navigation/tree/README.md` |
+
+### Components/PanelUI/Native/Overlays (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| BottomSheet | `Components/PanelUI/Native/Overlays/bottom-sheet/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | Draggable sheet anchored to the bottom of the screen. | `Components/PanelUI/Native/Overlays/bottom-sheet/README.md` |
+| Dialog | `Components/PanelUI/Native/Overlays/dialog/` | react-native, react-native-reanimated, react-native-safe-area-context, tailwind-variants | Modal dialog with a backdrop and footer actions. | `Components/PanelUI/Native/Overlays/dialog/README.md` |
+| Drawer | `Components/PanelUI/Native/Overlays/drawer/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | A panel that comes in from an edge of the screen and covers the app until dismissed. | `Components/PanelUI/Native/Overlays/drawer/README.md` |
+| Feedback | `Components/PanelUI/Native/Overlays/feedback/` | react-native, react-native-reanimated, tailwind-variants | Dialog whose body is a well to write in, with the actions in the band around it. | `Components/PanelUI/Native/Overlays/feedback/README.md` |
+| Popover | `Components/PanelUI/Native/Overlays/popover/` | react-native, react-native-reanimated, react-native-safe-area-context | Panel anchored to the element that opened it. | `Components/PanelUI/Native/Overlays/popover/README.md` |
+| Toast | `Components/PanelUI/Native/Overlays/toast/` | react-native, react-native-gesture-handler, react-native-reanimated, react-native-safe-area-context, tailwind-variants, uniwind | Transient notification queue with swipe to dismiss. | `Components/PanelUI/Native/Overlays/toast/README.md` |
+| Tooltip | `Components/PanelUI/Native/Overlays/tooltip/` | react-native, react-native-reanimated, react-native-safe-area-context, tailwind-variants | A small label that names the control under your finger. | `Components/PanelUI/Native/Overlays/tooltip/README.md` |
+
+### Components/PanelUI/Web/AI components (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Citations | `Components/PanelUI/Web/AI components/citations/` | ,
+  backLabel = , @base-ui/react, tailwind-variants | An answer with the sites it was taken from at its foot, as their own marks that open into a list. | `Components/PanelUI/Web/AI components/citations/README.md` |
+| Message | `Components/PanelUI/Web/AI components/message/` | @base-ui/react, tailwind-variants | One turn of a conversation with an assistant: a person's bubble, or an answer set as prose with actions under it. | `Components/PanelUI/Web/AI components/message/README.md` |
+| Model Picker | `Components/PanelUI/Web/AI components/model-picker/` | @base-ui/react, tailwind-variants | A select for the model a message goes to, searched by name, filtered by provider and starred. | `Components/PanelUI/Web/AI components/model-picker/README.md` |
+| Prompt | `Components/PanelUI/Web/AI components/prompt/` | @base-ui/react, tailwind-variants | A field for writing to an assistant, with its files, model and tools in one card. | `Components/PanelUI/Web/AI components/prompt/README.md` |
+| Soundwave | `Components/PanelUI/Web/AI components/soundwave/` | @base-ui/react, tailwind-variants | A voice drawn while an app listens: capsules, bars, a line, a field of dots, spokes round a person, or rings of dots. | `Components/PanelUI/Web/AI components/soundwave/README.md` |
+| Thinking Orbs | `Components/PanelUI/Web/AI components/thinking-orbs/` | @base-ui/react, tailwind-variants | A swarm of dots that takes a different shape for each thing an agent is doing. | `Components/PanelUI/Web/AI components/thinking-orbs/README.md` |
+| Usage | `Components/PanelUI/Web/AI components/usage/` | @base-ui/react, tailwind-variants | How full a model's context or a plan is, as a small indicator that opens into the figures. | `Components/PanelUI/Web/AI components/usage/README.md` |
+
+### Components/PanelUI/Web/Actions (3 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Button | `Components/PanelUI/Web/Actions/button/` | @base-ui/react, tailwind-variants | Something to press, in the weight its action deserves, with a spinner for while it works. | `Components/PanelUI/Web/Actions/button/README.md` |
+| Button Group | `Components/PanelUI/Web/Actions/button-group/` | @base-ui/react, tailwind-variants | Related buttons joined into one control, with separators, text cells and fields between them. | `Components/PanelUI/Web/Actions/button-group/README.md` |
+| Toolbar | `Components/PanelUI/Web/Actions/toolbar/` | @base-ui/react, tailwind-variants | A strip of tools and actions for an editor, with one tool chosen at a time. | `Components/PanelUI/Web/Actions/toolbar/README.md` |
+
+### Components/PanelUI/Web/Charts (21 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Area Chart | `Components/PanelUI/Web/Charts/area-chart/` | @base-ui/react, @tanstack/charts, d3-shape, tailwind-variants | Filled bands over time, stacked or overlaid. | `Components/PanelUI/Web/Charts/area-chart/README.md` |
+| Bar Chart | `Components/PanelUI/Web/Charts/bar-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Categories compared by length, grouped or stacked. | `Components/PanelUI/Web/Charts/bar-chart/README.md` |
+| Bubble Chart | `Components/PanelUI/Web/Charts/bubble-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | One labelled circle per row, on two measured axes, with a third quantity on each circle's area. | `Components/PanelUI/Web/Charts/bubble-chart/README.md` |
+| Bump Chart | `Components/PanelUI/Web/Charts/bump-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | How a set of things ranked against each other over time. | `Components/PanelUI/Web/Charts/bump-chart/README.md` |
+| Candlestick Chart | `Components/PanelUI/Web/Charts/candlestick-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Open, high, low and close for a period, drawn as one mark. | `Components/PanelUI/Web/Charts/candlestick-chart/README.md` |
+| Funnel Chart | `Components/PanelUI/Web/Charts/funnel-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Where a population drained away, one step at a time. | `Components/PanelUI/Web/Charts/funnel-chart/README.md` |
+| Heatmap Chart | `Components/PanelUI/Web/Charts/heatmap-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | A calendar of bins, shaded by how much happened in each. | `Components/PanelUI/Web/Charts/heatmap-chart/README.md` |
+| Hex Chart | `Components/PanelUI/Web/Charts/hex-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | A whole broken into parts, counted out in hexagonal cells. | `Components/PanelUI/Web/Charts/hex-chart/README.md` |
+| Line Chart | `Components/PanelUI/Web/Charts/line-chart/` | @base-ui/react, @tanstack/charts, d3-shape, tailwind-variants | A series over time, drawn in from the left. | `Components/PanelUI/Web/Charts/line-chart/README.md` |
+| Live Line Chart | `Components/PanelUI/Web/Charts/live-line-chart/` | @base-ui/react, @tanstack/charts, d3-shape, tailwind-variants | A reading that keeps arriving, against a window that keeps moving. | `Components/PanelUI/Web/Charts/live-line-chart/README.md` |
+| Mirror Area Chart | `Components/PanelUI/Web/Charts/mirror-area-chart/` | @base-ui/react, @tanstack/charts, d3-shape, tailwind-variants | Two readings of one timeline, one above a baseline and one below it. | `Components/PanelUI/Web/Charts/mirror-area-chart/README.md` |
+| Pie Chart | `Components/PanelUI/Web/Charts/pie-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | One total, divided between its parts. | `Components/PanelUI/Web/Charts/pie-chart/README.md` |
+| Plot | `Components/PanelUI/Web/Charts/plot/` | @base-ui/react, @tanstack/charts, tailwind-variants | A chart you assemble from marks on one shared scale, for the shapes the named charts do not cover. | `Components/PanelUI/Web/Charts/plot/README.md` |
+| Polar Area Chart | `Components/PanelUI/Web/Charts/polar-area-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Several readings compared on one measure, as a dial. | `Components/PanelUI/Web/Charts/polar-area-chart/README.md` |
+| Pyramid Chart | `Components/PanelUI/Web/Charts/pyramid-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Two series mirrored about a centre line, one row per category, on one shared scale. | `Components/PanelUI/Web/Charts/pyramid-chart/README.md` |
+| Radar Chart | `Components/PanelUI/Web/Charts/radar-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Several measures of one thing, drawn as one shape. | `Components/PanelUI/Web/Charts/radar-chart/README.md` |
+| Ring Chart | `Components/PanelUI/Web/Charts/ring-chart/` | @base-ui/react, tailwind-variants | Progress towards several targets, as concentric arcs. | `Components/PanelUI/Web/Charts/ring-chart/README.md` |
+| Sankey Chart | `Components/PanelUI/Web/Charts/sankey-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Where a quantity came from and where it ended up, as ribbons between stages. | `Components/PanelUI/Web/Charts/sankey-chart/README.md` |
+| Scatter Chart | `Components/PanelUI/Web/Charts/scatter-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | Two measured quantities against each other, to show how they relate. | `Components/PanelUI/Web/Charts/scatter-chart/README.md` |
+| Treemap Chart | `Components/PanelUI/Web/Charts/treemap-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | A total, cut into the parts it is made of, sized by area. | `Components/PanelUI/Web/Charts/treemap-chart/README.md` |
+| Waterfall Chart | `Components/PanelUI/Web/Charts/waterfall-chart/` | @base-ui/react, @tanstack/charts, tailwind-variants | How a run of changes carried one total to another, with each step floating on the running balance. | `Components/PanelUI/Web/Charts/waterfall-chart/README.md` |
+
+### Components/PanelUI/Web/Data (12 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Avatar | `Components/PanelUI/Web/Data/avatar/` | @base-ui/react, tailwind-variants | A person or a team as a picture, or their initials in a colour of their own, with a badge and a group that opens up. | `Components/PanelUI/Web/Data/avatar/README.md` |
+| Badge | `Components/PanelUI/Web/Data/badge/` | @base-ui/react, tailwind-variants | A short label for a state or a kind, tinted in its theme colour, with a dot for a state that is still changing. | `Components/PanelUI/Web/Data/badge/README.md` |
+| Bar Picker | `Components/PanelUI/Web/Data/bar-picker/` | @base-ui/react, tailwind-variants | A short run of values as columns of lights, one column picked. | `Components/PanelUI/Web/Data/bar-picker/README.md` |
+| Day Grid | `Components/PanelUI/Web/Data/day-grid/` | @base-ui/react, tailwind-variants | A run of days as a field of dots, each sized by how much happened on it. | `Components/PanelUI/Web/Data/day-grid/README.md` |
+| Flow | `Components/PanelUI/Web/Data/flow/` | @base-ui/react, tailwind-variants | A canvas of nodes joined by edges, that you pan, zoom and rearrange. | `Components/PanelUI/Web/Data/flow/README.md` |
+| KPI | `Components/PanelUI/Web/Data/kpi/` | @base-ui/react, tailwind-variants | One number and what it is doing: its change, its shape over time, its progress to a target. | `Components/PanelUI/Web/Data/kpi/README.md` |
+| Micro | `Components/PanelUI/Web/Data/micro/` | tailwind-variants | A pill holding one small reading or control: a count with its trend, a ring, a timecode, a stepper. | `Components/PanelUI/Web/Data/micro/README.md` |
+| Planet | `Components/PanelUI/Web/Data/planet/` | @base-ui/react, tailwind-variants | The world as dots on a globe you can turn, with markers pinned to it. | `Components/PanelUI/Web/Data/planet/README.md` |
+| Range Meter | `Components/PanelUI/Web/Data/range-meter/` | @base-ui/react, tailwind-variants | A reading on a ruler of ticks that rises where the value is, with the number above it. | `Components/PanelUI/Web/Data/range-meter/README.md` |
+| Rolling Number | `Components/PanelUI/Web/Data/rolling-number/` | @base-ui/react, tailwind-variants | A number whose digits roll to their new values. | `Components/PanelUI/Web/Data/rolling-number/README.md` |
+| Stat | `Components/PanelUI/Web/Data/stat/` | @base-ui/react, tailwind-variants | One figure written large, with a label over it, a unit after it and a badge beside it. | `Components/PanelUI/Web/Data/stat/README.md` |
+| Table | `Components/PanelUI/Web/Data/table/` | @base-ui/react, tailwind-variants | Rows of records with the same columns, with numbers aligned and a header that stays pinned. | `Components/PanelUI/Web/Data/table/README.md` |
+
+### Components/PanelUI/Web/Feedback and status (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert | `Components/PanelUI/Web/Feedback and status/alert/` | @base-ui/react, tailwind-variants | A message set into the page that stays until it is dealt with, as a card in a tray of its tone. | `Components/PanelUI/Web/Feedback and status/alert/README.md` |
+| Feedback | `Components/PanelUI/Web/Feedback and status/feedback/` | @base-ui/react, tailwind-variants | A dialog with a well to write in and two actions in the band around it. | `Components/PanelUI/Web/Feedback and status/feedback/README.md` |
+| Not Found | `Components/PanelUI/Web/Feedback and status/not-found/` | @base-ui/react, tailwind-variants | An error code drawn in pixels that come apart near the pointer, with a title and a way out. | `Components/PanelUI/Web/Feedback and status/not-found/README.md` |
+| Spinner | `Components/PanelUI/Web/Feedback and status/spinner/` | tailwind-variants | Something working that has not finished: an arc, spokes, dots, an orbit, a pulse or a dither cell. | `Components/PanelUI/Web/Feedback and status/spinner/README.md` |
+| Toast | `Components/PanelUI/Web/Feedback and status/toast/` | @base-ui/react, tailwind-variants | A short message that leaves on its own, with a title that changes through dither. | `Components/PanelUI/Web/Feedback and status/toast/README.md` |
+
+### Components/PanelUI/Web/Forms and input (19 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Checkbox | `Components/PanelUI/Web/Forms and input/checkbox/` | @base-ui/react, tailwind-variants | One choice that is on or off, with a tick that draws itself and a parent box for a group. | `Components/PanelUI/Web/Forms and input/checkbox/README.md` |
+| Chip | `Components/PanelUI/Web/Forms and input/chip/` | @base-ui/react, tailwind-variants | A pill that can be pressed: a filter turned on and off, or an added value with a × to take it out. | `Components/PanelUI/Web/Forms and input/chip/README.md` |
+| Choice Cards | `Components/PanelUI/Web/Forms and input/choice-cards/` | @base-ui/react, tailwind-variants | One option chosen from a few, each shown as a picture of what it does. | `Components/PanelUI/Web/Forms and input/choice-cards/README.md` |
+| Color Picker | `Components/PanelUI/Web/Forms and input/color-picker/` | @base-ui/react, tailwind-variants | A colour disc as a ball, with the value, the swatches, the shades and the colour's name on circles round it. | `Components/PanelUI/Web/Forms and input/color-picker/README.md` |
+| Combobox | `Components/PanelUI/Web/Forms and input/combobox/` | @base-ui/react, tailwind-variants | A text field that filters a list of options as you type. | `Components/PanelUI/Web/Forms and input/combobox/README.md` |
+| CurrencyInput | `Components/PanelUI/Web/Forms and input/currency-input/` | tailwind-variants | An amount in the currency it is counted in, in one card: the figure, the currency's pill and a list to choose from. | `Components/PanelUI/Web/Forms and input/currency-input/README.md` |
+| Date Picker | `Components/PanelUI/Web/Forms and input/date-picker/` | @base-ui/react, tailwind-variants | A month on a drum that turns on a ball, with the search, the months and the years on circles round it. | `Components/PanelUI/Web/Forms and input/date-picker/README.md` |
+| Emoji Picker | `Components/PanelUI/Web/Forms and input/emoji-picker/` | @base-ui/react, tailwind-variants | Every emoji on a sphere that turns under the hand, with its search bent round it. | `Components/PanelUI/Web/Forms and input/emoji-picker/README.md` |
+| Exchange | `Components/PanelUI/Web/Forms and input/exchange/` |  ? ,  label=,  | , ,
+    });
+    setTurns((count) => count + 1);
+    requestAnimationFrame(animateSwap);
+  }, [commit, animateSwap]);
+
+  const choose = useCallback(
+    (side: ExchangeSide, code: string) => {
+      const current = latest.current.value;
+      const other: ExchangeSide = side === , ,
+  }));
+  const controlled = valueProp !== undefined;
+  const value: Required<ExchangeValue> = controlled ? { side: , , ...valueProp } : inner;
+
+  const latest = useRef({ value, controlled, onValueChange });
+  latest.current = { value, controlled, onValueChange };
+  const commit = useCallback((next: Required<ExchangeValue>) => {
+    if (!latest.current.controlled) setInner(next);
+    latest.current.onValueChange?.(next);
+  }, []);
+
+  const byCode = useMemo(() => new Map(currencies.map((currency) => [currency.code, currency])), [currencies]);
+
+  const convertWith = useCallback(
+    (amount: number, from: string, to: string) => {
+      if (from === to) return amount;
+      if (convert) return convert(amount, from, to);
+      const a = rates?.[from];
+      const b = rates?.[to];
+      return a && b ? (amount , ;
+      , ;
+    const result: Record<ExchangeSide, number | null> = {
+      from: null,
+      to: null,
+    };
+    result[value.side] = value.amount;
+    if (value.amount !== null) {
+      const worked = convertWith(value.amount, value[value.side], value[other]);
+      result[other] = Number.isFinite(worked) ? roundTo(worked, decimalsOf(byCode.get(value[other]))) : null;
+    }
+    return result;
+  }, [value, convertWith, byCode]);
+
+  const rate = useMemo(() => {
+    const forward = convertWith(1, value.from, value.to);
+    const back = convertWith(1, value.to, value.from);
+    return {
+      from: Number.isFinite(forward) ? forward : null,
+      to: Number.isFinite(back) ? back : null,
+    };
+  }, [value.from, value.to, convertWith]);
+
+  const [picking, setPickingState] = useState<ExchangeSide | null>(null);
+  const [turns, setTurns] = useState(0);
+  const cards = useRef<Record<ExchangeSide, HTMLElement | null>>({
+    from: null,
+    to: null,
+  });
+  const pills = useRef<Record<ExchangeSide, HTMLButtonElement | null>>({
+    from: null,
+    to: null,
+  });
+
+  const setPicking = useCallback((side: ExchangeSide | null) => {
+    setPickingState((current) => {
+      , ]);
+  const decimals = decimalsOf(currency);
+  const labelId = useId();
+
+  , tailwind-variants, }< | An amount in one currency and what it comes to in another, in two cards that swap places with one press. | `Components/PanelUI/Web/Forms and input/exchange/README.md` |
+| Field | `Components/PanelUI/Web/Forms and input/field/` | @base-ui/react, tailwind-variants | A form control with its label, a line of help and its error, wired to each other. | `Components/PanelUI/Web/Forms and input/field/README.md` |
+| Input | `Components/PanelUI/Web/Forms and input/input/` | @base-ui/react, tailwind-variants | A single line to type into, with icons, units and buttons set inside its box. | `Components/PanelUI/Web/Forms and input/input/README.md` |
+| Label | `Components/PanelUI/Web/Forms and input/label/` | @base-ui/react, tailwind-variants | The name of a field, with its required mark, a hint and an action on one line. | `Components/PanelUI/Web/Forms and input/label/README.md` |
+| Radio Group | `Components/PanelUI/Web/Forms and input/radio-group/` | @base-ui/react, tailwind-variants | One choice from a short list, with every option visible and the arrow keys moving between them. | `Components/PanelUI/Web/Forms and input/radio-group/README.md` |
+| Select | `Components/PanelUI/Web/Forms and input/select/` | @base-ui/react, tailwind-variants | A button that opens a list of options and shows the one chosen. | `Components/PanelUI/Web/Forms and input/select/README.md` |
+| Slider | `Components/PanelUI/Web/Forms and input/slider/` | @base-ui/react, tailwind-variants | A number set by dragging along a track, with its name and value written inside it. | `Components/PanelUI/Web/Forms and input/slider/README.md` |
+| Switch | `Components/PanelUI/Web/Forms and input/switch/` | @base-ui/react, tailwind-variants | On or off, for a setting that takes effect the moment it changes. | `Components/PanelUI/Web/Forms and input/switch/README.md` |
+| Textarea | `Components/PanelUI/Web/Forms and input/textarea/` | @base-ui/react, tailwind-variants | A field for more than one line that grows as it is written in, up to a limit. | `Components/PanelUI/Web/Forms and input/textarea/README.md` |
+| Time Picker | `Components/PanelUI/Web/Forms and input/time-picker/` | @base-ui/react, tailwind-variants | Hours and minutes on two drums that turn on a ball, with the parts of the day round it. | `Components/PanelUI/Web/Forms and input/time-picker/README.md` |
+| XY Pad | `Components/PanelUI/Web/Forms and input/xy-pad/` | @base-ui/react, tailwind-variants | Two numbers set with one drag: a point moved across a field. | `Components/PanelUI/Web/Forms and input/xy-pad/README.md` |
+
+### Components/PanelUI/Web/Layout and structure (8 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Canvas | `Components/PanelUI/Web/Layout and structure/canvas/` | @base-ui/react, tailwind-variants | A surface of dots, lines or crosses for other components to sit on, with a light that can follow the pointer. | `Components/PanelUI/Web/Layout and structure/canvas/README.md` |
+| Card | `Components/PanelUI/Web/Layout and structure/card/` | @base-ui/react, tailwind-variants | A surface that holds one thing, with a heading, an action beside it and a footer. | `Components/PanelUI/Web/Layout and structure/card/README.md` |
+| Frame | `Components/PanelUI/Web/Layout and structure/frame/` | @base-ui/react, tailwind-variants | A panel of rows set into a tray, with the tray's top strip carrying the title. | `Components/PanelUI/Web/Layout and structure/frame/README.md` |
+| Inspector | `Components/PanelUI/Web/Layout and structure/inspector/` | @base-ui/react, tailwind-variants | The settings panel beside an editor's canvas: a rail of icons, each opening a page of titled sections. | `Components/PanelUI/Web/Layout and structure/inspector/README.md` |
+| Lane Board | `Components/PanelUI/Web/Layout and structure/lane-board/` | @base-ui/react, tailwind-variants | Lanes of cards that can be dragged within a lane and from one lane to another. | `Components/PanelUI/Web/Layout and structure/lane-board/README.md` |
+| Scroll Area | `Components/PanelUI/Web/Layout and structure/scroll-area/` | @base-ui/react, tailwind-variants | A box that scrolls, with a thin scrollbar laid over its content in place of the browser's own. | `Components/PanelUI/Web/Layout and structure/scroll-area/README.md` |
+| Tilt Card | `Components/PanelUI/Web/Layout and structure/tilt-card/` | @base-ui/react, tailwind-variants | A card that leans towards the pointer, with layers inside it that move by their depth. | `Components/PanelUI/Web/Layout and structure/tilt-card/README.md` |
+| Workbench | `Components/PanelUI/Web/Layout and structure/workbench/` | @base-ui/react, tailwind-variants | The frame of an editor: a canvas with the work on it, a toolbar over it, an inspector beside it and a timeline under it. | `Components/PanelUI/Web/Layout and structure/workbench/README.md` |
+
+### Components/PanelUI/Web/Media and motion (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Timeline | `Components/PanelUI/Web/Media and motion/timeline/` | @base-ui/react, tailwind-variants | Time laid out left to right: tracks of clips under a ruler, with a playhead. | `Components/PanelUI/Web/Media and motion/timeline/README.md` |
+
+### Components/PanelUI/Web/Navigation (8 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Breadcrumb | `Components/PanelUI/Web/Navigation/breadcrumb/` | @base-ui/react, tailwind-variants | The trail of links back up a hierarchy to the page you are on, with the middle folded away when the path runs long. | `Components/PanelUI/Web/Navigation/breadcrumb/README.md` |
+| Nav Rail | `Components/PanelUI/Web/Navigation/nav-rail/` | @base-ui/react, tailwind-variants | A collapsible sidebar of destinations that keeps one active pill sliding between rows, and folds to a column of icons with tooltips. | `Components/PanelUI/Web/Navigation/nav-rail/README.md` |
+| Navigation Menu | `Components/PanelUI/Web/Navigation/navigation-menu/` | @base-ui/react, tailwind-variants | A site's top-level destinations in a bar, with panels that grow out of it for the destinations that hold more. | `Components/PanelUI/Web/Navigation/navigation-menu/README.md` |
+| Pagination | `Components/PanelUI/Web/Navigation/pagination/` | tailwind-variants | Page controls for a long result set: the pages near you, the gaps between them, and a way across. | `Components/PanelUI/Web/Navigation/pagination/README.md` |
+| Scroll Header | `Components/PanelUI/Web/Navigation/scroll-header/` | @base-ui/react, tailwind-variants | A page title with room around it that hands over to a compact sticky bar as the reader scrolls. | `Components/PanelUI/Web/Navigation/scroll-header/README.md` |
+| Steps | `Components/PanelUI/Web/Navigation/steps/` | @base-ui/react, tailwind-variants | A flow that moves one stop at a time, its numbered stops joined by a line that fills as far as you have got. | `Components/PanelUI/Web/Navigation/steps/README.md` |
+| Table of Contents | `Components/PanelUI/Web/Navigation/table-of-contents/` | @base-ui/react, tailwind-variants | The sections of a long page as a quiet rail, with one mark that moves to what you are reading. | `Components/PanelUI/Web/Navigation/table-of-contents/README.md` |
+| Tabs | `Components/PanelUI/Web/Navigation/tabs/` | @base-ui/react, tailwind-variants | A few views of one thing, one at a time, chosen from a row of tabs whose marker slides to the one chosen. | `Components/PanelUI/Web/Navigation/tabs/README.md` |
+
+### Components/PanelUI/Web/Overlays (9 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Alert Dialog | `Components/PanelUI/Web/Overlays/alert-dialog/` | @base-ui/react, tailwind-variants | A question that must be answered before the page can be used again, with the answers side by side under it. | `Components/PanelUI/Web/Overlays/alert-dialog/README.md` |
+| Command | `Components/PanelUI/Web/Overlays/command/` | @base-ui/react, tailwind-variants | A launcher: type to find a page, an app or an action, and run it with Enter. | `Components/PanelUI/Web/Overlays/command/README.md` |
+| Command Dock | `Components/PanelUI/Web/Overlays/command-dock/` | @base-ui/react, tailwind-variants | A small button that opens into a field, with the answer arriving under it a row at a time. | `Components/PanelUI/Web/Overlays/command-dock/README.md` |
+| Dialog | `Components/PanelUI/Web/Overlays/dialog/` | @base-ui/react, tailwind-variants | A task done in a panel over the page, with its buttons in the band beneath it. | `Components/PanelUI/Web/Overlays/dialog/README.md` |
+| Menu | `Components/PanelUI/Web/Overlays/menu/` | @base-ui/react, tailwind-variants | A list of actions that opens from a button, with shortcuts, checks and submenus. | `Components/PanelUI/Web/Overlays/menu/README.md` |
+| Share | `Components/PanelUI/Web/Overlays/share/` | @base-ui/react, tailwind-variants | Invite people by email, choose what they can do, and copy the link. | `Components/PanelUI/Web/Overlays/share/README.md` |
+| Sheet | `Components/PanelUI/Web/Overlays/sheet/` | @base-ui/react, tailwind-variants | A panel that rises from an edge of the screen, floating clear of it, and leaves with a swipe. | `Components/PanelUI/Web/Overlays/sheet/README.md` |
+| Tap Menu | `Components/PanelUI/Web/Overlays/tap-menu/` | @base-ui/react, tailwind-variants | A button that opens a few actions as cards over a blurred screen. | `Components/PanelUI/Web/Overlays/tap-menu/README.md` |
+| Tooltip | `Components/PanelUI/Web/Overlays/tooltip/` | @base-ui/react, tailwind-variants | A short hint about a control while it is hovered or focused: a pill, a card, its keys or a status. | `Components/PanelUI/Web/Overlays/tooltip/README.md` |
+
+## Components: Liquid-Glass (1 items)
+
+The `@samasante/liquid-glass` React component (install with `pnpm add @samasante/liquid-glass`): exact dist files plus original TS sources recovered from the bundle sourcemap, full props/optics table in its README. Zero runtime deps, react peer. MIT License, © Sam Asante. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Liquid-Glass/README.md`. Manifest: `docs/components-liquid-glass.json`. Refresh with `python3 scripts/pull-liquid-glass-toolcraft.py`.
+
+| Category | Items |
+|---|---:|
+| Components/Liquid-Glass/Effects | 1 |
+
+### Components/Liquid-Glass/Effects (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Glass | `Components/Liquid-Glass/Effects/glass/` | — | A headless React liquid-glass lens that refracts the live DOM. Apple-style Liquid Glass that works in Chrome, Safari, and Firefox. Zero runtime dependencies. | `Components/Liquid-Glass/Effects/glass/README.md` |
+
+## Components: Toolcraft (110 items)
+
+UI primitives/composites/controls, runtime modules and the starter app from `@pixel-point/toolcraft` (scaffold with `npx @pixel-point/toolcraft create`, documented as text, never run here), vendored from the npm tarball; CLI generator, e2e/check harnesses and prebuilt artefacts excluded (listed in the manifest). MIT License, © Pixel Point. Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Toolcraft/README.md`. Manifest: `docs/components-toolcraft.json`. Refresh with `python3 scripts/pull-liquid-glass-toolcraft.py`.
+
+| Category | Items |
+|---|---:|
+| Components/Toolcraft/Runtime | 13 |
+| Components/Toolcraft/Starter | 1 |
+| Components/Toolcraft/UI/Composites | 29 |
+| Components/Toolcraft/UI/Control Layout | 4 |
+| Components/Toolcraft/UI/Controls | 23 |
+| Components/Toolcraft/UI/Panel | 7 |
+| Components/Toolcraft/UI/Primitives | 33 |
+
+### Components/Toolcraft/Runtime (13 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Composition | `Components/Toolcraft/Runtime/composition/` | vitest | Toolcraft runtime module: Composition (12 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/composition/README.md` |
+| Contracts | `Components/Toolcraft/Runtime/contracts/` | ,
+        , @repo/ui, node:fs, node:path, node:process, node:url, postcss, vitest | Toolcraft runtime module: Contracts (34 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/contracts/README.md` |
+| Export | `Components/Toolcraft/Runtime/export/` | mediabunny, vitest | Toolcraft runtime module: Export (52 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/export/README.md` |
+| Model Import | `Components/Toolcraft/Runtime/model-import/` | ));
+    const detachedSource = new Uint8Array([9, 8, 7]).buffer;
+    const attemptedRequest = importRequest(, );
+
+    completeDecode(worker, worker.posts[0]!.message);
+    await expect(active).resolves.toMatchObject({ kind: , ,
+      kind: , ,
+      new Uint8Array([1, 2, 3, 4]).buffer,
+    );
+    attemptedRequest.limits = {
+      ...TOOLCRAFT_DEFAULT_MODEL_IMPORT_LIMITS,
+      maxSourceBytes: 3,
+    };
+
+    const attempted = client.importModel(attemptedRequest);
+
+    await expect(attempted).resolves.toMatchObject({
+      feedback: { code: , , () => {
+    const base = {
+      assetKind: , , detachedSource);
+    detach(detachedSource);
+    let attempted!: ReturnType<typeof client.importModel>;
+
+    expect(() => {
+      attempted = client.importModel(attemptedRequest);
+    }).not.toThrow();
+
+    await expect(attempted).resolves.toMatchObject({
+      feedback: { code: , @gltf-transform/core, @gltf-transform/extensions, fflate, meshoptimizer, node:crypto, node:fs, node:os, node:path, node:url, node:vm, three, vite, vitest | Toolcraft runtime module: Model Import (210 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/model-import/README.md` |
+| Modules | `Components/Toolcraft/Runtime/modules/` | @repo/toolcraft-runtime, @runtime/${target}, @runtime/model-import, @testing-library/react, node:fs, node:path, node:url, typescript, vitest | Toolcraft runtime module: Modules (129 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/modules/README.md` |
+| Performance | `Components/Toolcraft/Runtime/performance/` | vitest | Toolcraft runtime module: Performance (5 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/performance/README.md` |
+| React | `Components/Toolcraft/Runtime/react/` |  | , );
+  if (!releaseOperation) return;
+  const input = document.createElement(, ,
+          label: , , () => {
+  it(, , title: , @phosphor-icons/react, @repo/ui, @testing-library/react, lucide-react, motion, node:fs, node:path, three, vitest, }
+          onClick={() => {
+            void importToolcraftSettings({
+              getState,
+              strict: false,
+              sourceAssetCoordinator: sourceAssetCoordinator ?? {},
+              dispatch(command) {
+                dispatch(command);
+              },
+            });
+          }}
+        >
+          <DownloadSimpleIcon aria-hidden= | Toolcraft runtime module: React (325 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/react/README.md` |
+| Rendering | `Components/Toolcraft/Runtime/rendering/` | 
+  | , , , vitest | Toolcraft runtime module: Rendering (23 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/rendering/README.md` |
+| Scene | `Components/Toolcraft/Runtime/scene/` | vitest | Toolcraft runtime module: Scene (7 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/scene/README.md` |
+| Schema | `Components/Toolcraft/Runtime/schema/` | vitest | Toolcraft runtime module: Schema (90 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/schema/README.md` |
+| Source Assets | `Components/Toolcraft/Runtime/source-assets/` | );
+
+    await lease.put(, );
+    await lease.put(, );
+    expect(controller.flush()).toEqual({ status: , , , fake-indexeddb, vitest | Toolcraft runtime module: Source Assets (76 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/source-assets/README.md` |
+| State | `Components/Toolcraft/Runtime/state/` | );
+  });
+  it(, ,
+    } as const;
+    , ,
+    },
+    {
+      commandOffset: { x: 24, y: -12 },
+      label: , @repo/ui, vitest | Toolcraft runtime module: State (125 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/state/README.md` |
+| Testing | `Components/Toolcraft/Runtime/testing/` | 
+  | , ),
+      timelinePlayback: getToolcraftPerformanceProfileForInteraction(
+        , ,
+  , ,
+        , ,
+        invalidates: [, ,
+      );
+
+      if (!hasMediaImportInvalidation) {
+        errors.push(
+          `rendererPipeline pass , ,
+      target: , , , : , node:fs, node:path, node:url, vitest | Toolcraft runtime module: Testing (78 source files from templates/runtime, the canvas/control/export engine generated apps build on). | `Components/Toolcraft/Runtime/testing/README.md` |
+
+### Components/Toolcraft/Starter (1 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Starter App | `Components/Toolcraft/Starter/starter-app/` | @base-ui/react, @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @emotion/is-prop-valid, @fontsource-variable/inter, @gltf-transform/core, @gltf-transform/extensions, @phosphor-icons/react, @repo/toolcraft-runtime, @repo/ui, @tanstack/react-router, class-variance-authority, clsx, cross-spawn, fflate, lucide-react, mediabunny, meshoptimizer, motion, react, react-dom, react-resizable-panels, sonner, tailwind-merge, three | The Toolcraft starter app template: Vite + React creative-tool shell with canvas, control panel, export flow and agent workflow docs (312 files; e2e specs and check scripts excluded — see manifest). | `Components/Toolcraft/Starter/starter-app/README.md` |
+
+### Components/Toolcraft/UI/Composites (29 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Accordion | `Components/Toolcraft/UI/Composites/accordion/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Accordion, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/accordion/README.md` |
+| Alert | `Components/Toolcraft/UI/Composites/alert/` | class-variance-authority | Toolcraft UI composite: Alert, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/alert/README.md` |
+| Alert Dialog | `Components/Toolcraft/UI/Composites/alert-dialog/` | @base-ui/react | Toolcraft UI composite: Alert Dialog, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/alert-dialog/README.md` |
+| Aspect Ratio | `Components/Toolcraft/UI/Composites/aspect-ratio/` | — | Toolcraft UI composite: Aspect Ratio, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/aspect-ratio/README.md` |
+| Avatar | `Components/Toolcraft/UI/Composites/avatar/` | @base-ui/react | Toolcraft UI composite: Avatar, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/avatar/README.md` |
+| Badge | `Components/Toolcraft/UI/Composites/badge/` | @base-ui/react, class-variance-authority | Toolcraft UI composite: Badge, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/badge/README.md` |
+| Breadcrumb | `Components/Toolcraft/UI/Composites/breadcrumb/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Breadcrumb, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/breadcrumb/README.md` |
+| Card | `Components/Toolcraft/UI/Composites/card/` | — | Toolcraft UI composite: Card, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/card/README.md` |
+| Combobox | `Components/Toolcraft/UI/Composites/combobox/` | @base-ui/react, @phosphor-icons/react, @testing-library/react, class-variance-authority, vitest | Toolcraft UI composite: Combobox, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/combobox/README.md` |
+| Combobox List | `Components/Toolcraft/UI/Composites/combobox-list/` | @base-ui/react | Toolcraft UI composite: Combobox List, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/combobox-list/README.md` |
+| Command | `Components/Toolcraft/UI/Composites/command/` | @base-ui/react, @phosphor-icons/react, @testing-library/react, vitest | Toolcraft UI composite: Command, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/command/README.md` |
+| Context Menu | `Components/Toolcraft/UI/Composites/context-menu/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Context Menu, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/context-menu/README.md` |
+| Dialog | `Components/Toolcraft/UI/Composites/dialog/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Dialog, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/dialog/README.md` |
+| Dropdown Menu | `Components/Toolcraft/UI/Composites/dropdown-menu/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Dropdown Menu, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/dropdown-menu/README.md` |
+| Empty | `Components/Toolcraft/UI/Composites/empty/` | class-variance-authority | Toolcraft UI composite: Empty, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/empty/README.md` |
+| Hover Card | `Components/Toolcraft/UI/Composites/hover-card/` | @base-ui/react | Toolcraft UI composite: Hover Card, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/hover-card/README.md` |
+| Menubar | `Components/Toolcraft/UI/Composites/menubar/` | @base-ui/react | Toolcraft UI composite: Menubar, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/menubar/README.md` |
+| Navigation Menu | `Components/Toolcraft/UI/Composites/navigation-menu/` | @base-ui/react, class-variance-authority | Toolcraft UI composite: Navigation Menu, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/navigation-menu/README.md` |
+| Pagination | `Components/Toolcraft/UI/Composites/pagination/` | @phosphor-icons/react | Toolcraft UI composite: Pagination, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/pagination/README.md` |
+| Progress | `Components/Toolcraft/UI/Composites/progress/` | @base-ui/react | Toolcraft UI composite: Progress, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/progress/README.md` |
+| Radio Group | `Components/Toolcraft/UI/Composites/radio-group/` | @base-ui/react, class-variance-authority | Toolcraft UI composite: Radio Group, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/radio-group/README.md` |
+| Resizable | `Components/Toolcraft/UI/Composites/resizable/` | react-resizable-panels | Toolcraft UI composite: Resizable, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/resizable/README.md` |
+| Sheet | `Components/Toolcraft/UI/Composites/sheet/` | @base-ui/react, @phosphor-icons/react | Toolcraft UI composite: Sheet, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/sheet/README.md` |
+| Sidebar | `Components/Toolcraft/UI/Composites/sidebar/` | @base-ui/react, @phosphor-icons/react, class-variance-authority | Toolcraft UI composite: Sidebar, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/sidebar/README.md` |
+| Sidebar Structural | `Components/Toolcraft/UI/Composites/sidebar-structural/` | @base-ui/react | Toolcraft UI composite: Sidebar Structural, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/sidebar-structural/README.md` |
+| Sonner | `Components/Toolcraft/UI/Composites/sonner/` | @phosphor-icons/react, @testing-library/react, sonner, vitest | Toolcraft UI composite: Sonner, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/sonner/README.md` |
+| Spinner | `Components/Toolcraft/UI/Composites/spinner/` | — | Toolcraft UI composite: Spinner, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/spinner/README.md` |
+| Table | `Components/Toolcraft/UI/Composites/table/` | — | Toolcraft UI composite: Table, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/table/README.md` |
+| Tabs | `Components/Toolcraft/UI/Composites/tabs/` | @base-ui/react, class-variance-authority | Toolcraft UI composite: Tabs, from the starter kit's component templates. | `Components/Toolcraft/UI/Composites/tabs/README.md` |
+
+### Components/Toolcraft/UI/Control Layout (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Control Field Help | `Components/Toolcraft/UI/Control Layout/control-field-help/` | @testing-library/react, vitest | Toolcraft UI control layout: Control Field Help, from the starter kit's component templates. | `Components/Toolcraft/UI/Control Layout/control-field-help/README.md` |
+| Control Item | `Components/Toolcraft/UI/Control Layout/control-item/` | @testing-library/react, vitest | Toolcraft UI control layout: Control Item, from the starter kit's component templates. | `Components/Toolcraft/UI/Control Layout/control-item/README.md` |
+| Control Section Header | `Components/Toolcraft/UI/Control Layout/control-section-header/` | @testing-library/react, vitest | Toolcraft UI control layout: Control Section Header, from the starter kit's component templates. | `Components/Toolcraft/UI/Control Layout/control-section-header/README.md` |
+| Control Section Title | `Components/Toolcraft/UI/Control Layout/control-section-title/` | @phosphor-icons/react | Toolcraft UI control layout: Control Section Title, from the starter kit's component templates. | `Components/Toolcraft/UI/Control Layout/control-section-title/README.md` |
+
+### Components/Toolcraft/UI/Controls (23 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Actions | `Components/Toolcraft/UI/Controls/actions/` | — | Toolcraft UI control: Actions, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/actions/README.md` |
+| Anchor Grid | `Components/Toolcraft/UI/Controls/anchor-grid/` | — | Toolcraft UI control: Anchor Grid, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/anchor-grid/README.md` |
+| Boolean | `Components/Toolcraft/UI/Controls/boolean/` | @testing-library/react, vitest | Toolcraft UI control: Boolean, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/boolean/README.md` |
+| Channel Mixer | `Components/Toolcraft/UI/Controls/channel-mixer/` | — | Toolcraft UI control: Channel Mixer, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/channel-mixer/README.md` |
+| Channel Tabs | `Components/Toolcraft/UI/Controls/channel-tabs/` | — | Toolcraft UI control: Channel Tabs, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/channel-tabs/README.md` |
+| Code Textarea | `Components/Toolcraft/UI/Controls/code-textarea/` | — | Toolcraft UI control: Code Textarea, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/code-textarea/README.md` |
+| Collection Actions | `Components/Toolcraft/UI/Controls/collection-actions/` | @phosphor-icons/react, @testing-library/react, vitest | Toolcraft UI control: Collection Actions, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/collection-actions/README.md` |
+| Color | `Components/Toolcraft/UI/Controls/color/` | — | Toolcraft UI control: Color, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/color/README.md` |
+| Control Types | `Components/Toolcraft/UI/Controls/control-types/` | — | Toolcraft UI control: Control Types, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/control-types/README.md` |
+| Curves | `Components/Toolcraft/UI/Controls/curves/` | vitest | Toolcraft UI control: Curves, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/curves/README.md` |
+| File Drop | `Components/Toolcraft/UI/Controls/file-drop/` | @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @phosphor-icons/react, @testing-library/react, vitest | Toolcraft UI control: File Drop, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/file-drop/README.md` |
+| Font Picker | `Components/Toolcraft/UI/Controls/font-picker/` | , () => {
+  it(, @phosphor-icons/react, node:child_process, node:url, vitest | Toolcraft UI control: Font Picker, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/font-picker/README.md` |
+| Gradient | `Components/Toolcraft/UI/Controls/gradient/` | @phosphor-icons/react | Toolcraft UI control: Gradient, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/gradient/README.md` |
+| Image Picker | `Components/Toolcraft/UI/Controls/image-picker/` | — | Toolcraft UI control: Image Picker, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/image-picker/README.md` |
+| Range Input | `Components/Toolcraft/UI/Controls/range-input/` | — | Toolcraft UI control: Range Input, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/range-input/README.md` |
+| Range Slider | `Components/Toolcraft/UI/Controls/range-slider/` | vitest | Toolcraft UI control: Range Slider, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/range-slider/README.md` |
+| Segmented | `Components/Toolcraft/UI/Controls/segmented/` | — | Toolcraft UI control: Segmented, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/segmented/README.md` |
+| Select | `Components/Toolcraft/UI/Controls/select/` | @testing-library/react, vitest | Toolcraft UI control: Select, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/select/README.md` |
+| Slider | `Components/Toolcraft/UI/Controls/slider/` | vitest | Toolcraft UI control: Slider, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/slider/README.md` |
+| Tabs | `Components/Toolcraft/UI/Controls/tabs/` | — | Toolcraft UI control: Tabs, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/tabs/README.md` |
+| Text Input | `Components/Toolcraft/UI/Controls/text-input/` | @testing-library/react, vitest | Toolcraft UI control: Text Input, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/text-input/README.md` |
+| Use Measured Element Width | `Components/Toolcraft/UI/Controls/use-measured-element-width/` | — | Toolcraft UI control: Use Measured Element Width, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/use-measured-element-width/README.md` |
+| Vector | `Components/Toolcraft/UI/Controls/vector/` | @phosphor-icons/react, @testing-library/react, vitest | Toolcraft UI control: Vector, from the starter kit's component templates. | `Components/Toolcraft/UI/Controls/vector/README.md` |
+
+### Components/Toolcraft/UI/Panel (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Internal Panel Hover | `Components/Toolcraft/UI/Panel/internal-panel-hover/` | — | Toolcraft UI panel: Internal Panel Hover, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/internal-panel-hover/README.md` |
+| Panel | `Components/Toolcraft/UI/Panel/panel/` | — | Toolcraft UI panel: Panel, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel/README.md` |
+| Panel Actions | `Components/Toolcraft/UI/Panel/panel-actions/` | — | Toolcraft UI panel: Panel Actions, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel-actions/README.md` |
+| Panel Header | `Components/Toolcraft/UI/Panel/panel-header/` | @phosphor-icons/react | Toolcraft UI panel: Panel Header, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel-header/README.md` |
+| Panel Icon Button | `Components/Toolcraft/UI/Panel/panel-icon-button/` | — | Toolcraft UI panel: Panel Icon Button, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel-icon-button/README.md` |
+| Panel Section | `Components/Toolcraft/UI/Panel/panel-section/` | — | Toolcraft UI panel: Panel Section, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel-section/README.md` |
+| Panel Surface | `Components/Toolcraft/UI/Panel/panel-surface/` | — | Toolcraft UI panel: Panel Surface, from the starter kit's component templates. | `Components/Toolcraft/UI/Panel/panel-surface/README.md` |
+
+### Components/Toolcraft/UI/Primitives (33 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Anchor | `Components/Toolcraft/UI/Primitives/anchor/` | — | Toolcraft UI primitive: Anchor, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/anchor/README.md` |
+| Animated Loader | `Components/Toolcraft/UI/Primitives/animated-loader/` | — | Toolcraft UI primitive: Animated Loader, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/animated-loader/README.md` |
+| Browser Transport | `Components/Toolcraft/UI/Primitives/browser-transport/` | vitest | Toolcraft UI primitive: Browser Transport, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/browser-transport/README.md` |
+| Button | `Components/Toolcraft/UI/Primitives/button/` | @base-ui/react, class-variance-authority | Toolcraft UI primitive: Button, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/button/README.md` |
+| Button Group | `Components/Toolcraft/UI/Primitives/button-group/` | @base-ui/react, class-variance-authority | Toolcraft UI primitive: Button Group, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/button-group/README.md` |
+| Canvas Dot Pattern | `Components/Toolcraft/UI/Primitives/canvas-dot-pattern/` | @testing-library/react, vitest | Toolcraft UI primitive: Canvas Dot Pattern, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/canvas-dot-pattern/README.md` |
+| Checkbox | `Components/Toolcraft/UI/Primitives/checkbox/` | @base-ui/react, @phosphor-icons/react, class-variance-authority | Toolcraft UI primitive: Checkbox, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/checkbox/README.md` |
+| Composed Host Blocked Props | `Components/Toolcraft/UI/Primitives/composed-host-blocked-props/` | — | Toolcraft UI primitive: Composed Host Blocked Props, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/composed-host-blocked-props/README.md` |
+| Editable Slider Value Label | `Components/Toolcraft/UI/Primitives/editable-slider-value-label/` | @testing-library/react, vitest | Toolcraft UI primitive: Editable Slider Value Label, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/editable-slider-value-label/README.md` |
+| Field | `Components/Toolcraft/UI/Primitives/field/` | class-variance-authority | Toolcraft UI primitive: Field, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/field/README.md` |
+| Input | `Components/Toolcraft/UI/Primitives/input/` | @base-ui/react, class-variance-authority | Toolcraft UI primitive: Input, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/input/README.md` |
+| Input Group | `Components/Toolcraft/UI/Primitives/input-group/` | class-variance-authority | Toolcraft UI primitive: Input Group, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/input-group/README.md` |
+| Internal | `Components/Toolcraft/UI/Primitives/internal/` | @base-ui/react | Toolcraft UI primitive: Internal, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/internal/README.md` |
+| Label | `Components/Toolcraft/UI/Primitives/label/` | — | Toolcraft UI primitive: Label, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/label/README.md` |
+| Popover | `Components/Toolcraft/UI/Primitives/popover/` | @base-ui/react | Toolcraft UI primitive: Popover, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/popover/README.md` |
+| Portal Layer Context | `Components/Toolcraft/UI/Primitives/portal-layer-context/` | — | Toolcraft UI primitive: Portal Layer Context, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/portal-layer-context/README.md` |
+| Primitive Arrow Icon | `Components/Toolcraft/UI/Primitives/primitive-arrow-icon/` | @phosphor-icons/react | Toolcraft UI primitive: Primitive Arrow Icon, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/primitive-arrow-icon/README.md` |
+| Sanitize Composed Host Props | `Components/Toolcraft/UI/Primitives/sanitize-composed-host-props/` | vitest | Toolcraft UI primitive: Sanitize Composed Host Props, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/sanitize-composed-host-props/README.md` |
+| Sanitize Interaction Host Props | `Components/Toolcraft/UI/Primitives/sanitize-interaction-host-props/` | vitest | Toolcraft UI primitive: Sanitize Interaction Host Props, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/sanitize-interaction-host-props/README.md` |
+| Scroll Fade | `Components/Toolcraft/UI/Primitives/scroll-fade/` | @testing-library/react, vitest | Toolcraft UI primitive: Scroll Fade, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/scroll-fade/README.md` |
+| Scroll Fade Logic | `Components/Toolcraft/UI/Primitives/scroll-fade-logic/` | — | Toolcraft UI primitive: Scroll Fade Logic, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/scroll-fade-logic/README.md` |
+| Scroll Fade Render | `Components/Toolcraft/UI/Primitives/scroll-fade-render/` | — | Toolcraft UI primitive: Scroll Fade Render, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/scroll-fade-render/README.md` |
+| Scroll Fade Types | `Components/Toolcraft/UI/Primitives/scroll-fade-types/` | — | Toolcraft UI primitive: Scroll Fade Types, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/scroll-fade-types/README.md` |
+| Select | `Components/Toolcraft/UI/Primitives/select/` | @base-ui/react, @phosphor-icons/react, class-variance-authority | Toolcraft UI primitive: Select, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/select/README.md` |
+| Selection State | `Components/Toolcraft/UI/Primitives/selection-state/` | — | Toolcraft UI primitive: Selection State, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/selection-state/README.md` |
+| Separator | `Components/Toolcraft/UI/Primitives/separator/` | @base-ui/react | Toolcraft UI primitive: Separator, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/separator/README.md` |
+| Slider | `Components/Toolcraft/UI/Primitives/slider/` | @base-ui/react | Toolcraft UI primitive: Slider, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/slider/README.md` |
+| Switch | `Components/Toolcraft/UI/Primitives/switch/` | @base-ui/react | Toolcraft UI primitive: Switch, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/switch/README.md` |
+| Textarea | `Components/Toolcraft/UI/Primitives/textarea/` | class-variance-authority | Toolcraft UI primitive: Textarea, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/textarea/README.md` |
+| Toggle | `Components/Toolcraft/UI/Primitives/toggle/` | @base-ui/react, class-variance-authority | Toolcraft UI primitive: Toggle, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/toggle/README.md` |
+| Toggle Group | `Components/Toolcraft/UI/Primitives/toggle-group/` | @base-ui/react, class-variance-authority | Toolcraft UI primitive: Toggle Group, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/toggle-group/README.md` |
+| Tooltip | `Components/Toolcraft/UI/Primitives/tooltip/` | @base-ui/react | Toolcraft UI primitive: Tooltip, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/tooltip/README.md` |
+| Use Overflow Title | `Components/Toolcraft/UI/Primitives/use-overflow-title/` | @testing-library/react, vitest | Toolcraft UI primitive: Use Overflow Title, from the starter kit's component templates. | `Components/Toolcraft/UI/Primitives/use-overflow-title/README.md` |
+
+## Components: Penpot (38 items)
+
+**Index only — no Penpot source in this repo.** [Penpot](https://penpot.app) is the open-source design tool (github.com/penpot/penpot, MPL-2.0 monorepo). This section maps its frontend design system, design-token tooling, templates/libraries, plugin system and self-hosting, with paths into a private local clone at `~/workspace/penpot-local/` (never publish that clone as part of this repo). Pulled 2026-12-12 as data (no install commands run, no code executed). Index: `Components/Penpot/README.md`. Manifest: `docs/components-penpot.json`. Refresh with `python3 scripts/pull-penpot-index.py`.
+
+| Category | Items |
+|---|---:|
+| Components/Penpot/Frontend-UI | 16 |
+| Components/Penpot/Design-Tokens | 6 |
+| Components/Penpot/Templates | 5 |
+| Components/Penpot/Plugins | 7 |
+| Components/Penpot/Platform | 4 |
+
+### Components/Penpot/Frontend-UI (16 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Auth and settings UI | `Components/Penpot/Frontend-UI/` | — | Login/register flows; sibling ui/settings holds account/team settings. | `Components/Penpot/Frontend-UI/README.md` |
+| Dashboard UI | `Components/Penpot/Frontend-UI/` | — | Project/file dashboard: grids, search, team and file management UI. | `Components/Penpot/Frontend-UI/README.md` |
+| DS buttons | `Components/Penpot/Frontend-UI/` | — | Button and icon-button components (cljs + scss + stories + mdx). | `Components/Penpot/Frontend-UI/README.md` |
+| DS controls | `Components/Penpot/Frontend-UI/` | — | Form controls: checkbox, combobox, input, numeric input, radio buttons, select, switch (each cljs + scss + stories + mdx), plus shared/ and utilities/ helpers. | `Components/Penpot/Frontend-UI/README.md` |
+| DS design system (root) | `Components/Penpot/Frontend-UI/` | — | Penpot's own design system for its app UI: ClojureScript + SCSS pairs, many with .stories.jsx and .mdx docs. Root holds colors.scss, typography.scss, spacing.scss, elevations.scss, borders/sizes/z-index and mixins. This is application code, not a drop-in component kit. | `Components/Penpot/Frontend-UI/README.md` |
+| DS foundations | `Components/Penpot/Frontend-UI/` | — | Foundations: assets (icons), typography, and utilities incl. the token utility used to reference design tokens from DS styles. | `Components/Penpot/Frontend-UI/README.md` |
+| DS layout (menu/modal/tabs) | `Components/Penpot/Frontend-UI/` | — | Context menu, menu, modal and tab switcher components with stories/mdx. | `Components/Penpot/Frontend-UI/README.md` |
+| DS notifications, layers, tooltip | `Components/Penpot/Frontend-UI/` | — | Toast, actionable and context notifications; sibling dirs ds/layers (layer button), ds/tooltip and ds/utilities (date, swatch). | `Components/Penpot/Frontend-UI/README.md` |
+| DS product components | `Components/Penpot/Frontend-UI/` | — | Product-level pieces: avatar, CTA, empty placeholder/state, input-with-meta, loader, milestone(s), panel title. | `Components/Penpot/Frontend-UI/README.md` |
+| Inspect / dev-mode UI | `Components/Penpot/Frontend-UI/` | — | Inspect tab that exposes SVG/CSS/HTML code for selected shapes — the design-to-code handoff surface. | `Components/Penpot/Frontend-UI/README.md` |
+| Legacy UI components | `Components/Penpot/Frontend-UI/` | — | Older shared components not yet in DS: dropdown, select, search bar, color input/bullet, numeric input, editable label/select, file uploader, progress, portal, title bar, etc. | `Components/Penpot/Frontend-UI/README.md` |
+| frontend/packages/ui (TS) | `Components/Penpot/Frontend-UI/` | — | Small TypeScript/React package (menu + modal) alongside the ClojureScript app; sibling packages are draft-js and mousetrap forks. | `Components/Penpot/Frontend-UI/README.md` |
+| Storybook setup | `Components/Penpot/Frontend-UI/` | — | Storybook config for the DS components (stories live beside the components in ui/ds; there is also docker/images/Dockerfile.storybook). Indexed only — not built or run here. | `Components/Penpot/Frontend-UI/README.md` |
+| Global styles and assets | `Components/Penpot/Frontend-UI/` | — | Global SCSS (common/ + main/); sibling frontend/resources holds fonts, images/icons, cursors and mustache templates; frontend/translations holds the i18n catalogues. | `Components/Penpot/Frontend-UI/README.md` |
+| Viewer / prototype UI | `Components/Penpot/Frontend-UI/` | — | Prototype viewer and presentation UI. | `Components/Penpot/Frontend-UI/README.md` |
+| Workspace (editor) UI | `Components/Penpot/Frontend-UI/` | — | The design editor itself: viewport (incl. WASM/WebGL), sidebar (layers, assets, history, options), top/right/left headers, toolbar, color picker/palette, libraries panel, comments, presence, shapes, and the tokens panel (see Design-Tokens). Largest UI area. | `Components/Penpot/Frontend-UI/README.md` |
+
+### Components/Penpot/Design-Tokens (6 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| DS token foundations (app styling) | `Components/Penpot/Design-Tokens/` | — | How Penpot's own DS styles consume tokens, with the app-level token values in ui/ds/colors.scss, typography.scss and spacing.scss. | `Components/Penpot/Design-Tokens/README.md` |
+| Tokens data layer | `Components/Penpot/Design-Tokens/` | — | Token logic: application, color, typography, format, import/export (W3C DTCG JSON), propagation, remapping, selected-set, library edit, errors/warnings. | `Components/Penpot/Design-Tokens/README.md` |
+| Design tokens documentation | `Components/Penpot/Design-Tokens/` | — | User guide: native design tokens in W3C DTCG format — sets, themes, aliases ({token.name} references), math equations, JSON import/export. Tokens live in a file; share via a shared library. | `Components/Penpot/Design-Tokens/README.md` |
+| Tokens panel UI | `Components/Penpot/Design-Tokens/` | — | Workspace tokens panel: sets, themes, management, import/export, remapping, settings and tokens-source (using a shared library as the token source for a file). | `Components/Penpot/Design-Tokens/README.md` |
+| Token plugin examples | `Components/Penpot/Design-Tokens/` | — | Sample plugins that work with tokens: colors-to-tokens-plugin and poc-tokens-plugin (see Plugins). | `Components/Penpot/Design-Tokens/README.md` |
+| Token tests and specs | `Components/Penpot/Design-Tokens/` | — | Unit tests for token logic; Playwright specs in frontend/playwright/ui/specs/tokens. Indexed only — not run here. | `Components/Penpot/Design-Tokens/README.md` |
+
+### Components/Penpot/Templates (5 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Components and variants documentation | `Components/Penpot/Templates/` | — | Design-system components and variants inside Penpot files; sibling pages cover assets and variants (variants.njk). These are assets you author in Penpot, not code shipped in this repo. | `Components/Penpot/Templates/README.md` |
+| Libraries documentation | `Components/Penpot/Templates/` | — | File libraries and shared libraries: publish a file as a shared library so its components, colors, typographies (and tokens) can be connected into other files in the team. | `Components/Penpot/Templates/README.md` |
+| @penpot/library (build .penpot files) | `Components/Penpot/Templates/` | — | Programmatic library (MPL-2.0, v1.3.0 at snapshot) to build Penpot files in memory and export .penpot archives (ZIP) for import. Indexed only — not installed or run here. | `Components/Penpot/Templates/README.md` |
+| PenpotHub libraries & templates | `Components/Penpot/Templates/` | — | Official downloadable libraries/templates and plugins hub (https://penpot.app/penpothub/plugins). External resource — no template files are vendored in the monorepo or here; import .penpot files through Penpot itself. | `Components/Penpot/Templates/README.md` |
+| Sample media and .penpot fixtures | `Components/Penpot/Templates/` | — | Sample icons/images shipped with the repo; .penpot files in the tree are test fixtures only (backend/test/.../template.penpot, common/test/cases/.penpot), not starter templates. | `Components/Penpot/Templates/README.md` |
+
+### Components/Penpot/Plugins (7 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Frontend plugin host API | `Components/Penpot/Plugins/` | — | Host-side implementation of the plugin API in ClojureScript (api, file, page, shape, library, tokens, flex/grid, exports, fonts, history, local-storage, ...). | `Components/Penpot/Plugins/README.md` |
+| Penpot MCP server | `Components/Penpot/Plugins/` | — | Official MCP server + MCP plugin: lets LLM clients query/transform/create design elements via the Plugin API. Indexed only — not run. | `Components/Penpot/Plugins/README.md` |
+| Plugin API types | `Components/Penpot/Plugins/` | — | TypeScript type definitions for the Penpot plugin API (the penpot global: file, page, shapes, library, tokens, UI, etc.). | `Components/Penpot/Plugins/README.md` |
+| Plugin documentation | `Components/Penpot/Plugins/` | — | Getting started, create-a-plugin, API reference, deployment, examples/templates and FAQ; developer notes also in plugins/docs/. | `Components/Penpot/Plugins/README.md` |
+| Plugins runtime | `Components/Penpot/Plugins/` | — | Runtime that initialises a plugin and listens for page/file/selection changes; has its own README in the clone. | `Components/Penpot/Plugins/README.md` |
+| Plugins styles | `Components/Penpot/Plugins/` | — | Basic CSS library with Penpot styles for styling plugin UIs so they match the host app. | `Components/Penpot/Plugins/README.md` |
+| Sample plugins (apps) | `Components/Penpot/Plugins/` | — | Example plugins: contrast, create-palette, colors-to-tokens, icons, lorem-ipsum, rename-layers, table, poc-state, poc-tokens, example-styles, plus composable/plugin-api test suites and e2e. | `Components/Penpot/Plugins/README.md` |
+
+### Components/Penpot/Platform (4 items)
+
+| Item | Path | Dependencies | What it does | Example |
+|---|---|---|---|---|
+| Backend, common, exporter, render-wasm | `Components/Penpot/Platform/` | — | Server side (Clojure backend, PostgreSQL/Redis in deployment), shared common/ model code, exporter/ service and render-wasm/ (WebGL/WASM renderer). Indexed for orientation only. | `Components/Penpot/Platform/README.md` |
+| Self-hosting guide | `Components/Penpot/Platform/` | — | Deploy your own instance: Docker Compose (docker/images/docker-compose.yaml in the clone, listens on :9001), Kubernetes/Helm, Elestio, plus configuration and troubleshooting guides. | `Components/Penpot/Platform/README.md` |
+| Technical / developer guide | `Components/Penpot/Platform/` | — | Architecture, developer environment, frontend/backend/common guides, data model and the Penpot file format, integration (webhooks/API access tokens) and configuration. | `Components/Penpot/Platform/README.md` |
+| User guide | `Components/Penpot/Platform/` | — | End-user docs: first steps, designing (flex/grid layouts), design systems, prototyping, dev tools, export/import, plugins/integrations, account/teams. | `Components/Penpot/Platform/README.md` |
+
 ## Inspiration: brand guidelines
 
 Reference boards for brand-guideline work in `Inspiration/` (third-party brand work, inspiration only — do not reuse logos or assets commercially). Index: `Inspiration/README.md`. Deep extraction and reusable playbook: `Inspiration/brand-guideline-maxxing.md`.
@@ -9600,9 +11247,1010 @@ Reference boards for brand-guideline work in `Inspiration/` (third-party brand w
 - **PP Mondwest font poster** (`Inspiration/images/font-pp-mondwest.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: white PP Mondwest pixel serif over foggy suspension bridge in a gorge
 - **Sohne Breit font poster** (`Inspiration/images/font-sohne-breit.jpg`) — @KAIL_DESIGNS Font Series 2026 poster: bold wide Sohne Breit grotesque over lighthouse and crashing waves at dusk
 
+## Inspiration: Fontshare fonts (index only)
+
+All **100 Fontshare families** (926 styles) indexed in `Inspiration/Fonts/README.md` with category, styles, designer/publisher, CSS `@import` snippet, download URL and licence per family. **No font binaries in this repo**: 64 families are ITF Free Font License, which forbids redistributing the font files (repositories explicitly named); 36 are SIL OFL. Binaries for all 100 live in a private local mirror at `~/workspace/Fonts-Local/Fontshare/` — download your own copy from [fontshare.com](https://www.fontshare.com). Manifest: `docs/fonts-fontshare.json`. Refresh with `python3 scripts/pull-fontshare.py`.
+
+| Family | Category | What it is | Index |
+|---|---|---|---|
+| Aktura | Serif,  Blackletter, Display | Aktura is a medieval-style blackletter font. | `Inspiration/Fonts/README.md#aktura` |
+| Alpino | Sans | Alpino is humanist sans with a small x-height optimised for magazine design and other editorial applications. | `Inspiration/Fonts/README.md#alpino` |
+| Amulya | Sans | Joana Correia’s Amulya is a friendly-looking typeface and an outstanding humanistic sans. | `Inspiration/Fonts/README.md#amulya` |
+| Anton | Sans, Display | &lt;div&gt;Anton is a reworking of a traditional advertising sans serif typeface. | `Inspiration/Fonts/README.md#anton` |
+| Archivo | Sans | &lt;div&gt;Archivo is a grotesque sans serif typeface family originally designed for highlights and headlines. | `Inspiration/Fonts/README.md#archivo` |
+| Array | Display | Array is a small family of electronic display style fonts. | `Inspiration/Fonts/README.md#array` |
+| Asap | Sans | &lt;div&gt;Asap is a contemporary sans-serif family with subtle rounded corners. | `Inspiration/Fonts/README.md#asap` |
+| Author | Sans | Author is a family of humanist sans serif fonts. | `Inspiration/Fonts/README.md#author` |
+| Azeret Mono | Sans | &lt;div&gt;Azeret Mono is a monospaced typeface with a mono-linear character. | `Inspiration/Fonts/README.md#azeret-mono` |
+| Be Vietnam Pro | Sans | &lt;div&gt;A while ago, Be Vietnam was made to compliment the essence of our beloved Tiếng Việt and was lucky enough to be adopted by many millions of users around the globe. | `Inspiration/Fonts/README.md#beVietnam-pro` |
+| Bebas Neue | Sans | &lt;div&gt;Bebas Neue is a display font for headlines, captions, and titling designed by &lt;a href="https://dharmatype.com/"&gt;Ryoichi Tsunekawa&lt;/a&gt; of Dharma Type.&nbsp; &lt;br&gt;&lt;br&gt;Bebas Neue is licensed under the SIL Open Font License. | `Inspiration/Fonts/README.md#bebas-neue` |
+| Bespoke Sans | Sans | Bespoke Sans is family of humanist sans serif fonts. | `Inspiration/Fonts/README.md#bespoke-sans` |
+| Bespoke Serif | Serif | Bespoke Serif is family of serif fonts intended for use in text sizes: this is a typeface designed for reading. | `Inspiration/Fonts/README.md#bespoke-serif` |
+| Bespoke Slab | Slab | Bespoke Slab is family of humanist slab serif fonts. | `Inspiration/Fonts/README.md#bespoke-slab` |
+| Bespoke Stencil | Sans | Bespoke Sans Stencil is family of humanist sans serif fonts that look like stencil letters. | `Inspiration/Fonts/README.md#bespoke-stencil` |
+| Bevellier | Display | Bevellier is a family of condensed and simplified sans serif fonts. | `Inspiration/Fonts/README.md#bevellier` |
+| Bonny | Serif | Bonny is a family of decorative serif fonts, designed for display typography. | `Inspiration/Fonts/README.md#bonny` |
+| Boska | Serif, Display | Boska is a high-contrast ‘modern’, or Didone-style font family, with a calligraphic flourish. | `Inspiration/Fonts/README.md#boska` |
+| Boxing | Display | Boxing is an extended ‘western’ font. | `Inspiration/Fonts/README.md#boxing` |
+| Britney | Script | Britney is a quirky display family with very high contrast and double strokes on the stems. | `Inspiration/Fonts/README.md#britney` |
+| Cabinet Grotesk | Sans | Cabinet Grotesk is a family of contemporary fonts. | `Inspiration/Fonts/README.md#cabinet-grotesk` |
+| Chillax | Sans | A new geometric sans for larger-size type in display applications, Chillax is a design bringing a 1920s modernist vibe to contemporary editorial design projects. | `Inspiration/Fonts/README.md#chillax` |
+| Chubbo | Display | Chubbo is a family of expressive slab serif fonts. | `Inspiration/Fonts/README.md#chubbo` |
+| Clash Display | Sans | Clash Grotesk Display is a family of sans serif fonts for use in large sizes. | `Inspiration/Fonts/README.md#clash-display` |
+| Clash Grotesk | Sans | Clash Grotesk is a family of sans serif fonts, with a twist. | `Inspiration/Fonts/README.md#clash-grotesk` |
+| Comico | Handwritten | Comico is an informal handwriting font. | `Inspiration/Fonts/README.md#comico` |
+| Crimson Pro | Serif | &lt;div&gt;Crimson Pro a professionally produced redesign of &lt;a href="https://github.com/skosch/Crimson"&gt;Crimson&lt;/a&gt; by Jacques Le Bailly (@Fonthausen), commissioned by Google. | `Inspiration/Fonts/README.md#crimson-pro` |
+| Dancing Script | Script | &lt;div&gt;Dancing Script is a lively casual script where the letters bounce and change size slightly. | `Inspiration/Fonts/README.md#dancing-script` |
+| Epilogue | Sans | &lt;div&gt;Epilogue is a sans serif typeface family in 18 styles (9 Uprights + 9 Italics). | `Inspiration/Fonts/README.md#epilogue` |
+| Erode | Serif | Named after a city in Tamil Nadu, Erode is a serif typeface for the Latin script. | `Inspiration/Fonts/README.md#erode` |
+| Excon | Sans | Alisa Nowak’s Excon is a versatile six-weight family of sans serif fonts; it is also a tribute to the work of the master French designer Roger Excoffon (1910–1983). | `Inspiration/Fonts/README.md#excon` |
+| Expose | Sans | Expose is a constructed sans typeface for headlines and general editorial work. | `Inspiration/Fonts/README.md#expose` |
+| Familjen Grotesk | Sans | &lt;div&gt;Familjen Grotesk is a sans serif typeface with a contemporary appearance intended for both text and display. | `Inspiration/Fonts/README.md#familjen-grotesk` |
+| Fira Sans | Sans | &lt;div&gt;Designed to integrate with the character of the Mozilla FirefoxOS, the Fira typefaces also aim to cover the legibility needs for a large range of handsets varying in screen quality and rendering.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;This… | `Inspiration/Fonts/README.md#fira-sans` |
+| Gambarino | Serif | Gambarino is a condensed, single-weight serif face for headlines. | `Inspiration/Fonts/README.md#gambarino` |
+| Gambetta | Serif | Gambetta is a family of serif fonts designed for use in text. | `Inspiration/Fonts/README.md#gambetta` |
+| General Sans | Sans | &lt;div&gt;General Sans is a rationalist sans serif typeface. | `Inspiration/Fonts/README.md#general-sans` |
+| Hind | Sans | &lt;div&gt;Hind is an open source typeface family developed explicitly for use in User Interface design. | `Inspiration/Fonts/README.md#hind` |
+| Hoover | Slab | Hoover is a family of five monolinear slab serif fonts. | `Inspiration/Fonts/README.md#hoover` |
+| JetBrains Mono | Sans | &lt;div&gt;JetBrains Mono is a typeface family designed for developers. | `Inspiration/Fonts/README.md#jet-brains-mono` |
+| Kalam | Handwritten | &lt;div&gt;Kalam is a handwriting-style font family designed for personal communication. | `Inspiration/Fonts/README.md#kalam` |
+| Karma | Serif | &lt;div&gt;Karma was developed for use in body text on screen. | `Inspiration/Fonts/README.md#karma` |
+| Khand | Sans | &lt;div&gt;Khand is a family of compact mono-linear fonts with very open counter forms. | `Inspiration/Fonts/README.md#khand` |
+| Kihim | Display | Kihim in a single-weight display typeface. | `Inspiration/Fonts/README.md#kihim` |
+| Kohinoor Zerone | Display | Kohinoor One is the world’s thinnest font ever produced. | `Inspiration/Fonts/README.md#kohinoor-zerone` |
+| Kola | Display | Kola is a technoid stencil-style sans serif font. | `Inspiration/Fonts/README.md#kola` |
+| Literata | Serif | &lt;div&gt;Literata is designed by &lt;a href="http://www.type-together.com/"&gt;TypeTogether&lt;/a&gt;. | `Inspiration/Fonts/README.md#literata` |
+| Lora | Serif | &lt;div&gt;Lora is a well-balanced contemporary serif with roots in calligraphy. | `Inspiration/Fonts/README.md#lora` |
+| Manrope | Sans | &lt;div&gt;Manrope is a modern sans-serif font family designed by Mikhail Sharanda in 2018-2021.&lt;br&gt;&lt;a href="http://manropefont.com/"&gt;http://manropefont.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Manrope is licensed under the SIL Open Font License. | `Inspiration/Fonts/README.md#manrope` |
+| Melodrama | Sans, Display | Melodrama is a family of five sans serif fonts whose letterforms feature very high contrast. | `Inspiration/Fonts/README.md#melodrama` |
+| Merriweather Sans | Sans | &lt;div&gt;Merriweather Sans is a low-contrast semi-condensed sans-serif typeface family designed to be readable at very small sizes. | `Inspiration/Fonts/README.md#merriweather-sans` |
+| Montserrat | Sans | &lt;div&gt;Julieta Ulanovsky began this project in 2010 while a post-graduate student of typeface design at the FADU, University of Buenos Aires. | `Inspiration/Fonts/README.md#montserrat` |
+| Neco | Serif | Neco is a family of serif fonts, designed for use in headlines as well as smaller-sized texts of short and medium length. | `Inspiration/Fonts/README.md#neco` |
+| New Title | Sans, Display | New Title is a typeface family for film titles and credits sequences. | `Inspiration/Fonts/README.md#new-title` |
+| Nippo | Display | Nippo is a sans with an instantly-recognisable source of inspiration from the world of athletics. | `Inspiration/Fonts/README.md#nippo` |
+| Nunito | Sans | &lt;div&gt;Nunito is a well balanced Sans Serif with rounded terminals. | `Inspiration/Fonts/README.md#nunito` |
+| Oswald | Sans, Display | &lt;div&gt;Oswald is a reworking of the classic gothic typeface style historically represented by designs such as 'Alternate Gothic'. | `Inspiration/Fonts/README.md#oswald` |
+| Outfit | Sans | &lt;div&gt;Outfit is the official typeface for brand automation company &lt;a href="https://outfit.io/"&gt;outfit.io&lt;/a&gt;.&nbsp;Inspired by the ligature-rich outfit wordmark, Outfit.io is delighted to release it's own type family. | `Inspiration/Fonts/README.md#outfit` |
+| Pally | Sans | Pally is a highly-informal sans serif design. | `Inspiration/Fonts/README.md#pally` |
+| Panchang | Sans | Ranging in weight from Light through ExtraBold, the Panchang family has six wide sans serif fonts on offer. | `Inspiration/Fonts/README.md#panchang` |
+| Paquito | Serif, Slab | Paquito is a small family of serif fonts for use in display sizes. | `Inspiration/Fonts/README.md#paquito` |
+| Pencerio | Script | Pencerio is a new take on a formal style of handwriting. | `Inspiration/Fonts/README.md#pencerio` |
+| Pilcrow Rounded | Sans | &lt;div&gt;Pilcrow Rounded's design is simple and utilitarian, similar to forms found on street and highway signs around the world – or in-use on cast-metal lettering for industrial products. | `Inspiration/Fonts/README.md#pilcrow-rounded` |
+| Plein | Sans | Plein is a family of humanist-style sans serif fonts. | `Inspiration/Fonts/README.md#plein` |
+| Plus Jakarta Sans | Sans | &lt;div&gt;Plus Jakarta Sans is a font family that takes geometric sans serif styles, designed by Gumpita Rahayu from Tokotype, the fonts were originally commissioned by 6616 Studio for Jakarta Provincial Government program's +Jakarta City of… | `Inspiration/Fonts/README.md#plus-jakarta-sans` |
+| Poppins | Sans | &lt;div&gt;Geometric sans serif typefaces have been a popular design tool ever since these actors took to the world’s stage. | `Inspiration/Fonts/README.md#poppins` |
+| Pramukh Rounded | Sans | Pramukh Rounded is a very condensed sans serif typeface in which all strokes end in round semicircular curves. | `Inspiration/Fonts/README.md#pramukh-rounded` |
+| Public Sans | Sans | &lt;div&gt;Public Sans is a strong, neutral typeface for interfaces, text, and headings. | `Inspiration/Fonts/README.md#public-sans` |
+| Quicksand | Sans | &lt;div&gt;Quicksand is a sans serif typeface designed by Andrew Paglinawan in 2008 using geometric shapes as its core foundation. | `Inspiration/Fonts/README.md#quicksand` |
+| Quilon | Sans | Quilon is a high-contrast sans serif family. | `Inspiration/Fonts/README.md#quilon` |
+| Rajdhani | Sans | &lt;div&gt;Rajdhani is an open source typeface designed for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/README.md#rajdhani` |
+| Ranade | Sans | Ranade is a family of sans serif fonts designed in the neo-grotesk style. | `Inspiration/Fonts/README.md#ranade` |
+| Recia | Serif | Recia is Carlos De Toro’s debut typeface with ITF. | `Inspiration/Fonts/README.md#recia` |
+| Red Hat Display | Sans | &lt;div&gt;The Red Hat typeface is a superfamily of Display, Text, and Mono styles, each with a range of weights in roman and italic. | `Inspiration/Fonts/README.md#red-hat-display` |
+| Rosaline | Script | Rosaline is a casual script face, inspired by brush-lettering. | `Inspiration/Fonts/README.md#rosaline` |
+| Roundo | Sans | &lt;div&gt;Roundo is a geometric sans serif typeface, optimized for headlines and other on-screen display-sized text. | `Inspiration/Fonts/README.md#roundo` |
+| Rowan | Serif | Rowan is a family of serif fonts intended for setting long passages of text for immersive reading. | `Inspiration/Fonts/README.md#rowan` |
+| RX100 | Sans | RX100 is a monospaced sans serif font. | `Inspiration/Fonts/README.md#rx-100` |
+| Satoshi | Sans | &lt;div&gt;Satoshi is a modernist sans serif typeface. | `Inspiration/Fonts/README.md#satoshi` |
+| Segment | Display | Segment is an LCD-style display font from Frode Helland, an Oslo based designer. | `Inspiration/Fonts/README.md#segment` |
+| Sentient | Serif | Sentient is a serif family for texts intended for immersive reading. | `Inspiration/Fonts/README.md#sentient` |
+| Sharpie | Display | Sharpie is an informal family of script fonts. | `Inspiration/Fonts/README.md#sharpie` |
+| Sora | Sans | &lt;div&gt;SORA is a typeface family commissioned for the &lt;a href="https://sora.org/"&gt;SORA&lt;/a&gt; decentralised autonomous economy as a custom solution for branding and interface design. | `Inspiration/Fonts/README.md#sora` |
+| Space Grotesk | Sans | &lt;div&gt;Space Grotesk is a proportional sans-serif typeface variant based on &lt;a href="https://www.colophon-foundry.org/"&gt;Colophon Foundry's&lt;/a&gt; fixed-width &lt;a href="https://github.com/googlefonts/spacemono"&gt;Space Mono&lt;/a&gt; family (2016). | `Inspiration/Fonts/README.md#space-grotesk` |
+| Spline Sans | Sans | &lt;div&gt;Spline Sans is a Grotesque purpose-built for UI interfaces, checkout processes, and paragraphs of text. | `Inspiration/Fonts/README.md#spline-sans` |
+| Stardom | Display | Stardom is a singe weight serif display typeface designed to be used at extreme large sizes. | `Inspiration/Fonts/README.md#stardom` |
+| Striper | Display | Striper is a decorative sans serif font. | `Inspiration/Fonts/README.md#striper` |
+| Styro | Display | Styro is a family of modernist-style stencil fonts. | `Inspiration/Fonts/README.md#styro` |
+| Supreme | Sans | Supreme is a large family of constructed-style sans serif fonts. | `Inspiration/Fonts/README.md#supreme` |
+| Switzer | Sans | Switzer is a Latin-script typeface with 18 styles; nine of those are italics. | `Inspiration/Fonts/README.md#switzer` |
+| Synonym | Sans | Synonym is a family of six humanist sans serif fonts. | `Inspiration/Fonts/README.md#synonym` |
+| Tabular | Sans | Tabular is a family of ten monospace sans serif fonts; there are five weights, each with a companion italic. | `Inspiration/Fonts/README.md#tabular` |
+| Tanker | Sans | Tanker is a single-weight, uppercase-only, condensed sans serif. | `Inspiration/Fonts/README.md#tanker` |
+| Technor | Sans | Technor is a seven-weight family of constructed sans serif fonts. | `Inspiration/Fonts/README.md#technor` |
+| Teko | Sans | &lt;div&gt;Teko is an open source typeface created for use in headlines and other display-sized text on screen. | `Inspiration/Fonts/README.md#teko` |
+| Telma | Script | Telma is a family of informal script fonts. | `Inspiration/Fonts/README.md#telma` |
+| Trench Slab | Slab | Trench Slab is part of the Trench superfamily, which also includes Trench Round, and a special series of fonts designed to print text is very small point sizes – Trench Sans. | `Inspiration/Fonts/README.md#trench-slab` |
+| Work Sans | Sans | &lt;div&gt;Work Sans is a typeface family based loosely on early Grotesques, such as those by &lt;a href="https://www.flickr.com/photos/stewf/14444337254/"&gt;Stephenson Blake&lt;/a&gt;, &lt;a… | `Inspiration/Fonts/README.md#work-sans` |
+| Zina | Display | Zina is a stately and elegant inline serif face for display use. | `Inspiration/Fonts/README.md#zina` |
+| Zodiak | Serif | Zodiak is a family of fonts with sturdy serifs. | `Inspiration/Fonts/README.md#zodiak` |
+
+## Inspiration: Inspo archive (index only)
+
+[Inspo](https://inspomcp.dev) is a curated archive of **832 production sites / 2320 screens**. Every site is indexed in `Inspiration/Inspo/README.md` (grouped by industry, with palette, fonts, macrostructure and mode) and `docs/inspo-manifest.json`; detailed entry for the owner-linked example: `Inspiration/Inspo/daybridge-com.md`. Screenshots belong to their respective owners: **none are stored in this repo**; 832 preview thumbnails live in a private local mirror at `~/workspace/Inspo-Local/`. Refresh with `python3 scripts/pull-inspo.py`.
+
+| Industry | Sites |
+|---|---:|
+| developer-tools | 128 |
+| saas | 109 |
+| agency | 88 |
+| media | 67 |
+| ai | 62 |
+| portfolio | 53 |
+| culture | 41 |
+| fashion | 36 |
+| fintech | 30 |
+| type-foundry | 24 |
+| health | 22 |
+| education | 22 |
+| music | 22 |
+| food-beverage | 20 |
+| architecture | 18 |
+| furniture | 18 |
+| crypto | 17 |
+| creator | 11 |
+| consumer-tech | 10 |
+| automotive | 9 |
+| travel | 8 |
+| non-profit | 7 |
+| gaming | 6 |
+| ecommerce | 4 |
+
+Every indexed site (name — category — palette — fonts):
+
+- **1:09 Portfolio** (portfolio) — Electric lavender and cyan, bubbly sans-serif, floating digital depth. Palette: #109cf2 #a9a2f9 #1467bc #98ac60 #a5bdd8. Fonts: IBM Plex Mono. Inspo: https://inspomcp.dev/sites/109ichiki-com
+- **11x - Digital workers, Human results** (ai) — Deep ochre shadows and stark, geometric type - a grounded, industrial clarity. Palette: #84533b #d6b4a3 #643414 #947d6c #cec0b8. Fonts: ES Allianz. Inspo: https://inspomcp.dev/sites/11x-com
+- **14islands / Creative design & technology agency** (agency) — Crisp, stark geometry - cold gray type floats on expansive, echoing white. Palette: #c59461 #e4b782 #452c1d #87674e #c2c2c2. Fonts: BentonSans. Inspo: https://inspomcp.dev/sites/14islands-com
+- **Studio375 / Agenzia di Comunicazione, Web e Grafica / Vicenza** (agency) — Deep indigo shadows cradle crisp, angular typography in a spacious, technical realm. Palette: #21abef #5a63c3 #87045e #493f74 #282e70. Fonts: hatton, neue. Inspo: https://inspomcp.dev/sites/375-studio
+- **Aave** (crypto) — Luminous lilac haze, clean geometric sans, airy floating layers of soft glass Palette: #26d478 #9d96f9 #14703f #606da4 #aca2d2. Fonts: Aave Repro. Inspo: https://inspomcp.dev/sites/aave-com
+- **Abyssale - Creative Automation for Agencies & Teams** (saas) — Deep teal expanse, crisp sans-serif geometry, subtly layered negative space. Palette: #ad44a4 #84fcbc #59054c #9a7178 #d4acc4. Fonts: Calsans, Inter. Inspo: https://inspomcp.dev/sites/abyssale-com
+- **Index - Adcker** (agency) — Crisp, stark black and white, bold sans-serifs asserting a confident, minimalist presence. Palette: #905c40 #cca484 #5b3a28 #9c897a #b1bcc4. Fonts: nhm. Inspo: https://inspomcp.dev/sites/adcker-com
+- **Aerotime - Be on top of your work** (saas) — Cool, spacious, digital expanse - clean sans-serif geometry on a soft, muted lavender field. Palette: #4c4ccc #b4ccfc #1d1d67 #8f64ae #ada3d2. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/aerotime-com
+- **Agentcard** (fintech) — Electric cobalt brutalism, pixelated block type shouting over high contrast voids Palette: #1423bb #a8aed9 #0c148c #a46753 #d7b1a8. Fonts: GeistPixelSquare, GeistSans, Arial. Inspo: https://inspomcp.dev/sites/agentcard-sh
+- **Aino - Design & Technology Agency** (agency) — Cool slate geometry - crisp sans-serif, vast open spaces, precisely muted greys. Palette: #83837b #bebeba #444440 #8c8c89 #c4c4c0. Fonts: abcplus. Inspo: https://inspomcp.dev/sites/aino-agency
+- **A Journal On How to Wow People** (media) — Quiet, textured paper unfolds - muted earth tones and elegant sans-serif create contemplative space. Palette: #d7c729 #dbd48f #b59c0f #756590 #c0bcb1. Fonts: Tid, Pitch Sans. Inspo: https://inspomcp.dev/sites/ajournalon-co
+- **Identify Website Visitors, Decision Makers, and Automate Outreach / Albacross** (saas) — Cool, spacious digital geometry - crisp sans-serif, muted blues and purples. Palette: #4ca4fc #64a0f6 #64449c #b47ca4 #b9aed1. Fonts: Arial. Inspo: https://inspomcp.dev/sites/albacross-com
+- **Alejandro Mejias** (portfolio) — Cool, stark geometry rendered in deep charcoal, echoing precise, industrial stillness. Palette: #e4f129 #fcfccc #8a9204 #9a6450 #bebc8f. Fonts: FK Raster Grotesk Compact Trial Sharp, IBM Plex Mono, sans-serif. Inspo: https://inspomcp.dev/sites/alejandromejias-com-au
+- **Algolia** (developer-tools) — Deep indigo expanse, clean sans-serif precision, a cool, focused digital architecture. Palette: #205df9 #040434 #8eabfb #99694d #a9bbd6. Fonts: Sora, Inter. Inspo: https://inspomcp.dev/sites/algolia-com
+- **Alina Papazova** (portfolio) — Electric magenta geometric shapes float across a stark crimson field, bold sans-serif pulse. Palette: #ec040c #fb44fb #cf0913 #6b7b8c #b68b9c. Fonts: FREE FAT FONT Regular, Satoshi, sans-serif. Inspo: https://inspomcp.dev/sites/alinapapazova-framer-ai
+- **Allia Health Group / Discover the new era of digital health.** (health) — Soft teal gradients and open, airy sans-serif type create a serene, modern clinical feel. Palette: #04899a #70d9b8 #04949f #569ca4 #b2b5a9. Fonts: Ppmuseum Variable, Ppneuemontreal Variable. Inspo: https://inspomcp.dev/sites/alliahealth-co
+- **Alloy** (fintech) — Deep rose gradients, precise sans-serifs, expansive negative space evoke quiet, powerful clarity. Palette: #fb6373 #a31c64 #fc828b #bc6494 #d4a2bb. Fonts: Neue Montreal. Inspo: https://inspomcp.dev/sites/alloy-com
+- **Alma** (health) — Mossy sage minimalism, soft rounded corners floating on warm cream paper Palette: #c3d638 #f3b34f #146c84 #61929a #cecca1. Fonts: GT Alpina Condensed, HAL Four Grotesk. Inspo: https://inspomcp.dev/sites/alma-food
+- **Alternative Aesthetics Illustration** (portfolio) — Bold, hand-drawn black ink chaos on crisp white, a playful, energetic explosion. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #b4b4b4. Fonts: Titan One, Heebo. Inspo: https://inspomcp.dev/sites/alternativeaesthetics-co-uk
+- **Amazon** (ecommerce) — Warm, playful pastels float on a clean, airy canvas, punctuated by bold, friendly typography. Palette: #d6361a #247b49 #d4f4dc #9558a4 #c8c1ad. Fonts: Arial. Inspo: https://inspomcp.dev/sites/amazon-com
+- **Amie So** (saas) — Deep indigo expanse, crisp sans-serif clarity, spacious and focused digital canvas. Palette: #14a4fc #d6950e #84d1fb #946c5c #cccee1. Fonts: Inter var, Inter. Inspo: https://inspomcp.dev/sites/amie-so
+- **Analogue** (gaming) — Deep charcoal expanse, crisp geometric sans, a subtly industrial, digital stillness. Palette: #ea1c1c #fc4444 #741616 #ad946e #b7b6b6. Fonts: circularXx. Inspo: https://inspomcp.dev/sites/analogue-co
+- **Anchor Fm** (creator) — Deep indigo expanse - clean sans-serif floats on soft, muted gradients. Palette: #12a0ac #084b70 #c6e7de #978266 #acc7c2. Fonts: . Inspo: https://inspomcp.dev/sites/anchor-fm
+- **Anima: Build Websites & Apps with AI / UX Design Agent / Figma to Code** (developer-tools) — Deep indigo depth, crisp sans-serif clarity, expansive digital stillness. Palette: #0771b8 #58a5fc #063f77 #5d4fae #bbbcbd. Fonts: Roslindale Deck, Times, Mulish. Inspo: https://inspomcp.dev/sites/animaapp-com
+- **Anime.js / JavaScript Animation Engine** (developer-tools) — Deep charcoal expanse, precise geometric forms, stark sans-serifs - a digital atelier. Palette: #cc4343 #e29696 #72302f #997b69 #bcbbb9. Fonts: DIN. Inspo: https://inspomcp.dev/sites/animejs-com
+- **Anthropic** (ai) — Deep charcoal expanse, crisp geometric sans-serifs, spaciousness evoking intellectual gravity. Palette: #b57f49 #5e4226 #f4ece4 #84847c #c5c5be. Fonts: Anthropic Sans, Anthropic Serif. Inspo: https://inspomcp.dev/sites/anthropic-com
+- **Antimetal** (developer-tools) — Cool, spacious neutrals with stark sans-serifs evoke precision and quiet power. Palette: #d8971f #dcbc58 #735110 #807f7a #c5bba7. Fonts: Test Signifier, Geist. Inspo: https://inspomcp.dev/sites/antimetal-com
+- **Anytype** (saas) — Soft, warm paper textures cradle crisp, geometric type in a subtly glowing, muted palette. Palette: #f0a80e #7d5707 #fbe7bc #b0888c #d0bca3. Fonts: inter, riccionets, ui-sans-serif. Inspo: https://inspomcp.dev/sites/anytype-io
+- **Apartamentomagazine** (media) — Soft, glowing lemon and deep plum, clean sans serif floats in generous, airy space. Palette: #fcec44 #9e2118 #fbf26b #688ea0 #ddcab1. Fonts: futura-pt. Inspo: https://inspomcp.dev/sites/apartamentomagazine-com
+- **Apple** (consumer-tech) — Cool, spacious, minimalist; crisp sans serif geometry on a serene, light-filled expanse. Palette: #0474e4 #205c7c #94c6e2 #6ca4ac #9dbcca. Fonts: SF Pro Text. Inspo: https://inspomcp.dev/sites/apple-com
+- **Arc** (saas) — Cool, deep indigo expanse; crisp sans-serif clarity on vast, airy digital space. Palette: #0830f4 #041980 #3c44fc #7b71bd #cea4ce. Fonts: Marlin Soft SQ, Marlin. Inspo: https://inspomcp.dev/sites/arc-net
+- **Archdaily** (media) — Deep indigo geometry, crisp sans-serif clarity, spacious and quietly authoritative. Palette: #385ea7 #04348c #aabbdc #aca95b #c6b5a4. Fonts: Source Sans Pro, Source Sans 3, Arial. Inspo: https://inspomcp.dev/sites/archdaily-com
+- **Archi Green Design Studio - Architectural Design Studio** (architecture) — Warm ochre and deep umber - elegant sans serif, spacious layout, tranquil architectural study. Palette: #ab8749 #d7c3a2 #48330c #9c8c74 #c5c5b8. Fonts: Jost, Montserrat. Inspo: https://inspomcp.dev/sites/archigreendesigns-com
+- **Arcteryx** (fashion) — Cool, technical expanse - crisp sans serif geometry on muted, atmospheric blues and grays. Palette: #34648c #042c64 #9ebfdb #547b93 #9cb4c4. Fonts: elan-itc-pro, helvetica-now-display, Arial. Inspo: https://inspomcp.dev/sites/arcteryx-com
+- **Arcway** (saas) — Airy editorial luxury, sharp serifs floating over a soft gradient haze Palette: #3f6abf #dbe090 #0c1424 #918763 #cfc2b1. Fonts: DEMO JAF Lapture Display Regular, sans-serif. Inspo: https://inspomcp.dev/sites/arcway-ai
+- **Are Na** (media) — Quiet, structured clarity - muted earth tones and precise sans-serifs on ample, airy space. Palette: #c0a07c #59432b #fcf4e4 #64949c #ccac9c. Fonts: Times, areal. Inspo: https://inspomcp.dev/sites/are-na
+- **Area17** (agency) — Crisp, cool, off-white geometry - precise sans-serifs on a spacious, airy, technical canvas. Palette: #fbf214 #868214 #fcf77c #7b7872 #bcbcbc. Fonts: ui-sans-serif, SuisseIntl. Inspo: https://inspomcp.dev/sites/area17-com
+- **Aristidebenoist** (portfolio) — Quiet, charcoal shadows on stark white, a cool, confident, minimalist stillness. Palette: #80807e #424241 #bdbdbc #818580 #4d4d4b. Fonts: jws. Inspo: https://inspomcp.dev/sites/aristidebenoist-com
+- **AI-powered digital sales rooms for HubSpot and Salesforce teams - Arrows** (saas) — Cool, structured digital space: deep blues and soft grays, precise sans-serif clarity. Palette: #1491f5 #82c4fa #05497f #7f94a7 #bcbdbe. Fonts: Geist, Arial. Inspo: https://inspomcp.dev/sites/arrows-to
+- **Artek Fi** (furniture) — Warm, sculpted wood and soft creams float in a quiet, thoughtfully curated space. Palette: #b84450 #601a09 #db9ea4 #866b4b #acaa9c. Fonts: artek futura, Arial. Inspo: https://inspomcp.dev/sites/artek-fi
+- **Artforum** (media) — Deep ochre and charcoal, refined sans-serifs float in spacious, gallery-like clarity. Palette: #cd7d32 #683b1b #f8c2d5 #7d8a92 #bcccdc. Fonts: franklin-gothic-urw, system-ui. Inspo: https://inspomcp.dev/sites/artforum-com
+- **Arts Ac Uk** (education) — Cool, stark blues and deep purples frame crisp, geometric type in airy, open spaces. Palette: #04aefb #04348e #ea3155 #af664f #c078a0. Fonts: HelveticaNeueLTPro-Hv, HelveticaNeueLTPro-Md, Arial. Inspo: https://inspomcp.dev/sites/arts-ac-uk
+- **Arweave** (crypto) — Cool, clinical white space, stark sans-serifs, and a muted, digital-sunrise glow. Palette: #fc6404 #833301 #fcaa72 #777777 #bbbbbc. Fonts: Roboto Mono, Work Sans. Inspo: https://inspomcp.dev/sites/arweave-org
+- **Aspen Search** (agency) — Cold Swiss precision, stark black grids meeting a neon mint glow Palette: #0af474 #a3fbcb #057f3c #698c79 #c3c6c4. Fonts: suisseIntl. Inspo: https://inspomcp.dev/sites/aspensearch-com
+- **Astro Build** (developer-tools) — Deep indigo expanse, crisp sans-serif geometry, and a subtly glowing, technical quiet. Palette: #551ca5 #1c1469 #8968bf #5a5582 #cec9e1. Fonts: Obviously, ui-sans-serif. Inspo: https://inspomcp.dev/sites/astro-build
+- **Atlassian** (developer-tools) — Soft, cool technicality - minimalist space with gentle gradients and clean sans-serifs. Palette: #1c6cdc #7c44a0 #cc7cf4 #9f9874 #cec9ac. Fonts: Atlassian Sans. Inspo: https://inspomcp.dev/sites/atlassian-design
+- **Atomixnyc** (food-beverage) — Deep teal and rust hues flow across a spacious, elegant layout with subtly crisp, modern typography. Palette: #c95535 #471e13 #e3a696 #aa7668 #84989a. Fonts: ambroise-std, Heebo. Inspo: https://inspomcp.dev/sites/atomixnyc-com
+- **Audius** (music) — Raw, charcoal photography with bold, assertive sans-serif type in a spacious, industrial feel. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #acacac. Fonts: Avenir Next LT Pro, Times, Urbanist. Inspo: https://inspomcp.dev/sites/audius-co
+- **Audocph** (furniture) — Soft, muted ochre and taupe - clean, spacious layout with elegant, subtly geometric sans-serif. Palette: #958569 #4d4537 #c7bfb1 #6b635b #59503f. Fonts: Century Old Style, Grot 12. Inspo: https://inspomcp.dev/sites/audocph-com
+- **Azure Microsoft** (developer-tools) — Deep charcoal expanse punctuated by electric cyan and muted teal, stark geometric forms. Palette: #fcfa06 #04047b #6cccf4 #646bb5 #c2d4df. Fonts: Segoe UI Variable Display, Segoe UI Variable Text, Segoe UI. Inspo: https://inspomcp.dev/sites/azure-microsoft-com
+- **Babbel** (education) — Warm, inviting citrus hues meet open, airy typography for a globally curious feel. Palette: #f94c05 #84210c #fcdc65 #628a9c #c7abad. Fonts: Feature Text LC, Times, Graphik Babbel LCG. Inspo: https://inspomcp.dev/sites/babbel-com
+- **Bandcamp** (music) — Warm, muted earth tones and clean, spacious layouts foster a contemplative, curated feel. Palette: #e4505b #14449c #dca1e6 #a35e7a #cac59d. Fonts: Helvetica Neue. Inspo: https://inspomcp.dev/sites/bandcamp-com
+- **Barbican Org Uk** (culture) — Warm, muted earth tones, clean sans-serifs, vast open space - a sophisticated, tranquil stage. Palette: #d44c04 #ac3c04 #be8666 #aa6f57 #ccc2bc. Fonts: Supreme, sans-serif. Inspo: https://inspomcp.dev/sites/barbican-org-uk
+- **Eating After Weight-Loss Surgery & on GLP-1 Meds / Bariatric Eating** (health) — Soft, pastel gradients and gentle sans-serifs evoke airy, healthful serenity. Palette: #35b4d7 #97d7eb #b06018 #a37e6a #cb9b96. Fonts: DM Sans, Inter. Inspo: https://inspomcp.dev/sites/bariatriceating-com
+- **Basecamp** (saas) — Warm coral gradients and playful, slightly quirky sans-serifs float in open, airy negative space. Palette: #1273eb #128424 #fbdcb8 #b08f54 #9cbbcd. Fonts: Graphik. Inspo: https://inspomcp.dev/sites/basecamp-com
+- **basement.studio / We make cool shit that performs.** (agency) — Deep charcoal concrete, stark geometric type, and glowing neon accents evoke a tech-noir atmosphere. Palette: #a82c15 #cd8656 #5e1408 #91674f #c4c4c4. Fonts: Geist. Inspo: https://inspomcp.dev/sites/basement-studio
+- **Basicagency** (agency) — Soft, muted earth tones whisper across a spacious layout, anchored by a relaxed, humanist sans-serif. Palette: #ac5c36 #783418 #dfb09a #916857 #ccad96. Fonts: SctoGroteskA. Inspo: https://inspomcp.dev/sites/basicagency-com
+- **Bauhaus Clock - Most Elegant Clock for Mac, iPhone and iPad** (saas) — Cool, precise geometry: stark white space, crisp sans-serifs, a serene, technical minimalism. Palette: #3cd4d6 #88e4ea #080e11 #747484 #b8b9bb. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/bauhausclock-com
+- **Bbc** (media) — Crisp, cool grayscale - geometric sans-serif, expansive, contemplative clarity. Palette: #ec9430 #b61725 #f04543 #a46994 #cd9598. Fonts: BBC Reith Serif, Times. Inspo: https://inspomcp.dev/sites/bbc-com
+- **Bbcearth** (media) — Deep indigo expanse, clean sans-serif, vast cinematic depth. Palette: #3f6abf #0c1424 #9bb1dd #747a87 #bfc6af. Fonts: BBC Reith Sans. Inspo: https://inspomcp.dev/sites/bbcearth-com
+- **Bear** (saas) — Cool, crisp digital expanse - clean sans-serif geometry on a muted, calming teal and gray. Palette: #30c444 #1a6a24 #df5f5c #85a061 #c4d4ac. Fonts: bearsansheadline, bearsans. Inspo: https://inspomcp.dev/sites/bear-app
+- **Beard Meats Food** (creator) — High-contrast brutalist roar, chunky white type on charcoal with neon lime sparks Palette: #bad306 #ecfb7e #667210 #747474 #c4c4c4. Fonts: Thunder, Roboto. Inspo: https://inspomcp.dev/sites/beardmeatsfood-co-uk
+- **Beatport** (music) — Deep charcoal expanse, crisp sans-serif clarity, glowing accents of electric orange. Palette: #f5ed07 #220736 #e89742 #817171 #babfca. Fonts: . Inspo: https://inspomcp.dev/sites/beatport-com
+- **Beauxartsparis Fr** (education) — Grayscale sketchbooks open to raw, contemplative figures, adrift in quiet, spacious depths. Palette: #5b14c4 #0544a6 #b89ce5 #84b16a #cbc1a9. Fonts: Obibok, Roboto. Inspo: https://inspomcp.dev/sites/beauxartsparis-fr
+- **Autonomous - Fire your financial advisor. Become autonomous.** (fintech) — Cool, deep charcoal gradients on expansive, airy space, crisp sans-serif clarity. Palette: #6f8a8f #b4c2c5 #39474a #71797d #b4c2c5. Fonts: diatype, ABCDiatype-Regular. Inspo: https://inspomcp.dev/sites/becomeautonomous-com
+- **Beehiiv** (creator) — Deep indigo expanse, stark sans-serif, cool, technical data streams. Palette: #2e3cb7 #050544 #f5abde #759ca5 #c49fc9. Fonts: ClashGroteskFont, SatoshiFont. Inspo: https://inspomcp.dev/sites/beehiiv-com
+- **BehaviorAI** (ai) — Crisp, cool grayscale - geometric forms float in expansive, airy negative space. Palette: #eba514 #faa9e7 #09b72b #7d8d8f #dcd5be. Fonts: Geist Variablefont Wght, Inter. Inspo: https://inspomcp.dev/sites/behaviorai-eu
+- **French brand of high-end sneakers. - Belledonne Paris** (fashion) — Soft, muted concrete tones and clean sans-serifs evoke quiet luxury and timeless minimalism. Palette: #90866e #c5c0b3 #4b4539 #7c8482 #c7c2b6. Fonts: Mier Bold, Mier, Arial. Inspo: https://inspomcp.dev/sites/belledonne-com
+- **Bellroy** (fashion) — Soft, muted greys and warm beige, clean sans-serif, spacious, quietly sophisticated. Palette: #cc502a #254157 #ebdece #897262 #c9b29b. Fonts: GTUltra, Times. Inspo: https://inspomcp.dev/sites/bellroy-com
+- **Belmond** (travel) — Deep teal and warm sand, clean sans-serif, expansive coastal serenity. Palette: #0d9a7f #14345c #dcb4ac #5c7e9c #b1bbcc. Fonts: Montserrat. Inspo: https://inspomcp.dev/sites/belmond-com
+- **Bennett & Clive / Raising Your Idea** (agency) — Stark, glacial expanse of white and shadow, assertive sans-serifs cutting through the stillness. Palette: #a85656 #d1a7a7 #572d2d #898a8c #cc9c9c. Fonts: InterWeb, Arial. Inspo: https://inspomcp.dev/sites/bennettandclive-com
+- **Benvenusa Italian Wines** (food-beverage) — Quiet, charcoal topography - crisp sans-serif layers on expansive, subtly textured grayscale. Palette: #ab04eb #cc64f4 #4c046c #7c757e #cacaca. Fonts: Syllabus, DieGrotesk. Inspo: https://inspomcp.dev/sites/benvenusa-com
+- **Bevel** (health) — Cloudy azure ether, bold geometric sans, floating glass over soft gradients Palette: #f7cf2d #dcecfc #7c3224 #8d4c4e #96c9be. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/bevel-health
+- **Big Dk** (architecture) — Deep charcoal geometry, crisp sans-serif clarity, vast luminous white negative space. Palette: #be6239 #0b2e34 #acbedc #658592 #96aecb. Fonts: everett. Inspo: https://inspomcp.dev/sites/big-dk
+- **Biomejs** (developer-tools) — Cool, muted tech with clean sans-serifs and ample, airy digital space. Palette: #0464dc #023b82 #69acfa #808484 #8ea6c2. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/biomejs-dev
+- **Bird** (automotive) — Warm, muted earth tones and playful sans-serifs create a breezy, approachable, open feeling. Palette: #b43817 #325412 #e4bca5 #a8785b #d0bbaa. Fonts: Poppins, Inter, Arial. Inspo: https://inspomcp.dev/sites/bird-co
+- **Bittersoutherner** (media) — Raw, muted crimson and indigo, a spacious, stark geometry with assertive, clean sans-serifs. Palette: #c41507 #0c3484 #d9745c #4b74ae #cfa7a5. Fonts: Open Sans, courier-std, calluna. Inspo: https://inspomcp.dev/sites/bittersoutherner-com
+- **Blackforestlabs** (ai) — Deep, cool ocean depths - clean sans-serif type floating on a dark, luminous, digital canvas. Palette: #0e778f #0a5c79 #86def3 #59a3ae #b4b9c8. Fonts: . Inspo: https://inspomcp.dev/sites/blackforestlabs-ai
+- **Blockstream** (crypto) — Electric teal shadows pulse across stark, geometric forms, punctuated by crisp, assertive sans-serifs. Palette: #04c3fb #0a5973 #fcc076 #77acbc #bcd0dc. Fonts: rigid-square, Inter, Arial. Inspo: https://inspomcp.dev/sites/blockstream-com
+- **Blog Figma** (media) — Cool, geometric gradients on a pale, textured canvas - precise, airy, subtly retro. Palette: #f5a83d #1a1104 #f7b569 #648474 #d3b5c1. Fonts: figmaSans. Inspo: https://inspomcp.dev/sites/blog-figma-com
+- **Blog Google - About** (media) — Deep indigo space, clean sans-serif, warm ochre accents - a tranquil, intelligent flow. Palette: #1c73ea #143494 #ecbc87 #9e735a #9cd4ac. Fonts: Google Sans Flex, Google Sans. Inspo: https://inspomcp.dev/sites/blog-google
+- **Bluebottlecoffee** (food-beverage) — Soft, muted teal and warm beige - clean, generous spacing fosters tranquil, considered exploration. Palette: #18b0e1 #0f91b4 #8fbbcf #698398 #d4acac. Fonts: ABC Marfa Regular, ABC Diatype Regular. Inspo: https://inspomcp.dev/sites/bluebottlecoffee-com
+- **Boldmonday** (type-foundry) — Bold, playful, and vibrant - bold sans-serifs dance across a warm, saturated spectrum. Palette: #fa0684 #7b046a #6fc4fb #527887 #a7cdac. Fonts: Nitti Grotesk BM. Inspo: https://inspomcp.dev/sites/boldmonday-com
+- **Bolt New** (ai) — Deep indigo expanse, crisp sans-serif clarity, and subtle gradients evoke focused digital space. Palette: #148cfc #14448c #7fbcf6 #9c765c #d4cfb7. Fonts: Inter Display, Inter. Inspo: https://inspomcp.dev/sites/bolt-new
+- **Certified Online Customs Broker / BorderBuddy** (saas) — Deep indigo space, assertive sans-serifs, clean geometric structure; confident, precise, and grounded. Palette: #ec6c28 #f0bb9d #083151 #596d88 #acb7c8. Fonts: Manrope. Inspo: https://inspomcp.dev/sites/borderbuddy-com
+- **Bose** (consumer-tech) — Deep violet nebula glow, clean sans-serif geometry, spacious digital quietude. Palette: #9e42bc #542364 #cc9cdc #747474 #5f2771. Fonts: Bose Headline, Bose Text. Inspo: https://inspomcp.dev/sites/bose-com
+- **Bowerswilkins** (consumer-tech) — Warm, muted ochre backdrop cradles elegant sans serif, exuding refined stillness. Palette: #b47e5b #612c1a #dcb29c #ac7c5c #bda99c. Fonts: neue-haas-grotesk-display, -apple-system. Inspo: https://inspomcp.dev/sites/bowerswilkins-com
+- **Office Furniture That Works / Canada Office Furniture / Branch** (furniture) — Warm, textured neutrals and clean, humanist type create a serene, thoughtfully-curated space. Palette: #872414 #d3bf8d #4c220b #8b8278 #eeece5. Fonts: Frank Ruhl Libre, Quicksand. Inspo: https://inspomcp.dev/sites/branchfurniture-ca
+- **Dropbox Brand Guidelines** (developer-tools) — Cool, deep indigo expanse - crisp sans-serif, spacious, subtly glowing with data. Palette: #0564fc #91bcfc #013383 #7c7c78 #d9e1eb. Fonts: Atlasgrotesk Web. Inspo: https://inspomcp.dev/sites/brand-dropbox-com
+- **Brand Appart - Design studio for bold startups** (agency) — Crisp, pale geometry; stark sans-serifs float on expansive, quiet white space. Palette: #fb924d #fbc59d #813502 #7c7c74 #c6b2a6. Fonts: Youth, PP Neue Montreal. Inspo: https://inspomcp.dev/sites/brandappart-com
+- **Brethren Design Co** (agency) — Bubblegum pink retro pop, bold blocky type on saturated orange screens Palette: #fc6c34 #fc6c3c #87293f #a55e69 #d4a1a9. Fonts: ui-sans-serif, Geist Mono. Inspo: https://inspomcp.dev/sites/brethrendesignco-com
+- **Brevo: Email & SMS Marketing, CRM & Automation Platform** (saas) — Cool, spacious digital architecture: clean sans-serif, muted teal and warm graphite hues. Palette: #dc9140 #c4fca4 #8a4e1c #7b5eac #b0c0d4. Fonts: Tomato Grotesk, ui-sans-serif, Inter. Inspo: https://inspomcp.dev/sites/brevo-com
+- **Brex** (fintech) — Cool steel and deep crimson, precise sans-serifs floating in expansive, airy space. Palette: #fc5c04 #663c2c #f89a64 #7c7c84 #ccc4b4. Fonts: inter. Inspo: https://inspomcp.dev/sites/brex-com
+- **Games and activities for remote team building and virtual events** (saas) — Warm, playful pastels float on a clean, generous white canvas, fostering joyful collaboration. Palette: #f55d2b #f29879 #bc0c0c #767a98 #a2adbc. Fonts: gilroy__boldbold, gilroy_regularregular. Inspo: https://inspomcp.dev/sites/brightful-me
+- **Brilliant** (education) — Warm, digital geometry - bold, playful sans serif on a clean, bright canvas. Palette: #2ac852 #140404 #fbdfd7 #8e7d63 #c7b5df. Fonts: CoFo Robert, CoFo Brilliant. Inspo: https://inspomcp.dev/sites/brilliant-org
+- **Brooklynmuseum** (culture) — Deep indigo depths, elegant sans-serifs, expansive negative space breathes thoughtful calm. Palette: #046cfc #58202b #fc9c5c #a05966 #b2bcc5. Fonts: BkmFacade, ui-sans-serif. Inspo: https://inspomcp.dev/sites/brooklynmuseum-org
+- **Bruno Cisco / Senior Creative & Copywriter** (portfolio) — Crisp, cool monochrome - bold sans serif adrift on expansive, light-filled space. Palette: #cbf35b #d7f583 #738734 #7c7c7c #bcbcbc. Fonts: Inter Tight. Inspo: https://inspomcp.dev/sites/brunocis-co
+- **Bsky** (media) — Deep charcoal expanse, crisp geometric sans-serif, cool digital stillness. Palette: #096ffc #4b301f #89b7fc #a47d54 #bababa. Fonts: InterVariable. Inspo: https://inspomcp.dev/sites/bsky-app
+- **Buck** (agency) — Deep teal and charcoal clarity, precise sans-serifs float in spacious, cool gray. Palette: #047cfb #1a2742 #91e19f #6fac84 #aebbc6. Fonts: Mabry. Inspo: https://inspomcp.dev/sites/buck-co
+- **Home / Buffet** (agency) — Warm, hazy apricot glow; elegant sans-serif floats on a spacious, subtly reflective plane. Palette: #eb8e1a #fce8c9 #761c1a #9c6c84 #cd9a9e. Fonts: Synt. Inspo: https://inspomcp.dev/sites/buffet-digital
+- **Bugatti** (automotive) — Deep charcoal expanse, elegant sans-serifs, and luminous, cool-toned highlights. Palette: #a44c4c #5d1c1e #d5a4a4 #a66d65 #afb0b0. Fonts: Bugatti Monospace, ui-sans-serif. Inspo: https://inspomcp.dev/sites/bugatti-com
+- **Builder** (developer-tools) — Deep, dark code temple: crisp, geometric sans-serifs on a stark, digital canvas. Palette: #24defb #107195 #2cf0f8 #ab795b #bdbebf. Fonts: Geist, Poppins. Inspo: https://inspomcp.dev/sites/builder-io
+- **Buildkite** (developer-tools) — Deep indigo expanse, stark sans-serif geometry, and precise, cool digital clarity. Palette: #7a21ed #1c044c #8c44e4 #5c9f8d #bbbac6. Fonts: Aeonik, ui-sans-serif. Inspo: https://inspomcp.dev/sites/buildkite-com
+- **Buly1803** (fashion) — Dusty rose and aged gold, elegant script whispers across airy, generous white space. Palette: #976336 #74412a #f2bdba #a5775f #c4a49c. Fonts: Officine Universelle, Caslon Universelle, Ari Clean. Inspo: https://inspomcp.dev/sites/buly1803-com
+- **Bun** (developer-tools) — Deep charcoal expanse, sharp geometric type, flickering magenta accents pulse with data. Palette: #ba6091 #5c2c44 #f373b4 #a46c6c #d9b3c6. Fonts: system-ui. Inspo: https://inspomcp.dev/sites/bun-com
+- **Bunny** (developer-tools) — Electric indigo depths host playful, rounded forms and crisp, futuristic sans-serif text. Palette: #f5bc31 #183a86 #6bcce6 #697aaf #b1b7c7. Fonts: Rubik. Inspo: https://inspomcp.dev/sites/bunny-net
+- **Burb / Community Growth Tools for Creators** (creator) — Deep charcoal expanse - crisp, geometric sans serif, subtle gradient depth. Palette: #5f6bdc #f1b28b #650e0c #9a7155 #abd3b2. Fonts: Ginto Nord, Neue Montreal. Inspo: https://inspomcp.dev/sites/burb-co
+- **We are Büro** (agency) — Geometric teal and ochre, precise sans-serif, spacious and subtly layered. Palette: #9bac0c #eaf683 #154c63 #a45c5b #bbbcbc. Fonts: Commercial Gräphik Web. Inspo: https://inspomcp.dev/sites/burocratik-com
+- **Buttondown Email** (creator) — Warm, playful gradients float on a clean, airy canvas with friendly, rounded typography. Palette: #096efb #1c54ac #f5eb89 #4e6083 #97a9c5. Fonts: . Inspo: https://inspomcp.dev/sites/buttondown-email
+- **Buzz** (ai) — Acid yellow brutalism, blurred oversized sans-serifs floating over a digital grid Palette: #d4d32c #dbf44c #746c24 #909474 #d3e3cc. Fonts: Cash Sans. Inspo: https://inspomcp.dev/sites/buzz-xyz
+- **bychudy** (portfolio) — Cool, stark monochrome - assertive sans-serif geometry on vast, echoing white space. Palette: #df453f #9ccfe4 #aa4c0f #947167 #d4b7a7. Fonts: SF Pro Text Bold, sans-serif. Inspo: https://inspomcp.dev/sites/bychudy-com
+- **MONOLOG** (agency) — Cold graphite brutalism, oversized geometric sans over a grainy charcoal void Palette: #81837b #bdbeba #434440 #868582 #aeafaa. Fonts: Khteka. Inspo: https://inspomcp.dev/sites/bymonolog-com
+- **NIKI Studio** (agency) — Deep charcoal expanse, precise geometric type, cool digital stillness. Palette: #ba7924 #e9c28f #54240c #7c7f80 #c0c4c4. Fonts: Monument Extended Ultrabold, sans-serif. Inspo: https://inspomcp.dev/sites/bynikistudio-com
+- **Caffè Design** (media) — Soft, playful coral blush with bold, quirky sans-serifs floating in open, airy space. Palette: #f4535b #fcb4d4 #7e3034 #996c80 #ca8ca5. Fonts: GT Haptik, Times, Arial. Inspo: https://inspomcp.dev/sites/caffe-design
+- **Calendly** (saas) — Deep, cool tech clarity: clean lines, stark blues, and precise sans-serif precision. Palette: #0444fc #11385e #446bfc #506e8a #97b2d0. Fonts: gilroy. Inspo: https://inspomcp.dev/sites/calendly-com
+- **Baba** (health) — Saturated crimson warmth, bold rounded white type, floating soft grey bubbles Palette: #d52c26 #e49494 #a6360c #6c8494 #bcccd4. Fonts: Söhne, -apple-system, Atkinson Hyperlegible Next. Inspo: https://inspomcp.dev/sites/callbaba-com
+- **Campaign Monitor: Email Marketing Platform & Services** (saas) — Cool, geometric blues and muted purples; crisp, clean sans-serif; spacious, purposeful layout. Palette: #7c5be9 #9c7cfc #270f74 #a59f52 #b6b1cc. Fonts: Graphik Web. Inspo: https://inspomcp.dev/sites/campaignmonitor-com
+- **Canva** (saas) — Electric lavender gradients flow over clean, rounded sans-serifs, fostering limitless creative energy. Palette: #7b2cfc #14a0b7 #97e5f3 #5e6f8d #d1d7ce. Fonts: Canva Sans, Times. Inspo: https://inspomcp.dev/sites/canva-com
+- **Supernova AI (formerly Canvas) - The easiest way to understand your startup** (saas) — Cool, crisp data visualizations floating in a spacious, subtly shifting digital ether. Palette: #6c3cf2 #9bb4f2 #1f3354 #7085a5 #9db3c9. Fonts: TWK Lausanne, Inter. Inspo: https://inspomcp.dev/sites/canvasapp-com
+- **Capacities** (saas) — Soft, muted tech - clean, spacious, with gentle curves and a calming, cool grey palette. Palette: #6cccac #22624d #f9d274 #a18085 #dbd6c2. Fonts: Inter, ui-sans-serif. Inspo: https://inspomcp.dev/sites/capacities-io
+- **Captions** (ai) — Glassy, pastel gradients meet clean, geometric sans-serifs in a spacious, airy digital realm. Palette: #54d3f4 #2a688c #93f8fa #698a8f #94c3c6. Fonts: Exposure, DenimINK. Inspo: https://inspomcp.dev/sites/captions-ai
+- **Carefree** (non-profit) — Honeyed warmth, bold serif weight, playful ink sketches on golden paper Palette: #e8dc44 #fbc46c #a29d1d #91a064 #c2d1aa. Fonts: Domaine Display Semibold, sans-serif. Inspo: https://inspomcp.dev/sites/carefreespace-org
+- **Cartesia \ AI that learns and interacts like humans** (ai) — Cool, quiet data architecture: crisp, structured lines in a muted, tech-forward green scale. Palette: #70bc84 #b4dcbc #095028 #548c6c #adcdb6. Fonts: PP Kyoto, ABC Diatype. Inspo: https://inspomcp.dev/sites/cartesia-ai
+- **Cartier WAW 2025** (fashion) — Soft, warm sand-toned expanse; elegant, spaced sans-serifs float in airy, glass-like stillness. Palette: #ccab8d #dcc4aa #6b451f #a28660 #d1bca4. Fonts: Times. Inspo: https://inspomcp.dev/sites/cartier-waw-0225-dev-60fps-fr
+- **Casper** (furniture) — Soft, warm, spacious; gentle sans-serifs float across a muted, calming palette. Palette: #cc352c #1c346c #84bbe3 #64759d #a2b4cc. Fonts: NewKansas-Medium, Calibre. Inspo: https://inspomcp.dev/sites/casper-com
+- **Music Distribution for Independent Artists / CD Baby** (music) — Cool, precise digital grid - stark white space, clean sans-serif, deep charcoal shadows. Palette: #fc0909 #ebc958 #64562c #948c4c #c9e0de. Fonts: Roboto. Inspo: https://inspomcp.dev/sites/cdbaby-com
+- **Centrepompidou Fr** (culture) — Soft ochre and muted umber tones, clean sans-serifs, spacious grid - a quietly authoritative clarity. Palette: #ea8537 #824022 #e4b377 #797371 #c3aba3. Fonts: UniversNextMedium, UniversNext. Inspo: https://inspomcp.dev/sites/centrepompidou-fr
+- **Chakra Ui** (developer-tools) — Cool, precise, stark geometry - crisp sans-serifs on a vast, quiet white expanse. Palette: #9054de #169990 #bc74f8 #645db0 #c6d4d4. Fonts: Inter. Inspo: https://inspomcp.dev/sites/chakra-ui-com
+- **Character - About** (ai) — Soft, muted earth tones meet clean, spacious layout with gentle, rounded sans-serif text. Palette: #9c5410 #674414 #ded595 #a49c5c #d3cfbf. Fonts: atHauss. Inspo: https://inspomcp.dev/sites/character-ai
+- **Chat Openai** (ai) — Cool, clean code-cave: subtle monochromatic gradients, crisp sans-serif, vast quiet space. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #bcbcbc. Fonts: . Inspo: https://inspomcp.dev/sites/chat-openai-com
+- **Chickfila** (food-beverage) — Warm, playful, and bright: soft coral, clean sans-serif, open, inviting space. Palette: #dc0434 #d40c24 #fc547c #658982 #ece4d4. Fonts: . Inspo: https://inspomcp.dev/sites/chickfila-com
+- **Chipotle** (food-beverage) — Warm ochre and earthy browns - clean, spacious layout with a friendly, approachable sans-serif. Palette: #db8528 #6b2d19 #e1bc95 #a47f60 #ccd4a4. Fonts: Trade Gothic LT Bold, Nunito, FestivoLettersNo2. Inspo: https://inspomcp.dev/sites/chipotle-com
+- **Chloe** (fashion) — Pale sand and bone-white lace, airy serif whispers in a vast, sun-drenched stillness. Palette: #b86a46 #341e14 #dab19f #6e3f2a #6e3f2a. Fonts: futura-book. Inspo: https://inspomcp.dev/sites/chloe-com
+- **Christoph Rauscher** (portfolio) — Ochre warmth meets ink black, bold serif weights on structured architectural grids Palette: #ab5b04 #cc9c64 #72350e #8c8484 #e6e2db. Fonts: GTAlpina-Light, Faktum. Inspo: https://inspomcp.dev/sites/christophrauscher-de
+- **Ciid Dk** (education) — Warm ochre and muted steel, precise sans-serifs in spacious, airy compositions. Palette: #a05120 #63200c #e2bcc2 #988a79 #b7b7b5. Fonts: Barlowcondensed, Barlow. Inspo: https://inspomcp.dev/sites/ciid-dk
+- **Circleci** (developer-tools) — Deep indigo expanse, crisp geometric sans-serif, cool digital stillness. Palette: #ece50a #163263 #d4dcec #3b5383 #a3b2c9. Fonts: Inter. Inspo: https://inspomcp.dev/sites/circleci-com
+- **Class Creator / Student Placement Software** (saas) — Warm, muted teal and ochre, clean sans-serif, spacious digital workshop. Palette: #14b494 #f0b471 #29b499 #a68b6e #cba490. Fonts: Inter Sans-serif. Inspo: https://inspomcp.dev/sites/classcreator-io
+- **Claude** (ai) — Cool, clinical azure and slate, precise sans-serif geometry, expansive digital stillness. Palette: #0c7cf4 #3c6c84 #73d0f8 #5490ac #e4d1ce. Fonts: Anthropic Serif, Anthropic Sans. Inspo: https://inspomcp.dev/sites/claude-ai
+- **Clay / Go to market with unique data - and the ability to act on it** (saas) — Cool, spacious, technical - precise sans-serifs on a muted, calming, electric-green and yellow field. Palette: #f5d312 #ebf373 #04a25c #98994d #a0aac1. Fonts: Roobertvf. Inspo: https://inspomcp.dev/sites/clay-com
+- **Clay Boan - Multidisciplinary Designer** (portfolio) — Deep charcoal expanse, stark black edges, bold gothic script - a sculpted, weighty presence. Palette: #7e7e80 #bcbcbd #414142 #84848c #bbbbbc. Fonts: Aeonik Pro. Inspo: https://inspomcp.dev/sites/clayboan-com
+- **Cleanshot** (saas) — Crisp, cool tech - brutalist geometry, clean sans-serif, expansive white space. Palette: #0f71fa #1f7559 #cddffb #4bad9e #cdacb4. Fonts: Inter. Inspo: https://inspomcp.dev/sites/cleanshot-com
+- **Clément Grellier - Front-end developer** (portfolio) — Subtle grey tones and clean, geometric type create a serene, technically refined space. Palette: #887f76 #c1bcb7 #47423d #776f6d #ccc8c4. Fonts: Amiamie. Inspo: https://inspomcp.dev/sites/clementgrellier-fr
+- **Climeworks** (architecture) — Deep teal and charcoal, clean sans-serif, spacious and subtly technical, like a glacial study. Palette: #3cace6 #04141c #7dc5f4 #578699 #b4b5b8. Fonts: WebRecklessNeue, WebHaffer. Inspo: https://inspomcp.dev/sites/climeworks-com
+- **Cloudflare** (developer-tools) — Fiery orange grid - stark sans-serif geometry, feeling vast and intensely digital. Palette: #fc5e1f #822601 #fcc07f #807f7f #954f03. Fonts: . Inspo: https://inspomcp.dev/sites/cloudflare-com
+- **Cluely** (ai) — Cool, deep indigo space - crisp sans-serif geometry on a boundless, digital canvas. Palette: #369adf #073a8b #83caec #588ca4 #dad4c3. Fonts: EB Garamond, Geist. Inspo: https://inspomcp.dev/sites/cluely-com
+- **Coda** (saas) — Warm, muted terracotta and deep charcoal, clean sans-serif, spacious, technically grounded. Palette: #f1a651 #7a4509 #fcd47c #9f5556 #c5b4a0. Fonts: Calibre-R, Inter. Inspo: https://inspomcp.dev/sites/coda-io
+- **Codecademy** (education) — Warm, structured digital space: clean lines, muted golds, and confident, open sans-serif type. Palette: #fbd204 #d4b40b #fbe35c #ae7051 #d4b69d. Fonts: Apercu. Inspo: https://inspomcp.dev/sites/codecademy-com
+- **Edgar Pérez / Frontend Design Engineer** (portfolio) — Warm, spacious, and subtly technical - clean sans serif on a palette of muted earth tones. Palette: #1c5cec #f5c2a0 #5e6121 #a48f66 #d6cbc2. Fonts: Halfre, Plus Jakarta Sans, JetBrains Mono. Inspo: https://inspomcp.dev/sites/codedgar-com
+- **Codepen** (developer-tools) — Deep charcoal geometry, crisp sans-serif lines, a cold, digital expanse. Palette: #fad44d #24719d #e4b478 #a86ea6 #c597a7. Fonts: Telefon Black, SFMono-Regular, Lato, Arial. Inspo: https://inspomcp.dev/sites/codepen-io
+- **Codesandbox** (developer-tools) — Deep charcoal expanse, crisp sans-serif, illuminated by vibrant, electric green accents. Palette: #dcfc54 #748c2c #e1f28f #7c8454 #acbc74. Fonts: TWK Everett, Inter. Inspo: https://inspomcp.dev/sites/codesandbox-io
+- **Cofounder lets you run an entire company with agents** (ai) — Pixelated meadow serenity: soft teal gradients, gentle sans-serif playfulness, open space. Palette: #1c91ec #5cccfc #1c6cb4 #629959 #026996. Fonts: neoris. Inspo: https://inspomcp.dev/sites/cofounder-co
+- **Cohere** (ai) — Deep indigo expanse, sharp sans-serif geometry, and a quiet, powerful digital stillness. Palette: #3fa0b0 #1e6471 #e5c2a1 #945c7c #bb8fcc. Fonts: CohereText, Unica77 Cohere Web. Inspo: https://inspomcp.dev/sites/cohere-com
+- **Coinbase** (crypto) — Deep indigo expanse, crisp geometric sans-serif, digital clarity and precise spatial layering. Palette: #0949f1 #041c7f #81a5e9 #6180ba #a7b1bd. Fonts: CoinbaseDisplay, CoinbaseSans. Inspo: https://inspomcp.dev/sites/coinbase-com
+- **Columbia** (fashion) — Earthy, playful sans-serif - soft greens and browns, spacious and functional. Palette: #bea250 #188037 #c6b480 #99965d #ccc9ae. Fonts: GerTT CD, Avenir Next. Inspo: https://inspomcp.dev/sites/columbia-com
+- **CommentGuard / Facebook & Instagram Moderation Software** (saas) — Deep indigo shadows embrace crisp, technical sans serif, a feeling of focused power. Palette: #2d6dc7 #72acee #246f61 #ac8454 #d8d6ac. Fonts: Lato, Plus Jakarta Sans. Inspo: https://inspomcp.dev/sites/commentguard-io
+- **Commercialtype** (type-foundry) — Deep plum and rust, assertive geometric sans, spacious and intellectually crisp. Palette: #fc4c6c #4c047c #7cfcf3 #7e529b #c49cd4. Fonts: Styrene UI A, Styrene UI B. Inspo: https://inspomcp.dev/sites/commercialtype-com
+- **Config Figma** (culture) — Electric teal and stark white, geometric precision floating in a spacious, digital void. Palette: #05b2f9 #086c96 #f4fc74 #9b9c48 #badac9. Fonts: figmaSans. Inspo: https://inspomcp.dev/sites/config-figma-com
+- **Confluent** (developer-tools) — Deep indigo expanse, crisp sans-serif, and a structured, data-driven clarity. Palette: #0756fb #042c86 #68bcf4 #556fa1 #9badc5. Fonts: Poppins. Inspo: https://inspomcp.dev/sites/confluent-io
+- **Désourdy** (architecture) — Stark monochrome brutalism, heavyweight sans-serifs floating over muted taupe and linen Palette: #bc8f38 #e0c898 #754434 #948c83 #c5b5a6. Fonts: GT America. Inspo: https://inspomcp.dev/sites/constructiondesourdy-com
+- **Contra Labs - Powered by Contra** (ai) — Soft, muted sepia tones frame elegant, subtly distressed serif text in a spacious, airy composition. Palette: #bc6c4c #dcc49c #652c21 #98845f #d2cbb3. Fonts: Source Serif 4 Variable, sans-serif. Inspo: https://inspomcp.dev/sites/contralabs-com
+- **Convertkit** (creator) — Cool, spacious, geometric - crisp sans-serifs on a calming, muted blue-grey expanse. Palette: #43adf2 #1c6494 #8cd2fc #ac6c54 #c2aea0. Fonts: . Inspo: https://inspomcp.dev/sites/convertkit-com
+- **Convex** (developer-tools) — Deep space code - crisp sans, cool grays, stark geometry, a future of focused clarity. Palette: #2362f0 #0c1c14 #82a6f6 #7d7466 #d8ccbc. Fonts: neue-haas-grotesk-display, vcr, gtAmerica, Archivo. Inspo: https://inspomcp.dev/sites/convex-dev
+- **Cooking Nytimes** (media) — Warm, earthy tones and clean, open grids evoke quiet culinary exploration. Palette: #dd3921 #794120 #edc393 #b18c66 #d1c5b5. Fonts: nyt-franklin, nyt-karnak. Inspo: https://inspomcp.dev/sites/cooking-nytimes-com
+- **Cooperhewitt** (culture) — Quiet, airy expanses of soft blues and muted grays, crisp sans serif, thoughtful whitespace. Palette: #39d4fb #116581 #ac3cf4 #9b8f5a #c0aeaf. Fonts: CooperHewittDisplay, CooperHewitt. Inspo: https://inspomcp.dev/sites/cooperhewitt-org
+- **Copilot Microsoft** (ai) — Soft, glassy expanses of warm beige and muted lavender, with clean, friendly sans-serif type. Palette: #4484dc #143b6f #dca4cc #50b0b0 #d1c4ae. Fonts: Ginto. Inspo: https://inspomcp.dev/sites/copilot-microsoft-com
+- **Copilot Money** (fintech) — Deep indigo expanse with playful, rounded typography floating on soft, glowing gradients. Palette: #1c6bfb #0e2d66 #6a9dfc #7157a1 #bcc3d1. Fonts: Jokker Semibold, Jokker Medium, sans-serif. Inspo: https://inspomcp.dev/sites/copilot-money
+- **Cornellbotanicgardens** (culture) — Earthy ochre and muted sage, clean sans-serif, spacious and serene natural light. Palette: #c3cc33 #211704 #dfe494 #ac935b #c4ccbf. Fonts: Proxima-Nova, Arial. Inspo: https://inspomcp.dev/sites/cornellbotanicgardens-org
+- **Counter Forms** (type-foundry) — Deep indigo geometry - crisp sans-serif, spacious layout, a cool, authoritative stillness. Palette: #1a5ee4 #84a9f1 #0d3177 #686c84 #bbbcbc. Fonts: Cassette. Inspo: https://inspomcp.dev/sites/counter-forms-com
+- **Coursera** (education) — Cool, spacious digital study: crisp sans-serif meets deep blues and subtle, warm accents. Palette: #0454d4 #045cd4 #e4ebfb #a7505a #b4c2d4. Fonts: Source Sans Pro. Inspo: https://inspomcp.dev/sites/coursera-org
+- **Crackmagazine** (media) — Deep crimson shadows and soft, humanist type, arranged in a layered, intimate space. Palette: #c02828 #a4141c #d7a7a2 #a37f62 #bdc6ce. Fonts: Akzidenz-Grotesk Pro Med, akzidenzgrotesk-MedExt, akzidenzgrotesk-regular. Inspo: https://inspomcp.dev/sites/crackmagazine-net
+- **Craft Do** (saas) — Soft, muted pastels float across a clean, open expanse, type whispers with quiet precision. Palette: #e9bd15 #79620a #f5e090 #89b371 #acc3ba. Fonts: UntitledSerifFont, UntitledSansFont. Inspo: https://inspomcp.dev/sites/craft-do
+- **Wild** (agency) — Clinical Swiss precision, bold sans-serifs over primary pixels and stark white Palette: #dcfc04 #f6d36d #1e2544 #6b7385 #b3b9ca. Fonts: Sneak, SFMono-Regular. Inspo: https://inspomcp.dev/sites/craft-wild-as
+- **Craigmod** (portfolio) — Soft, muted earth tones cradle clean, spacious type - a quiet, contemplative study. Palette: #724c34 #643f30 #dcb5ab #a97a65 #aab1c8. Fonts: ff-meta-web-pro-1, ff-meta-serif-web-pro-1. Inspo: https://inspomcp.dev/sites/craigmod-com
+- **Creativereview Co Uk** (media) — Cool, stark geometry - crisp sans-serifs on a deep indigo and muted terracotta expanse. Palette: #ee5e10 #540483 #ed38d4 #815fa8 #b8a597. Fonts: Marr Sans Web. Inspo: https://inspomcp.dev/sites/creativereview-co-uk
+- **Creators Spotify** (creator) — Deep indigo expanse, clean sans-serif geometry, subtly glowing highlights. Palette: #047c96 #054970 #c6e9e0 #9a8165 #abc8c3. Fonts: SpotifyMixUITitle, SpotifyMixUI. Inspo: https://inspomcp.dev/sites/creators-spotify-com
+- **Criterion** (media) — Deep indigo shadows cradle crisp, vintage sans-serifs in a spacious, contemplative frame. Palette: #21548c #123c6b #deb798 #547cac #d8d8b2. Fonts: . Inspo: https://inspomcp.dev/sites/criterion-com
+- **Cron** (saas) — Deep charcoal expanse, crisp sans-serif clarity, subtly shifting gradients of cool shadow. Palette: #e74004 #64240c #da9276 #947461 #cbcac9. Fonts: Helvetica Neue. Inspo: https://inspomcp.dev/sites/cron-com
+- **Csswizardry** (portfolio) — Crisp, stark geometry - cool grayscale, assertive sans-serif, expansive digital stillness. Palette: #d805ec #67046d #ed68f6 #a86d78 #d8d8af. Fonts: system-ui. Inspo: https://inspomcp.dev/sites/csswizardry-com
+- **Curiositystream** (media) — Warm ochre and deep indigo, clean sans-serif, expansive open space, fostering thoughtful discovery. Palette: #ecac3c #341494 #864fec #8c845c #c0bfc2. Fonts: Graphik Web. Inspo: https://inspomcp.dev/sites/curiositystream-com
+- **Cursor** (developer-tools) — Cool, geometric grid; stark sans-serif, deep charcoal, hints of burnt umber. Palette: #c88e45 #66461e #f4bcbc #988c62 #aed4be. Fonts: CursorGothic, system-ui. Inspo: https://inspomcp.dev/sites/cursor-com
+- **Cuyana** (fashion) — Soft, diffused light on warm, muted tones; clean, open space, gentle serif whispers. Palette: #dc6739 #932b21 #d9c482 #b19761 #d4c8b0. Fonts: StyreneA-Regular-Web. Inspo: https://inspomcp.dev/sites/cuyana-com
+- **Cyphr - Shaping the future of brand experience** (agency) — Electric indigo haze over stark, geometric forms; precise sans-serif pulses with energy. Palette: #242cd4 #91e4dc #96291a #586c94 #a9d8d4. Fonts: Bandit Condensed, Messina Sans. Inspo: https://inspomcp.dev/sites/cyphr-studio
+- **Cyrillic Digital - Digital Innovation / Indie Spirit** (agency) — Deep crimson and muted grey, sharp sans-serif whispers across expansive, quiet space. Palette: #8c162e #ec8ca0 #943c4c #ac5a68 #c3abaf. Fonts: Inter. Inspo: https://inspomcp.dev/sites/cyrillic-digital
+- **Daisyui** (developer-tools) — Cool, crisp digital architecture - stark white canvas, precise sans-serif geometry, subtle blue accents. Palette: #fabc20 #04d494 #fc667f #7f7f81 #b8b2b5. Fonts: Outfit, ui-sans-serif, ui-monospace. Inspo: https://inspomcp.dev/sites/daisyui-com
+- **Daniel Do** (portfolio) — Soft blush geometry floats on deep ink, crisp sans-serifs breathe spacious clarity. Palette: #d87cca #1c3c34 #fbdbda #89b2af #bbc7c3. Fonts: PT Serif, Tiempos Fine, Geograph. Inspo: https://inspomcp.dev/sites/daniel-do
+- **Daniel Sun** (portfolio) — Soft lemon glow, bold ink serifs floating on a structured grid Palette: #fcec4d #fbfb89 #827602 #857c5d #bcb4ae. Fonts: LT Superior Serif Regular, sans-serif. Inspo: https://inspomcp.dev/sites/danielsun-space
+- **Daptonerecords** (music) — Vintage folk art warmth: muted earthy tones, playful hand-drawn type, spacious, inviting. Palette: #e75a26 #6e181a #eed9bd #3c7464 #d6c5ae. Fonts: Futura. Inspo: https://inspomcp.dev/sites/daptonerecords-com
+- **Homepage - David Whyte** (portfolio) — Earthy ochre and muted sage, clean sans-serif, spacious, contemplative depth. Palette: #ad8253 #d4bda5 #572a06 #7d5f48 #8c999d. Fonts: Canela Text, Canela Text Italic, Times, Arial. Inspo: https://inspomcp.dev/sites/davidwhyte-com
+- **Davidzwirner** (culture) — Sparse, grayscale echoes - raw charcoal on vast, cool, quiet space. Palette: #36c836 #1c681c #f4fcf4 #767676 #c3c4bc. Fonts: AvenirNext. Inspo: https://inspomcp.dev/sites/davidzwirner-com
+- **Daybridge** (saas) — Soft pastel geometry, airy sans-serifs floating on a muted grid canvas Palette: #3494f4 #a9daf5 #06427d #9d6c68 #adb6d0. Fonts: InterVariable. Inspo: https://inspomcp.dev/sites/daybridge-com
+- **Daydream 1820** (furniture) — Sun-drenched linen minimalism, airy serif type floating over warm oat tones Palette: #c45935 #ecc484 #824629 #bc9770 #dcd4c4. Fonts: Mondia, Trio Grotesk, Instrument Sans. Inspo: https://inspomcp.dev/sites/daydream1820-com
+- **Dazed & Confused Magazine / Fashion, Art, Music, Film, Ideas / Dazed** (media) — Striking, stark black-and-white photography, assertive sans-serif, vast open negative space. Palette: #2de32d #8aef8a #743428 #757771 #bdbbb5. Fonts: haas, Arial. Inspo: https://inspomcp.dev/sites/dazeddigital-com
+- **Deadwater** (agency) — Cold monochrome brutalism, heavy compressed sans-serifs against a void of charcoal Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #cbcbcb. Fonts: Inter. Inspo: https://inspomcp.dev/sites/deadwater-fr
+- **Deathandcompany** (food-beverage) — Deep charcoal expanse, elegant script dances above cool, metallic textures. Palette: #1877b5 #685014 #89c7ef #9e8769 #b9b9bd. Fonts: Diplomata SC, EB Garamond, Oswald. Inspo: https://inspomcp.dev/sites/deathandcompany-com
+- **Deel** (saas) — Deep indigo expanse, sharp geometric forms, clean sans-serifs, a hushed, powerful digital presence. Palette: #ddeb23 #241444 #aa94e9 #6454a4 #b0acbd. Fonts: BagossCondensedFont, Inter, BagossStandardVF. Inspo: https://inspomcp.dev/sites/deel-com
+- **AI Modelling Agency / Deep Agency** (ai) — Cool, clinical blues and warm ochres, crisp sans-serif lines in spacious, airy composition. Palette: #fb6b26 #eeae92 #a83f15 #957063 #b9c1cc. Fonts: Clarika. Inspo: https://inspomcp.dev/sites/deepagency-com
+- **Deezer** (music) — Electric indigo depth, bold geometric sans, expansive digital stillness. Palette: #a43cfb #3c1c5c #bd72fc #848484 #d4c6e4. Fonts: Deezer Brand, Inter, Arial. Inspo: https://inspomcp.dev/sites/deezer-com
+- **Deno** (developer-tools) — Soft, muted teal and ochre, gentle sans serif, spacious digital study. Palette: #6ff4a7 #449c6c #95fcc4 #9f8568 #cac1b1. Fonts: Inter. Inspo: https://inspomcp.dev/sites/deno-com
+- **DES® / Design Education Series® by Obys®** (education) — Quiet, structured geometry - muted earth tones and precise sans-serif clarity. Palette: #ac7f52 #d4bca5 #5c442c #7f807f #bab6ab. Fonts: ABC Monument. Inspo: https://inspomcp.dev/sites/des-obys-agency
+- **Descript** (saas) — Deep charcoal expanse, clean sans-serif architecture, cool digital precision. Palette: #0ba7cc #3c0c1c #eb6e6d #a4748c #d4b8a4. Fonts: Brett, Booton. Inspo: https://inspomcp.dev/sites/descript-com
+- **Design Facebook** (developer-tools) — Cool, muted tech-grey expanse; precise sans-serif lines on a spacious, organized grid. Palette: #bc5404 #80451b #d9c8af #817b7b #bcced8. Fonts: . Inspo: https://inspomcp.dev/sites/design-facebook-com
+- **Design Google** (developer-tools) — Deep charcoal stillness, clean sans-serif flow, spaciousness like a softly lit, modern study. Palette: #8c6d23 #5f4f12 #e4cc94 #915c4d #bca8a9. Fonts: Roboto, Roboto Flex, Arial. Inspo: https://inspomcp.dev/sites/design-google
+- **Design Maestro / Boost your design productivity** (saas) — Deep charcoal expanse, crisp sans-serif lines, a subtly digital, efficient clarity. Palette: #24c4f4 #c8e044 #234354 #549c6c #bcc0ce. Fonts: system-ui. Inspo: https://inspomcp.dev/sites/designmaestro-io
+- **Designmuseum** (culture) — Cool, quiet geometry: muted teal and charcoal, crisp sans-serif, expansive, airy depth. Palette: #c8c728 #909020 #8aafe4 #697d93 #8897c3. Fonts: din-pro-alternate, din-pro. Inspo: https://inspomcp.dev/sites/designmuseum-org
+- **Designstudio** (agency) — Soft, muted earth tones and clean, spacious layouts foster thoughtful, serious exploration. Palette: #4460a5 #5b3827 #d9b697 #a7825e #c49786. Fonts: Arial. Inspo: https://inspomcp.dev/sites/designstudio-com
+- **Desktop Github** (developer-tools) — Deep charcoal expanse, crisp sans-serif clarity, and a bracingly functional, digital stillness. Palette: #a1892c #0c832c #e2d396 #5ea77b #b3bab7. Fonts: Mona Sans VF. Inspo: https://inspomcp.dev/sites/desktop-github-com
+- **Detroit / AI Production House in Paris for Luxury Brands** (agency) — Cool, spacious, stark white canvas; bold, geometric sans serif; deep indigo shadows. Palette: #0c7db6 #89b6cc #8c4c1c #958c4e #ceb497. Fonts: Mangogrotesque, Barlow. Inspo: https://inspomcp.dev/sites/detroit-paris
+- **Developer Apple** (developer-tools) — Deep navy expanse, stark geometric type, cool digital precision - a focused, powerful clarity. Palette: #0ec3fb #1c3c84 #4cd0f7 #a6835f #a3b0cc. Fonts: SF Pro Text. Inspo: https://inspomcp.dev/sites/developer-apple-com
+- **Developments** (media) — Crisp, stark black-and-white geometry - precise, measured, a study in focused intensity. Palette: #7f7f7f #bcbcbc #424242 #848484 #bcbcbc. Fonts: FolioBT-Light. Inspo: https://inspomcp.dev/sites/developments-media
+- **Devin** (ai) — Deep charcoal expanse, crisp geometric sans-serif, cool, precise digital architecture. Palette: #4787f5 #2454ac #9dc1f7 #78797b #bcbbbc. Fonts: NB International Pro. Inspo: https://inspomcp.dev/sites/devin-ai
+- **Dezeen / architecture and design magazine** (media) — Clean, serious geometry; muted earth tones and crisp sans-serifs create a thoughtful, spacious feel. Palette: #f00e0e #f78181 #430404 #7c7c7c #dcdcdc. Fonts: StandardCT, Chronicle Text G1 A, Times. Inspo: https://inspomcp.dev/sites/dezeen-com
+- **Plus Size Clothing and Personal Styling for Women / Dia & Co** (fashion) — Soft, airy cream canvas, delicate serif whispers, and gentle, sun-kissed pastel accents. Palette: #d69c63 #ccbceb #69411b #a68c5d #d5bdb4. Fonts: Roslindale narrow, Roslindale, Inter Tight, Eina. Inspo: https://inspomcp.dev/sites/dia-com
+- **Diffusion Studio - The creative platform for video and motion graphics.** (saas) — Deep charcoal expanse, crisp geometric sans-serif, subtly layered digital depth. Palette: #1cbc34 #84d4e4 #08578e #6c979e #acd2d3. Fonts: Geist Variable. Inspo: https://inspomcp.dev/sites/diffusion-studio
+- **Digitalocean** (developer-tools) — Deep charcoal expanse, crisp sans-serif geometry, cool digital precision. Palette: #31bacd #144c54 #b4d4dc #648c90 #a3b5b5. Fonts: Plus Jakarta Sans, Inter. Inspo: https://inspomcp.dev/sites/digitalocean-com
+- **Dinnerbyheston** (food-beverage) — Deep charcoal expanse, elegant sans-serif whispers on a stark, spacious field. Palette: #80807e #424241 #bdbdbc #8d8c8c #c1c1c0. Fonts: . Inspo: https://inspomcp.dev/sites/dinnerbyheston-com
+- **Dirty Vine** (food-beverage) — Sun-drenched rustic feast, golden serif type floating over raw linen textures Palette: #936f43 #d5bfa3 #6d5d1c #948b5e #d0bda0. Fonts: swear-text, swear-display. Inspo: https://inspomcp.dev/sites/dirtyvine-com
+- **Discord** (media) — Electric indigo depth, friendly rounded forms, playful sans-serifs float in a digital nebula. Palette: #2b33ac #0c0484 #5a5ae5 #6b6c92 #b8a2c8. Fonts: Abcgintodiscordnord, Ggsans, ABC Ginto Normal. Inspo: https://inspomcp.dev/sites/discord-com
+- **Displaay** (type-foundry) — Crisp, cool geometry - a vibrant lime field of clean sans serif on stark, white space. Palette: #0af40a #057e05 #bcfcbc #728972 #a4d49c. Fonts: Saans. Inspo: https://inspomcp.dev/sites/displaay-net
+- **DNCO** (agency) — Bold Swiss brutalism, neon drops floating against a deep void of black Palette: #dbfb0c #bba5f4 #455c06 #846cac #c4d4a4. Fonts: Neue Haas Unica Pro. Inspo: https://inspomcp.dev/sites/dnco-com
+- **EY Doberman** (agency) — Soft ochre and cream, clean sans-serif rhythm, spacious and quietly confident. Palette: #fbcc4b #f9dc7e #695424 #beac74 #cea6c1. Fonts: Gerstner-Programm. Inspo: https://inspomcp.dev/sites/doberman-co
+- **Docker** (developer-tools) — Deep charcoal geometry, crisp sans-serif clarity, a rigorously organized digital space. Palette: #ea1013 #04123f #6992fb #5f6584 #b2b8c4. Fonts: Repro, Inter. Inspo: https://inspomcp.dev/sites/docker-com
+- **Docs Astro Build** (developer-tools) — Soft, muted gradients cradle clean, geometric typography in a quiet, spacious digital room. Palette: #3c54f4 #460aaa #6976f6 #aa8b65 #a4ccc8. Fonts: -apple-system, ui-monospace. Inspo: https://inspomcp.dev/sites/docs-astro-build
+- **Docs Nestjs** (developer-tools) — Deep charcoal expanse, crisp sans-serif clarity, a minimalist, technically focused presence. Palette: #e52b44 #760e1c #f46c94 #7c7c7c #c4c4c4. Fonts: Source Sans Pro, Arial. Inspo: https://inspomcp.dev/sites/docs-nestjs-com
+- **Dolby** (consumer-tech) — Deep, cool indigo depths with crisp, geometric sans-serifs feel profoundly technical. Palette: #34497e #1c2864 #a1b0d8 #646cac #b0b5c3. Fonts: AvenirNext-DemiBold, AvenirNextLTPro-Medium, Arial. Inspo: https://inspomcp.dev/sites/dolby-com
+- **Domains Google** (developer-tools) — Clean, airy expanse - geometric sans-serif, muted pastels on crisp, boundless white. Palette: #f29b08 #049724 #fcd458 #757779 #c3a28f. Fonts: Google Sans. Inspo: https://inspomcp.dev/sites/domains-google
+- **Doodles: Be Beautiful. Be Everywhere.** (crypto) — Dreamy pastel clouds drift over a boundless, whimsical landscape of rounded forms. Palette: #249dc3 #eea6c7 #25618c #9d5d93 #d6bcad. Fonts: Funnel Sans, Inter. Inspo: https://inspomcp.dev/sites/doodles-app
+- **Double Play GmbH** (agency) — Cool, muted tech-paper: precise sans-serif geometry on a spacious, airy canvas. Palette: #4b63be #9caad4 #462513 #837562 #ccc9ca. Fonts: Perfectly Nineties, Arial. Inspo: https://inspomcp.dev/sites/doubleplay-studio
+- **Dovetail** (saas) — Deep charcoal expanse, stark sans-serif geometry, cool data streams flow. Palette: #0444fb #092667 #f49c6c #7f7f7f #aeacab. Fonts: Inter. Inspo: https://inspomcp.dev/sites/dovetail-com
+- **Dragcity** (music) — Warm, vintage orange hues embrace playful, slightly chaotic typography in airy, layered space. Palette: #ce7c78 #1d4454 #90d3f8 #a87c52 #d4c7bb. Fonts: Georgia, Arial. Inspo: https://inspomcp.dev/sites/dragcity-com
+- **Drams - Framer components inspired by Dieter Rams' principles** (developer-tools) — Warm ochre grid, clean sans-serif, quiet confidence, like meticulously curated design. Palette: #fa5c14 #fb9b74 #651a05 #867b78 #bebbbb. Fonts: Aspekta 500, Satoshi, sans-serif. Inspo: https://inspomcp.dev/sites/drams-framer-website
+- **OLIPOP / Healthy Prebiotic Soda** (food-beverage) — Warm apricot ruffles embrace playful, rounded sans-serif, fostering joyful, generous space. Palette: #fa3535 #fba38b #04846c #8f5c54 #c29681. Fonts: Ano, WindsorEF. Inspo: https://inspomcp.dev/sites/drinkolipop-com
+- **Drop Dead Generous / Global Generosity Experiment** (non-profit) — Warm, soft ochre expanse - clean sans serif floats on a gentle, airy canvas. Palette: #fcfc54 #fcfc76 #9c7c24 #ac6e5f #ddddb3. Fonts: Inter. Inspo: https://inspomcp.dev/sites/dropdeadgenerous-org
+- **Dropout Tv** (media) — Bold, playful geometry with warm, saturated hues and a quirky, hand-drawn sans-serif. Palette: #e7d136 #90142a #ceb25b #937267 #cebfad. Fonts: Raleway. Inspo: https://inspomcp.dev/sites/dropout-tv
+- **Drexler / Web Design & Development, Ecommerce, Email Marketing** (agency) — Icy, stark black-and-white geometry; precise, cold sans-serifs in vast, echoing space. Palette: #f20c0c #fcc4c4 #7e0606 #8a6c6c #bcbcbc. Fonts: GT America Regular. Inspo: https://inspomcp.dev/sites/drxlr-com
+- **DUA™** (fashion) — Muted sage editorial, ethereal serif type floating in a vast airy void Palette: #7d8876 #bbc1b7 #41473d #9f836f #c7ccc4. Fonts: PPEditorialNew-Ultralight, Times New Roman, Beausite Classic Clear. Inspo: https://inspomcp.dev/sites/duabyab-com
+- **Dub** (saas) — Cool, spacious digital architecture - stark geometric forms, clean sans-serif, muted teal and burnt orange. Palette: #ec8434 #793b0b #c095e6 #aa65a0 #86c1a1. Fonts: satoshi, Inter. Inspo: https://inspomcp.dev/sites/dub-co
+- **DuckDB - An in-process SQL OLAP database management system** (developer-tools) — Cool, clean code clarity: crisp sans-serif, generous white space, a digital laboratory feel. Palette: #f6ec07 #fcf47c #bcac04 #9c9757 #bcb47c. Fonts: SuisseIntl, sans-serif. Inspo: https://inspomcp.dev/sites/duckdb-org
+- **Duolingo** (education) — Bright, playful geometry with rounded forms and welcoming, cheerful, sans-serif typography. Palette: #f4b811 #5ccc04 #f8b8d7 #b0af73 #c9cba8. Fonts: duolingo-sans, feather, sans-serif. Inspo: https://inspomcp.dev/sites/duolingo-com
+- **Dust Tt** (ai) — Cool, clinical blue geometry; precise sans-serifs on vast, airy white space. Palette: #3a85f4 #0c84bc #6cbcfc #668e80 #c6a699. Fonts: Geist. Inspo: https://inspomcp.dev/sites/dust-tt
+- **dverso studio - Web Design & Development** (agency) — Cool, geometric grid - muted beige, stark black, precise sans-serif - a digital atelier. Palette: #da5e30 #fcf4e3 #8e2a12 #a8875e #ccc5b7. Fonts: Pixelify Sans, Geist Mono. Inspo: https://inspomcp.dev/sites/dversostudio-io
+- **E2b** (developer-tools) — Crisp, stark grayscale geometry - modular grids whisper of advanced computation. Palette: #fc9720 #824701 #fcca9c #7c7c7c #bcbcbc. Fonts: Ibm Plex Mono 700, Arial. Inspo: https://inspomcp.dev/sites/e2b-dev
+- **Eater** (media) — Crisp, warm ochre and deep umber, clean sans-serif, spacious, thoughtfully curated. Palette: #e50909 #7c1b04 #f4c46c #956868 #c0cdd4. Fonts: Degular, ui-sans-serif. Inspo: https://inspomcp.dev/sites/eater-com
+- **Ecal Ch** (education) — Crisp, cool geometry; stark white space, bold sans serif, a precise, technical clarity. Palette: #fb4f36 #821202 #84d3f3 #7c7c7c #bc949c. Fonts: Renens. Inspo: https://inspomcp.dev/sites/ecal-ch
+- **Vision Trilingual School** (education) — Buttery cream canvas, bold charcoal sans-serifs, pops of electric azure blue Palette: #06a4e3 #dfcd8a #17317e #62ad88 #c2a28d. Fonts: Labil Grotesk. Inspo: https://inspomcp.dev/sites/ecolevision-com
+- **Ecologi** (saas) — Soft, muted sage and forest, clean sans serif, ample whitespace breathes quiet confidence. Palette: #dd6062 #611c20 #7cacf4 #9b8f64 #cfc399. Fonts: PP Museum Medium, sans-serif. Inspo: https://inspomcp.dev/sites/ecologi-com
+- **Webdesigner aus Köln / Design / Webflow / Animationen / Barrierefreiheit** (portfolio) — Cool, precise geometry unfolds on a warm, subtly textured background. Palette: #ceb487 #fbdba3 #5e4926 #948162 #c8a4bf. Fonts: font-narrow-semibold, font-mono-medium, font-normal-medium. Inspo: https://inspomcp.dev/sites/eduardbodak-com
+- **Effectivealtruism** (non-profit) — Deep teal and warm ochre, clean sans-serif, spacious and intellectually grounded. Palette: #315e7b #13384d #fcf8f4 #ac9466 #b1b2b9. Fonts: Inter, Times, Arial. Inspo: https://inspomcp.dev/sites/effectivealtruism-org
+- **Elastic** (developer-tools) — Cool, geometric blues and greens; stark, clean sans-serifs; spacious, data-driven clarity. Palette: #0c63db #07bdb5 #87f3e1 #69aab1 #c5d0db. Fonts: MierB, Inter. Inspo: https://inspomcp.dev/sites/elastic-co
+- **Electronjs** (developer-tools) — Deep indigo expanse, crisp sans-serif lines, spacious and quietly powerful. Palette: #0ecbf0 #076a7d #9ceaf9 #64949d #bbbbbc. Fonts: system-ui. Inspo: https://inspomcp.dev/sites/electronjs-org
+- **Elevenlabs** (ai) — Soft, muted gradients float across a clean, structured canvas of gentle, modern type. Palette: #fc6b54 #821302 #fc7484 #b2935e #d8abc4. Fonts: Waldenburg, Inter. Inspo: https://inspomcp.dev/sites/elevenlabs-io
+- **Elysiajs** (developer-tools) — Pastel gradients and playful sans, soft digital space, feeling approachable and bright. Palette: #fc64b4 #820245 #fc84c4 #80878f #bcb4cc. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/elysiajs-com
+- **Emigre** (type-foundry) — Cool, precise geometry - dense, gray-toned grids with bold, stark sans-serif declarations. Palette: #f46425 #420404 #f18c52 #a3766a #e2d8c1. Fonts: Mr Eaves Mod Heavy, Mr Eaves Mod Regular. Inspo: https://inspomcp.dev/sites/emigre-com
+- **Emilkowal Ski** (portfolio) — Cool grey, geometric sans-serif clarity on expansive, airy white. Palette: #84847a #44443f #bfbfba #878684 #bebeb9. Fonts: Sans. Inspo: https://inspomcp.dev/sites/emilkowal-ski
+- **Enerblock / Next-Gen Buildings** (architecture) — Bold, burnt orange expanse, stark sans-serif geometry, cool, industrial stillness. Palette: #fc5c4c #e14f40 #7c2c2c #6a8cb4 #7494bc. Fonts: Neue Corp. Inspo: https://inspomcp.dev/sites/enerblock-net
+- **Dipsy Design Studio I web, branding and neuro** (agency) — Crisp, digital geometry - cool grayscale, assertive sans serif, expansive negative space. Palette: #fa5c9a #fc6ca4 #800334 #8b5e62 #b9b9b9. Fonts: Times, TeXGyreHerosCn. Inspo: https://inspomcp.dev/sites/eng-dipsy-team
+- **Epicgames** (gaming) — Icy glass forms hover in a vibrant amethyst and coral nebula, bold futuristic sans-serif. Palette: #1eb3e6 #6f1584 #ee9388 #8267a8 #c172a3. Fonts: Inter. Inspo: https://inspomcp.dev/sites/epicgames-com
+- **Epidemic Sound** (music) — Stark Swiss precision, bold black ink on a sterile bone canvas Palette: #046e95 #f8fcfc #0d547d #9c745c #9db2bc. Fonts: Sebenta, Inter. Inspo: https://inspomcp.dev/sites/epidemicsound-com
+- **Eslint** (developer-tools) — Deep charcoal geometry, crisp sans-serif clarity, cool digital precision. Palette: #f4781e #142434 #fceee4 #5c55b2 #a1a8c9. Fonts: Space Grotesk, Inter. Inspo: https://inspomcp.dev/sites/eslint-org
+- **Ethereum** (crypto) — Soft, electric twilight - geometric forms float on deep indigo, crisp sans-serif whispers. Palette: #6a5bc1 #2d2460 #809cf3 #7878b1 #b9aedc. Fonts: Inter. Inspo: https://inspomcp.dev/sites/ethereum-org
+- **Etienne Studio** (agency) — Cool, precise geometric grid - icy blues and muted ochre, clean sans-serif clarity. Palette: #0412d8 #10155a #44c0f4 #ad7d64 #9ebcc5. Fonts: sans-serif. Inspo: https://inspomcp.dev/sites/etienne-studio
+- **Eurostar** (travel) — Deep plum geometry and clean, assertive sans-serifs - a focused, modern travel experience. Palette: #efb021 #7c0454 #f48cd1 #ac7a6c #d4b2a2. Fonts: La Pontaise Semi Bold, ABC Social Bold, Times. Inspo: https://inspomcp.dev/sites/eurostar-com
+- **Everlane** (fashion) — Quiet, muted earth tones and clean, spacious typography evoke a timeless, understated elegance. Palette: #c09275 #6b4530 #dcb79c #a67b65 #cbc6b8. Fonts: Maison Neue Book, Arial. Inspo: https://inspomcp.dev/sites/everlane-com
+- **Everlaw** (saas) — Cool, vast, grid-structured space - crisp sans-serif geometry on a muted, deep-sea palette. Palette: #8cc06c #2d1c11 #b3fb8c #6fa362 #cecebd. Fonts: Brown. Inspo: https://inspomcp.dev/sites/everlaw-com
+- **EverSwap - Trade, Lend, Borrow.** (crypto) — Ethereal, gradient peaks cradle soft, flowing sans-serifs in a tranquil, sky-blue haze. Palette: #497fda #8abdf9 #345485 #8ca359 #c9d3bb. Fonts: Feature Display, Times. Inspo: https://inspomcp.dev/sites/everswap-com
+- **Excalidraw** (saas) — Soft, airy grayscale - clean geometric forms float on a quiet, boundless expanse. Palette: #6c64dc #2c1671 #6e6cdc #66589b #aca2ca. Fonts: Times, Assistant, Arial. Inspo: https://inspomcp.dev/sites/excalidraw-com
+- **Exo Ape - Global Digital Design Studio** (agency) — Deep twilight blue, clean geometric type, expansive open space, confident serenity. Palette: #2c74a4 #9cbcdc #146494 #6197ba #b1c9d9. Fonts: Lausanne-300, Lausanne-400, Times. Inspo: https://inspomcp.dev/sites/exoape-com
+- **Luxury Cruises / Explora Journeys** (travel) — Earthy ochre and muted taupe, with elegant sans-serif, fostering spacious, contemplative depth. Palette: #8f936b #c4c6b2 #4a4c38 #5f94a4 #c6c8b4. Fonts: Shapiro, Helvetica Neue. Inspo: https://inspomcp.dev/sites/explorajourneys-com
+- **Expressjs** (developer-tools) — Deep charcoal expanse, crisp geometric type, spacious digital stillness. Palette: #6c94cc #223c62 #fcecc4 #a09171 #d5ccb2. Fonts: Helvetica Neue. Inspo: https://inspomcp.dev/sites/expressjs-com
+- **Eyemagazine** (media) — Cool, precise geometry - muted teal and warm ochre - crisp sans-serif, open and airy. Palette: #f4ed1a #a10c37 #f7a34b #5682a4 #d39e9d. Fonts: Georgia. Inspo: https://inspomcp.dev/sites/eyemagazine-com
+- **Factmag** (media) — Deep charcoal grid, stark sans-serif, a cool, contemplative space for focused inquiry. Palette: #902d36 #6c1b26 #df99a0 #906b5d #beb6b0. Fonts: SyndicatGrotesk. Inspo: https://inspomcp.dev/sites/factmag-com
+- **Factory** (ai) — Obsidian code-cave: stark, geometric typography on deep charcoal, hinting at relentless precision. Palette: #ec864e #77320c #f2ad87 #c2a395 #baaea0. Fonts: Geist. Inspo: https://inspomcp.dev/sites/factory-ai
+- **Fal** (ai) — Electric sky-blue canvas, bold geometric forms, clean sans-serif type - playful, technical, and open. Palette: #b4fc04 #2b749c #9becfb #69a253 #ba94c9. Fonts: focal, publicSansRounded. Inspo: https://inspomcp.dev/sites/fal-ai
+- **Family** (crypto) — Joyful, soft pastel blooms dance across a bright, airy canvas with friendly, rounded type. Palette: #05b2fb #62c3fb #0c548c #9b8457 #cfc7bd. Fonts: Family, Inter. Inspo: https://inspomcp.dev/sites/family-co
+- **Farcaster Xyz** (crypto) — Deep violet expanse, crisp sans-serif geometry, cool digital stillness. Palette: #341ca6 #241473 #785de8 #695f8a #d1cdd9. Fonts: SeasonMix, Inter. Inspo: https://inspomcp.dev/sites/farcaster-xyz
+- **Farfetch** (fashion) — Cool, spacious gallery - muted earth tones, clean sans-serif, crisp visual hierarchy. Palette: #be936f #855d3f #e1b49d #ab7a59 #c7bca6. Fonts: Farfetch Basis. Inspo: https://inspomcp.dev/sites/farfetch-com
+- **Feathericons** (developer-tools) — Cool, clean, geometric; crisp sans-serif, vast white space, a digital blueprint. Palette: #0464fc #013383 #74acfc #7c8484 #9fadcd. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/feathericons-com
+- **Featurebase - Modern Support & Feedback Platform** (saas) — Deep indigo expanse, crisp geometric sans-serif, spacious and subtly weighty. Palette: #5942e8 #9d88f3 #1c144c #a07c60 #bcbbc9. Fonts: Inter. Inspo: https://inspomcp.dev/sites/featurebase-app
+- **Feedly** (saas) — Cool, spacious digital architecture - crisp sans-serif geometry on a muted, tranquil teal and gray field. Palette: #35b555 #041424 #f2f7fc #569e67 #b6beba. Fonts: Aeonik Pro VF, InterVariable. Inspo: https://inspomcp.dev/sites/feedly-com
+- **Fellowproducts** (consumer-tech) — Dusty rose ceramics and warm wood, set against a spacious, softly lit, neutral backdrop. Palette: #82563c #5a3c29 #d5b6a4 #996f51 #c4aca1. Fonts: Fellow Solar, ui-sans-serif, Arial. Inspo: https://inspomcp.dev/sites/fellowproducts-com
+- **Fermliving** (furniture) — Warm, muted earth tones and elegant sans-serif type create a serene, softly lit, minimalist space. Palette: #cd7f31 #543414 #e5bc93 #a4745c #daccb8. Fonts: canela, teka. Inspo: https://inspomcp.dev/sites/fermliving-com
+- **Ferrari** (automotive) — Deep crimson and charcoal, crisp sans-serif, vast, frozen expanse of confident power. Palette: #e16867 #832625 #f8d7cd #994f4f #c4b6b0. Fonts: FerrariSans, Body-Font. Inspo: https://inspomcp.dev/sites/ferrari-com
+- **Fiddle.Digital Design Agency - Index** (agency) — Deep charcoal expanse, crisp sans-serif lines, and a subtly textured, digital depth. Palette: #bb8e43 #dbc49d #644c24 #947c5c #ccc4cc. Fonts: KHTeka, KHTekaMono. Inspo: https://inspomcp.dev/sites/fiddle-digital
+- **Figma** (saas) — Clean, cool geometry - muted teal and slate, precise sans-serif, expansive digital stillness. Palette: #24cb73 #13703f #f6f85e #83917d #cac69e. Fonts: figmaSans, figmaMono. Inspo: https://inspomcp.dev/sites/figma-com
+- **Finach** (agency) — stark white geometry on deep charcoal, feeling cool, precise, and powerfully minimalist. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #bcbcbc. Fonts: Inter. Inspo: https://inspomcp.dev/sites/finach-com
+- **//--- Fine Thought ---//** (agency) — Deep charcoal expanse - crisp, geometric sans-serifs on vast, structured negative space. Palette: #7f7f7f #bcbcbc #424242 #6c7c8c #bbbbbb. Fonts: code-saver, sans-serif. Inspo: https://inspomcp.dev/sites/finethought-com-au
+- **Firsty** (travel) — Electric lime punch, heavy Swiss blocks floating on stark optic white Palette: #d9f837 #e0f478 #6c8004 #9da353 #bebdc1. Fonts: avantt, ppRightSlab, Inter Tight. Inspo: https://inspomcp.dev/sites/firsty-app
+- **Fisch & Tisch** (furniture) — Raw oat canvas, bold earthy serif type, spacious organic warmth Palette: #a00a0d #d4a074 #5e3c1c #a47c54 #d1bea6. Fonts: Faxi, PP Neue Montreal, Inter. Inspo: https://inspomcp.dev/sites/fischundtisch-de
+- **Fitbod Me** (health) — Deep charcoal expanse, crisp sans-serif precision, digital weight and calculated movement. Palette: #f3345c #471e2c #f4a3ac #9c6954 #ccaaa3. Fonts: Roobert, Akkurat. Inspo: https://inspomcp.dev/sites/fitbod-me
+- **Fjallraven** (fashion) — Soft, muted greys and blues, clean sans-serif, spacious and subtly technical. Palette: #206bdd #28160b #ddb79a #a78260 #d7ccb8. Fonts: Arctic Fox 08, Arial. Inspo: https://inspomcp.dev/sites/fjallraven-com
+- **AI Data Preparation and Migration Software / Flatfile** (saas) — Cool, structured geometry - crisp sans-serif clarity on a vast, light-grey canvas. Palette: #f96b08 #9c84fc #813703 #7c816c #acccac. Fonts: FlatfileDiatype, Sharp Grotesk, FlatfileDiatypeVariable. Inspo: https://inspomcp.dev/sites/flatfile-io
+- **Flexion Robotics** (ai) — Deep forest shadows, stark white sans-serif floating over cinematic alpine vistas Palette: #a47c14 #95c6d4 #040c08 #558a9c #afcccd. Fonts: Hauss-Medium This font is licensed for web use only., sans-serif. Inspo: https://inspomcp.dev/sites/flexion-ai
+- **Flickr** (media) — Soft grayscale photography, generous whitespace, clean sans-serifs breathe quiet focus. Palette: #f0f806 #6c1c54 #fc62b4 #7c7f7e #acbfd4. Fonts: . Inspo: https://inspomcp.dev/sites/flickr-com
+- **Flim / The search engine for creative people** (ai) — Crisp, cool geometry with stark black text on a vast, airy, pale grey canvas. Palette: #fc3404 #fca997 #1c744c #4ca078 #acd4c4. Fonts: Arial, PP Neue Montreal Mono. Inspo: https://inspomcp.dev/sites/flim-ai
+- **Flipboard** (media) — Clean, airy white space highlights crisp sans-serif text with a muted, sophisticated coral accent. Palette: #e3660f #762913 #fbadad #af7364 #cab79c. Fonts: FaktCondensed, Fakt. Inspo: https://inspomcp.dev/sites/flipboard-com
+- **Floema® - Espaços pensados para viver e durar uma vida.** (furniture) — Soft beige expanse, clean geometric sans, muted earthy tones evoke quiet, enduring craft. Palette: #b4744c #ecd598 #573824 #9b8d5e #aebcc8. Fonts: Zimula, sans-serif. Inspo: https://inspomcp.dev/sites/floema-com
+- **Flomoapp** (saas) — Soft, pastel gradients flow over clean, geometric typography, fostering a serene, tech-forward clarity. Palette: #2ccc74 #176d3e #f4dca4 #747c84 #cfbe9a. Fonts: Barlow-Regular. Inspo: https://inspomcp.dev/sites/flomoapp-com
+- **Flos** (furniture) — Deep charcoal expanse, crisp sans-serif geometry, cool, reflective, and subtly luxurious. Palette: #af7f4f #2c2014 #d5bca3 #90806c #bcbbba. Fonts: AvenirLTStd. Inspo: https://inspomcp.dev/sites/flos-com
+- **Flow** (developer-tools) — Deep charcoal expanse, crisp sans-serif clarity, cool digital efficiency. Palette: #deb334 #ab8c36 #f1838b #817f77 #b4b5bc. Fonts: Geist Variable. Inspo: https://inspomcp.dev/sites/flow-org
+- **Fly** (developer-tools) — Soft lavender expanse dotted with vibrant, whimsical illustrations, playful sans-serif energy. Palette: #5444e4 #36265f #f4d47b #5484a4 #caa6bb. Fonts: Mackinac, Fricolage Grotesque. Inspo: https://inspomcp.dev/sites/fly-io
+- **Fontshare** (type-foundry) — Soft, beige geometry - clean sans-serif whispers across expansive, airy stillness. Palette: #e5e519 #77770d #fcfce4 #848474 #c8c6aa. Fonts: Passenger-Sans. Inspo: https://inspomcp.dev/sites/fontshare-com
+- **Fontsinuse** (type-foundry) — Clean, cool geometry - crisp sans-serifs on expansive, light-toned canvases. Palette: #fad309 #0a63a7 #ed862e #ad8177 #d6c1a4. Fonts: RelayCond, BentonSansRE. Inspo: https://inspomcp.dev/sites/fontsinuse-com
+- **Fontwerk** (type-foundry) — Granite grey expanse: stark, geometric sans-serif, cool, echoing industrial precision. Palette: #f66904 #863a06 #fcb27c #848484 #bbbbbb. Fonts: neue-din-sitewide. Inspo: https://inspomcp.dev/sites/fontwerk-com
+- **Forest Admin: the Fintech Ops Orchestration Layer for AI Teams** (saas) — Cool, spacious digital blueprint - clean sans-serifs on a muted, verdant expanse. Palette: #9cbc64 #d4ec8c #545c2c #8fa65b #c0c0b9. Fonts: Recoleta Regular, sans-serif. Inspo: https://inspomcp.dev/sites/forestadmin-com
+- **Formafantasma** (agency) — Deep indigo geometry unfolds on stark white, precise sans-serif clarity, cool and considered. Palette: #0505f9 #030381 #8282fc #878787 #bcbcbc. Fonts: Times. Inspo: https://inspomcp.dev/sites/formafantasma-com
+- **Form API / Formcarry. - Best Form Backend** (developer-tools) — Cool, airy techno-blue expanse; crisp sans-serif, generous whitespace, subtly glowing gradients. Palette: #1464fc #8cb1fc #121140 #74749c #b7bbcf. Fonts: Faktum, Times. Inspo: https://inspomcp.dev/sites/formcarry-com
+- **Fosterandpartners** (architecture) — Quiet, verdant serenity: muted earth tones, clean sans serif, spacious, grounded atmosphere. Palette: #b24642 #343c04 #e8e7af #99a562 #c7bfb5. Fonts: open sans. Inspo: https://inspomcp.dev/sites/fosterandpartners-com
+- **AI Product Generation - Fourmula.ai** (ai) — Soft, muted grayscale floats on expansive, airy space, fostering quiet confidence. Palette: #4972b5 #f4e4dc #2c446c #708094 #ccc1af. Fonts: Sf Pro Display, Arial. Inspo: https://inspomcp.dev/sites/fourmula-ai
+- **Frame** (saas) — Deep, cool space with clean, geometric type - crisp, quiet, and infinitely scalable. Palette: #154c84 #295c8b #8cd4f4 #6488a9 #9fb4cc. Fonts: Chakra Petch, Space Mono. Inspo: https://inspomcp.dev/sites/frame-com
+- **Frame** (saas) — Deep, charcoal expanse - stark, geometric type floats on cool, digital stone. Palette: #6760fb #6e3a1b #9a96d1 #9e785e #d5d4de. Fonts: FrameGothic, Times, Arial. Inspo: https://inspomcp.dev/sites/frame-io
+- **Framer** (saas) — Cool, deep space of stark lines and luminous, geometric forms, quietly powerful. Palette: #fad22a #115a4b #9cf3f7 #a7794d #c9acbc. Fonts: GT Walsheim Medium, sans-serif, Inter. Inspo: https://inspomcp.dev/sites/framer-com
+- **Accueil - Francouvertes** (music) — Electric lime energy explodes with bold, playful sans-serifs on a vibrant, layered canvas. Palette: #fbfb24 #f264fa #6d301c #af5252 #9fbf95. Fonts: League Gothic, -apple-system. Inspo: https://inspomcp.dev/sites/francouvertes-com
+- **Frankchimero** (portfolio) — Deep charcoal expanse, crisp sans-serif, and subtly shifting gradients evoke quiet technical precision. Palette: #c4597c #094159 #b0d8ed #a66285 #b0b8d6. Fonts: lyon. Inspo: https://inspomcp.dev/sites/frankchimero-com
+- **Freitag Ch** (fashion) — Quiet, airy studio - muted pastels and clean sans-serifs on soft, spacious white. Palette: #46abca #3b141c #f4f4fc #9f8865 #c2bd9c. Fonts: AkkStdMn, AkkStdRg, ui-sans-serif. Inspo: https://inspomcp.dev/sites/freitag-ch
+- **Frequency Breathwork** (health) — Ethereal forest whispers: muted earth tones, gentle sans-serif, spacious serenity. Palette: #dc9622 #ecc88c #4c340c #86867c #d1ceca. Fonts: Aime. Inspo: https://inspomcp.dev/sites/frequencybreathwork-com
+- **Frerejones** (type-foundry) — Deep indigo and muted grey, clean geometric type, vast open negative space. Palette: #6b4bd8 #3c1c5c #8b73e1 #6e539f #bdbcc4. Fonts: Mallory Condensed, MalloryMP. Inspo: https://inspomcp.dev/sites/frerejones-com
+- **Frieze** (media) — Warm ochre and muted terracotta evoke a spacious, considered editorial stillness. Palette: #e44c44 #1e0e04 #eb7f74 #9c7358 #c9b5a7. Fonts: -apple-system, regFont. Inspo: https://inspomcp.dev/sites/frieze-com
+- **Frill - A Customer feedback, Roadmap and Announcements tool.** (saas) — Cool, spacious digital studio: stark white, assertive sans serif, focused clarity. Palette: #ec4c74 #8cbcf4 #770c27 #807c84 #bac4d3. Fonts: Inter Display, Inter, sans-serif. Inspo: https://inspomcp.dev/sites/frill-co
+- **fromanother** (agency) — Soft cream expanse, bold black text, subtly blurred motion evokes quiet contemplation. Palette: #0c8cf2 #fcf4e4 #042c4c #688293 #d4d2bc. Fonts: twkFont. Inspo: https://inspomcp.dev/sites/fromanother-love
+- **Frontierclimate** (non-profit) — Earthy ochre and slate, precise sans-serifs float in spacious, open fields. Palette: #d77b57 #843c34 #ecb593 #97745c #d9c9a8. Fonts: Rector, Dazzed. Inspo: https://inspomcp.dev/sites/frontierclimate-com
+- **Ft** (media) — Cool, crisp editorial - geometric sans, deep indigo, and subtle, warm ochre accents. Palette: #e78906 #080a79 #adedfb #92a64d #ccbeb4. Fonts: FinancierDisplayWeb, Times, metric 2 VF. Inspo: https://inspomcp.dev/sites/ft-com
+- **Fullstory** (saas) — Deep indigo expanse, crisp sans-serif clarity, a subtly digital, data-driven stillness. Palette: #06d49c #0b3c3c #f89cb3 #607fa3 #bcb3c0. Fonts: neulis-neue, neulis-sans. Inspo: https://inspomcp.dev/sites/fullstory-com
+- **Functionhealth** (health) — Warm ochre and muted terracotta, clean sans-serif geometry, spacious, airy depth. Palette: #b45c34 #5c3c0c #cc9a81 #886f5a #c4bdb4. Fonts: Financier Display, FT Base. Inspo: https://inspomcp.dev/sites/functionhealth-com
+- **FURO Web Studio - Websites That Speak in Your Brand's Voice** (agency) — Deep charcoal expanse, crisp sans-serif geometry, a quiet, focused digital stillness. Palette: #b42e04 #fc9b7d #7c2404 #847c84 #d4ccd4. Fonts: Instrument Serif, Arial. Inspo: https://inspomcp.dev/sites/furoweb-eu
+- **Gagosian** (culture) — Quiet, warm paper and stark black text, a contemplative, spacious editorial feel. Palette: #b07f4e #5b4228 #eaddd0 #a07866 #ccafa0. Fonts: GagosianHeadline, minion-pro, GTAmerica. Inspo: https://inspomcp.dev/sites/gagosian-com
+- **Måttbeställda Gardiner - Perfekt Passform & Stil / Gardinex** (furniture) — Soft, muted ivory expanse; clean, elegant sans-serif; spacious, airy, quietly sophisticated. Palette: #ae7e50 #fcfbf4 #573f28 #93826f #9caccc. Fonts: brown. Inspo: https://inspomcp.dev/sites/gardinex-com
+- **Gatesnotes** (media) — Bold fuchsia and deep indigo hues, clean sans-serifs, spacious layout - a quietly impactful, modern feel. Palette: #e628e3 #345484 #fa8187 #546ba1 #b4c2d7. Fonts: Times. Inspo: https://inspomcp.dev/sites/gatesnotes-com
+- **Geex / UI/UX Design, Branding & Development for Startups** (agency) — Subtle, sculpted light grey forms float on a boundless, softly glowing white expanse. Palette: #868278 #c0beb9 #45433e #7a7976 #c1bfba. Fonts: Instrument Serif. Inspo: https://inspomcp.dev/sites/geex-arts-com
+- **Frank Gehry and the Walt Disney Concert Hall / Sculpting Harmony** (culture) — Bold, brutalist black forms float against a warm, textured ochre expanse. Palette: #fca443 #f49c3c #6c4c1c #965002 #904f08. Fonts: sans-serif, Reckless, Roboto Mono. Inspo: https://inspomcp.dev/sites/gehry-getty-edu
+- **Gemini Google** (ai) — Cool grey expanse, crisp sans-serif, a spacious, subtly futuristic, electronic stillness. Palette: #0d55d4 #07327c #74a4e4 #828485 #b7b9bc. Fonts: Times, Arial. Inspo: https://inspomcp.dev/sites/gemini-google-com
+- **Genelec** (consumer-tech) — Crisp, cool grey geometry - precise sans-serifs float on vast, softly shadowed planes. Palette: #ab8e43 #3c270b #e4d4bb #898277 #b4afa0. Fonts: helvetica-neue-lt-pro, -apple-system. Inspo: https://inspomcp.dev/sites/genelec-com
+- **General Condition Design Studio / Branding, Web Design in Europe** (agency) — Bold, retro-futurist energy; electric reds and purples on a dark, playful grid. Palette: #fb1c0c #f46160 #64140d #9d6368 #bda19c. Fonts: Right Serif Wide Black, Right Serif Bold, -apple-system. Inspo: https://inspomcp.dev/sites/generalcondition-com
+- **The General Intelligence Company** (ai) — Golden hour metropolitan haze, frosted glass panels over soft serif typography Palette: #b4ac54 #e4bd9d #845c34 #998271 #ccab9a. Fonts: ppmondwest, af. Inspo: https://inspomcp.dev/sites/generalintelligencecompany-com
+- **Generative Fm** (music) — Bright, open space with clean sans serif, a gentle warmth, and a subtle technical precision. Palette: #fcd404 #7c6c0c #fde87b #977f01 #977f01. Fonts: Roboto. Inspo: https://inspomcp.dev/sites/generative-fm
+- **Getty: Resources for Visual Art and Cultural Heritage** (culture) — Warm ochre and soft cream, elegant serif whispers across a spacious, antique canvas. Palette: #b26046 #f0e7dd #5d2812 #836a55 #c7b691. Fonts: Graphik Web. Inspo: https://inspomcp.dev/sites/getty-edu
+- **Ghost** (creator) — Deep charcoal expanse, crisp sans-serif clarity, subtly animated data flow. Palette: #f5bd33 #72561a #fcdc94 #7c8c84 #c1c6c5. Fonts: InterDisplay, InterVariable. Inspo: https://inspomcp.dev/sites/ghost-org
+- **Gianluca Gradogna - Multidisciplinary Designer** (portfolio) — Deep charcoal expanse, crisp sans-serif geometry, spacious and serenely contemplative. Palette: #b14d6a #d6a2b1 #642c3c #828784 #b7b9b9. Fonts: Neue-Montreal. Inspo: https://inspomcp.dev/sites/gianlucagradogna-com
+- **GISI - Global Infrastructure Solutions Inc.** (architecture) — Earthy ochre and deep umber, clean sans-serif, vast open spaces, confident and grounded. Palette: #dfe816 #eef386 #313305 #797774 #cccbc9. Fonts: Reckless GISI, Neue Haas Unica. Inspo: https://inspomcp.dev/sites/gisi-com
+- **Gitbutler** (developer-tools) — Crisp, dark technical clarity; precise sans-serifs on a deep, cool, digital canvas. Palette: #e82721 #24b4ac #ef9f8b #6ea1a0 #a2c2c2. Fonts: But Head, Inter. Inspo: https://inspomcp.dev/sites/gitbutler-com
+- **Github Blog** (media) — Deep charcoal expanse, crisp sans-serif clarity, softly structured open space. Palette: #eb0616 #05991e #ebbe75 #a27551 #8f8cbc. Fonts: Mona Sans. Inspo: https://inspomcp.dev/sites/github-blog
+- **Github** (developer-tools) — Deep indigo expanse, clean sans-serif geometry, subtly glowing digital constellations. Palette: #584ab6 #040742 #ac8ced #64a484 #b2b3c5. Fonts: Mona Sans VF. Inspo: https://inspomcp.dev/sites/github-com
+- **Gitkraken** (developer-tools) — Deep charcoal expanse, crisp geometric sans-serifs, cool digital precision. Palette: #8811df #6d620c #af69db #67739b #b3afb6. Fonts: Inter. Inspo: https://inspomcp.dev/sites/gitkraken-com
+- **No Code App Builder: Create Custom, AI-Powered Apps / Glide** (saas) — Crisp, cool grayscale geometry, clean sans-serif logic, expansive quiet space. Palette: #78e8e9 #8cebec #449094 #44848c #b6c1c1. Fonts: bootonFont. Inspo: https://inspomcp.dev/sites/glideapps-com
+- **Glitch** (developer-tools) — Gentle pastel gradients bloom across open, airy space, playful sans-serifs dance lightly. Palette: #3a12f3 #09766f #a874f2 #bc6e64 #a7d3d4. Fonts: InterVariable. Inspo: https://inspomcp.dev/sites/glitch-com
+- **Glossier** (fashion) — Soft, muted blush tones and gentle sans-serif type float in airy, generous white space. Palette: #e13c37 #882020 #f4d9d9 #7d6357 #d5c8b0. Fonts: Apercu. Inspo: https://inspomcp.dev/sites/glossier-com
+- **Glyphs** (saas) — Clinical Swiss precision, heavy black serifs against sterile white, neon lime accents Palette: #9cfc04 #80d4a0 #7ccd05 #758272 #bdc4bc. Fonts: Symbol Helper. Inspo: https://inspomcp.dev/sites/glyphsapp-com
+- **Meme creator** (crypto) — Bold, playful cartoon chaos - vibrant pops against stark white, energetic hand-drawn feel. Palette: #ea9a3c #e9bb8a #8c2050 #589fa1 #a4c4b4. Fonts: Bowlby One, Inter Tight. Inspo: https://inspomcp.dev/sites/gm-meme-com
+- **Go** (developer-tools) — Cool, deep ocean blue, clean geometric type, expansive, uncluttered digital architecture. Palette: #fad904 #047c9c #7bd3fb #63a45b #d3cd9f. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/go-dev
+- **Clockout** (saas) — Warm butter cream canvas, bold chocolate typography, soft rounded peach corners Palette: #d46112 #a6fcec #cb8f13 #8c7e71 #b1bdce. Fonts: Freeman, sans-serif. Inspo: https://inspomcp.dev/sites/goclockout-app
+- **Gog** (gaming) — Electric violet pixel bursts frame bold, playful type on a vibrant, retro-futurist canvas. Palette: #7322bd #391266 #55ced4 #8f9063 #cac4ae. Fonts: Lato GOG Latin. Inspo: https://inspomcp.dev/sites/gog-com
+- **Organic Grocery Delivery - Meal solutions and grocery items from the Deli, Baker…** (food-beverage) — Warm ochre and soft cream, humanist sans shaping spacious, airy culinary storytelling. Palette: #df8c0c #f3d0a0 #a54324 #a59574 #dbd1bd. Fonts: Concrette M-TRIAL, Graphik. Inspo: https://inspomcp.dev/sites/goodeggs-com
+- **Goodside** (agency) — High-contrast editorial rigor, bold black serifs floating over stark gallery white Palette: #ed1140 #c5869c #2b1546 #6bb4ad #b7c3c4. Fonts: Epicene Text, Arial. Inspo: https://inspomcp.dev/sites/goodside-studio
+- **Google** (saas) — Cool, spacious, technical - slate grays and muted blues, crisp sans-serif geometry. Palette: #f04639 #7b1109 #9c9adf #8c7c54 #d1abcb. Fonts: Google Sans. Inspo: https://inspomcp.dev/sites/google-com
+- **Gosteli-Archiv** (culture) — Raw Swiss editorial, stark high-contrast serifs against terracotta and muted teal Palette: #cc643c #d48464 #076c74 #52a49c #b2b8c1. Fonts: Lausanne. Inspo: https://inspomcp.dev/sites/gosteli-archiv-ch
+- **GQ - Men's Fashion, Style, Grooming, Fitness, Entertainment, Lifestyle, News & P…** (media) — Cool, crisp geometries - muted ochre, slate, and stark white - a refined, architectural stillness. Palette: #c66b3f #e8af6c #1babac #a26f5a #c3a194. Fonts: Adobe Garamond Pro, GQ Sans, Inter. Inspo: https://inspomcp.dev/sites/gq-com
+- **Grafana** (developer-tools) — Deep indigo shadows and crisp, assertive sans-serifs create a cool, focused clarity. Palette: #1c54f4 #06257e #749cfc #837083 #aab4c5. Fonts: Poppins, Inter. Inspo: https://inspomcp.dev/sites/grafana-com
+- **Grailed** (fashion) — Earthy, diffused light on textured surfaces - understated serif whispers across expanses of soft, muted browns. Palette: #cb4572 #582820 #ce6484 #955e56 #cdc4b1. Fonts: Helvetica, sans-serif. Inspo: https://inspomcp.dev/sites/grailed-com
+- **Granola** (ai) — Cool, spacious digital canvas; stark sans-serif clarity on muted, earthy tones. Palette: #e29244 #5c6d04 #e5dc90 #929c52 #c7caa8. Fonts: quadrant, melange. Inspo: https://inspomcp.dev/sites/granola-ai
+- **Graphite** (developer-tools) — Deep charcoal expanse, crisp geometric sans-serifs, a quietly powerful digital architecture. Palette: #a48b5a #55482f #cfc3a9 #92846c #c4b494. Fonts: . Inspo: https://inspomcp.dev/sites/graphite-dev
+- **Buy Grass Fed Meat Online / Healthy, Pastured Meats Delivered - Grass Roots Farm…** (food-beverage) — Soft, earthy tones and generous spacing evoke a tranquil, spacious, and thoughtfully curated feeling. Palette: #878139 #d7d3a1 #4e5823 #8a8f61 #bcc4b7. Fonts: Lora, Source Sans Pro. Inspo: https://inspomcp.dev/sites/grassrootscoop-com
+- **GRAZA / High Quality Olive Oil** (food-beverage) — Warm ochre and soft gray, clean sans-serif, open spaciousness, a quiet, natural elegance. Palette: #843c28 #e0a899 #5c2c14 #937659 #cecb9a. Fonts: ITC Garamond Condensed, Apercu, GT Alpina Typewriter. Inspo: https://inspomcp.dev/sites/graza-co
+- **Grillitype** (type-foundry) — Cool, precise geometric grids; muted olive, pale peach, and stark white, a technical whisper. Palette: #98a125 #656b18 #f7cde1 #7c7c7c #c4d1a1. Fonts: GT-Corporate-Web. Inspo: https://inspomcp.dev/sites/grillitype-com
+- **Grit Home - Grit Pictures** (agency) — High-contrast, distressed black & white - bold, industrial type amidst chaotic, hand-drawn energy. Palette: #3fbf8f #9bddc4 #040c09 #7c8482 #bcbcc4. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/grit-pictures
+- **Grok** (ai) — Cool, digital expanse - crisp sans-serif geometry on a vast, slate-grey canvas. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #bcbcbc. Fonts: universalSans. Inspo: https://inspomcp.dev/sites/grok-com
+- **Groq** (ai) — Deep charcoal expanse, crisp sans-serif geometry, a technically precise, cool stillness. Palette: #f0440e #1c4858 #f4ac54 #667a90 #decabe. Fonts: Space Grotesk. Inspo: https://inspomcp.dev/sites/groq-com
+- **Guggenheim** (culture) — Soft, grounded neutrals with clean, geometric typography evoke quiet contemplation. Palette: #925a22 #4a2e1f #cea072 #8c846c #bcbcbc. Fonts: Guggenheim Sans. Inspo: https://inspomcp.dev/sites/guggenheim-org
+- **Gumloop** (ai) — Clinical Swiss precision, neon accents floating over a sterile matte canvas Palette: #a325fc #86cefc #1aaf50 #7c7c7d #bab0b8. Fonts: Gellix, ui-sans-serif, GeistSans. Inspo: https://inspomcp.dev/sites/gumloop-com
+- **Gumroad** (creator) — Soft pastel gradients and rounded forms, like a dreamscape of gentle, playful optimism. Palette: #24a193 #1c6b63 #fb93eb #a36396 #e4c6c8. Fonts: ABC Favorit. Inspo: https://inspomcp.dev/sites/gumroad-com
+- **Gusto** (saas) — Warm, playful, balloon-like forms float across a soft, airy expanse of gentle pastels. Palette: #b63854 #90121f #f47c6c #b59293 #daacb2. Fonts: clearface, GCentra. Inspo: https://inspomcp.dev/sites/gusto-com
+- **Gwern** (portfolio) — Deep charcoal geometry, crisp sans-serif clarity, vast luminous negative space. Palette: #7f7f7f #424242 #bcbcbc #7d7d7d #bcbcbc. Fonts: Source Serif 4, Source Sans 3. Inspo: https://inspomcp.dev/sites/gwern-net
+- **Gymshark** (fashion) — Dusty rose and warm cream, clean sans-serif, spacious, subtly sculpted and athletic. Palette: #c97f56 #841240 #e482a8 #a5675d #d8d0c3. Fonts: Montserrat, Roboto. Inspo: https://inspomcp.dev/sites/gymshark-com
+- **Handhold** (saas) — Soft, cool blue and warm gold gradients flow across ample, airy white space. Palette: #459afc #62aafc #023d82 #7c7c7b #c3ccd5. Fonts: bureauSerif, Inter. Inspo: https://inspomcp.dev/sites/handhold-io
+- **Hardware Operations - Product Visualization & Animation** (agency) — Cool, stark geometry - crisp sans, deep charcoal, and soft, diffused digital light. Palette: #d04d44 #f3d5bc #7d0e12 #8c5c5c #cdb49e. Fonts: GT Pressura Extended, Geist Mono. Inspo: https://inspomcp.dev/sites/hardwareoperations-com
+- **Harvard Edu** (education) — Deep burgundy and warm ochre - clean, generous spacing, a quiet authority. Palette: #a4293a #681521 #c68e6e #8a7571 #cd9aa0. Fonts: GT America Standard Regular, Canela Deck Web. Inspo: https://inspomcp.dev/sites/harvard-edu
+- **HAY.com - latest products, designer news and retailer info** (furniture) — Warm sand and soft shadows, clean san-serifs, a quiet, modern Mediterranean stillness. Palette: #9c564a #f4c474 #22473f #5c9ca1 #d1c6a9. Fonts: NeueHelvetica55Roman. Inspo: https://inspomcp.dev/sites/hay-com
+- **Hbo** (media) — Deep charcoal and warm ochre, crisp sans serif, vast and subtly textured like aged paper. Palette: #b9700c #8a4e04 #e7b77c #5693a9 #bdb2a5. Fonts: Street2. Inspo: https://inspomcp.dev/sites/hbo-com
+- **Headlessui** (developer-tools) — Deep indigo expanse, crisp sans-serif clarity, a grounded, digital stillness. Palette: #63a4d0 #044d80 #99c3e0 #687699 #bdbcc6. Fonts: Inter var, ui-monospace. Inspo: https://inspomcp.dev/sites/headlessui-com
+- **Headroom / The Small Business Operating System For AI** (saas) — Electric blue expanse, crisp sans-serif geometry, clean, airy digital architecture. Palette: #143cfb #849cfc #1c34ac #021c96 #032095. Fonts: twkLaussanneFont, interFont. Inspo: https://inspomcp.dev/sites/headroom-com
+- **Headspace** (health) — Soft, glass-like warmth; gentle rounded forms, playful sans-serif float on airy, light gradients. Palette: #fac005 #201453 #87caf6 #a18158 #ca9d92. Fonts: Headspace Apercu. Inspo: https://inspomcp.dev/sites/headspace-com
+- **Heatherwick** (architecture) — Earthy, technical calm: muted greens and grays, precise geometry, spacious and open feeling. Palette: #b0ba44 #585d22 #d6db9d #7c7b7c #92928f. Fonts: Relative-Book-Web, Plantin. Inspo: https://inspomcp.dev/sites/heatherwick-com
+- **Hellomonday** (agency) — Quiet, grayscale geometry: crisp sans-serif lines on vast, subtly textured paper. Palette: #7f7f7f #424242 #bcbcbc #888888 #bcbcbc. Fonts: ClarendonBTWXX-Light, nb_internationalproregular. Inspo: https://inspomcp.dev/sites/hellomonday-com
+- **Heptabase** (saas) — Cool grey code, crisp sans-serif, expansive digital stillness. Palette: #cea78b #5d3d27 #f5f1dc #72918a #cac1ab. Fonts: Inter, Instrument Sans, Times. Inspo: https://inspomcp.dev/sites/heptabase-com
+- **Hermanmiller** (furniture) — Clean, airy openness - pale gray canvas, crisp sans-serif clarity, and gentle, diffused light. Palette: #dd3628 #294f6f #78cf97 #a9854b #d1b8af. Fonts: Meta. Inspo: https://inspomcp.dev/sites/hermanmiller-com
+- **Heroicons** (developer-tools) — Cool, crisp geometry - monochrome grid with clean, assertive sans serif. Palette: #64bcfc #024c82 #9c7cf4 #747c8c #aab4c4. Fonts: Inter var. Inspo: https://inspomcp.dev/sites/heroicons-com
+- **Herzogdemeuron** (architecture) — Cool, technical, swiss-inspired, with crisp sans-serifs and muted, geometric earth tones. Palette: #f6f604 #a1a104 #fcfc7c #a17a5e #c2b58c. Fonts: Gravity, Geometric. Inspo: https://inspomcp.dev/sites/herzogdemeuron-com
+- **AI Analytics Platform for Your Whole Team / Hex** (saas) — Deep indigo expanse, crisp sans-serif clarity, and stark geometric structure. Palette: #d49e46 #ecc484 #080720 #5c9c4c #bcb4d4. Fonts: PP Formula SemiExtended, IBM Plex Sans, Cinetype. Inspo: https://inspomcp.dev/sites/hex-tech
+- **Hey** (saas) — Soft lavender gradients and playful sans-serif type float in a spacious, airy digital room. Palette: #6a30ea #32377d #fce8a0 #aa66a2 #baa9c4. Fonts: Really Sans Large, Moniker. Inspo: https://inspomcp.dev/sites/hey-com
+- **HeyClicky** (ai) — Soft desktop collage, playful sans serif floating over a milky white void Palette: #ec2d36 #91c0eb #85391b #9c9362 #b9c5a2. Fonts: Inter. Inspo: https://inspomcp.dev/sites/heyclicky-com
+- **Artem Astakhov** (portfolio) — Deep obsidian void, neon glass tiles floating over bold white sans-serif Palette: #cccc1f #64e7b2 #10248a #9c8764 #b2c9b7. Fonts: Instrument Sans Variable, sans-serif. Inspo: https://inspomcp.dev/sites/hiartem-com
+- **Highlight Xyz** (crypto) — Cool, precise geometry; stark white space, assertive sans-serifs, subdued teal accents. Palette: #dda740 #7d5920 #abecef #5da476 #94ccce. Fonts: Space Grotesk, JetBrains Mono. Inspo: https://inspomcp.dev/sites/highlight-xyz
+- **Highsnobiety** (media) — Cool, stark editorial; crisp sans-serif geometry on a muted, sophisticated grayscale. Palette: #b8403a #5d3b1f #df9d9a #96715c #c5bdb4. Fonts: HS Sans. Inspo: https://inspomcp.dev/sites/highsnobiety-com
+- **Hodinkee** (media) — Understated, warm paper textures; clean, confident sans serif; a palette of muted earth tones. Palette: #89abd8 #735234 #edcba4 #918173 #9ca4cc. Fonts: Portrait Inline, Proxima Nova. Inspo: https://inspomcp.dev/sites/hodinkee-com
+- **Hono** (developer-tools) — Cool, deep indigo expanse; crisp, geometric sans-serif; spacious, functional minimalism. Palette: #e26410 #344484 #f7c593 #61a850 #b4bcbd. Fonts: . Inspo: https://inspomcp.dev/sites/hono-dev
+- **Hopper** (travel) — Cool, expansive digital space - precise sans-serifs on a muted, gradient blue canvas. Palette: #4c9cd4 #223152 #b9d4ee #6793a7 #b0bacd. Fonts: Proxima Nova. Inspo: https://inspomcp.dev/sites/hopper-com
+- **Houseindustries** (type-foundry) — Bold red and black grid, crisp sans-serif, spacious, precise, industrial cool. Palette: #d21317 #7f040a #e49486 #846b51 #cc989c. Fonts: Neutraface Website. Inspo: https://inspomcp.dev/sites/houseindustries-com
+- **House of Honey / Interior Design Studio** (architecture) — Warm, muted earth tones cradle spacious layouts and gently confident, humanist type. Palette: #fccc64 #fcdcac #73231e #8f6354 #a8cac8. Fonts: noeText, neueHaasGrotesk. Inspo: https://inspomcp.dev/sites/houseofhoney-com
+- **Huckmag** (media) — Sun-drenched, vintage serif - warm ochre and burnt umber, spacious and subtly nostalgic. Palette: #e0f804 #703305 #cca366 #ad7f51 #bab0a5. Fonts: Archivo Narrow Variable, Archivo Variable. Inspo: https://inspomcp.dev/sites/huckmag-com
+- **Huge / A design and technology company** (agency) — Deep, cool charcoal - crisp geometric type floating in vast, hushed, digital space. Palette: #ec198e #ec83b4 #97205e #8d8269 #b9c0c2. Fonts: Monument Grotesk. Inspo: https://inspomcp.dev/sites/hugeinc-com
+- **Huggingface** (ai) — Deep charcoal expanse, crisp sans-serif geometry, glowing accent highlights. Palette: #fcd41f #1c3b68 #f3d484 #5472b0 #b8b8bc. Fonts: Source Sans Pro. Inspo: https://inspomcp.dev/sites/huggingface-co
+- **Everything App for your teams** (saas) — Deep indigo expanse, crisp sans-serif geometry, and a subtly glowing, digital depth. Palette: #448cd0 #9dafe7 #0c1c5e #b07961 #b9b2cd. Fonts: Inter. Inspo: https://inspomcp.dev/sites/huly-io
+- **Humaan / Websites & Apps / Award-Winning Digital Agency** (agency) — Quiet, verdant expanse: clean, geometric forms on softly textured, pale earth. Palette: #64ad51 #fcfcf4 #2c4c24 #54904c #c4cabb. Fonts: neueMontreal. Inspo: https://inspomcp.dev/sites/humaan-com
+- **HUMAHOME** (architecture) — Terracotta editorial luxury, high-contrast serifs floating over muted sage and clay Palette: #a55f4d #d4aea4 #5a342a #aa8858 #d5d3ae. Fonts: Season Mix, Season Sans. Inspo: https://inspomcp.dev/sites/humahome-com
+- **HX / První klinika medicíny 3.0 v Česku** (health) — Deep charcoal expanse, clean sans-serif, and subtle gradient warmth evoke quiet confidence. Palette: #b25d4c #d7aba2 #542c24 #967667 #d4c4bc. Fonts: IBM Plex Sans, IBM Plex Mono. Inspo: https://inspomcp.dev/sites/hx-clinic
+- **Hypebeast** (media) — Deep charcoal expanses, crisp sans-serifs, and a quiet, considered sense of spaciousness. Palette: #d5566d #6c0411 #a8cddc #9a6c5a #a0cca9. Fonts: Helvetica Neue. Inspo: https://inspomcp.dev/sites/hypebeast-com
+- **Hypebeast Kr** (media) — Cool, muted teal and cream, clean sans-serif, spacious layouts evoke understated, confident authority. Palette: #b06a3e #1f8565 #edd6af #767f7e #b1c1cf. Fonts: Helvetica Neue. Inspo: https://inspomcp.dev/sites/hypebeast-kr
+- **Hyper Effekt - Shopify Plus partner for world's leading brands** (agency) — Soft, warm ochre and cream, clean geometric type, spacious and airy like a curated gallery. Palette: #be8222 #e6c69f #5d3c20 #8f7d58 #d6bfab. Fonts: Inter, Inter Display, sans-serif. Inspo: https://inspomcp.dev/sites/hypereffekt-com
+- **Creative Director - Ian Aldous** (portfolio) — Stark, cool graphite expanse - bold, geometric sans-serifs floating in infinite depth. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #c0c0c0. Fonts: sans-serif. Inspo: https://inspomcp.dev/sites/ianaldous-com
+- **Icaboston** (culture) — Quiet, spacious gallery - muted ochre, deep indigo, and soft terracotta hues. Palette: #eac059 #225ba9 #e8716e #817472 #dacec1. Fonts: fakt, Arial. Inspo: https://inspomcp.dev/sites/icaboston-org
+- **Websites, Marketing and Design / Idyllic New Plymouth** (agency) — Bold, vintage-inspired chaos - warm terracotta and dusty rose collide with playful, slightly distressed type. Palette: #dc4c2c #f49c74 #5c152c #ae549c #c5caca. Fonts: Denton Condensed Light, CCS Belvare, Aktiv Grotesk Regular. Inspo: https://inspomcp.dev/sites/idyllic-co-nz
+- **Immersive Garden** (agency) — Subtle clay textures and quiet, geometric type evoke serene, technical depth. Palette: #7f7f7f #bcbcbc #424242 #787878 #bcbcbc. Fonts: PSTimes, sans-serif. Inspo: https://inspomcp.dev/sites/immersive-g-com
+- **Increase - Enterprise-grade Banking APIs** (fintech) — Cool, geometric gradients over stark, clean code - a digital, precise, and modern feel. Palette: #04b2f2 #34bcfc #1d445a #646c7a #d4e0c4. Fonts: TT Interphases Pro. Inspo: https://inspomcp.dev/sites/increase-com
+- **Ink & Switch** (developer-tools) — Crisp, stark white lines on deep charcoal, a technical, brutalist geometry breathes. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #d3d3d3. Fonts: Merriweather, Merriweather Sans. Inspo: https://inspomcp.dev/sites/inkandswitch-com
+- **Inkfish** (agency) — Deep charcoal spaciousness - bold, industrial sans-serif, cool, precise, and stark. Palette: #4d78b1 #a2b9d6 #2c4464 #816765 #b2abbc. Fonts: Martian Mono. Inspo: https://inspomcp.dev/sites/inkfishnyc-com
+- **Institute of Health** (health) — Cool, clinical greys and soft sans-serifs create a spacious, focused, and quietly authoritative feel. Palette: #785032 #d8b8a1 #5a2c24 #7e7d81 #c1bdbe. Fonts: Lay Grotesk. Inspo: https://inspomcp.dev/sites/instituteofhealth-com
+- **Instrument** (agency) — Electric lime grounds stark black, assertive geometric type, a cool, digital expanse. Palette: #e8bc34 #1c1c70 #e4eb5c #5c96a9 #cac9a8. Fonts: Instrument-Sans. Inspo: https://inspomcp.dev/sites/instrument-com
+- **Hnine Interaction** (agency) — Cool, geometric gradients on a light field, crisp sans-serifs fostering spacious clarity. Palette: #f6c604 #fbdc71 #244c7c #54789a #9ebcd2. Fonts: Pretendard Variable. Inspo: https://inspomcp.dev/sites/interaction-hnine-com
+- **Isa de Burgh - CPG Brand Architect & Creative Director** (portfolio) — Quiet, grayscale expanse - clean, geometric sans-serifs float in serene, spacious fields. Palette: #7f7f7f #bcbcbc #424242 #747474 #bcbcbc. Fonts: FoundersGroteskCondensedMedium. Inspo: https://inspomcp.dev/sites/isadeburgh-com
+- **Italic / Home** (ecommerce) — Warm sand hues meet crisp, clean sans-serif, fostering serene, open space. Palette: #ce9272 #d1ae81 #5e3925 #688b94 #d4c5a6. Fonts: Martina Plantijn, ui-sans-serif. Inspo: https://inspomcp.dev/sites/italic-com
+- **Itch** (gaming) — Deep charcoal clarity - geometric sans-serifs on a stark, binary canvas. Palette: #df381e #3b2c18 #eeb334 #947d7a #d2c69d. Fonts: Lato. Inspo: https://inspomcp.dev/sites/itch-io
+- **Jens Bosman** (portfolio) — Raw, muted earth tones and stark, assertive sans-serif type create a quietly confident, urban stillness. Palette: #b6612a #e4ac7c #6b2b0d #a96e57 #cfc4a8. Fonts: sans-serif, HelveticaNow Regular. Inspo: https://inspomcp.dev/sites/jensbosman-nl
+- **Jhey** (portfolio) — Soft, muted grays and blush, precise sans-serif, open grid breathes quiet clarity. Palette: #f5090f #7f0407 #fcaeb0 #6c6c6c #c0bcbc. Fonts: Doto, Inter. Inspo: https://inspomcp.dev/sites/jhey-dev
+- **Dawn: AI for Mental Health / 24/7 support for your mind** (health) — Golden hour serenity: soft gradients, airy sans-serif, open spatial breathing. Palette: #fbb534 #fbd37c #633316 #5e8899 #ccb4a4. Fonts: sourceSerifPro, Figtree. Inspo: https://inspomcp.dev/sites/joindawn-com
+- **Jordan Delcros - Creative Developer - Freelance** (portfolio) — Cool, glassy depths; muted grays and soft whites float in a technical, serene space. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #bcbcbc. Fonts: system-ui, Roboto Mono. Inspo: https://inspomcp.dev/sites/jordan-delcros-com
+- **Juan Mora / Design Director - Web and Brand Design Specialist** (portfolio) — Warm, muted ochre tones and soft sans-serif type create a hazy, intimate, and thoughtfully spacious feel. Palette: #f7c63a #efbfa3 #17aa7e #ad7b65 #a4bcd0. Fonts: Goga, Arial. Inspo: https://inspomcp.dev/sites/juanmora-co
+- **Julian** (portfolio) — Quiet, spacious geometry - muted lavender, charcoal, and soft cream coalesce. Palette: #c361d0 #5d1e66 #d0a4e7 #6682a4 #ccaed4. Fonts: Avenir. Inspo: https://inspomcp.dev/sites/julian-com
+- **Kaggle** (ai) — Cool, muted gradients on a stark, spacious canvas - precise sans-serifs, a calculated, data-driven serenity. Palette: #e8d143 #76670e #56cefc #7f8487 #c7c8c9. Fonts: zeitung, Inter, Google Symbols. Inspo: https://inspomcp.dev/sites/kaggle-com
+- **Kagi** (saas) — Cool, clinical azure space - clean sans-serif geometry on crisp, boundless white. Palette: #f6ad1a #7f5605 #fccc66 #7c7c7d #b5b3c1. Fonts: Lufga, system-ui. Inspo: https://inspomcp.dev/sites/kagi-com
+- **Karenwalker** (fashion) — Earthy, vintage serif whispers across expansive, softly lit, muted ochre and charcoal spaces. Palette: #7d5838 #74240c #d5baa3 #957451 #ccc4c0. Fonts: azo-sans-web, Arial. Inspo: https://inspomcp.dev/sites/karenwalker-com
+- **KARO / NYC Artist & Designer** (portfolio) — Brutal monochrome geometry, stark sans-serifs, vast negative space evokes a cool, industrial stillness. Palette: #bc744c #e7bcb0 #3c548a #944c4c #d2aca2. Fonts: Helvetica. Inspo: https://inspomcp.dev/sites/karocrafts-com
+- **Kefdirect** (consumer-tech) — Deep burgundy shadows embrace clean, geometric forms with understated, sophisticated sans-serif type. Palette: #b38146 #5a2f13 #f8d58b #917974 #cdbab0. Fonts: . Inspo: https://inspomcp.dev/sites/kefdirect-com
+- **Kelseydake** (portfolio) — Retro neon explosion: bold, hand-drawn lettering on a vibrant, textured backdrop. Palette: #fcdc04 #690e13 #fbdba3 #7653a7 #dcb4bc. Fonts: hobeaux. Inspo: https://inspomcp.dev/sites/kelseydake-com
+- **Kentcdodds** (portfolio) — Warm, playful illustration floats on a spacious, softly-toned, clean canvas. Palette: #c59416 #855b1a #fbda56 #5889aa #c19086. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/kentcdodds-com
+- **Kidzfrmnowhere** (agency) — Electric lime sharpness cuts through layered concrete and deep, shadowy depths. Palette: #0cca0c #3cf03c #058507 #9e7869 #abc1cd. Fonts: neue-haas-grotesk. Inspo: https://inspomcp.dev/sites/kidzfrmnowhere-com
+- **Kkaa Co Jp** (architecture) — Earthy ochre and charcoal, clean sans-serif, spacious, contemplative, quietly authoritative. Palette: #aea450 #555027 #e4bc8c #aa7b5f #ccc0b2. Fonts: -apple-system. Inspo: https://inspomcp.dev/sites/kkaa-co-jp
+- **Knoll** (furniture) — Warm, muted earth tones, clean sans-serifs, and generous, airy negative space create a refined, contemplative feel. Palette: #f4572f #5c2c18 #f8a793 #9f8578 #d7beb2. Fonts: HelveticaNeueW01-75Bold, Times. Inspo: https://inspomcp.dev/sites/knoll-com
+- **Knowablemagazine** (media) — Deep indigo expanse, clean sans-serif clarity, subtle textured paper feel. Palette: #cc4c34 #1c0ca0 #e1917b #59779e #bcaf7a. Fonts: capitolium-2, proxima-nova, sans-serif. Inspo: https://inspomcp.dev/sites/knowablemagazine-org
+- **Kononenko Architectural Bureau** (architecture) — Brutalist concrete haze, sharp white sans-serif floating over muted industrial grey Palette: #80807e #bdbdbc #424241 #9e8b66 #bcbcbb. Fonts: n. Inspo: https://inspomcp.dev/sites/kononenkogroup-com
+- **Krea: AI Creative Suite for Images, Video & 3D** (ai) — Deep charcoal expanse, crisp sans-serif geometry, subtly luminous accents hinting at emergent intelligence. Palette: #ce9e33 #e3a290 #302c0c #9c8368 #d4ccc4. Fonts: Suisse Intl. Inspo: https://inspomcp.dev/sites/krea-ai
+- **Kvadrat Dk** (furniture) — Deep charcoal canvas breathes with luminous, verdant strokes, a quiet, ethereal bloom. Palette: #5d9619 #447414 #d4f4ac #669959 #9bc68f. Fonts: kvadrat_neuzeit_s. Inspo: https://inspomcp.dev/sites/kvadrat-dk
+- **KVS Studio - Product Design & Creative Development** (agency) — Monochrome, stark digital expanse - geometric forms carved from cool, echoing space. Palette: #eab412 #f5d983 #7b5e09 #6c746e #c6989a. Fonts: SF Mono, ui-sans-serif. Inspo: https://inspomcp.dev/sites/kvs-services
+- **Lacma** (culture) — Quiet, architectural clarity: muted greens and grays, precise sans-serifs, expansive horizontal fields. Palette: #ec5464 #1a5757 #c6d4ec #8e8d50 #a0bacd. Fonts: LACMA-Bold, BauOT. Inspo: https://inspomcp.dev/sites/lacma-org
+- **Home / Gucci La Famiglia** (fashion) — Deep amber glow on aged stone, elegant serif whispers in a hushed, expansive space. Palette: #a6600a #f3ebdd #4c1c06 #a49450 #d1c5b4. Fonts: ui-sans-serif, Gucci Serif, Gucci Sans Pro. Inspo: https://inspomcp.dev/sites/lafamigliamysteryunfolds-gucci-com
+- **Lamborghini** (automotive) — Deep charcoal expanse, crisp geometric sans-serif, cool, spacious, and powerfully understated. Palette: #7e2e36 #521e2a #db9da4 #73797d #b3bdc3. Fonts: LamboType. Inspo: https://inspomcp.dev/sites/lamborghini-com
+- **La rue Michel & HTC - Les bonnes agences de pub** (agency) — Cool, structured black-and-white geometry resting on soft, airy white expanses. Palette: #d4b44e #dc9c74 #156499 #ac5c9c #c3bdb1. Fonts: aktiv-grotesk, sans-serif. Inspo: https://inspomcp.dev/sites/laruemichel-re
+- **Last Fm** (music) — Cool, stark geometry; deep charcoal shadows embrace clean, assertive sans-serif clarity. Palette: #d93030 #701414 #eb9393 #877474 #bcbcbc. Fonts: Barlow, a. Inspo: https://inspomcp.dev/sites/last-fm
+- **Later: Influencer Marketing and Social Media Management** (saas) — Soft, muted earth tones, clean sans serif, spacious layout - a serene, focused creative haven. Palette: #fa410a #e8a592 #254c64 #5986a7 #d4b4a4. Fonts: Super X sans Display, Inter Tight. Inspo: https://inspomcp.dev/sites/later-com
+- **Laugh Mind Co.,Ltd.｜株式会社Laugh Mind (ラフマインド)** (agency) — Electric violet and teal whimsy floats on a boundless, playful, dark canvas. Palette: #7f4fcc #e4aadb #6d1678 #5d6a9e #d9dfc3. Fonts: ambroise-francois-std. Inspo: https://inspomcp.dev/sites/laugh-mind-co-jp
+- **Lax Chee - Digital Creative Director + Developer** (portfolio) — Deep indigo expanse - crisp sans-serif geometry on a cool, limitless digital canvas. Palette: #225c9a #6c94bc #103c6d #4e8491 #94acc4. Fonts: Brockmann. Inspo: https://inspomcp.dev/sites/laxspace-co
+- **Lego** (ecommerce) — Bright, playful yellow and deep ocean blue, crisp sans-serifs, boundless, inviting space. Palette: #fad104 #045cd4 #76a6e6 #757161 #d8dad3. Fonts: Cera Pro. Inspo: https://inspomcp.dev/sites/lego-com
+- **Lemonsqueezy** (fintech) — Electric violet geometry - clean sans-serif structure on vast, airy digital space. Palette: #5424e4 #3d1c9f #fad87d #ac748c #bdb9b2. Fonts: Circularpro book, Inter. Inspo: https://inspomcp.dev/sites/lemonsqueezy-com
+- **Leonardo** (ai) — Electric violet glyphs pulse across deep, shadowy space, a bold, digital echo. Palette: #6c64eb #272457 #9484f1 #8c8cb4 #bab9bb. Fonts: ufficioDisplay, leoSans, canvaSans. Inspo: https://inspomcp.dev/sites/leonardo-ai
+- **Lesse Studio - Design & Technology** (agency) — Deep charcoal expanse, crisp geometric sans-serif, cool, precise digital architecture. Palette: #817f7d #bdbcbb #434241 #84847c #bab9b8. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/lessestudio-com
+- **Lesswrong** (media) — Deep charcoal geometry, crisp sans-serif, spacious and subtly unsettling. Palette: #d68021 #882219 #f1ca94 #ac8854 #cbbe9b. Fonts: ETBookRoman, Times, Arial. Inspo: https://inspomcp.dev/sites/lesswrong-com
+- **Lettersfromsweden Se** (type-foundry) — Dusty rose and deep plum, elegant serif whispers on expansive, airy space. Palette: #fc0494 #83014c #d47cfc #846c89 #bcb4b4. Fonts: Lab Grotesque Light, Lab Grotesque Mono Regular. Inspo: https://inspomcp.dev/sites/lettersfromsweden-se
+- **L'Étude - Modular Creative Studio** (agency) — Cool, stark geometry; crisp sans serif, muted crimson and deep indigo. Palette: #ec3c2c #f48e85 #062694 #488490 #a3a6a7. Fonts: Indivisible. Inspo: https://inspomcp.dev/sites/letude-group
+- **Lexus** (automotive) — Earthy, brushed textures and generous whitespace evoke serene, sophisticated modernism. Palette: #c97a2f #78461a #e5bb93 #97826c #cab297. Fonts: nobel, nobel-book, tcomSans. Inspo: https://inspomcp.dev/sites/lexus-com
+- **Lift Type** (type-foundry) — Raw charcoal sketches, chunky playful glyphs, bold primary pops on stark white Palette: #fc443c #f9c084 #3404b4 #9f679c #b39595. Fonts: Dwight. Inspo: https://inspomcp.dev/sites/lift-type-fr
+- **Linear** (saas) — Deep charcoal expanse, crisp sans-serif precision, expansive negative space hums. Palette: #b69a24 #947c0c #e9d890 #80848c #c4cacc. Fonts: Inter Variable. Inspo: https://inspomcp.dev/sites/linear-app
+- **Lineto** (type-foundry) — Cool, stark black hierarchy; precise, geometric forms on expansive, echoing white. Palette: #7f7f7f #424242 #bcbcbc #7b7c7c #bfbfbf. Fonts: Unica78LL. Inspo: https://inspomcp.dev/sites/lineto-com
+- **Linkedbyair** (agency) — Deep teal gradients and crisp sans-serif, fostering expansive, focused digital clarity. Palette: #288054 #1f6542 #99dfbc #589c79 #acccbc. Fonts: gerstner. Inspo: https://inspomcp.dev/sites/linkedbyair-net
+- **Linktree** (creator) — Electric lime energy, bold rounded sans-serifs, high-contrast pops of deep navy Palette: #d4ec24 #e4ec74 #112870 #ae646e #c6b2b2. Fonts: Linksans. Inspo: https://inspomcp.dev/sites/linktr-ee
+- **The studio of Sergey Lisovskiy (Siarhiej Lisoŭski)** (portfolio) — Monochrome, brutalist grid; cold, precise sans-serif, vast negative space. Palette: #80807e #bdbdbc #424241 #7e7c7c #c0c0bf. Fonts: Apfel Grotezk. Inspo: https://inspomcp.dev/sites/lisovskiy-work
+- **Lissongallery** (culture) — Quiet, snow-dusted gallery - crisp sans-serif, muted earth tones evoke contemplative stillness. Palette: #d3803e #571f1d #a0b8d5 #ac9c64 #a4c4d4. Fonts: GillSansWGL, TimesNewRoman, sans-serif. Inspo: https://inspomcp.dev/sites/lissongallery-com
+- **Programmable Card Issuing and Money Movement / Lithic** (fintech) — Deep charcoal expanse, crisp geometric sans-serifs, with a subtle, pulsing golden energy. Palette: #fb6a0c #cda07d #672f08 #7c7c7c #c6b19e. Fonts: ABC Monument Grotesk. Inspo: https://inspomcp.dev/sites/lithic-com
+- **Liveblocks** (developer-tools) — Deep charcoal expanse, stark sans-serif clarity, sharp geometric precision. Palette: #dc346c #780d23 #f2b7c8 #946464 #cfb2c3. Fonts: suisse. Inspo: https://inspomcp.dev/sites/liveblocks-io
+- **Llamaindex** (ai) — Cool, geometric grid - icy blues and muted oranges, crisp sans-serif precision. Palette: #fc8409 #8a4935 #85abfb #394668 #949cc4. Fonts: OverusedGrotesk. Inspo: https://inspomcp.dev/sites/llamaindex-ai
+- **LocalCan** (developer-tools) — Deep forest technical grid, crisp white sans-serif against matte midnight green Palette: #b67548 #d9b7a0 #654128 #a37d5b #c4b990. Fonts: cascadiaMono, inter. Inspo: https://inspomcp.dev/sites/localcan-com
+- **Locomotive Ca** (agency) — Deep crimson shadows embrace crisp, stark typography in a spacious, serious void. Palette: #f71707 #7d0c04 #fa867e #7c8484 #b0d1d4. Fonts: LocomotiveNew, HelveticaNowDisplay. Inspo: https://inspomcp.dev/sites/locomotive-ca
+- **Loewe** (fashion) — Warm ochre leather rests on weathered turquoise, clean sans-serif floats in expansive space. Palette: #eee81d #174d57 #d8985c #4ba497 #c7a282. Fonts: Avus, Loewe. Inspo: https://inspomcp.dev/sites/loewe-com
+- **Home / Logic(s) Magazine** (media) — Deep ochre and muted teal, precise sans-serif clarity, vast and subtly layered space. Palette: #fbc304 #f4c42c #a5841c #a16e48 #d4bdb4. Fonts: Apercu Web. Inspo: https://inspomcp.dev/sites/logicmag-io
+- **Lookback** (saas) — Soft, warm pastels drift across a spacious canvas, anchored by friendly, rounded type. Palette: #1c83eb #1a549c #fbdb6d #589c86 #a5d0cd. Fonts: Newzald, Inter. Inspo: https://inspomcp.dev/sites/lookback-com
+- **Loops So** (saas) — Crisp, cool white space breathes around precise, strong sans-serif type, a feeling of quiet confidence. Palette: #e75d17 #78300c #f3ac88 #807e7e #bdbbba. Fonts: sans-serif, Newsreader. Inspo: https://inspomcp.dev/sites/loops-so
+- **Lottiefiles** (developer-tools) — Soft, pastel geometry floats on a clean, airy expanse, fostering joyful exploration. Palette: #f6be1d #0f978f #fcdc6c #8b51ac #bcc9cb. Fonts: DM Sans LF, Inter LF. Inspo: https://inspomcp.dev/sites/lottiefiles-com
+- **Lotuscars** (automotive) — Crisp, technical charcoal lines on vast, subtly textured, deep-space black. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #b4b4b4. Fonts: Overpass Lotus Headlines Exlight, Overpass. Inspo: https://inspomcp.dev/sites/lotuscars-com
+- **Louispoulsen** (furniture) — Warm, golden liquid light washes over clean, spacious layouts, a refined, understated elegance. Palette: #d49434 #683e14 #d4a963 #b08052 #d5d6b8. Fonts: Reckless Neue Light, Helvetica Neue LT. Inspo: https://inspomcp.dev/sites/louispoulsen-com
+- **Louvre Fr** (culture) — Quiet, cool teal and grey expanse - crisp sans-serif, spacious, subtly authoritative. Palette: #14947c #048373 #a1d2cc #848484 #94ccc3. Fonts: Roboto. Inspo: https://inspomcp.dev/sites/louvre-fr
+- **Lucide** (developer-tools) — Cool, technical grid - crisp sans-serif geometry on a muted, spacious expanse. Palette: #dc5c5c #6d1717 #ef7070 #8a8c92 #bcbcbf. Fonts: Inter. Inspo: https://inspomcp.dev/sites/lucide-dev
+- **Lucidmotors** (automotive) — Cool, deep space-age minimalism - crisp sans serif, muted electric blues and warm metallic grays. Palette: #3c9dc2 #1a4454 #d3bb94 #947b6a #bdb7ae. Fonts: Lucid Serif VF, Times, Arial. Inspo: https://inspomcp.dev/sites/lucidmotors-com
+- **Luke Baffait, Creative Developer** (portfolio) — Deep crimson gradients wash over crisp, subtly-rounded sans serif, a hushed, modern depth. Palette: #ed3328 #ee5336 #831f1c #7c847c #c48c8c. Fonts: Inter. Inspo: https://inspomcp.dev/sites/lukebaffait-fr
+- **Lumalabs** (ai) — Soft, cool grey expanse - clean, geometric sans-serifs float in gentle, muted blues. Palette: #225c78 #1f3f6b #97c9e1 #8e7e76 #beb4ac. Fonts: Graphik. Inspo: https://inspomcp.dev/sites/lumalabs-ai
+- **Lusion** (agency) — Deep charcoal expanse punctuated by stark, cool white geometry, feeling precisely engineered. Palette: #1328c7 #0a108a #9da6e4 #76767b #bababd. Fonts: Aeonik. Inspo: https://inspomcp.dev/sites/lusion-co
+- **Lyfehotels** (travel) — Soft, warm ochre tones and clean sans-serifs evoke serene, modern sophistication. Palette: #c3bb3b #5c581c #dcc8b2 #948254 #d0bda0. Fonts: Branch, Century Gothic. Inspo: https://inspomcp.dev/sites/lyfehotels-com
+- **Lyft** (travel) — Warm, muted photography overlaid with clean, spacious typography; a feeling of friendly ease. Palette: #b67f24 #65361a #eccc9c #9d8655 #cdc1bb. Fonts: RebelSansDisplay, RebelSansText. Inspo: https://inspomcp.dev/sites/lyft-com
+- **MAD** (agency) — Cool grey expanse, precise sans-serifs, and infinite, open architectural space. Palette: #788686 #b8c0c0 #3e4646 #7c8484 #b4bcbc. Fonts: ABCWalterNeue, InputMono. Inspo: https://inspomcp.dev/sites/mad-ac
+- **Home - ANALOGUE** (agency) — Warm, vibrant collage of bold playful typography on a generous, open canvas. Palette: #cdb22a #9084f4 #795a0c #578e96 #95c4a8. Fonts: MetroSans. Inspo: https://inspomcp.dev/sites/madebyanalogue-co-uk
+- **Home / MIUX** (agency) — Warm, muted earth tones; clean, spacious layout; humanist sans-serif breathing quiet confidence. Palette: #bac125 #d1bc9c #647408 #95836a #d4ccb4. Fonts: SSS. Inspo: https://inspomcp.dev/sites/madeinuxstudio-com
+- **Madmuseum** (culture) — Soft, muted earth tones and elegant sans serif, fostering contemplative spaciousness. Palette: #e0887c #6b2319 #fc8484 #878074 #c2c4a4. Fonts: FuturaPT-Heavy, FuturaPT-Demi, FuturaBT-Book. Inspo: https://inspomcp.dev/sites/madmuseum-org
+- **AI-native data platform for the Enterprise - Mage AI** (developer-tools) — Electric indigo depth, playful geometric forms, clean sans-serif whispers of innovation. Palette: #04f17e #b88cfb #048644 #9b7457 #b6a8cd. Fonts: geistSans. Inspo: https://inspomcp.dev/sites/mage-ai
+- **Maggieappleton** (portfolio) — Soft, muted sage and charcoal, clean sans-serif, spacious layout breathes quiet contemplation. Palette: #43b9c9 #1d5e67 #95d6dc #9c6c8c #c397b0. Fonts: Canela Deck, Lato, Times. Inspo: https://inspomcp.dev/sites/maggieappleton-com
+- **High Protein, Keto-Friendly, 0g Sugar Cereal / Magic Spoon Cereal** (food-beverage) — Electric violet expanse, bubbly sans-serif, airy composition for joyful energy. Palette: #0404fc #f4e687 #3f0aa9 #49956e #ceadd1. Fonts: Poppins, Arial. Inspo: https://inspomcp.dev/sites/magicspoon-com
+- **Magnumphotos** (media) — Quiet charcoal shadows underscore elegant, open type on expansive, softly textured space. Palette: #7f7f7f #424242 #bcbcbc #848484 #c3c3c3. Fonts: garamond-premier-pro-display, Univers. Inspo: https://inspomcp.dev/sites/magnumphotos-com
+- **Maharishistore** (fashion) — Dusty sepia and muted charcoal, with a subtly textured, spacious serif - quiet confidence. Palette: #3d669e #753833 #e0c1af #9e6353 #c9b49e. Fonts: Univers LT. Inspo: https://inspomcp.dev/sites/maharishistore-com
+- **Email & SMS Marketing Platform / Mailchimp** (saas) — Deep indigo expanse, clean sans-serif geometry, and cool, spacious digital clarity. Palette: #efd623 #9edafc #30164b #846c94 #c4bba5. Fonts: Means Web, Graphik Web. Inspo: https://inspomcp.dev/sites/mailchimp-com
+- **Maisonmargiela** (fashion) — Pale sage and cream, crisp sans-serifs, expansive negative space whispering quiet luxury. Palette: #8f806f #4a423a #c4bdb4 #7c7c7c #554d43. Fonts: Margiela Sans. Inspo: https://inspomcp.dev/sites/maisonmargiela-com
+- **Making Software** (education) — Cool, geometric blue-grey forms float on stark white, a precise, data-driven clarity. Palette: #0c3cfc #7c94fc #011b82 #688ca8 #ced8ba. Fonts: arizona, ui-sans-serif, departureMono. Inspo: https://inspomcp.dev/sites/makingsoftware-com
+- **Marin Kurir - A Digital Designer** (portfolio) — Cool grey depth, precise sans-serifs, expansive negative space - a focused, digital study. Palette: #cdf34b #f4fcfc #839a43 #747c84 #b8bdbe. Fonts: Roc grotesk variable. Inspo: https://inspomcp.dev/sites/marinkurir-com
+- **Mark Clennon: Home** (portfolio) — Cool, muted greys and warm ochres float in expansive, airy negative space. Palette: #cd8229 #c5755a #743b16 #a07764 #c6a18f. Fonts: Boogy Brut Poster Web White. Inspo: https://inspomcp.dev/sites/markclennon-com
+- **Marni** (fashion) — Soft ochre and blush, clean sans-serif, airy composition evokes quiet, sun-drenched afternoons. Palette: #814f3d #5f3b2b #f4e3e5 #a98057 #c9adb2. Fonts: futura-pt. Inspo: https://inspomcp.dev/sites/marni-com
+- **Masterclass** (education) — Deep charcoal canvas, crisp sans-serif, punctuated by vibrant jewel-toned portraits. Palette: #d0294e #042435 #7cccec #5c84a4 #b2c4d4. Fonts: Sohne Schmal, Sohne. Inspo: https://inspomcp.dev/sites/masterclass-com
+- **Material** (developer-tools) — Cool, geometric clarity - crisp sans-serifs on a deep, tech-forward azure and muted grey. Palette: #10b1eb #095c8a #ebf397 #5057b2 #b8a6cc. Fonts: Google Sans, Google Sans Text. Inspo: https://inspomcp.dev/sites/material-io
+- **Materra** (fashion) — Raw editorial warmth, bold cream type over deep forest and crimson shadows Palette: #db3434 #fcf4ec #617418 #4c945a #d5bfb3. Fonts: Manrope. Inspo: https://inspomcp.dev/sites/materra-tech
+- **Matveyan - Senior Product Designer for Fintech, Trading & Design Systems** (portfolio) — Deep charcoal expanse, crisp geometric sans-serif, coolly precise data visualizations. Palette: #b85546 #d4a8a4 #4e241e #a06260 #be8686. Fonts: Inter 18pt. Inspo: https://inspomcp.dev/sites/matveyan-com
+- **Maxsiedentopf** (portfolio) — Cool, precise geometry - muted earth tones and crisp, technical sans-serifs. Palette: #944132 #1e5172 #80b5c7 #a58b7b #c6beb1. Fonts: Times. Inspo: https://inspomcp.dev/sites/maxsiedentopf-com
+- **MCKP** (saas) — Void black precision, bold white sans-serifs floating over cold cyan glass Palette: #04b4d4 #7ce8fc #0a93bf #5f869c #b2b4b6. Fonts: Inter, sans-serif. Inspo: https://inspomcp.dev/sites/mckp-live
+- **Media Mit Edu** (education) — Cool, precise grayscale photography; clean, geometric sans-serif - a hushed, intellectual space. Palette: #2574ba #1860ac #e96f9f #8d4c9c #dbd3b9. Fonts: neue-haas-grotesk-display. Inspo: https://inspomcp.dev/sites/media-mit-edu
+- **Medium** (media) — Quiet, open space; muted green and charcoal; clean, confident sans-serif clarity. Palette: #34ac44 #2c7036 #aad8ab #54b464 #8cca91. Fonts: gt-super, Times, sohne. Inspo: https://inspomcp.dev/sites/medium-com
+- **Mem - Your AI Thought Partner** (ai) — Warm terracotta and cool cerulean, clean sans-serif, expansive digital stillness. Palette: #fb543c #749cf8 #811202 #90674b #d3aa9d. Fonts: Ritual VF Variable, Inter. Inspo: https://inspomcp.dev/sites/mem-ai
+- **Menkind** (health) — Steel blue clinical calm, bold white serifs over soft editorial skin Palette: #854634 #9cb4d4 #7f372f #a0745c #b5c6d2. Fonts: GT Ultra Beta v6 Median Light, sans-serif. Inspo: https://inspomcp.dev/sites/menkind-co
+- **Mercury** (fintech) — Cool, glass-toned depth, clean sans-serif geometry floating in expansive, hazy space. Palette: #3986c5 #0c1c29 #dcbeae #718095 #cdb2aa. Fonts: arcadiaDisplay, arcadia. Inspo: https://inspomcp.dev/sites/mercury-com
+- **Metmuseum** (culture) — Warm ochre and terracotta hues, clean sans-serif, spacious depth like a hushed gallery. Palette: #e4042c #bc0528 #f47c94 #7f5854 #cdbdc1. Fonts: austin, Inter. Inspo: https://inspomcp.dev/sites/metmuseum-org
+- **MICRODOT** (agency) — Deep charcoal expanse, stark sans-serif precision, weighty, sculptural stillness. Palette: #d82826 #ea8f8e #5a1110 #738ea1 #82b1bb. Fonts: Arial. Inspo: https://inspomcp.dev/sites/microdot-vision
+- **Middle / Helping you home** (fintech) — Soft, warm apricot hues and playful rounded forms float on a spacious, airy canvas. Palette: #fbc71f #b06cf5 #503784 #804db0 #a4b4cc. Fonts: MiddlePrimary. Inspo: https://inspomcp.dev/sites/middle-finance
+- **Mikki Sindhunata** (portfolio) — Monochrome brutalism - stark, expansive, with crisp sans-serif echoes in cool, echoing space. Palette: #f50938 #fa7f97 #680418 #8c7474 #b0b4ac. Fonts: Anton SC, B612 Mono. Inspo: https://inspomcp.dev/sites/mikkisindhunata-com
+- **Milanote - the tool for organizing creative projects** (saas) — Deep charcoal expanse reveals crisp, geometric sans-serifs and muted, vibrant accents. Palette: #09cb57 #6a8cec #0c5424 #7d8188 #d1cdc3. Fonts: Tiempos, Inter, Source Sans. Inspo: https://inspomcp.dev/sites/milanote-com
+- **Real human insights / MindMarket** (saas) — Soft, verdant expanse punctuated by bold, rounded type - a friendly, approachable clarity. Palette: #f1e317 #f8755c #b6b527 #77aa54 #d5a2c8. Fonts: Inter. Inspo: https://inspomcp.dev/sites/mindmarket-com
+- **Minimal So** (saas) — Crisp, cool grayscale, clean geometric forms, expansive digital stillness. Palette: #fcdc24 #826f01 #fcec84 #8b8b8c #9ca4bc. Fonts: Geist Variable. Inspo: https://inspomcp.dev/sites/minimal-so
+- **Mintlify - The Intelligent Knowledge Platform** (developer-tools) — Soft, muted teal and ochre gradients flow across a spacious, clean grid, fostering focused exploration. Palette: #176f85 #d6ce89 #04547c #5ca9a1 #b1cbb5. Fonts: arizonaFlare, inter. Inspo: https://inspomcp.dev/sites/mintlify-com
+- **Mirazur Fr** (food-beverage) — Soft, muted earth tones and elegant sans serif create a spacious, tranquil, and subtly luxurious feel. Palette: #90444c #5a2a2f #adc4dc #a47c59 #a9bfcf. Fonts: GoudyOldStyleBT, Saans, Arial. Inspo: https://inspomcp.dev/sites/mirazur-fr
+- **Mistral** (ai) — Deep amber gradients cradle stark, geometric type in a spacious, digitally-driven expanse. Palette: #ec9209 #ab3f05 #f2cc7c #887262 #e5d9c7. Fonts: Inter. Inspo: https://inspomcp.dev/sites/mistral-ai
+- **Mit Edu** (education) — Cool steel grays and deep indigo, precise sans-serifs in ample, open space. Palette: #fa1727 #740414 #f06464 #ac8c64 #b3c4d7. Fonts: neue-haas-grotesk-text. Inspo: https://inspomcp.dev/sites/mit-edu
+- **Potion** (food-beverage) — Grainy neon alchemy, bold white serifs floating on deep velvet purple Palette: #d25c25 #cd5f5b #8ca404 #6c4494 #c6b7c7. Fonts: GT Alpina Condensed, Neue Montreal. Inspo: https://inspomcp.dev/sites/mixpotion-co
+- **Sustainable Shoes Made From Nature • Make Good®** (fashion) — Soft, muted lavender washes over clean, geometric type on spacious, airy depths. Palette: #2e89bc #b4ace4 #2f577f #607887 #b2abd7. Fonts: Athletics. Inspo: https://inspomcp.dev/sites/mk-gd
+- **Modal** (developer-tools) — Electric lime glow on deep obsidian, clean geometric type, vast digital stillness. Palette: #f9fb04 #848404 #d4fc64 #768775 #aecaae. Fonts: Goga, Inter Variable. Inspo: https://inspomcp.dev/sites/modal-com
+- **Modernhealth** (health) — Cool, spacious digital clarity - precise sans-serif geometry on muted, tranquil indigo depths. Palette: #046cbc #684b22 #80b3df #9f937a #a3b2c9. Fonts: Diagramm. Inspo: https://inspomcp.dev/sites/modernhealth-com
+- **Moderntreasury** (fintech) — Cool, clinical grids - crisp sans-serifs float on vast, softly-lit white space. Palette: #c83636 #681c1c #fcf4f4 #689c8c #acccc3. Fonts: mt-neue-display, mt-sans. Inspo: https://inspomcp.dev/sites/moderntreasury-com
+- **Mollie** (fintech) — Clinical Swiss precision, stark black ink on optic white, expansive air Palette: #242494 #f4e4cc #642414 #9a8266 #c1b6a2. Fonts: Inter Variable, Inter, sans-serif. Inspo: https://inspomcp.dev/sites/mollie-com
+- **Moma** (culture) — Pale, spacious gallery - clean sans-serif floats on soft, muted earth tones. Palette: #04b3f3 #0488b4 #dcbca4 #8f8378 #acc0cc. Fonts: MoMA Sans. Inspo: https://inspomcp.dev/sites/moma-org
+- **Mooala / Organic Plant Based Milk for the Whole Family - Mooala Brands** (food-beverage) — Warm, softly textured ochre - clean, friendly sans serif - expansive, gentle negative space. Palette: #a46a21 #e8c190 #64380f #ac8464 #ccb9ab. Fonts: Libre Baskerville, DM Sans. Inspo: https://inspomcp.dev/sites/mooala-com
+- **Morgen: AI Daily Planner for Calendars & Tasks** (saas) — Deep charcoal expanse, crisp sans-serif clarity, and subtle, warm accents of burnt orange. Palette: #c84a59 #f4c46c #3c1c26 #a58854 #c1a8aa. Fonts: Faktum, Inter Variable font. Inspo: https://inspomcp.dev/sites/morgen-so
+- **Moshimoshimusic** (music) — Deep indigo expanse, stark sans-serif clarity, spacious, contemplative, powerfully understated. Palette: #19a5e5 #062736 #87d0f1 #947c7c #bcc4c4. Fonts: Libre Baskerville, sans-serif, aktiv-grotesk. Inspo: https://inspomcp.dev/sites/moshimoshimusic-com
+- **MotherDuck / The Cloud Data Warehouse Built on DuckDB** (developer-tools) — Cool, stark geometry; crisp sans-serif, a digital landscape of refined functionality. Palette: #fbdb04 #fb987d #c5ad04 #5454a4 #bfb9b7. Fonts: Aeonik Mono, Inter. Inspo: https://inspomcp.dev/sites/motherduck-com
+- **Mplus Org Hk** (culture) — Soft, cool blue-grey expanses; clean, elegant sans-serif; spacious, contemplative depth. Palette: #069df4 #148bcf #f187a1 #8c8c94 #969db4. Fonts: Simplistic. Inspo: https://inspomcp.dev/sites/mplus-org-hk
+- **Agence PowerPoint : +2500 clients satisfaits / mprez** (agency) — Deep indigo expanse, crisp sans-serif geometry, spacious and subtly authoritative. Palette: #5333f9 #735efb #60272f #9c7564 #cccccc. Fonts: National 2 Compressed, Aeonik. Inspo: https://inspomcp.dev/sites/mprez-fr
+- **Mubi** (media) — Deep indigo expanse, clean sans-serif whispers on a cool, vast, cinematic stillness. Palette: #e44c3c #05158c #e4be92 #b18f5d #cbbbb4. Fonts: Riforma. Inspo: https://inspomcp.dev/sites/mubi-com
+- **Museum Wales** (culture) — Warm ochre and deep charcoal, clean sans serif, spacious and inviting like a quiet gallery. Palette: #ef472b #042335 #d6b29a #916d5b #d3bebd. Fonts: Amgueddfa Body, Amgueddfa Headline Wales, Arial. Inspo: https://inspomcp.dev/sites/museum-wales
+- **Interactive Money Museum in Dallas / MoMoney** (culture) — Bright citrus bursts on a clean, open canvas, playful sans-serifs feel approachable. Palette: #eeee42 #f2d9ca #055131 #a9584b #c89a85. Fonts: Archivo Black, Manrope. Inspo: https://inspomcp.dev/sites/museumofmoney-com
+- **Music Youtube** (music) — Deep charcoal expanse, softly glowing sans-serif, spacious and serene. Palette: #f6a604 #0935a3 #eacf97 #aa8a5b #a6a4c9. Fonts: Roboto, Arial. Inspo: https://inspomcp.dev/sites/music-youtube-com
+- **Video API for developers / Mux** (developer-tools) — Cool, stark geometry - crisp sans-serif, muted greys, punctuated by vibrant, focused orange. Palette: #f86204 #fce4d4 #482b16 #977752 #d5d0c0. Fonts: Rotonto, JetBrainsMono, Aeonik. Inspo: https://inspomcp.dev/sites/mux-com
+- **N26** (fintech) — Cool, spacious digital loft - crisp sans-serif type floats on a deep, calming teal expanse. Palette: #2164a4 #0f8474 #90bde8 #8d8873 #a6b8ae. Fonts: N26-Extended, N26. Inspo: https://inspomcp.dev/sites/n26-com
+- **N8n** (developer-tools) — Deep charcoal expanse, sharp geometric forms, stark sans-serif precision feels powerfully modern. Palette: #de582a #661211 #d5c2a3 #a1616f #c5c1be. Fonts: geomanist. Inspo: https://inspomcp.dev/sites/n8n-io
+- **namespace : concept + design + code home - namespace** (agency) — Cool, technical expanse: crisp sans-serif geometry on a deep violet-black canvas. Palette: #9318f8 #a745fc #480380 #7a6e6d #c2b8bc. Fonts: sNsp, -apple-system. Inspo: https://inspomcp.dev/sites/namespace-studio
+- **Nanor - Soy wax scented candles made in Canada - Nanor Collection** (furniture) — Soft blush gradients, delicate sans-serif whispers across airy, spacious forms. Palette: #dc5d26 #eb9881 #ae4d2e #af8f8e #d4b5b8. Fonts: Lato, Arial. Inspo: https://inspomcp.dev/sites/nanorcollection-com
+- **Nbstudio Co Uk** (agency) — Cool, structured geometry - muted terracotta and deep charcoal, precise sans serif clarity. Palette: #fb745c #571c1b #f87b6b #a65c5c #d5b6b1. Fonts: noigrotesk-light. Inspo: https://inspomcp.dev/sites/nbstudio-co-uk
+- **Netflix** (media) — Deep crimson shadows, clean sans-serif geometry, expansive dark space for cinematic immersion. Palette: #e30c14 #671024 #ee636a #7f7e7e #c4c3c2. Fonts: Netflix Sans, sans-serif. Inspo: https://inspomcp.dev/sites/netflix-com
+- **Netlify** (developer-tools) — Deep charcoal canvas, friendly rounded sans-serifs, luminous apricot accents feel approachable and innovative. Palette: #f9b23b #267879 #fcbc54 #64948c #b1b2b5. Fonts: Figtree, Instrument Sans. Inspo: https://inspomcp.dev/sites/netlify-com
+- **Newglyph** (type-foundry) — Crisp, yellow-on-black geometry; precise sans-serif, expansive digital stillness. Palette: #fbfb0c #92940d #fcf434 #aaaa4c #b1b1ab. Fonts: africa, Baikal No Variable. Inspo: https://inspomcp.dev/sites/newglyph-com
+- **Newmuseum** (culture) — Soft, muted greens and deep teal, clean sans-serifs, spacious, contemplative gallery feel. Palette: #bcfc04 #0d4b53 #b9d26c #877c71 #b4b2b5. Fonts: Neographik, Akkurat. Inspo: https://inspomcp.dev/sites/newmuseum-org
+- **Nextjs** (developer-tools) — Cool, spacious code-driven clarity - monospaced type on a stark, neutral grid. Palette: #7f7f7f #424242 #bcbcbc #767676 #bcbcbc. Fonts: GeistSans, Inter. Inspo: https://inspomcp.dev/sites/nextjs-org
+- **NGLM** (agency) — Stark Swiss minimalism, bold black grotesque type on vast gallery white Palette: #ba8246 #d7a66b #944c24 #a48454 #bbbbbc. Fonts: GD Trio Display, GD Gaio VF. Inspo: https://inspomcp.dev/sites/nglm-com
+- **Nike** (fashion) — Cool, muted greys and pinks - crisp sans serif floats on expansive, airy space. Palette: #b8c42d #94a40c #dfe27f #9c7465 #cba2b0. Fonts: Nike Futura ND, Helvetica Now Text Medium, Helvetica Now Text. Inspo: https://inspomcp.dev/sites/nike-com
+- **Ninjatune** (music) — Deep indigo shadows, crisp sans-serif, vast and thoughtfully quiet. Palette: #1042bd #1d6d59 #ccbc85 #7c8081 #ddd5be. Fonts: franklingothicregular. Inspo: https://inspomcp.dev/sites/ninjatune-net
+- **Nite Riot** (agency) — Cool, muted grayscale with crisp, geometric sans, a spacious, almost clinical stillness. Palette: #80681e #caa6e4 #675117 #9f8562 #a4c4c4. Fonts: ATF Book. Inspo: https://inspomcp.dev/sites/nite-riot-com
+- **Nodejs** (developer-tools) — Deep charcoal grid, stark sans-serif, electric orange accents; precise, powerful, code-focused. Palette: #f4841e #0c141c #f7c295 #6a9a63 #d8a4d4. Fonts: OPEN_SANS. Inspo: https://inspomcp.dev/sites/nodejs-org
+- **NoGood** (agency) — Acid lime brutalism, heavy black sans-serifs colliding with raw industrial grit Palette: #d4fc64 #c8f164 #7b221b #95a258 #bf908d. Fonts: UntitledSans-Regular, Arial. Inspo: https://inspomcp.dev/sites/nogood-studio
+- **Nopan** (fintech) — Deep obsidian void, glowing cobalt neon, sharp sans-serifs in clinical space Palette: #237bf6 #7fb4fa #11348c #5680b1 #b5c3d8. Fonts: Manrope, sans-serif. Inspo: https://inspomcp.dev/sites/nopan-com
+- **Nordiska Museet** (culture) — Deep burgundy velvet, stark white editorial type, centered cinematic circular portals Palette: #c63325 #a4bcdc #4c0c24 #8c6b75 #a6b1d2. Fonts: Mabry Pro, Domaine Text. Inspo: https://inspomcp.dev/sites/nordiskamuseet-se
+- **Normarchitects** (architecture) — Warm, textured earth tones, strong geometric forms, and a quietly confident sans-serif. Palette: #d3a725 #6d4a13 #c69e6d #9e8760 #c7ad8d. Fonts: new. Inspo: https://inspomcp.dev/sites/normarchitects-com
+- **Norrona** (fashion) — Cool, alpine blue and earthy stone, clean sans-serif structure feels vast and resolute. Palette: #0f74fc #5e6807 #93c0fc #917f65 #c7bbac. Fonts: DIN Next Pro. Inspo: https://inspomcp.dev/sites/norrona-com
+- **NorthGarden** (agency) — Deep charcoal expanse, crisp geometric sans-serif, quiet digital minimalism. Palette: #7f7f7f #bcbcbc #424242 #696969 #4c4c4c. Fonts: FT System Grotesk. Inspo: https://inspomcp.dev/sites/northgarden-com
+- **Northkingdom** (agency) — Electric deep space - crisp geometric forms, cool neon highlights on stark obsidian. Palette: #1daedd #0c248e #97f3fa #6d9798 #96a1c1. Fonts: FKDisplay, FKGroteskNeue-Regular, Arial. Inspo: https://inspomcp.dev/sites/northkingdom-com
+- **North** (saas) — Ink-blot playfulness, bold organic curves floating on a stark white void Palette: #2966b4 #92b7e6 #14a460 #898770 #afccd4. Fonts: yetsonSans. Inspo: https://inspomcp.dev/sites/northmail-app
+- **Notion** (saas) — Deep indigo expanse, crisp sans-serif clarity, airy negative space - a focused, modern feel. Palette: #348ce1 #040c3c #f48fbe #a6599f #a5a3c9. Fonts: NotionInter. Inspo: https://inspomcp.dev/sites/notion-com
+- **Novu - Open-source notifications infrastructure for devs and product teams** (developer-tools) — Deep, dark code-cave minimalism - crisp, geometric sans-serif, vast digital expanse. Palette: #04c6ed #9aaadc #04748c #8d629c #bfbfc0. Fonts: brother-1816. Inspo: https://inspomcp.dev/sites/novu-co
+- **Hugo Baron - Portfolio** (portfolio) — Electric lime and stark black, bold geometric type floats in a vast, cool digital space. Palette: #0cc42c #84dc94 #0c9124 #848484 #a3b7a7. Fonts: nm. Inspo: https://inspomcp.dev/sites/nuageboi-fr
+- **Nuxt** (developer-tools) — Deep indigo code, crisp sans-serif lines float in a spacious, subtly luminous void. Palette: #04d982 #048454 #7cfcc8 #6e7c94 #b4b4bc. Fonts: Public Sans. Inspo: https://inspomcp.dev/sites/nuxt-com
+- **Nx** (developer-tools) — Deep charcoal expanse, crisp sans-serif geometry, pulsing electric blue accents. Palette: #2c99ef #09497b #92c4f4 #6f798c #b2bcbf. Fonts: Inter, sans-serif. Inspo: https://inspomcp.dev/sites/nx-dev
+- **Nytimes** (media) — Cool gray clarity, crisp sans-serif, expansive white space - a serious, structured editorial presence. Palette: #a75f3f #6a2918 #deae95 #549c84 #94ccb8. Fonts: Times, nyt-franklin. Inspo: https://inspomcp.dev/sites/nytimes-com
+- **Oatly / the Original Oat Drink Company / Oatly** (food-beverage) — Soft, earthy pastels and playful sans-serifs float within generous, airy white space. Palette: #be9560 #dac29c #2c415c #5f7c92 #a8becf. Fonts: Margo Pro Regular. Inspo: https://inspomcp.dev/sites/oatly-com
+- **Obsidian Md** (saas) — Deep indigo space, crisp sans-serif, and quiet, purposeful minimalism. Palette: #7c3ceb #246a37 #af88f3 #675496 #cccccc. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/obsidian-md
+- **OddCommon** (agency) — Quiet, airy expanse of soft greys and pale yellows, clean sans-serifs floating serenely. Palette: #fbeb31 #e4d44c #435a14 #a0955d #a9c7cc. Fonts: Roobert. Inspo: https://inspomcp.dev/sites/oddcommon-com
+- **Offf Barcelona** (culture) — Crisp, cool, technical - geometric forms and stark white space on a vibrant, bold red foundation. Palette: #d8191d #a0151f #f64439 #60978e #cbaec3. Fonts: Arial, Helvetica. Inspo: https://inspomcp.dev/sites/offf-barcelona
+- **Ohnotype** (type-foundry) — Dense, stark charcoal grid, sharp geometric sans-serifs, a cool, intellectual severity. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #b4b4b4. Fonts: Covik Sans, Vulf Mono. Inspo: https://inspomcp.dev/sites/ohnotype-co
+- **Olha Lazarieva · Creative Designer** (portfolio) — Crisp, cool grayscale, geometric clarity, expansive negative space evokes quiet confidence. Palette: #838678 #bec0b8 #44463e #82847c #babcb4. Fonts: Sofia Sans Condensed, Spline Sans Mono. Inspo: https://inspomcp.dev/sites/olhalazarieva-com
+- **Oliverjeffers** (portfolio) — Warm, aged paper texture, hand-drawn sans serif, spacious and softly illuminated. Palette: #f4f30c #6b4c15 #cbb589 #8e7a6c #d3cdbd. Fonts: futura-pt, Times New Roman. Inspo: https://inspomcp.dev/sites/oliverjeffers-com
+- **Ollama** (ai) — Crisp, cool charcoal expanse; clean sans-serif whispers amongst playful, digital icons. Palette: #fcd63e #826802 #fce480 #767474 #c1c1c1. Fonts: SF Pro Rounded, ui-sans-serif, ui-monospace. Inspo: https://inspomcp.dev/sites/ollama-com
+- **Oma** (architecture) — Cool, deep blue grid, precise sans-serif, expansive minimalist stillness. Palette: #f82727 #1c4475 #5f9cdc #5785b5 #ccb1ad. Fonts: Arial. Inspo: https://inspomcp.dev/sites/oma-com
+- **Omsom** (food-beverage) — Electric tangerine and burnt umber, bold sans-serifs dance across vibrant, layered depths. Palette: #d4a025 #ed9f74 #751d06 #845444 #e4d6ce. Fonts: Times. Inspo: https://inspomcp.dev/sites/omsom-com
+- **Onyx Coffee Lab - Coffee Roasters • Café • Barista Training** (food-beverage) — Deep charcoal space, elegant script, and generous, airy arrangement feel quietly sophisticated. Palette: #c0241c #ee908b #046104 #996e60 #c9cbcc. Fonts: Bajern, Montserrat. Inspo: https://inspomcp.dev/sites/onyxcoffeelab-com
+- **Opal So** (saas) — Deep charcoal expanse, crisp sans-serif geometry, a cool, focused digital stillness. Palette: #dc443c #602c24 #a5f9ef #9d7250 #8fcdb7. Fonts: . Inspo: https://inspomcp.dev/sites/opal-so
+- **Openai** (ai) — Soft pastel gradients and clean sans-serifs evoke a serene, technically refined space. Palette: #e37421 #0f488c #fba48a #7c7342 #d4d4ec. Fonts: OpenAI Sans. Inspo: https://inspomcp.dev/sites/openai-com
+- **Orpetron** (media) — Sharp, stark geometric forms in cool grays and whites, a powerfully minimalist, technical feel. Palette: #0d81f1 #06437d #8fc3f7 #7c7c7c #bcbcbc. Fonts: LEMONMILKPro. Inspo: https://inspomcp.dev/sites/orpetron-com
+- **ORYZO AI** (ai) — Warm ochre tones, precise sans-serif clarity, open grid fosters focused, generous space. Palette: #ca8752 #f0e0c8 #754312 #a87f59 #b1ad95. Fonts: halyard-display-variable, Arial. Inspo: https://inspomcp.dev/sites/oryzo-ai
+- **Outdoorvoices** (fashion) — Ethereal forest stillness: muted blues and greens, clean sans-serif, expansive, airy space. Palette: #2c54ac #1b3369 #debeaa #917568 #b1b7c5. Fonts: NordiquePro, TTCommonsPro, Times. Inspo: https://inspomcp.dev/sites/outdoorvoices-com
+- **OUTFIT® by ++hellohello** (fashion) — Bold crimson geometry on a muted beige field, stark and meticulously arranged. Palette: #fc0808 #f4928e #830101 #970101 #ece3db. Fonts: font. Inspo: https://inspomcp.dev/sites/outfit-hellohello-is
+- **Output** (music) — Warm, muted studio glow; clean sans-serif, spacious layouts, subtly technical. Palette: #e1f607 #6b3416 #f4e4d3 #a08467 #cebda1. Fonts: Pilat Wide Heavy, Pilat Wide Black, Pilat Book, Pilat Demi. Inspo: https://inspomcp.dev/sites/output-com
+- **Overmind** (ai) — Cold terminal obsidian, pixelated white glyphs, sharp amber accents on charcoal Palette: #ec6d1c #f4b084 #622d08 #7c7c7c #c4bcbc. Fonts: mondwest, neueBit. Inspo: https://inspomcp.dev/sites/overmindlab-ai
+- **OWO - Send money on WhatsApp** (fintech) — Warm, playful hues dance on a soft canvas, bold sans-serifs pop with joyful energy. Palette: #fb3404 #fbce86 #a39418 #7c5494 #ced0c7. Fonts: Greed. Inspo: https://inspomcp.dev/sites/owo-app
+- **Oyster HR / Global Payroll & HR Software / Hire in +180 Countries** (saas) — Deep teal grid, stark sans-serifs, expansive negative space - a confident, global tech foundation. Palette: #55e37b #dbf1f7 #286040 #5ca44c #b2cdce. Fonts: Bricolage Grotesque, Inter. Inspo: https://inspomcp.dev/sites/oysterhr-com
+- **Oz Gultekin - Product Experience Designer Portfolio ⊹ Montreal, Canada** (portfolio) — Crisp, stark white expanse - clean sans-serif geometry on cool, echoing shadows. Palette: #7858c8 #947ccc #332063 #6c8c84 #bbbdbd. Fonts: Geist Variable. Inspo: https://inspomcp.dev/sites/ozgur-design
+- **Pacegallery** (culture) — Ethereal, muted sage and taupe - delicate sans-serif floats in spacious, softly lit volumes. Palette: #52ac7b #2c5c42 #a5d4ba #7f7365 #aab4b4. Fonts: LFT Etica, Untitled Sans, Arial. Inspo: https://inspomcp.dev/sites/pacegallery-com
+- **Palaisdetokyo** (culture) — Brutal white expanse, stark geometric type, and muted terracotta hues evoke detached contemplation. Palette: #8f331d #6c1f0e #d4bda4 #926d59 #c0ad95. Fonts: Gaffer, silka, Arial. Inspo: https://inspomcp.dev/sites/palaisdetokyo-com
+- **Pampatype** (type-foundry) — Soft, lavender geometry - clean, modern sans-serif floats on spacious, airy white. Palette: #cb34ab #372e8b #f47cbc #944ca6 #b4b6bc. Fonts: Amster-BlancaItalica, Chercan, Perec. Inspo: https://inspomcp.dev/sites/pampatype-com
+- **Pangrampangram** (type-foundry) — Soft, muted ochre and charcoal, clean sans-serif geometry floats in generous, airy space. Palette: #e7a606 #371e0d #fcf4f4 #8f8880 #c6bdb0. Fonts: Neue Montreal. Inspo: https://inspomcp.dev/sites/pangrampangram-com
+- **Parachute - Home happens here. Bedding, bath linens, decor and more. - Parachute…** (furniture) — Soft, muted earth tones and gently sloping sans-serifs evoke serene, airy spaciousness. Palette: #bcb454 #d9d59f #5d371a #8d7f61 #b9b89d. Fonts: Petrona, Suisse Intl. Inspo: https://inspomcp.dev/sites/parachutehome-com
+- **Parceljs** (developer-tools) — Electric indigo depth, crisp sans-serif precision, boundless digital expanse. Palette: #305cec #0b2479 #8e94ec #6458b2 #dcc9c8. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/parceljs-org
+- **Parsons Edu** (education) — Bold crimson expanse, crisp sans-serif geometry, spacious and purposeful. Palette: #e42c1c #86201c #f49494 #708ca4 #c6b0af. Fonts: . Inspo: https://inspomcp.dev/sites/parsons-edu
+- **/ Archive** (culture) — Deep charcoal expanse, stark sans-serifs, a hushed digital gallery of potent gravity. Palette: #f09213 #f7dd7d #90603c #ac8c51 #d8c9b6. Fonts: AtlasGrotesk-Regular. Inspo: https://inspomcp.dev/sites/participantinc-org
+- **Patch** (saas) — Cool, clinical gray scales and stark, assertive sans-serifs create a powerfully grounded, data-driven feel. Palette: #ec703c #203748 #ec8c5c #7d7e7d #b4c4c4. Fonts: Muoto. Inspo: https://inspomcp.dev/sites/patch-io
+- **Peakdesign** (consumer-tech) — Cool, spacious, technical - crisp sans-serif geometry on a muted, earthy, stone-toned field. Palette: #a16b3d #573a17 #daba9e #a08464 #e0dddb. Fonts: Geist, Bryant. Inspo: https://inspomcp.dev/sites/peakdesign-com
+- **Peloton** (health) — Deep teal and muted green grid, clean sans-serif, spacious and subtly industrial. Palette: #63b44c #335d27 #acd995 #52854c #bcbcc2. Fonts: Univers, Libre Franklin, helvetica. Inspo: https://inspomcp.dev/sites/peloton-com
+- **Penpot** (saas) — Deep indigo expanse, crisp sans-serif geometry, a quietly powerful digital stillness. Palette: #14c1c2 #166778 #86f1f2 #44417e #9896a6. Fonts: Work Sans. Inspo: https://inspomcp.dev/sites/penpot-app
+- **Pentagram** (agency) — Warm, textured brick and cool, precise typography create a grounded, intellectual space. Palette: #c6945c #84542c #c7a17f #a37b59 #ded4cc. Fonts: Plain. Inspo: https://inspomcp.dev/sites/pentagram-com
+- **Perplexity** (ai) — Cool, spacious, and precise - monospaced clarity on a hushed, near-black canvas. Palette: #c8c836 #68681c #fcfcf4 #5a9da0 #c4bcbc. Fonts: pplxSans. Inspo: https://inspomcp.dev/sites/perplexity-ai
+- **Persephone** (health) — Deep crimson warmth, elegant serifs floating over soft cream and airy linen Palette: #e2541d #e8c494 #93320a #a5825e #a0bccc. Fonts: Bookmania, CircularXX. Inspo: https://inspomcp.dev/sites/persephone-bio
+- **Phantom Studios - Technology Creative Agency - London and Auckland** (agency) — Crisp, obsidian geometry - stark sans-serif precision in a cool, digital expanse. Palette: #dc7a21 #f8cc4b #631510 #64639c #aab3c7. Fonts: Helvetica Now. Inspo: https://inspomcp.dev/sites/phantom-land
+- **Phosphoricons** (developer-tools) — Warm, muted technicality: crisp sans-serif geometry on a softly glowing, earthy palette. Palette: #fac464 #805304 #c4e354 #888670 #c4c4a4. Fonts: Manrope, Arial. Inspo: https://inspomcp.dev/sites/phosphoricons-com
+- **Takamitsu Motoyoshi** (portfolio) — Quiet, grayscale clarity - crisp sans serif, spacious layout, like faded architectural study. Palette: #3c6c84 #939ece #646c34 #5c6c9c #bcc4d4. Fonts: neue-haas-grotesk-display. Inspo: https://inspomcp.dev/sites/photoyoshi-com
+- **Pi** (ai) — Warm ochre and sage, gentle sans-serifs float on generous, airy canvases. Palette: #ee7637 #15895d #e794b5 #ab955b #d5ccbb. Fonts: Grenette Pro Regular, sans-serif. Inspo: https://inspomcp.dev/sites/pi-ai
+- **Piccalil Li** (education) — Crisp, geometric yellow-gold on cool, muted paper - a precise, modern, and subtly energetic feel. Palette: #fcd404 #8c740c #f2dc67 #84847f #c5bcb6. Fonts: Moderat, Rosart. Inspo: https://inspomcp.dev/sites/piccalil-li
+- **Pipe / Embedded Financial Solutions** (fintech) — Deep charcoal expanse, precise sans-serif geometry, cool, focused clarity. Palette: #e1512d #c8dbe8 #0d8db3 #9c569e #b3cccc. Fonts: Suisse. Inspo: https://inspomcp.dev/sites/pipe-com
+- **Pitch** (saas) — Electric violet expanse, clean geometric forms, precise sans-serif whispers. Palette: #5c20eb #2b0a79 #a467f9 #747484 #cccbad. Fonts: Mark Pro Bold, Eina 03 Regular, sans-serif. Inspo: https://inspomcp.dev/sites/pitch-com
+- **Plaid** (fintech) — Cool, deep teal gradients flow over crisp, geometric sans-serifs in a spacious, clean layout. Palette: #0c88c8 #04558c #b08aea #6884a8 #e3dfed. Fonts: Plaid Sans, Cern. Inspo: https://inspomcp.dev/sites/plaid-com
+- **Platonphoto** (portfolio) — Bold, gritty black and white collage - urgent sans-serif shouts from a chaotic depth. Palette: #b61924 #22886c #fce4dc #5675a1 #c4a4a8. Fonts: sans-serif, LeCorbusier. Inspo: https://inspomcp.dev/sites/platonphoto-com
+- **Ploy** (ai) — Industrial dark mode, heavy condensed sans-serifs against a moody teal haze Palette: #48a49f #f4fcfc #1f6a68 #9c6752 #aec0c3. Fonts: FK Screamer, Geist. Inspo: https://inspomcp.dev/sites/ploy-ai
+- **Pnpm** (developer-tools) — Warm, muted earth tones, crisp geometric type, open and functional spatial arrangement. Palette: #f02927 #985013 #fab870 #9b7f5c #d7caac. Fonts: Inter, ui-sans-serif. Inspo: https://inspomcp.dev/sites/pnpm-io
+- **Polar - A billing platform for the intelligence era / Polar** (developer-tools) — Deep indigo expanse, clean sans-serif geometry, open, airy technical precision. Palette: #5170ad #f4fcfc #151d2d #747484 #acacbc. Fonts: PP Neue Montreal. Inspo: https://inspomcp.dev/sites/polar-sh
+- **Poly** (saas) — Cool grey expanse, precise sans-serif geometry, and subtle, deep crimson accents. Palette: #d62324 #653411 #efc5a4 #927b6c #cbb9a7. Fonts: Inter. Inspo: https://inspomcp.dev/sites/poly-app
+- **Polypane** (developer-tools) — Deep charcoal expanse, crisp sans-serif lines, and luminous teal accents hum with focused precision. Palette: #3cb4fc #1db5a2 #8ac8e7 #5ea980 #95c3b7. Fonts: Inter var. Inspo: https://inspomcp.dev/sites/polypane-app
+- **Ponpon Mania - Interactive Comic** (media) — Warm, playful cartoon world - soft pastels and bold, rounded typography create joyful depth. Palette: #fbac15 #7c7cfb #ca5e15 #a98663 #a8aca1. Fonts: Libre Franklin, Arial. Inspo: https://inspomcp.dev/sites/ponpon-mania-com
+- **Porsche** (automotive) — Cool, brushed metal expanses, stark sans-serif precision, and deep charcoal shadows. Palette: #822126 #541620 #e49599 #6e8aa6 #d3a7ba. Fonts: Porsche Next. Inspo: https://inspomcp.dev/sites/porsche-com
+- **Brand, UX, and Web Design Experts / Portal One** (agency) — Deep charcoal expanse, crisp geometric sans-serif, vast digital stillness. Palette: #7f7f7f #bcbcbc #424242 #7c7c7c #bcbcbc. Fonts: PP Neue Machina Inktrap Ultrabold, PP Neue Machina Plain Regular, sans-serif. Inspo: https://inspomcp.dev/sites/portalone-studio
+- **Poster - Homepage** (agency) — Cool, stark grayscale, bold geometric type floats in expansive, echoing negative space. Palette: #b04e65 #d5a3af #572732 #94645c #aab0bf. Fonts: Azeret Mono. Inspo: https://inspomcp.dev/sites/posterco-tv
+- **Posthog** (developer-tools) — Cool, geometric clarity - crisp sans-serifs on a muted, tech-inspired teal and grey landscape. Palette: #2ed3b6 #21a18a #fccc5e #94ac54 #dad1bc. Fonts: RoundHog. Inspo: https://inspomcp.dev/sites/posthog-com
+- **Prettier** (developer-tools) — Deep charcoal expanse, crisp sans-serif geometry, punctuated by vibrant, coded accents. Palette: #fbbb44 #1b5771 #f9c44f #8ca45c #9fb9bb. Fonts: system-ui. Inspo: https://inspomcp.dev/sites/prettier-io
+- **Timber, Plywood & Panel Products / Leading Importer & Supplier** (architecture) — Deep umber and pale cream, precise geometric forms, spacious and subtly textured. Palette: #ad8851 #d4c1a5 #4c3c24 #846f62 #cfcbc8. Fonts: neue-haas-grotesk-display, Arial. Inspo: https://inspomcp.dev/sites/price-pierce-co-uk
+- **Primer** (education) — Swiss grid precision, primary blue accents, airy white space, bold sans-serif Palette: #3a7be0 #cce3ec #048b5b #a78170 #cfc1b0. Fonts: Sirca, Soehne Buch. Inspo: https://inspomcp.dev/sites/primer-com
+- **Primer Style** (developer-tools) — Cool, spacious digital atelier: soft blues and grays, clean sans-serif geometry. Palette: #0716f6 #0e2c9c #94b7ee #6eb184 #a4c6ac. Fonts: Mona Sans, -apple-system, Mona Sans VF. Inspo: https://inspomcp.dev/sites/primer-style
+- **Prisma** (developer-tools) — Cool, stark geometry - muted teal and charcoal, precise sans-serifs, expansive digital stillness. Palette: #18bba5 #14645c #96dcd5 #7c7c84 #9ccccc. Fonts: monaSans, Inter. Inspo: https://inspomcp.dev/sites/prisma-io
+- **Propublica** (media) — Deep charcoal geometry, precise sans-serifs, and muted ochre accents evoke thoughtful clarity. Palette: #fc4f3f #123138 #dab4b2 #7b817a #cca194. Fonts: Feature Headline, Brut Grotesque. Inspo: https://inspomcp.dev/sites/propublica-org
+- **Psyche** (media) — Warm, muted earth tones and generous whitespace breathe quiet, contemplative clarity. Palette: #bc841c #a05e08 #e5a484 #678b9b #d8c5b9. Fonts: bodyFont, headingFont. Inspo: https://inspomcp.dev/sites/psyche-co
+- **Public** (fintech) — Cool, deep indigo expanse; crisp, geometric sans-serif; open, structured clarity. Palette: #ee6040 #15245a #819ade #44599e #cad3b7. Fonts: Denton, Inter, Invest Pro. Inspo: https://inspomcp.dev/sites/public-com
+- **Pudding Cool** (media) — Quiet, spacious pinks and deep blues; elegant, flowing sans-serif, airy and hopeful. Palette: #34bcdc #040515 #84d4eb #48628c #cdb2ba. Fonts: Gooper SemiCondensed, Atlas Typewriter. Inspo: https://inspomcp.dev/sites/pudding-cool
+- **Pusher / Leader In Realtime Technologies** (developer-tools) — Deep charcoal expanse, crisp geometric type, and subtle glass-like depths harbor complex data. Palette: #643ce4 #b596ee #0c444c #7d6d8d #bfb7ca. Fonts: Maison Neue. Inspo: https://inspomcp.dev/sites/pusher-com
+- **How Burkland Uses Puzzle / Startup Case Study** (fintech) — Deep indigo expanse, stark sans-serif clarity, expansive, open data fields. Palette: #66f4b5 #e4dcfb #341464 #a66c5c #dac9be. Fonts: Generalsans Webfont, Haskoy. Inspo: https://inspomcp.dev/sites/puzzle-io
+- **Qdrant Tech** (developer-tools) — Deep indigo expanse, stark sans-serif geometry, cool, precise, almost lunar. Palette: #c60e40 #193473 #da94ac #4a68ac #c2aeb9. Fonts: Mona Sans. Inspo: https://inspomcp.dev/sites/qdrant-tech
+- **Manage all your finances from your Qonto business account** (fintech) — Cool, glassy depths hold crisp, clean sans-serif text in a muted, sophisticated teal. Palette: #327dcc #94bbe4 #183c62 #898989 #1e4b7a. Fonts: QontoSans, PolySans. Inspo: https://inspomcp.dev/sites/qonto-com
+- **Science and Math News / Quanta Magazine** (media) — Earthy ochre and muted sage, crisp sans-serif, spacious and deeply contemplative. Palette: #f7d03d #fce4cc #5c3e18 #877566 #d3c2a9. Fonts: Pangram, Merriweather, sans-serif. Inspo: https://inspomcp.dev/sites/quantamagazine-org
+- **Radial** (non-profit) — Slate gray technical void, lime accents piercing a clinical geometric silence Palette: #c1e15c #64ccea #1c3c43 #7e9d5c #bac3c9. Fonts: Helvetica Now Display, DM Mono. Inspo: https://inspomcp.dev/sites/radial-org
+- **Radix Ui** (developer-tools) — Cool, clinical geometry - crisp sans-serifs on a stark, pale-grey expanse. Palette: #f8c852 #ae2830 #b47cf4 #94695d #bfa3d6. Fonts: Inter. Inspo: https://inspomcp.dev/sites/radix-ui-com
+- **Railway** (developer-tools) — Deep indigo expanse, crisp geometric sans, cool digital stillness. Palette: #533c82 #152853 #b4a4d5 #706c9f #c6c7ca. Fonts: IBM Plex Serif, Inter. Inspo: https://inspomcp.dev/sites/railway-com
+- **Rainbow Me** (crypto) — Electric sky-blue expanse, playful rainbow hues, and bold, rounded typography. Palette: #f2a119 #1d4244 #84e4fb #905d08 #d2cb9f. Fonts: SF Pro Rounded Black, SF Pro Rounded Heavy, sans-serif. Inspo: https://inspomcp.dev/sites/rainbow-me
+- **The World's Finest Cycling Clothing and Accessories / Rapha** (fashion) — Cool, muted concrete expanse; crisp sans-serif geometry, precise, purposeful, and subtly industrial. Palette: #e72e20 #e1d4a9 #66521f #987e54 #e2ded7. Fonts: raphaSansCondensed, raphaSerifText. Inspo: https://inspomcp.dev/sites/rapha-cc
+- **Rauno Me** (portfolio) — Bold yellow circle anchors stark black text on a spacious, cool-toned canvas. Palette: #fbfb04 #74740c #fafa89 #747474 #bababa. Fonts: X. Inspo: https://inspomcp.dev/sites/rauno-me
+- **Raycast** (saas) — Deep charcoal expanse, urgent crimson streaks, sharp geometric type - a focused, digital frontier. Palette: #ce1326 #770e18 #fc6464 #b25660 #beb4b4. Fonts: Inter, GeistMono. Inspo: https://inspomcp.dev/sites/raycast-com
+- **Razorpay - Best Payment Solution for Online Payments India** (fintech) — Cool, geometric indigo and cyan - precise sans-serif, vast white expanse, confident clarity. Palette: #043cfc #97b1f2 #744c34 #ac745c #e2cac2. Fonts: TASA Orbiter Display SemiBold, sans-serif. Inspo: https://inspomcp.dev/sites/razorpay-com
+- **Reactsummit** (culture) — Deep charcoal expanse, stark geometric type, and a cool, precise digital stillness. Palette: #48d025 #196c12 #a1ea8e #5e7697 #bbbbb9. Fonts: GothamPro. Inspo: https://inspomcp.dev/sites/reactsummit-com
+- **Eat Real Food** (non-profit) — Deep espresso void, bold ivory sans-serifs cutting through a raw silence Palette: #2767d7 #e18e9c #14346c #8c648c #c4bfb4. Fonts: Die Grotesk D, Die Grotesk B, Die Grotesk A. Inspo: https://inspomcp.dev/sites/realfood-gov
+- **Recraft** (ai) — Icy, geometric expanse - crisp sans-serif hierarchy on deep, digital slate. Palette: #c9f033 #0e3368 #ba7dfa #557b9e #c3b0a5. Fonts: ABC Gravity Condensed, sans-serif. Inspo: https://inspomcp.dev/sites/recraft-ai
+- **Redis** (developer-tools) — Deep charcoal expanse, stark sans-serif precision, a cool, functional, data-driven stillness. Palette: #ee4239 #143444 #fccecc #a46c64 #babcc4. Fonts: primaryFont, Space Grotesk, Times. Inspo: https://inspomcp.dev/sites/redis-io
+- **Reflect** (saas) — Deep violet gradients flow over crisp, clean sans serif, a serene digital horizon. Palette: #7038ed #331b6c #c378fa #7962a6 #a98cc0. Fonts: AeonikPro, Inter V. Inspo: https://inspomcp.dev/sites/reflect-app
+- **Remix Run** (developer-tools) — Electric deep space - angular sans-serif pulses against a stark, dark void. Palette: #2cabfa #1c608a #71ccfa #527f9d #91acbe. Fonts: Inter Variable, JetBrains Mono. Inspo: https://inspomcp.dev/sites/remix-run
+- **Render** (developer-tools) — Deep indigo expanse, crisp sans-serif clarity, structured digital geometry. Palette: #8c04fc #270c42 #a531ee #9b6562 #b8a1bf. Fonts: Roobert, ui-sans-serif, Helvetica. Inspo: https://inspomcp.dev/sites/render-com
+- **Replicate** (ai) — Electric indigo depths, crisp geometric sans-serifs, spacious digital expanse. Palette: #ddda17 #7a320e #f49cef #6c8494 #cbadb4. Fonts: basier-square, rb-freigeist-neue. Inspo: https://inspomcp.dev/sites/replicate-com
+- **Replit** (developer-tools) — Warm, muted coral and terracotta - clean, open type - expansive, airy digital workshop. Palette: #fc4d18 #821f01 #fc946c #828282 #c4bcbc. Fonts: ABC Diatype Plus Variable, IBM Plex Sans, ABC Diatype. Inspo: https://inspomcp.dev/sites/replit-com
+- **Resend** (developer-tools) — Deep charcoal expanse, crisp geometric sans-serifs, cool digital stillness. Palette: #47b7a7 #091715 #9fd9d1 #84847c #cccccc. Fonts: domaine, aBCFavorit, inter. Inspo: https://inspomcp.dev/sites/resend-com
+- **Riesen Design** (agency) — Buttery yellow optimism, bold chunky sans-serifs, soft plastic 3D character warmth Palette: #f0cc26 #fbfb82 #7c6708 #97624b #cfc9d2. Fonts: Melun. Inspo: https://inspomcp.dev/sites/riesendesign-fi
+- **Rippling** (saas) — Deep violet gradients, crisp sans-serif, expansive digital depth - efficient, authoritative, and subtly futuristic. Palette: #f2a21f #5b0c63 #efd0a5 #91658c #c695ca. Fonts: Basel, Times, Arial. Inspo: https://inspomcp.dev/sites/rippling-com
+- **Ritual** (health) — Warm, airy minimalism: soft yellow hues, clean sans-serif, generous white space breathes clarity. Palette: #d45404 #faeda4 #142c6c #a7654c #93a8c6. Fonts: CircularXX, Arial. Inspo: https://inspomcp.dev/sites/ritual-com
+- **Rive** (saas) — Cool, geometric precision - slate gray expanses, crisp sans-serifs, and luminous accent hues. Palette: #9ccc24 #4a3309 #9c5cec #ab795d #b8b9c0. Fonts: Tomorrow, sans-serif. Inspo: https://inspomcp.dev/sites/rive-app
+- **Rivian** (automotive) — Deep teal expanse, stark sans-serif geometry, spacious and powerfully grounded. Palette: #f2a815 #15465b #f4fcf4 #8d7b67 #cbb9a4. Fonts: Adventure. Inspo: https://inspomcp.dev/sites/rivian-com
+- **Robinhood: 24/5 Commission-Free Stock Trading & Investing** (fintech) — Deep charcoal expanse, crisp sans-serif clarity, a subtly weighty, modern stillness. Palette: #c4f204 #dfc5a2 #759104 #ab895d #caaf90. Fonts: Martina Plantijn, Phonic, Capsule Sans Text. Inspo: https://inspomcp.dev/sites/robinhood-com
+- **Route de Noël** (culture) — Electric cobalt nostalgia, crisp white serifs floating over ticket-stub frames Palette: #1c44bb #bad3f3 #083e4e #ad875b #c2c4ad. Fonts: Ambit, PP Woodland. Inspo: https://inspomcp.dev/sites/routedenoel-com
+- **Runwayml** (ai) — Deep teal gradients, crisp sans-serifs, spacious digital expanse, hinting at intelligent depth. Palette: #2584a4 #055474 #92d1e6 #57a3b1 #c8cdd1. Fonts: . Inspo: https://inspomcp.dev/sites/runwayml-com
+- **Rust Lang** (developer-tools) — Cool, structured digital architecture - stark sans-serif geometry on a deep teal canvas. Palette: #fccc34 #0c7364 #fcdc84 #4f998e #a1c1bf. Fonts: . Inspo: https://inspomcp.dev/sites/rust-lang-org
+- **Sanity** (developer-tools) — Void black technicality, bold white sans-serifs punctuated by high-voltage orange accents Palette: #fc4404 #fd9d7b #bf3104 #7c7c7c #cccccc. Fonts: Waldenburg, IBM Plex Mono. Inspo: https://inspomcp.dev/sites/sanity-io
+- **Agentic Financial Crime Platform for Fraud Prevention & AML** (fintech) — Deep indigo expanse, crisp sans-serif, clean digital geometry - unfaltering, precise, secure. Palette: #4b5bfc #7ea1f3 #081026 #6b7c99 #a4acc4. Fonts: fkGroteskNeue, Inter. Inspo: https://inspomcp.dev/sites/sardine-ai
+- **Savvycal** (saas) — Warm forest depths - soft, rounded sans serif on deep emerald, embracing spacious clarity. Palette: #6db454 #0c542c #bcfc7b #619b68 #b2d5be. Fonts: GT-Alpina-Condensed, GT-America-Condensed, InterVariable. Inspo: https://inspomcp.dev/sites/savvycal-com
+- **Scale** (ai) — Deep charcoal expanse, crisp sans-serif precision, cool, luminous geometric forms. Palette: #3f3fbf #04040c #a3dcec #5c848e #bab9c1. Fonts: aeonik. Inspo: https://inspomcp.dev/sites/scale-com
+- **Sentry** (developer-tools) — Electric violet depths playfully host neon green code, a vibrant, friendly tech dreamscape. Palette: #e2b214 #530865 #744bea #60508a #af95c6. Fonts: Dammit Sans, Rubik. Inspo: https://inspomcp.dev/sites/sentry-io
+- **Serpentinegalleries** (culture) — Cool, spacious gallery: stark white, clean sans-serif, muted earth tones whisper. Palette: #b06840 #613923 #f4fcf4 #7da365 #c7c299. Fonts: Platanus, Noe Text. Inspo: https://inspomcp.dev/sites/serpentinegalleries-org
+- **Sharp Type** (type-foundry) — Cool, deep ocean blue and soft gray, precise sans-serifs in spacious, clean layouts. Palette: #0768f7 #97c0fc #033680 #8e9190 #d4c4bc. Fonts: Earth. Inspo: https://inspomcp.dev/sites/sharptype-co
+- **Shelby** (crypto) — Swiss precision, bold chocolate type on cream with electric magenta accents Palette: #f905a3 #fc74cc #810254 #8c8474 #c4bcb4. Fonts: GT Planar, ABC Repro Mono. Inspo: https://inspomcp.dev/sites/shelby-xyz
+- **Shopify** (ecommerce) — Soft lavender gradients and clean sans-serifs create a spacious, joyful, and approachable feel. Palette: #5252ac #2c2c5c #a5a5d4 #8a8584 #d0cdd0. Fonts: NeueHaasGrotesk, Inter-Variable. Inspo: https://inspomcp.dev/sites/shopify-com
+- **Shortwave** (saas) — Deep indigo expanse, crisp geometric sans-serif, a feeling of focused, digital clarity. Palette: #356cfa #14246e #9bb5fc #787b98 #b3b4ba. Fonts: Poppins, Times. Inspo: https://inspomcp.dev/sites/shortwave-com
+- **Shure** (consumer-tech) — Deep charcoal space, crisp sans-serif precision, and a cool, technical clarity. Palette: #b4cf96 #04244b #bed5a4 #779e55 #768ca4. Fonts: OstrichProperBold, dinBold, ui-sans-serif. Inspo: https://inspomcp.dev/sites/shure-com
+- **Siena Film Foundation** (culture) — Soft ochre whispers on aged paper, bold serif anchors in expansive, quiet space. Palette: #d2792c #fbf3ec #6d3f17 #84847c #bcbcb4. Fonts: Neue Brucke, NB International. Inspo: https://inspomcp.dev/sites/siena-film
+- **Better customer experiences / Sierra** (ai) — Warm, muted earth tones rest on spacious, clean layouts with a gentle, humanist typeface. Palette: #92663c #ccab93 #6c3514 #997755 #d6c9b8. Fonts: gtAmerica. Inspo: https://inspomcp.dev/sites/sierra-ai
+- **Signal** (saas) — Deep indigo depth - clean, geometric sans-serifs float in spacious, softly shadowed clarity. Palette: #345ae8 #303f6d #9cbcfc #6b7aaa #94a9cd. Fonts: Inter. Inspo: https://inspomcp.dev/sites/signal-org
+- **Slush** (crypto) — Electric blue maximalism, chunky black sans-serifs floating over tactile neon textures Palette: #0b83ef #6bc3f1 #0454ac #757066 #bca4cc. Fonts: Lateral, Aeonik Pro. Inspo: https://inspomcp.dev/sites/slush-app
+- **Smartsheet** (saas) — Deep indigo and charcoal, crisp sans-serif, expansive digital clarity. Palette: #1c4bc4 #164754 #9474ec #52a492 #8fc6b9. Fonts: TT Norms. Inspo: https://inspomcp.dev/sites/smartsheet-com
+- **Smashingmagazine** (media) — Cool, spacious, technical - a crisp, san-serif grid of muted blues and warm, pale paper. Palette: #d33c2c #09608f #e3fafc #86925c #d0b1a6. Fonts: Mija, Elena. Inspo: https://inspomcp.dev/sites/smashingmagazine-com
+- **Smithsonianmag** (media) — Warm ochre and muted sage, clean sans-serif geometry, spacious and thoughtfully organized. Palette: #9b411c #1f7165 #f0d779 #a98968 #bebbbb. Fonts: minion-pro-condensed, proxima-nova, Times. Inspo: https://inspomcp.dev/sites/smithsonianmag-com
+- **Snap** (media) — Cool, precise geometry - slate gray code punctuated by vibrant, electric blue accents. Palette: #9c9404 #9b9c04 #cccb7e #85807c #d4d0ba. Fonts: Inter, Times, Arial. Inspo: https://inspomcp.dev/sites/snap-com
+- **Snohetta** (architecture) — Deep charcoal stillness, precise sans-serif geometry, expansive gallery of understated impact. Palette: #a45c1e #643411 #bea078 #6494ac #9cb6cc. Fonts: Dovre. Inspo: https://inspomcp.dev/sites/snohetta-com
+- **Snowpeak** (fashion) — Warm ochre and muted sage, clean sans-serif geometry, open airy composition. Palette: #5db747 #2b5421 #abd99f #976c66 #aeb8ad. Fonts: AGaramondPro-Regular, ui-sans-serif. Inspo: https://inspomcp.dev/sites/snowpeak-com
+- **Soundcloud** (music) — Soft, diffused lavender hues over a spacious, clean expanse of gentle sans-serif. Palette: #d4a44c #672238 #8bc3da #54999e #bbd3da. Fonts: Söhne. Inspo: https://inspomcp.dev/sites/soundcloud-com
+- **Code Understanding, Oversight and Evolution / Sourcegraph** (developer-tools) — Deep charcoal expanse, crisp sans-serif, a focused, intensely technical clarity. Palette: #e8483a #fcc4bc #440404 #945c5c #beb7b6. Fonts: Poly Sans. Inspo: https://inspomcp.dev/sites/sourcegraph-com
+- **Sourcetreeapp** (developer-tools) — Deep charcoal expanse, crisp sans-serif clarity, a structured, intensely focused digital workshop. Palette: #2b8bfb #0756cc #fcd47c #748494 #a9b6c5. Fonts: Charlie Display, Charlie Text. Inspo: https://inspomcp.dev/sites/sourcetreeapp-com
+- **Spincreative** (agency) — Deep charcoal stillness, elegant sans-serif whispers on expanses of soft, muted earth. Palette: #6b6932 #0c040c #d4d3a4 #8d7f5d #babab4. Fonts: arial, open sans, Helvetica. Inspo: https://inspomcp.dev/sites/spincreative-com
+- **Splice** (music) — Electric indigo depth, crisp sans-serif lines floating in a vast, cool digital space. Palette: #ea0430 #37106f #fc7c95 #52939d #dbcace. Fonts: InterVariable, SoehneBreit. Inspo: https://inspomcp.dev/sites/splice-com
+- **Spline** (saas) — Deep indigo expanse, clean sans-serif geometry, a cool, futuristic digital stillness. Palette: #fbb405 #048444 #4d95f9 #72769d #cac9cb. Fonts: Spline Sans. Inspo: https://inspomcp.dev/sites/spline-design
+- **Squarespace** (saas) — Soft, warm beige and ochre tones, clean sans-serif lines, spacious and subtly textured. Palette: #a46c44 #583f21 #d8b8a1 #a08969 #cdcbc6. Fonts: Clarkson, sans-serif. Inspo: https://inspomcp.dev/sites/squarespace-com
+- **Ssense** (fashion) — Cool, muted tones and clean, spacious layouts foster a sophisticated, almost clinical stillness. Palette: #905844 #166565 #c6dce9 #956651 #c3c4c2. Fonts: JHA Times Now, Favorit SSENSE Inter1, Favorit SSENSE Inter. Inspo: https://inspomcp.dev/sites/ssense-com
+- **Stability** (ai) — Soft, diffused light on stark white, clean geometric forms, and a subtle, tech-forward glow. Palette: #f04f0e #431604 #f7a381 #433667 #902f08. Fonts: Archivo, sans-serif. Inspo: https://inspomcp.dev/sites/stability-ai
+- **Standardhotels** (travel) — Cool, nocturnal concrete, stark sans-serifs, vast negative space - a sophisticated urban stillness. Palette: #246fe6 #6d2420 #f1bcb5 #945064 #c6b5ae. Fonts: TradeGothicBoldCondTwenty, GT Zirkon. Inspo: https://inspomcp.dev/sites/standardhotels-com
+- **Standardvision** (agency) — Cool, spacious, geometric elegance; crisp sans serif on a muted, layered grayscale. Palette: #d0ab86 #4b251e #d9bc9f #948b78 #a6b4ae. Fonts: Guardian Sans, Guardian Sans Text, Poppins. Inspo: https://inspomcp.dev/sites/standardvision-com
+- **Stanford Edu** (education) — Warm ochre and deep forest - crisp sans-serif, spacious grid, grounded in academic authority. Palette: #b4040c #54680a #fc7d83 #94896b #be9185. Fonts: edict, Source Sans 3. Inspo: https://inspomcp.dev/sites/stanford-edu
+- **Stash** (fintech) — Cool, deep space palette; precise sans-serifs on expanses of quiet, clean volume. Palette: #049ceb #044c5c #ebf4fc #45808f #cfbc9e. Fonts: Riforma LL, Riforma. Inspo: https://inspomcp.dev/sites/stash-com
+- **Stately** (developer-tools) — Deep indigo tech space: crisp sans-serif, clean lines, a quietly powerful digital depth. Palette: #145ce8 #351f74 #f495c6 #6c54ac #9fa9c0. Fonts: . Inspo: https://inspomcp.dev/sites/stately-ai
+- **AI in Design Report 2026** (media) — Swiss technical precision, bold black ink over blurred neon coral gradients Palette: #f87343 #fa9c7b #9c4527 #7d9590 #b4b7b6. Fonts: Beausite Classic Medium, sans-serif. Inspo: https://inspomcp.dev/sites/stateofaidesign-com
+- **Statsig** (developer-tools) — Cool, spacious data visualization - crisp sans-serif, muted blues on stark, clean white. Palette: #347cec #0b3679 #7bacf4 #968182 #c6d2d8. Fonts: Geist. Inspo: https://inspomcp.dev/sites/statsig-com
+- **Stedelijk Nl** (culture) — Cool, precise geometry - stark white space, bold sans, and a muted teal-grey stillness. Palette: #23ea06 #801111 #fae475 #746f64 #c8c8c8. Fonts: a, Union Regular. Inspo: https://inspomcp.dev/sites/stedelijk-nl
+- **Step** (fintech) — Deep charcoal expanse, crisp sans-serif clarity, cool digital spaciousness. Palette: #f2639a #5f3816 #c0cc70 #676698 #9d86be. Fonts: Inter, Montserrat. Inspo: https://inspomcp.dev/sites/step-com
+- **Stinkstudios** (agency) — Bold, gestural brushstrokes on a vibrant, textured canvas of playful, raw energy. Palette: #d2961e #1f3469 #f1c4ac #b6789f #d0d0ac. Fonts: Helvetica. Inspo: https://inspomcp.dev/sites/stinkstudios-com
+- **Stonesthrow** (music) — Gritty black and white concert film - bold, distressed sans serif echoing amplified energy. Palette: #f88b07 #bb2c24 #fcc179 #93504c #bfbfbf. Fonts: General Sans Variable. Inspo: https://inspomcp.dev/sites/stonesthrow-com
+- **Store Steampowered** (gaming) — Deep charcoal expanse, crisp sans-serif geometry, a cool, tech-forward, and subtly vibrant feel. Palette: #e0a618 #6f3e26 #f3e044 #a18957 #cea7bd. Fonts: Motiva Sans. Inspo: https://inspomcp.dev/sites/store-steampowered-com
+- **Stripe** (fintech) — Cool, deep indigo space with crisp, geometric sans-serifs and luminous apricot accents. Palette: #fb9318 #8c4230 #fc84e2 #5962a6 #8e8ccd. Fonts: sohne-var. Inspo: https://inspomcp.dev/sites/stripe-com
+- **Studio** (saas) — Quiet, geometric clarity - muted earth tones and precise sans-serif architecture. Palette: #dc4a1d #b02433 #8fdcdb #5d9a6c #d7bab6. Fonts: Inter, Times, sans-serif. Inspo: https://inspomcp.dev/sites/studio-design
+- **Studiomuseum** (culture) — Cool, crisp grayscale, clean geometric structure evokes quiet, considered contemplation. Palette: #cca43c #543b21 #68ca98 #9f5856 #d3b8ab. Fonts: Studio Museum Black Sans, Studio Museum Black Glare. Inspo: https://inspomcp.dev/sites/studiomuseum-org
+- **Substack** (creator) — Deep teal and warm ochre, crisp sans-serif, spacious and focused, quietly authoritative. Palette: #fa631c #046c5c #f6b081 #5fa399 #92bfbd. Fonts: Spectral, system-ui. Inspo: https://inspomcp.dev/sites/substack-com
+- **Suno** (ai) — Deep sunset gradients, playful sans-serifs, spacious technical clarity. Palette: #9c3c24 #785104 #e6a393 #8a7362 #d5bbb2. Fonts: Neue Montreal. Inspo: https://inspomcp.dev/sites/suno-com
+- **Supabase** (developer-tools) — Cool, clinical teal grids hold crisp, assertive sans-serif text in spacious, airy rooms. Palette: #4cce93 #1c6845 #7ae1af #5cac84 #b5d1c4. Fonts: Manrope, Inter. Inspo: https://inspomcp.dev/sites/supabase-com
+- **Supaste** (saas) — Electric cobalt depths, frosted glass layers, crisp white sans-serif floating weightless Palette: #087cf8 #8ad8fc #0a508f #ac6853 #b5bcc6. Fonts: Inter Display, sans-serif. Inspo: https://inspomcp.dev/sites/supaste-com
+- **Supercommon Systems** (saas) — Ink-black technical void, stark white geometric sans, clinical midnight precision Palette: #2c5c8c #9abcdf #4c140c #7c8484 #c4c4c4. Fonts: Akt Variable Thin, sans-serif. Inspo: https://inspomcp.dev/sites/supercommon-systems
+- **Superhuman** (saas) — Deep indigo expanse, crisp sans-serif clarity, a spacious, focused digital atelier. Palette: #6885c1 #2a2860 #8080e8 #6c5c9b #8681c4. Fonts: Super Sans VF. Inspo: https://inspomcp.dev/sites/superhuman-com
+- **Superlist - Task Management & To-Do List App for Work and Life** (saas) — Deep indigo expanse, crisp sans-serif clarity, subtly luminous, focused efficiency. Palette: #048ce4 #75c1f2 #08367c #7d75b3 #b67dae. Fonts: Haffer XH SemiBold, sans-serif, Haffer XH SemiBold Italic. Inspo: https://inspomcp.dev/sites/superlist-com
+- **Svelte** (developer-tools) — Cool, clean, and precise: stark white space, assertive sans-serifs, a digital, minimalist pulse. Palette: #f0541a #2b0a07 #edb6a6 #6781a8 #babdc1. Fonts: DM Serif Display, Georgia, Fira Sans. Inspo: https://inspomcp.dev/sites/svelte-dev
+- **Svix** (developer-tools) — Deep indigo expanse, clean sans-serif geometry, playful icon clusters floating weightlessly. Palette: #2d6ff4 #1c1c43 #8cb4fc #4e9aa6 #c0c2cd. Fonts: grotesk, Times. Inspo: https://inspomcp.dev/sites/svix-com
+- **Swim Club** (health) — Clinical midnight blue, bold white sans-serifs, golden capsules on sterile gradients Palette: #dd9816 #f2cd86 #16336a #5c8f9e #c0cdd5. Fonts: Px Grotesk. Inspo: https://inspomcp.dev/sites/swimclub-co
+- **Swisstypefaces** (type-foundry) — Cool, geometric grid with crisp sans serif, evoking vast, data-driven clarity. Palette: #1070ba #043a95 #9ad2ec #608b9b #d2d0c3. Fonts: Only Extended VF Variable, Euclid Triangle, Suisse Intl. Inspo: https://inspomcp.dev/sites/swisstypefaces-com
+- **Home** (agency) — Quiet, warm earth tones; precise sans-serifs; spacious, subtly textured minimalism. Palette: #968868 #c8c1b0 #4e4636 #848474 #c4bcaa. Fonts: General Sans. Inspo: https://inspomcp.dev/sites/synapserstudio-com
+- **Synthesia** (ai) — Cool, deep indigo expanse - crisp sans-serif geometry on vast, airy digital canvas. Palette: #344dc7 #4a3b8e #8da6ea #81708c #c7a69a. Fonts: Basiersquare Webfont. Inspo: https://inspomcp.dev/sites/synthesia-io
+- **Synthesis** (agency) — Warm cream editorial, bold coral typography floating over playful geometric confetti Palette: #fba60e #fb8f7f #a4a424 #a48c4c #acc4d4. Fonts: Fraunces 72pt Soft, IBM Plex Mono, Public Sans. Inspo: https://inspomcp.dev/sites/synthesis-partners
+- **Tabnine AI Code Assistant / Smarter AI Coding Agents. Total Enterprise Control.** (ai) — Deep indigo expanse, crisp sans-serif geometry, cool digital clarity. Palette: #ef2515 #f9948b #0c1c6b #a6aa52 #cad1e5. Fonts: Inter, Roboto Mono, Arial. Inspo: https://inspomcp.dev/sites/tabnine-com
+- **Tailwindcss** (developer-tools) — Cool, precise grid - monochrome shadows on stark white, sharply functional type. Palette: #0484a3 #046576 #f154c4 #876e4a #b4bec6. Fonts: inter. Inspo: https://inspomcp.dev/sites/tailwindcss-com
+- **Tailwindui** (developer-tools) — Cool, spacious code-driven clarity - crisp sans-serif on a deep, tranquil digital canvas. Palette: #57d3fc #3b234c #93e3fc #7f8187 #b5a8c8. Fonts: . Inspo: https://inspomcp.dev/sites/tailwindui-com
+- **Tally So** (saas) — Clean, open space with bold, friendly sans-serifs; a palette of tech-cool blues and warm grays. Palette: #197fd8 #0d4576 #8cc4ec #737373 #bfc1c4. Fonts: Inter. Inspo: https://inspomcp.dev/sites/tally-so
+- **Tana Inc** (saas) — Deep charcoal expanse, clean geometric sans-serifs, spacious and quietly powerful. Palette: #e4bc6c #56351c #e2f1bb #8d7967 #b9b698. Fonts: Source Serif 4, Inter. Inspo: https://inspomcp.dev/sites/tana-inc
+- **Tanstack** (developer-tools) — Cool, spacious code sanctuary: crisp monospace on a deep, calming teal expanse. Palette: #e6ab35 #16989e #edc494 #3b893e #b7bbbc. Fonts: Bricolage Grotesque, Inter. Inspo: https://inspomcp.dev/sites/tanstack-com
+- **Tavus: The human computing company** (ai) — Soft, muted teals and dusty rose, clean sans serif, spacious layouts breathe quiet intelligence. Palette: #3bdb5d #e9879a #4b2c22 #856f58 #a9b1cd. Fonts: Perfectlynineties, Suisse Intl, monospace. Inspo: https://inspomcp.dev/sites/tavus-io
+- **Teenageengineering** (consumer-tech) — Brutal, cold, monochrome circuit board aesthetic; precise sans-serifs on stark, spacious gray. Palette: #f27735 #7c3008 #ec9c84 #64676c #dcbcb4. Fonts: . Inspo: https://inspomcp.dev/sites/teenageengineering-com
+- **Tempo Fit** (health) — Deep crimson expanse, bold sans-serif geometry, a focused, energetic, minimalist depth. Palette: #c41024 #890416 #f48490 #b0646c #ceb2a7. Fonts: Moderat. Inspo: https://inspomcp.dev/sites/tempo-fit
+- **Temporal** (developer-tools) — Deep indigo code streams on a stark, clean interface, sharp and relentlessly functional. Palette: #dbfb4b #2b3b60 #9e5ff6 #94648c #c0c0cc. Fonts: Aeonik, Noto Sans Mono. Inspo: https://inspomcp.dev/sites/temporal-io
+- **Theatlantic** (media) — Cool, stark geometry - crisp sans-serifs on a muted, subtly-shaded grey expanse. Palette: #dd412f #227894 #f0d3c3 #7d7066 #c0d4b1. Fonts: Graphik, Times. Inspo: https://inspomcp.dev/sites/theatlantic-com
+- **The Broad** (culture) — Crisp, pale gallery space: clean sans-serifs float on a muted, sophisticated color field. Palette: #d4041c #cbaa92 #11b781 #be7d8d #d4c1b5. Fonts: JeanLuc, Roboto. Inspo: https://inspomcp.dev/sites/thebroad-org
+- **Thecreativeindependent** (media) — Quiet, structured clarity: muted earthy tones, clean sans-serifs, generous horizontal space. Palette: #d53e0f #540c6c #fab494 #54809d #d49c9e. Fonts: Courier. Inspo: https://inspomcp.dev/sites/thecreativeindependent-com
+- **Thedesignersfoundry** (type-foundry) — Cool, stark geometry - crisp sans-serifs float on vast, open, charcoal-grey space. Palette: #c5040c #5f0404 #7cec9c #747194 #cacaca. Fonts: Halisa VF, Arial. Inspo: https://inspomcp.dev/sites/thedesignersfoundry-com
+- **The Equity Fund** (non-profit) — Bold burgundy activism, heavy condensed type on a muted lavender field Palette: #ed2935 #f5ce8b #521025 #956a4e #9fabcc. Fonts: Judge, sans-serif, Metrify Narrow. Inspo: https://inspomcp.dev/sites/theequityfund-org
+- **Thefutur** (education) — Deep indigo and charcoal, precise sans-serifs on expansive, airy grids. Palette: #041cdc #082492 #f54e3f #7cc27c #899ec5. Fonts: Calibre. Inspo: https://inspomcp.dev/sites/thefutur-com
+- **Theintercept** (media) — Deep charcoal expanse, crisp sans-serif geometry, a hushed, urgent intellectual space. Palette: #6454fc #165cb2 #b4acf6 #966f59 #8079c1. Fonts: TIActuBeta, SwiftNeue, TI-Icons. Inspo: https://inspomcp.dev/sites/theintercept-com
+- **Thenounproject** (developer-tools) — Deep indigo expanse, crisp sans-serif clarity, spacious and technically grounded. Palette: #e99a0e #057144 #eaa595 #63669d #d2be9b. Fonts: ArbeitMedium, ArbeitRegular. Inspo: https://inspomcp.dev/sites/thenounproject-com
+- **Theverge** (media) — Cool, crisp geometry - clinical white, stark sans serif, boundless digital expanse. Palette: #37e0ba #73141e #d5a980 #9e734e #cda8a7. Fonts: Poly Sans, ui-sans-serif. Inspo: https://inspomcp.dev/sites/theverge-com
+- **Thirdmanrecords** (music) — Warm, vintage serif whispers across a spacious, subtly textured canvas of ochre and deep umber. Palette: #fcd404 #70550b #86bcd6 #afa16d #c6bba9. Fonts: Inter. Inspo: https://inspomcp.dev/sites/thirdmanrecords-com
+- **Colossal: Explore contemporary art, craft, photography, and the natural world.** (media) — Deep teal and warm ochre, crisp sans-serif, spacious and thoughtfully curated. Palette: #3b75bc #eaa262 #92481f #9f825d #cbc5ba. Fonts: Visuelt Regular, Visuelt Medium, Fabric Serif Web Regular. Inspo: https://inspomcp.dev/sites/thisiscolossal-com
+- **Thoughtbot** (agency) — Deep charcoal canvas, crisp sans serif, punctuated by vibrant, geometric color blocks. Palette: #a333ea #6f341d #f8c48c #50946c #abc5c9. Fonts: Cosmica, PPMori. Inspo: https://inspomcp.dev/sites/thoughtbot-com
+- **Thrilljockey** (music) — Quiet, textured paper - muted earth tones, precise sans serif, generous horizontal space. Palette: #d03922 #047344 #f4f4b2 #6c9d84 #e3d7c5. Fonts: futura-pt. Inspo: https://inspomcp.dev/sites/thrilljockey-com
+- **TigerBeetle** (developer-tools) — Electric dark expanse, bold geometric sans-serifs dance with vibrant, unexpected hues. Palette: #ed541e #93fbb3 #642c17 #94649c #c79dd2. Fonts: Work Sans Medium, sans-serif, Inter Medium. Inspo: https://inspomcp.dev/sites/tigerbeetle-com
+- **Tinybird** (developer-tools) — Deep charcoal expanse, crisp sans-serif geometry, and electric green accents pulse with focused power. Palette: #24f494 #1a6240 #80f8c1 #848484 #c7c7c7. Fonts: Roboto. Inspo: https://inspomcp.dev/sites/tinybird-co
+- **Todoist** (saas) — Cool, quiet digital workspace: crisp sans-serif, deep indigo, and subtle, glowing accents. Palette: #e44434 #75180f #fce29f #8a6f67 #acd4b4. Fonts: Graphik, Inter. Inspo: https://inspomcp.dev/sites/todoist-com
+- **Together** (ai) — Cool, geometric gradients and sharp sans-serifs evoke a sophisticated, data-driven precision. Palette: #da2e0f #c41112 #74d4fc #8d468a #b89dc0. Fonts: The Future. Inspo: https://inspomcp.dev/sites/together-ai
+- **Tokens Studio** (developer-tools) — Electric neon accents, bold geometric sans, floating candy-colored blocks on white Palette: #11c8d5 #fc79a4 #251d5c #605ea7 #c6cdaa. Fonts: Almarena Neue Display ExtraBold, sans-serif, Lato. Inspo: https://inspomcp.dev/sites/tokens-studio
+- **Tonal** (health) — Cool, stark geometry: deep charcoal grid, precise sans-serif, a focused, intensely functional feel. Palette: #14d5be #5f2c24 #85f3e6 #966c54 #cfccc9. Fonts: GT Expanded, GT America. Inspo: https://inspomcp.dev/sites/tonal-com
+- **Toryburch** (fashion) — Quiet coastal haze - deep teal ribbons dance across a spacious, softly brushed ivory canvas. Palette: #2c5974 #2a4b64 #9ec4da #967c63 #bcbcc3. Fonts: Times, Arial. Inspo: https://inspomcp.dev/sites/toryburch-com
+- **Tracebit** (developer-tools) — Clinical Swiss precision, burnt orange accents on a pale limestone void Palette: #e14b1e #f7cfc3 #75270f #807574 #d2bebd. Fonts: TWK Lausanne Pan. Inspo: https://inspomcp.dev/sites/tracebit-com
+- **Travis Ci** (developer-tools) — Crisp, warm-toned geometry - stark sans-serifs on a clean, expansive orange canvas. Palette: #f35404 #ac7404 #efad8a #7c7474 #d0c9c1. Fonts: . Inspo: https://inspomcp.dev/sites/travis-ci-com
+- **Trello** (saas) — Cool, spacious digital canvas: clean sans-serif, muted blues and warm accents. Palette: #fa9c11 #174cac #f4cc6c #4b638d #bfc8d5. Fonts: Charlie Display, Charlie Text. Inspo: https://inspomcp.dev/sites/trello-com
+- **Trigger** (developer-tools) — Deep charcoal expanse, crisp monospace whispers, and electric violet accents pulse. Palette: #d02898 #203f5e #acfc54 #886f62 #b8b9bd. Fonts: Satoshi-Variable, Geist-Regular. Inspo: https://inspomcp.dev/sites/trigger-dev
+- **Trpc** (developer-tools) — Deep charcoal code-scape: crisp sans-serif geometry on a vast, dark, digital canvas. Palette: #3d8dcc #64392e #a7c7dc #707593 #9cb4c4. Fonts: system-ui, ui-sans-serif. Inspo: https://inspomcp.dev/sites/trpc-io
+- **Trychroma** (developer-tools) — Deep charcoal expanse, stark sans-serif geometry, precise grid - a digital laboratory's cool focus. Palette: #3c82fc #023082 #649cfc #8c74ac #cec4b4. Fonts: Inter. Inspo: https://inspomcp.dev/sites/trychroma-com
+- **Turbo Build** (developer-tools) — Cool, clean, geometric - crisp sans-serifs on a stark, data-driven, deep-space blue. Palette: #f46c34 #7d2906 #9dc4f3 #8c5464 #948cbc. Fonts: . Inspo: https://inspomcp.dev/sites/turbo-build
+- **Turno** (fintech) — Industrial obsidian depth, high-contrast orange accents, precision sans-serif in sterile space Palette: #a24216 #efa98a #6f2a0f #8f6e68 #bc988c. Fonts: Aspekta. Inspo: https://inspomcp.dev/sites/turnoev-com
+- **Turso Tech** (developer-tools) — Deep teal geometry on charcoal, crisp sans-serif precision, expansive digital stillness. Palette: #4cfad3 #2c8c7c #4cdcbc #7a7c80 #959899. Fonts: Inter. Inspo: https://inspomcp.dev/sites/turso-tech
+- **Tv Youtube** (media) — Deep indigo expanse, crisp sans-serif, spacious and subtly shimmering. Palette: #065dd4 #064cac #7baae8 #7e7146 #acabab. Fonts: YouTube Sans, Roboto. Inspo: https://inspomcp.dev/sites/tv-youtube-com
+- **Twilio** (developer-tools) — Deep indigo expanse, crisp sans-serif geometry, a cool, digital precision. Palette: #e52e43 #041c6b #6699f4 #9d525c #aab4c6. Fonts: Whitney SSm. Inspo: https://inspomcp.dev/sites/twilio-com
+- **Twitch Tv** (media) — Electric indigo depths, crisp sans-serifs, a fiercely focused, data-driven expanse. Palette: #e03431 #421493 #d9aa5a #7e5e96 #9bcfbc. Fonts: Roobert, Inter. Inspo: https://inspomcp.dev/sites/twitch-tv
+- **Codrops / Fueling web creativity since 2009** (media) — Quiet, technical expanse: soft blue gradients, clean sans-serif, generous horizontal breathing room. Palette: #0b0cf1 #74d6fb #80471c #7d5ca1 #cab7a6. Fonts: InterVariable. Inspo: https://inspomcp.dev/sites/tympanus-net
+- **Typearture** (type-foundry) — Warm, playful pastel hues embrace geometric sans, creating open, airy, confident space. Palette: #1a23fb #1c1c64 #fb8cbb #ac5265 #c7d6ce. Fonts: degular. Inspo: https://inspomcp.dev/sites/typearture-com
+- **Typeform** (saas) — Deep charcoal expanse, crisp sans-serif clarity, and a cool, subtly electric hum. Palette: #dc446c #642416 #dcb4a4 #ab7e69 #bdbabe. Fonts: Tobias, Twklausanne 400. Inspo: https://inspomcp.dev/sites/typeform-com
+- **Typesense** (developer-tools) — Cool, spacious, technical - crisp sans-serif on a deep, tranquil blue-grey canvas. Palette: #363ed3 #1d1d60 #bbf258 #6e9355 #bcbcca. Fonts: Oddval, Inter. Inspo: https://inspomcp.dev/sites/typesense-org
+- **Typotheque** (type-foundry) — Cool, precise geometric forms float in a restrained, dusky lavender and deep charcoal expanse. Palette: #fb6304 #069dad #fbbcca #9e5dad #c080c6. Fonts: november. Inspo: https://inspomcp.dev/sites/typotheque-com
+- **Ui Shadcn** (developer-tools) — Cool, precise, grayscale grid - crisp sans-serif geometry, vast open digital space. Palette: #7f7f7f #424242 #bcbcbc #7c7c7c #c0c0c0. Fonts: Geist. Inspo: https://inspomcp.dev/sites/ui-shadcn-com
+- **Uizard** (ai) — Electric violet depth, clean sans-serif geometry, vast digital expanse. Palette: #339cfc #301169 #5cb4fc #6049a3 #7d9bbc. Fonts: ClashGrotesk-Variable, Satoshi-Variable. Inspo: https://inspomcp.dev/sites/uizard-io
+- **Ulysses** (saas) — Deep charcoal expanse - precise sans-serif geometry floats in quiet, luminous space. Palette: #fcdc4c #826b02 #64acf4 #7c7c7c #a8c4d4. Fonts: interstate. Inspo: https://inspomcp.dev/sites/ulysses-app
+- **Underarmour** (fashion) — Deep charcoal geometry, crisp sans-serifs, vast negative space breathes focused, athletic power. Palette: #449498 #5e3328 #f47c7c #a07763 #c0c5ba. Fonts: NeuePlakUA. Inspo: https://inspomcp.dev/sites/underarmour-com
+- **Unfold No** (agency) — Cool, spacious digital atelier: crisp sans serif on a muted, airy canvas. Palette: #d94435 #61352c #c4ecfc #b1816b #bcd4dd. Fonts: Px Grotesk, ABC Monument Grotesk. Inspo: https://inspomcp.dev/sites/unfold-no
+- **Uniqlo** (fashion) — Soft, airy coastal serenity: muted blues and sandy neutrals with clean, open typography. Palette: #157dca #874c3c #a0d4f0 #80919d #b0c5cf. Fonts: Twemoji Country Flags, Arial. Inspo: https://inspomcp.dev/sites/uniqlo-com
+- **Uniswap** (crypto) — Cool, geometric expanse: icy lavender grids and precise, clean sans-serif typography. Palette: #fc41c8 #aa6d3a #f9d89e #7ca098 #9ea9c0. Fonts: Basel. Inspo: https://inspomcp.dev/sites/uniswap-org
+- **Unkey / The Developer Platform for Modern APIs** (developer-tools) — Deep charcoal expanse, crisp monospace geometry, glowing lime-green accents pulse forward. Palette: #c9e735 #dff088 #68781d #838c7c #c9c9ca. Fonts: articulat-cf, Inter. Inspo: https://inspomcp.dev/sites/unkey-com
+- **Unsplash** (media) — Warm, muted desert hues, clean sans-serif, spacious and quietly contemplative. Palette: #d49a52 #94600c #f4fcf2 #9b784e #a4bcc9. Fonts: ui-sans-serif. Inspo: https://inspomcp.dev/sites/unsplash-com
+- **Uploadcare** (developer-tools) — Cool, spacious digital architecture: crisp sans-serif, muted blues and warm grays. Palette: #3c76f8 #563427 #f4d157 #938b87 #abb9cd. Fonts: InterDisplay, Inter. Inspo: https://inspomcp.dev/sites/uploadcare-com
+- **Upperquad** (agency) — Quiet, spacious geometry: muted grays and deep blues, clean sans-serif, airy structure. Palette: #2184f8 #761317 #3c9bfa #a17664 #d0a8ac. Fonts: national, brutGrotesque. Inspo: https://inspomcp.dev/sites/upperquad-com
+- **Origin** (fintech) — Deep cerulean luxury, crisp white serif elegance floating in an airy sky Palette: #0c649c #84b4cc #045991 #658ba5 #bcd1de. Fonts: Lyondisplay App, Suisseintltrial. Inspo: https://inspomcp.dev/sites/useorigin-com
+- **V0** (ai) — Cool, precise grid; muted steel-blue and pale linen, sharp sans-serif clarity. Palette: #3e7095 #253c5c #fcf4ec #578da9 #c1b8a4. Fonts: . Inspo: https://inspomcp.dev/sites/v0-dev
+- **Val Town** (developer-tools) — Cool, crisp digital clarity: stark white space, clean sans-serif, electric blue accents. Palette: #0ebdf9 #0474a4 #ec74fc #5c8c9c #d1a7c2. Fonts: Sprig Sans, IBM Plex Sans. Inspo: https://inspomcp.dev/sites/val-town
+- **Vam Ac Uk** (culture) — Warm, muted earth tones and clean, spacious typography evoke thoughtful, museum-like contemplation. Palette: #d0aa27 #9b6a29 #dad2ac #918e7f #d7d4bd. Fonts: Spiller, SpillerWidth. Inspo: https://inspomcp.dev/sites/vam-ac-uk
+- **Vanschneider** (portfolio) — Crisp, stark black and white, geometric clarity, a cool, precise, architectural stillness. Palette: #d10707 #740404 #ec9696 #7c7c7c #cccccc. Fonts: Inter, MaisonNeue-Demi. Inspo: https://inspomcp.dev/sites/vanschneider-com
+- **Vasa** (agency) — Dusty rose editorial air, oversized soft serifs floating on warm parchment Palette: #9f6f5f #cdb4ac #523931 #8e7c74 #cdb4ac. Fonts: Switzer Variable. Inspo: https://inspomcp.dev/sites/vasa-works
+- **Velora Home** (furniture) — Molten amber glow, heavy serif type floating over raw industrial shadows Palette: #f7b53b #f4e2b4 #1e140c #579aa7 #c2b1ae. Fonts: arizona-flare, oracle. Inspo: https://inspomcp.dev/sites/velorahome-com
+- **Velvetyne Fr** (type-foundry) — Deep violet hush, precise sans-serifs, expansive white space - intellectual clarity. Palette: #b549b5 #6c2c6c #d8a0d8 #865183 #d3c3d3. Fonts: vtf-centerline. Inspo: https://inspomcp.dev/sites/velvetyne-fr
+- **Vercel** (developer-tools) — Cool, expansive digital space: crisp sans-serif, gradient hues evoke data streams. Palette: #ecbc35 #795c0b #7cfcd4 #a0966e #a6b9c1. Fonts: GeistSans. Inspo: https://inspomcp.dev/sites/vercel-com
+- **Vimcal / Fastest Calendar for People with Too Many Meetings** (saas) — Deep indigo expanse, crisp sans-serif geometry, feeling of focused, boundless clarity. Palette: #1086e9 #f4ac9c #791247 #994558 #c2c1c3. Fonts: Plus Jakarta Sans. Inspo: https://inspomcp.dev/sites/vimcal-com
+- **Vite** (developer-tools) — Deep violet expanse, crisp sans-serif, spacious and subtly glowing digital architecture. Palette: #6516df #360b79 #c484fc #7c679e #9178b2. Fonts: APK Protocol, Inter. Inspo: https://inspomcp.dev/sites/vite-dev
+- **Wagamama** (food-beverage) — Earthy ochre and deep forest green, clean sans-serif, spacious and inviting. Palette: #e12e26 #6a570c #ec4c4c #636f98 #cfc0b8. Fonts: Wagamama, Arial. Inspo: https://inspomcp.dev/sites/wagamama-com
+- **Wagmi** (crypto) — Icy, deep-sea blue depths - clean, geometric sans-serifs on expansive, subtly textured space. Palette: #1fafdf #04161c #ecdbc2 #ac7c64 #beb4a5. Fonts: Lexend Deca. Inspo: https://inspomcp.dev/sites/wagmi-com
+- **Walkerart** (culture) — Earthy ochre and muted creams, airy sans-serifs float in expansive, quiet space. Palette: #caaa87 #5b4328 #dcbb98 #a88a60 #c8b7a7. Fonts: ABC Walker, sans-serif. Inspo: https://inspomcp.dev/sites/walkerart-org
+- **Wallpaper** (media) — Warm ochre and muted terracotta, clean sans-serif, expansive airy composition. Palette: #d29a1e #765a18 #f7c97a #ae8860 #c3bcb1. Fonts: Palatino. Inspo: https://inspomcp.dev/sites/wallpaper-com
+- **Warbyparker** (fashion) — Warm, muted earth tones and clean, open spacing evoke understated, confident clarity. Palette: #2d60c9 #0d2a6e #6494e4 #96847b #e4d4cc. Fonts: fontIvoryLl, sans-serif, fontAbcSocial. Inspo: https://inspomcp.dev/sites/warbyparker-com
+- **Warp** (developer-tools) — Deep charcoal expanse, crisp sans-serif clarity, and subtly glowing electric blue accents. Palette: #157cfc #055a78 #4e99fc #6492a3 #98bccc. Fonts: theFuture, Matter. Inspo: https://inspomcp.dev/sites/warp-dev
+- **Warp** (music) — Cool, obsidian geometry - crisp sans-serifs on vast, echoing digital space. Palette: #7359c7 #21445b #d0ebfa #816b76 #97abc5. Fonts: ABCFavorit. Inspo: https://inspomcp.dev/sites/warp-net
+- **Watershed** (saas) — Cool, deep ocean depths - crisp, geometric sans-serif, vast open spaces. Palette: #305fde #1a3078 #819ef8 #a65f60 #9aa5cd. Fonts: messinaSans, Arial. Inspo: https://inspomcp.dev/sites/watershed-com
+- **Wattenberger** (portfolio) — Deep teal and muted olive, clean geometric forms, spacious, subtly technical feel. Palette: #3ebcfb #066c0b #7ed3fa #74838e #95c8aa. Fonts: Inter, Parclo. Inspo: https://inspomcp.dev/sites/wattenberger-com
+- **Wealthsimple / More is more** (fintech) — Deep indigo expanse, clean sans-serif geometry, softly glowing data points. Palette: #b47c3c #dce4c4 #634421 #74848e #c2b7a7. Fonts: tiempos, the-future. Inspo: https://inspomcp.dev/sites/wealthsimple-com
+- **Weaviate** (developer-tools) — Electric lime drips and neon teal bursts on a stark, futuristic grid. Palette: #cfde22 #1d156b #dcf090 #4c4b84 #a2b9c0. Fonts: Fields Display, Plus Jakarta Sans, Inter. Inspo: https://inspomcp.dev/sites/weaviate-io
+- **Webflow** (saas) — Cool, spacious digital atelier - crisp sans serif on vast, echoing white. Palette: #146cf4 #0c5cac #69a4fb #586c94 #cba3c3. Fonts: WF Visual Sans Variable. Inspo: https://inspomcp.dev/sites/webflow-com
+- **Wellcomecollection** (culture) — Soft ochre and muted terracotta, clean sans-serif, spacious and contemplative like a quiet gallery. Palette: #cb5324 #973516 #d88c4c #8f7b6c #d7ccbe. Fonts: Wellcome, Inter. Inspo: https://inspomcp.dev/sites/wellcomecollection-org
+- **WeNatal** (health) — Warm taupe editorial stillness, elegant serifs floating over soft marble light Palette: #89593f #b3b7f0 #150a04 #ad8161 #d1baad. Fonts: Simula, Cadiz Web. Inspo: https://inspomcp.dev/sites/wenatal-com
+- **Werkplaatstypografie** (education) — Crisp, cool gray grid; precise sans serif, quiet white space, a study in functional elegance. Palette: #fcfc34 #828201 #fc6c3c #747478 #a8a8d1. Fonts: Franklin Gothic Pencil Drawn Extra Condensed, OS Safe Grotesk Regular v0.5. Inspo: https://inspomcp.dev/sites/werkplaatstypografie-org
+- **Wesbos** (portfolio) — Warm, textured paper with clean, geometric type - a softly structured, approachable clarity. Palette: #f1bd0d #81610c #f1e0cb #a39d8d #ded3cb. Fonts: radnika, HCo Operator Mono. Inspo: https://inspomcp.dev/sites/wesbos-com
+- **Whitecube** (culture) — Cool, spacious gallery - stark white canvas, precise sans-serif, warm amber focal points. Palette: #f59515 #a43404 #fbd862 #867866 #d0c4bc. Fonts: beausite-text, beausite-detail. Inspo: https://inspomcp.dev/sites/whitecube-com
+- **Whitney** (culture) — Cool, spacious, architectural - crisp sans-serif against a muted, refined grey-green. Palette: #7b2d27 #8e883e #a1cdea #647581 #b0c6d0. Fonts: haas-grotesk-sign, haas-grotesk-text. Inspo: https://inspomcp.dev/sites/whitney-org
+- **Whoop** (health) — Deep indigo expanse, crisp sans-serif geometry, and spacious, cool digital serenity. Palette: #4f57fb #043424 #7d83fc #7c7c7b #9eafb4. Fonts: proxima-nova. Inspo: https://inspomcp.dev/sites/whoop-com
+- **Wired** (media) — Deep charcoal geometry - crisp sans-serif, expansive white space, a technologically austere feel. Palette: #aa1435 #650b33 #ecc4a4 #a05ca4 #bd9a9e. Fonts: Breve Text, WIRED Mono, Inter. Inspo: https://inspomcp.dev/sites/wired-com
+- **Wise** (fintech) — Cool, deep teal geometry - crisp sans-serif clarity on vast, airy, white canvases. Palette: #d13034 #163505 #9bea73 #8c9087 #b9bfb4. Fonts: Wise Sans, Inter. Inspo: https://inspomcp.dev/sites/wise-com
+- **Secure Identity Verification Solutions / Persona** (saas) — Clean, cool, spacious; crisp sans-serif geometry in muted, tech-forward blues and grays. Palette: #ee9213 #fccc74 #043c9e #9c805c #b4acd4. Fonts: ABCMonumentGrotesk. Inspo: https://inspomcp.dev/sites/withpersona-com
+- **Wix** (saas) — Clean, airy geometry - muted blues and warm terracotta, crisp sans-serif precision. Palette: #2e4e84 #884a30 #d1e592 #ac8753 #d5ddbc. Fonts: wix-madefor-display-v2, wix-madefor-text-v2, Arial, Madefor-Text. Inspo: https://inspomcp.dev/sites/wix-com
+- **Work** (agency) — Crisp, cold geometry - stark white space, clean sans-serifs, and a muted, technical grey. Palette: #fc342d #820601 #fc6464 #5c5c94 #acacc5. Fonts: HelveticaNowDisplay, adobe-garamond-pro. Inspo: https://inspomcp.dev/sites/work-co
+- **Workable** (saas) — Clean, cool teal geometry floats on a stark white expanse, crisp sans-serif whispers. Palette: #e66b40 #871812 #97edec #9c7077 #98b6c9. Fonts: proxima-nova, Arial. Inspo: https://inspomcp.dev/sites/workable-com
+- **Workday** (saas) — Deep indigo expanse, clean geometric type, spacious layout fostering focused clarity. Palette: #0454ac #0b3c77 #fccc62 #5086ab #b0cccf. Fonts: Acid Grotesk. Inspo: https://inspomcp.dev/sites/workday-com
+- **Workos** (developer-tools) — Deep indigo and cool grey, precise sans-serifs float in expansive, clean digital space. Palette: #6464f4 #08087b #997ff7 #778085 #b2b5c8. Fonts: Untitled Sans. Inspo: https://inspomcp.dev/sites/workos-com
+- **Works Studio** (agency) — Quiet, structured space: muted earth tones, clean sans serif, ample breathing room. Palette: #963025 #1e3243 #d49174 #a87a62 #c1a693. Fonts: TM Secondary. Inspo: https://inspomcp.dev/sites/works-studio
+- **Workspace Google** (saas) — Cool, airy digital expanse: soft blues and greys, clean sans-serifs, generous white space. Palette: #1c74ec #0a397a #74a8f2 #ac74ac #97ccb4. Fonts: Google Sans, Roboto, Arial. Inspo: https://inspomcp.dev/sites/workspace-google-com
+- **X** (ai) — Deep indigo expanse, crisp sans-serif clarity, vast and subtly luminous. Palette: #647db7 #242c4c #96b4e0 #5a6b9c #a8b2d3. Fonts: universalSansDisplay, universalSans. Inspo: https://inspomcp.dev/sites/x-ai
+- **Xbox** (gaming) — Deep charcoal expanse, crisp sans-serif precision, and subtle electric teal highlights. Palette: #7dc40e #782424 #7eb3d9 #63759b #c7baa1. Fonts: Segoe UI. Inspo: https://inspomcp.dev/sites/xbox-com
+- **Xlrecordings** (music) — Deep charcoal expanse, stark sans-serif geometry, and cool, echoing digital stillness. Palette: #ef0c1c #840c14 #f44454 #ac545c #b9c4d5. Fonts: helvetica. Inspo: https://inspomcp.dev/sites/xlrecordings-com
+- **Yann Novak - Queer Artist, Composer & Technologist** (portfolio) — Deep charcoal expanse, crisp sans-serif geometry, cool and contemplative visual space. Palette: #3f3fbf #9b9bdd #04040c #848484 #b4b4b4. Fonts: Barlow, Space Mono. Inspo: https://inspomcp.dev/sites/yannnovak-com
+- **Yarnpkg** (developer-tools) — Deep indigo expanse, stark sans-serif whispers against a cool, digital void. Palette: #5e4dbb #041334 #e57793 #af5b90 #d4a1b6. Fonts: PT Sans. Inspo: https://inspomcp.dev/sites/yarnpkg-com
+- **You** (ai) — Cool, spacious data center: crisp sans-serif code on deep indigo. Palette: #556be8 #0f1e74 #647cf4 #776b8b #b8bacd. Fonts: Lumen Sans. Inspo: https://inspomcp.dev/sites/you-com
+- **Yuanchuan** (portfolio) — Soft, muted earth tones and clean, open spacing evoke quiet technical exploration. Palette: #eece0e #ce3907 #f3d39f #75bc9c #a0c999. Fonts: Iowan Old Style. Inspo: https://inspomcp.dev/sites/yuanchuan-dev
+- **Zed** (developer-tools) — Deep, cool digital expanse: sharp sans-serif geometry on a dark, subtly glowing canvas. Palette: #1c51dd #0e2b75 #9eb2ea #a4a96e #acd4a4. Fonts: plexSerif, writer. Inspo: https://inspomcp.dev/sites/zed-dev
+- **Zendesk** (saas) — Deep ochre and charcoal, precise sans serif, expansive negative space fostering focused clarity. Palette: #ce6c0f #57330a #d3f179 #978c62 #d4b09d. Fonts: Vanilla Sans. Inspo: https://inspomcp.dev/sites/zendesk-com
+- **Zoom** (saas) — Deep indigo expanse, clean sans-serif clarity, spacious digital stillness. Palette: #1146d1 #0426b0 #4d79ef #b05958 #dfe2e9. Fonts: Happy Face Semi Bold, Almaden Sans. Inspo: https://inspomcp.dev/sites/zoom-com
+- **Zora** (crypto) — Soft, glass-like depths; muted rose and charcoal hues on a clean, spacious canvas. Palette: #d81048 #781b34 #f0be98 #b06587 #c9b7b8. Fonts: MonumentGrotesk. Inspo: https://inspomcp.dev/sites/zora-co
+- **Zudo** (architecture) — Playful isometric bustle, candy-coated pastels, dense hand-drawn chaos on clinical white Palette: #ce7f41 #91dfe6 #693d1b #649aa1 #a3c8d5. Fonts: trueSans. Inspo: https://inspomcp.dev/sites/zudo-amsterdam
+
+## Skills added in round 3
+
+Installed into the owner's custom skills from upstream repos as data (no install commands run), so they appear in the category sections above. Manifest: `docs/skills-round3.json`.
+
+- **antfu-design** (installed) — Use when building or restyling devtools-style Vue 3 UIs with @antfu/design — wiring the composable UnoCSS preset, using the semantic token vocabulary (bg-base, color-base, badge-color-, color-scale-), choosing prefixed primitives (DisplayBadge, ActionButton, DisplayFilePath, OverlayModal, …), and… Source: antfu/design:skills/antfu-design; MIT (Copyright (c) 2026 Anthony Fu)
+- **make-interfaces-feel-better** (already-present) — Design engineering principles for making interfaces feel polished. Use when building UI components, reviewing frontend code, implementing animations, hover states, shadows, borders, typography, icons, micro-interactions, enter/exit animations, or any visual detail work. Supports quick and full… Source: jakubkrehel/make-interfaces-feel-better:skills/make-interfaces-feel-better; MIT (Copyright (c) 2026 Jakub Krehel) — upstream byte-identical to existing local-make-interfaces-feel-better adapter's upstream content (skills/make-interfaces-feel-better/, 7 files); not installed as duplicate
+- **micro-interaction** (installed) — This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI… Source: iart-ai/web-animation-skills:skills/micro-interaction; MIT (Copyright (c) 2026 iart.ai)
+- **better-colors** (installed) — Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. Source: jakubkrehel/skills:skills/better-colors; MIT (Copyright (c) 2026 Jakub Krehel)
+- **brand-identity** (installed) — Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, small-size logo renders) and compared side by side as identity cards, shown on the user's own site, then a brand guidelines kit (PDF, logo… Source: fatihaydost/brand-identity-skill:skills/brand-identity; MIT (Copyright (c) 2026 Fatih Aydost)
+- **create-color** (installed) — Generate color annotation specifications mapping UI elements to design tokens. Use when the user mentions "color", "color annotation", "color spec", "tokens", "design tokens", or wants to document which color tokens a component uses. Source: redongreen/uSpec:skills/create-color; MIT (Copyright (c) 2026 Ian Guisard)
+- **use-of-color** (skipped) —  Source: AccessLint/claude-marketplace:(not found); MIT (README 'License: MIT' + plugins/accesslint/.claude-plugin/plugin.json license MIT; no LICENSE file in repo) — skill not present in repo as fetched 2026-12-12: repo (tarball root skills-main, README install ref AccessLint/skills) ships only 5 skills under plugins/accesslint/skills/ (accessibility-scan, accessibility-inspect, accessibility-audit, accessibility-fix, accessibility-diff) plus shared/methodology.md; no use-of-color SKILL.md anywhere in the tree
+- **visual-design-foundations** (installed) — Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improving visual hierarchy and consistency. Source: wshobson/agents:plugins/ui-design/skills/visual-design-foundations; MIT (Copyright (c) 2024 Seth Hobson)
+- **microinteraction-polish** (installed) — Audit a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap, checkboxes with no response) and fix each gap with a production-ready component from the MicroKit shadcn registry… Source: henriquegpb/microkit:plugins/microkit/skills/microinteraction-polish; MIT (Copyright (c) 2026 Henrique Barone)
+- **better-typography** (installed) — Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. Source: jakubkrehel/skills:skills/better-typography; MIT (Copyright (c) 2026 Jakub Krehel)
+- **chief-of-staff** (installed) **[in-progress upstream]** — Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread. Source: mattpocock/skills:skills/in-progress/chief-of-staff; MIT (Copyright (c) 2026 Matt Pocock)
+- **claude-handoff** (installed) **[in-progress upstream]** — Hand the current conversation off to a fresh background agent that picks up the work immediately. Source: mattpocock/skills:skills/in-progress/claude-handoff; MIT (Copyright (c) 2026 Matt Pocock)
+- **loop-me** (installed) **[in-progress upstream]** — Grill me about specs for the workflows I want to build, within this workspace. Source: mattpocock/skills:skills/in-progress/loop-me; MIT (Copyright (c) 2026 Matt Pocock)
+- **perfect-docs** (installed) **[in-progress upstream]** — The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing,… Source: mattpocock/skills:skills/in-progress/perfect-docs; MIT (Copyright (c) 2026 Matt Pocock)
+- **setup-ts-deep-modules** (installed) **[in-progress upstream]** — Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked. Source: mattpocock/skills:skills/in-progress/setup-ts-deep-modules; MIT (Copyright (c) 2026 Matt Pocock)
+- **software-factory** (installed) **[in-progress upstream]** — Shared language for designing a software factory: the tasks it runs and the services it plugs into. Source: mattpocock/skills:skills/in-progress/software-factory; MIT (Copyright (c) 2026 Matt Pocock)
+- **writing-beats** (installed) **[in-progress upstream]** — Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. Source: mattpocock/skills:skills/in-progress/writing-beats; MIT (Copyright (c) 2026 Matt Pocock)
+- **writing-fragments** (installed) **[in-progress upstream]** — Writing, explore: mine raw fragments, no structure yet. Source: mattpocock/skills:skills/in-progress/writing-fragments; MIT (Copyright (c) 2026 Matt Pocock)
+- **writing-shape** (installed) **[in-progress upstream]** — Writing, exploit: shape raw material into an article, paragraph by paragraph. Source: mattpocock/skills:skills/in-progress/writing-shape; MIT (Copyright (c) 2026 Matt Pocock)
+- **git-guardrails-claude-code** (installed) **[misc/frozen upstream]** — Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code. Source: mattpocock/skills:skills/misc/git-guardrails-claude-code; MIT (Copyright (c) 2026 Matt Pocock)
+- **migrate-to-shoehorn** (installed) **[misc/frozen upstream]** — Migrate test files from as type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace as in tests, or needs partial test data. Source: mattpocock/skills:skills/misc/migrate-to-shoehorn; MIT (Copyright (c) 2026 Matt Pocock)
+- **scaffold-exercises** (installed) **[misc/frozen upstream]** — Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section. Source: mattpocock/skills:skills/misc/scaffold-exercises; MIT (Copyright (c) 2026 Matt Pocock)
+- **setup-pre-commit** (installed) **[misc/frozen upstream]** — Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing. Source: mattpocock/skills:skills/misc/setup-pre-commit; MIT (Copyright (c) 2026 Matt Pocock)
+
 ## Skills from mattpocock/skills
 
-27 skills pulled from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT (Copyright (c) 2026 Matt Pocock)) and installed into the owner's custom skills, so they appear in the category sections above like every other skill. Manifest: `docs/mattpocock-skills.json`.
+27 skills pulled from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT (Copyright (c) 2026 Matt Pocock)) and installed into the owner's custom skills, so they appear in the category sections above like every other skill. The 13 previously excluded in-progress/misc skills were installed in round 3 on request and are marked **in-progress** / **misc/frozen** in their entries above and in the round-3 section. Manifest: `docs/mattpocock-skills.json`.
 
 - **ask-matt** — Ask which skill or flow fits your situation. A router over the skills in this repo.
 - **code-review** — Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them…
@@ -9635,6 +12283,10 @@ Reference boards for brand-guideline work in `Inspiration/` (third-party brand w
 ## ShapeFS (Shape) MCP
 
 [ShapeFS](https://shapefs.app/mcp) is a file-workspace MCP server (files, folders, tags, fields, versions, views). It is **connected to Muse** as the `custom.shapefs` connector (OAuth, scope `shape:mcp`, resource `https://shapefs.app/mcp`) and verified 2026-12-12: `list-tools` returned 37 tools and a root `list_folder` read succeeded. Only the 15 read-capability tools are allowed in the helper (`list_folder`, `view_folder`, `search`, `read_file`, `inspect_file`, `find_in_file`, `list_tags`, `list_fields`, `list_versions`, `list_changes`, `run_view`, `get_link`, `open_link`, `prepare_download`, `read_contact_sheet`); write, organize, trash and publish tools stay blocked until the user approves a task needing them. Connector doc and helper live outside this repo in `~/workspace/custom-connectors/custom.shapefs/`. Nothing is uploaded to Shape without the user's instruction.
+
+## Inspo MCP
+
+[Inspo](https://inspomcp.dev) is a curated archive of 832 production sites / 2,320 screens with design-system, palette, macrostructure and reference-component data. Its hosted MCP server (`https://inspomcp.dev/api/mcp`, public, no key, stateless) is **connected to Muse** as the `custom.inspo` connector and verified 2026-12-12: `list-tools` returned 15 read-only tools (`search_screens`, `recommend`, `get_screen`, `get_design_system`, `find_similar`, `compare`, `find_by_color`, `find_examples_for_macrostructure`, `list_collections`, `get_collection`, `get_filters`, `get_site_pages`, `find_components`, `find_reference_components`, `get_reference_jsx`) and live search/get calls succeeded. Connector doc and helper live outside this repo in `~/workspace/custom-connectors/custom.inspo/`. The archive index is in `Inspiration/Inspo/` (see above); screenshots stay in the local-only mirror.
 
 ## Appendix: Muse system skills (not in this repo)
 
