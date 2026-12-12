@@ -1,0 +1,27 @@
+{
+ "slug": "panel-icon-button",
+ "name": "Panel Icon Button",
+ "category": "UI/Panel",
+ "description": "Toolcraft UI panel: Panel Icon Button, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/browser-transport"
+ ],
+ "exports": [
+  "PanelIconButton",
+  "PanelIconButtonProps",
+  "stopPanelHeaderButtonPointerDown"
+ ],
+ "files": [
+  "panel-icon-button.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/panel/panel-icon-button",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

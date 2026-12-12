@@ -1,0 +1,29 @@
+{
+ "slug": "range-input",
+ "name": "Range Input",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Range Input, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../../lib/utils",
+  "../../control-layout",
+  "../../primitives",
+  "../control-types",
+  "./range-input-control"
+ ],
+ "exports": [
+  "RangeInputControl",
+  "RangeInputControlProps"
+ ],
+ "files": [
+  "index.ts",
+  "range-input-control.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/range-input",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

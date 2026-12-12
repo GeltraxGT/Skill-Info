@@ -1,0 +1,31 @@
+{
+ "slug": "tabs",
+ "name": "Tabs",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Tabs, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../../lib/utils",
+  "../../composites",
+  "../../primitives/browser-transport",
+  "../control-types",
+  "../select",
+  "./tabs-control"
+ ],
+ "exports": [
+  "TabsControl",
+  "TabsControlProps",
+  "doesTabsControlOverflow"
+ ],
+ "files": [
+  "index.ts",
+  "tabs-control.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/tabs",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

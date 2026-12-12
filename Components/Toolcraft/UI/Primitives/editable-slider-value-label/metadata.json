@@ -1,0 +1,31 @@
+{
+ "slug": "editable-slider-value-label",
+ "name": "Editable Slider Value Label",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Editable Slider Value Label, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "./browser-transport",
+  "./editable-slider-value-label",
+  "./slider"
+ ],
+ "exports": [
+  "EditableSliderValueLabel",
+  "getInferredValueLabelWidthReference",
+  "getNumericValueLabelWidthReference"
+ ],
+ "files": [
+  "editable-slider-value-label.test.tsx",
+  "editable-slider-value-label.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/editable-slider-value-label",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "portal-layer-context",
+ "name": "Portal Layer Context",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Portal Layer Context, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [],
+ "exports": [
+  "PortalLayerContainer",
+  "PortalLayerContainerContext",
+  "PortalLayerContainerProvider",
+  "usePortalLayerContainer"
+ ],
+ "files": [
+  "portal-layer-context.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/portal-layer-context",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

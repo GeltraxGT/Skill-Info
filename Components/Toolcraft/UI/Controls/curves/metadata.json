@@ -1,0 +1,62 @@
+{
+ "slug": "curves",
+ "name": "Curves",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Curves, from the starter kit's component templates.",
+ "dependencies": [
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../../lib/curve",
+  "../../control-layout",
+  "../../primitives/browser-transport",
+  "../channel-tabs",
+  "../control-types",
+  "./curve-geometry",
+  "./curve-graph",
+  "./curves-control"
+ ],
+ "exports": [
+  "ChannelTabs",
+  "CurveGraph",
+  "CurvesControl",
+  "CurvesControlProps",
+  "CurvesControlValue",
+  "CurvesControlVariant",
+  "channelMeta",
+  "clamp",
+  "constrainCurvePoint",
+  "curveChannels",
+  "curveGraphMax",
+  "curveGraphSize",
+  "curveGridStops",
+  "curveHitThreshold",
+  "curveInset",
+  "curveViewBoxSize",
+  "defaultCurveInterpolation",
+  "getCurvePath",
+  "getCurvePointAtX",
+  "insertCurvePoint",
+  "isPointNearCurve",
+  "mapPointToSvg",
+  "normalizeCurvePoints",
+  "pointFromSvgEvent",
+  "removeCurvePoint",
+  "replaceCurvePoint",
+  "singleCurveChannels"
+ ],
+ "files": [
+  "curve-geometry.test.ts",
+  "curve-geometry.ts",
+  "curve-graph.tsx",
+  "curves-control.tsx",
+  "index.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/curves",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

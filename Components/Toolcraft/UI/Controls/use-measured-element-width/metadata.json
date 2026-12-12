@@ -1,0 +1,23 @@
+{
+ "slug": "use-measured-element-width",
+ "name": "Use Measured Element Width",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Use Measured Element Width, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../primitives/browser-transport"
+ ],
+ "exports": [
+  "useMeasuredElementWidth"
+ ],
+ "files": [
+  "use-measured-element-width.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/use-measured-element-width",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

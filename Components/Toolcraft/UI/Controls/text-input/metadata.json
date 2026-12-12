@@ -1,0 +1,34 @@
+{
+ "slug": "text-input",
+ "name": "Text Input",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Text Input, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../control-layout",
+  "../../primitives",
+  "../control-types",
+  "../index",
+  "./text-input-control"
+ ],
+ "exports": [
+  "TextInputControl",
+  "TextInputControlInput",
+  "TextInputControlProps"
+ ],
+ "files": [
+  "index.ts",
+  "text-input-control.test.tsx",
+  "text-input-control.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/text-input",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

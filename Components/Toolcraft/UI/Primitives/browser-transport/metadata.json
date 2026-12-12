@@ -1,0 +1,42 @@
+{
+ "slug": "browser-transport",
+ "name": "Browser Transport",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Browser Transport, from the starter kit's component templates.",
+ "dependencies": [
+  "vitest"
+ ],
+ "internal_imports": [
+  "./browser-transport"
+ ],
+ "exports": [
+  "blurActiveBrowserElement",
+  "browserMediaQueryMatches",
+  "cancelBrowserAnimationFrame",
+  "clearBrowserTimeout",
+  "configureBrowserDirectoryInput",
+  "isBrowserFontFaceLoaded",
+  "observeBrowserResize",
+  "readBrowserCssCustomProperty",
+  "readBrowserViewportWidth",
+  "requestBrowserAnimationFrame",
+  "scheduleBrowserAnimationFrames",
+  "selectBrowserElementContents",
+  "setBrowserTimeout",
+  "subscribeBrowserElementEvent",
+  "subscribeBrowserMediaQuery",
+  "subscribeBrowserWindowEvent",
+  "writeBrowserCookie"
+ ],
+ "files": [
+  "browser-transport.test.ts",
+  "browser-transport.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/browser-transport",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

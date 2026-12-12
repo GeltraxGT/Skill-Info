@@ -1,0 +1,19 @@
+{
+ "slug": "composed-host-blocked-props",
+ "name": "Composed Host Blocked Props",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Composed Host Blocked Props, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [],
+ "exports": [],
+ "files": [
+  "composed-host-blocked-props.json"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/composed-host-blocked-props",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

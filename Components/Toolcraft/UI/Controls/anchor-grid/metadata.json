@@ -1,0 +1,30 @@
+{
+ "slug": "anchor-grid",
+ "name": "Anchor Grid",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Anchor Grid, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../../lib/utils",
+  "../../control-layout",
+  "../../primitives",
+  "../../primitives/selection-state",
+  "./anchor-grid-control"
+ ],
+ "exports": [
+  "AnchorGridControl",
+  "AnchorGridControlProps",
+  "AnchorGridValue"
+ ],
+ "files": [
+  "anchor-grid-control.tsx",
+  "index.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/anchor-grid",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

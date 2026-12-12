@@ -1,0 +1,28 @@
+{
+ "slug": "code-textarea",
+ "name": "Code Textarea",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Code Textarea, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../control-layout",
+  "../../primitives",
+  "../control-types",
+  "./code-textarea-control"
+ ],
+ "exports": [
+  "CodeTextareaControl",
+  "CodeTextareaControlProps"
+ ],
+ "files": [
+  "code-textarea-control.tsx",
+  "index.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/code-textarea",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

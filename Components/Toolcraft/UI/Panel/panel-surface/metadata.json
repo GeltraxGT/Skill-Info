@@ -1,0 +1,30 @@
+{
+ "slug": "panel-surface",
+ "name": "Panel Surface",
+ "category": "UI/Panel",
+ "description": "Toolcraft UI panel: Panel Surface, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils",
+  "../primitives",
+  "../primitives/browser-transport",
+  "../primitives/sanitize-composed-host-props"
+ ],
+ "exports": [
+  "PanelCollapsibleBodySurface",
+  "PanelContentSurface",
+  "PanelHoverSurface",
+  "PanelHoverSurfaceProps",
+  "PanelSurface"
+ ],
+ "files": [
+  "panel-surface.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/panel/panel-surface",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

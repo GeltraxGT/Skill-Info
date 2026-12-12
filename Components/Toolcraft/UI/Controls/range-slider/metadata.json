@@ -1,0 +1,38 @@
+{
+ "slug": "range-slider",
+ "name": "Range Slider",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Range Slider, from the starter kit's component templates.",
+ "dependencies": [
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../control-layout",
+  "../../primitives",
+  "../control-types",
+  "../slider/slider-edit-value",
+  "../slider/slider-value",
+  "./range-slider-control",
+  "./range-slider-value"
+ ],
+ "exports": [
+  "RangeSliderControl",
+  "RangeSliderControlProps",
+  "formatRangeSliderValue",
+  "parseRangeSliderDraft",
+  "snapRangeSliderValue"
+ ],
+ "files": [
+  "index.ts",
+  "range-slider-control.tsx",
+  "range-slider-value.test.ts",
+  "range-slider-value.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/range-slider",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "slider",
+ "name": "Slider",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Slider, from the starter kit's component templates.",
+ "dependencies": [
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../../lib/utils",
+  "../../control-layout",
+  "../../primitives",
+  "../control-types",
+  "../slider/slider-edit-value",
+  "./slider-control",
+  "./slider-edit-value",
+  "./slider-value"
+ ],
+ "exports": [
+  "SliderControl",
+  "SliderControlProps",
+  "applySliderValueLabelUnit",
+  "clampSliderValue",
+  "formatSliderValue",
+  "formatSliderValueWithUnit",
+  "getDecimalPrecision",
+  "getSliderControlValue",
+  "getSliderValueUnitSeparator",
+  "parseSliderEditValue",
+  "parseSliderValueLabel"
+ ],
+ "files": [
+  "index.ts",
+  "slider-control.tsx",
+  "slider-edit-value.test.ts",
+  "slider-edit-value.ts",
+  "slider-value.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/slider",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

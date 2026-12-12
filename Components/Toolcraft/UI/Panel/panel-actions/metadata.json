@@ -1,0 +1,29 @@
+{
+ "slug": "panel-actions",
+ "name": "Panel Actions",
+ "category": "UI/Panel",
+ "description": "Toolcraft UI panel: Panel Actions, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils",
+  "../action-icon-catalog",
+  "../primitives"
+ ],
+ "exports": [
+  "PanelActionIconName",
+  "PanelActionObjectOption",
+  "PanelActionOption",
+  "PanelActions",
+  "PanelActionsProps"
+ ],
+ "files": [
+  "panel-actions.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/panel/panel-actions",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

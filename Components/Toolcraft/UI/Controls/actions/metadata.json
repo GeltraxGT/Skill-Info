@@ -1,0 +1,37 @@
+{
+ "slug": "actions",
+ "name": "Actions",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Actions, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../../lib/utils",
+  "../../action-icon-catalog",
+  "../../composites",
+  "../../control-layout",
+  "../../primitives",
+  "./actions-control",
+  "./actions-control-navigation"
+ ],
+ "exports": [
+  "ActionControlObjectOption",
+  "ActionControlOption",
+  "ActionNavigationItem",
+  "ActionsControl",
+  "ActionsControlItemState",
+  "ActionsControlNavigation",
+  "ActionsControlProps"
+ ],
+ "files": [
+  "actions-control-navigation.tsx",
+  "actions-control.tsx",
+  "index.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/actions",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

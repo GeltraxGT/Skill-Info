@@ -1,0 +1,29 @@
+{
+ "slug": "internal",
+ "name": "Internal",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Internal, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react"
+ ],
+ "internal_imports": [
+  "../animated-loader"
+ ],
+ "exports": [
+  "COMPACT_BUTTON_LOADING_EDGE_INSET",
+  "COMPACT_BUTTON_LOADING_HEIGHT",
+  "DEFAULT_BUTTON_LOADING_EDGE_INSET",
+  "DEFAULT_BUTTON_LOADING_WIDTH",
+  "useButtonLoadingState"
+ ],
+ "files": [
+  "button-loading.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/internal",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

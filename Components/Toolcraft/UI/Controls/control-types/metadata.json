@@ -1,0 +1,31 @@
+{
+ "slug": "control-types",
+ "name": "Control Types",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Control Types, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/curve"
+ ],
+ "exports": [
+  "ControlChangeHistoryMode",
+  "ControlChangeMeta",
+  "ControlOption",
+  "ControlValueChangeHandler",
+  "CurveChannel",
+  "GradientStop",
+  "GradientType",
+  "MixerChannel",
+  "createControlHistoryGroupId"
+ ],
+ "files": [
+  "control-types.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/control-types",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

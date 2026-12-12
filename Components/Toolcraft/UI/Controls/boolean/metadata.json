@@ -1,0 +1,33 @@
+{
+ "slug": "boolean",
+ "name": "Boolean",
+ "category": "UI/Controls",
+ "description": "Toolcraft UI control: Boolean, from the starter kit's component templates.",
+ "dependencies": [
+  "@testing-library/react",
+  "vitest"
+ ],
+ "internal_imports": [
+  "../../control-layout",
+  "../../primitives",
+  "./boolean-controls"
+ ],
+ "exports": [
+  "CheckboxControl",
+  "CheckboxControlProps",
+  "SwitchControl",
+  "SwitchControlProps"
+ ],
+ "files": [
+  "boolean-controls.test.tsx",
+  "boolean-controls.tsx",
+  "index.ts"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/controls/boolean",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

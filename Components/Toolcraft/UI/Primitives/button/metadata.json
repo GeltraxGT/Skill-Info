@@ -1,0 +1,30 @@
+{
+ "slug": "button",
+ "name": "Button",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Button, from the starter kit's component templates.",
+ "dependencies": [
+  "@base-ui/react",
+  "class-variance-authority"
+ ],
+ "internal_imports": [
+  "../../lib/utils",
+  "./animated-loader",
+  "./internal/button-loading",
+  "./selection-state"
+ ],
+ "exports": [
+  "Button",
+  "buttonVariants"
+ ],
+ "files": [
+  "button.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/button",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

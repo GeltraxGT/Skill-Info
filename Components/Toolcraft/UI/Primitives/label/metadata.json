@@ -1,0 +1,23 @@
+{
+ "slug": "label",
+ "name": "Label",
+ "category": "UI/Primitives",
+ "description": "Toolcraft UI primitive: Label, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils"
+ ],
+ "exports": [
+  "Label"
+ ],
+ "files": [
+  "label.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/primitives/label",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}

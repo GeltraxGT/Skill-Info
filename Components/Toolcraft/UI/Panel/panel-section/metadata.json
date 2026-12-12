@@ -1,0 +1,28 @@
+{
+ "slug": "panel-section",
+ "name": "Panel Section",
+ "category": "UI/Panel",
+ "description": "Toolcraft UI panel: Panel Section, from the starter kit's component templates.",
+ "dependencies": [],
+ "internal_imports": [
+  "../../lib/utils",
+  "../control-layout",
+  "../primitives/browser-transport",
+  "../primitives/sanitize-composed-host-props",
+  "./panel-surface"
+ ],
+ "exports": [
+  "PanelSection",
+  "PanelSectionProps"
+ ],
+ "files": [
+  "panel-section.tsx"
+ ],
+ "source": "https://www.npmjs.com/package/@pixel-point/toolcraft",
+ "source_path": "templates/ui/components/panel/panel-section",
+ "package": "@pixel-point/toolcraft@0.0.26",
+ "install_command": "npx @pixel-point/toolcraft create",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "version": "0.0.26"
+}
