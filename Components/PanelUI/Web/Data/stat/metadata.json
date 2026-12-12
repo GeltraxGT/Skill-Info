@@ -1,0 +1,39 @@
+{
+ "slug": "stat",
+ "name": "Stat",
+ "category": "Data",
+ "platform": "Web",
+ "description": "One figure written large, with a label over it, a unit after it and a badge beside it.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Stat",
+  "StatBadge",
+  "StatBadgeProps",
+  "StatContent",
+  "StatContentProps",
+  "StatDescription",
+  "StatDescriptionProps",
+  "StatLabel",
+  "StatLabelProps",
+  "StatProps",
+  "StatUnit",
+  "StatUnitProps",
+  "StatValue",
+  "StatValueProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/stat/index.tsx",
+ "source_path": "packages/web/src/components/stat/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/stat",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

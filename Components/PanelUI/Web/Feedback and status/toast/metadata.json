@@ -1,0 +1,39 @@
+{
+ "slug": "toast",
+ "name": "Toast",
+ "category": "Feedback and status",
+ "platform": "Web",
+ "description": "A short message that leaves on its own, with a title that changes through dither.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./dither",
+  "./dither-text"
+ ],
+ "exports": [
+  "Toast",
+  "ToastData",
+  "ToastEffect",
+  "ToastPosition",
+  "ToastProvider",
+  "ToastProviderProps",
+  "ToastType",
+  "createToaster",
+  "useToast"
+ ],
+ "files": [
+  "dither-text.tsx",
+  "dither.tsx",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/toast/index.tsx",
+ "source_path": "packages/web/src/components/toast/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/toast",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "alert",
+ "name": "Alert",
+ "category": "Feedback and status",
+ "platform": "Web",
+ "description": "A message set into the page that stays until it is dealt with, as a card in a tray of its tone.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Alert",
+  "AlertActions",
+  "AlertActionsProps",
+  "AlertClose",
+  "AlertCloseProps",
+  "AlertDescription",
+  "AlertDescriptionProps",
+  "AlertDetails",
+  "AlertDetailsProps",
+  "AlertIcon",
+  "AlertIconProps",
+  "AlertItem",
+  "AlertItemProps",
+  "AlertProps",
+  "AlertTitle",
+  "AlertTitleProps",
+  "AlertTone",
+  "AlertVariant"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/alert/index.tsx",
+ "source_path": "packages/web/src/components/alert/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/alert",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "chip",
+ "name": "Chip",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "A pill that can be pressed: a filter turned on and off, or an added value with a × to take it out.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "Chip",
+  "ChipColor",
+  "ChipGroup",
+  "ChipGroupProps",
+  "ChipProps",
+  "ChipRemovableProps",
+  "ChipSize",
+  "ChipToggleProps"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/chip/index.tsx",
+ "source_path": "packages/web/src/components/chip/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/chip",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

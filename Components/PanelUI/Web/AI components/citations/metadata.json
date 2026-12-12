@@ -1,0 +1,56 @@
+{
+ "slug": "citations",
+ "name": "Citations",
+ "category": "AI components",
+ "platform": "Web",
+ "description": "An answer with the sites it was taken from at its foot, as their own marks that open into a list.",
+ "dependencies": [
+  ",\n  backLabel = ",
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  ". */\n  children?: ReactNode;\n  /** Whether it has risen, when the caller holds it. */\n  open?: boolean;\n  /** Whether it starts risen, when the caller does not hold it. Default `false`. */\n  defaultOpen?: boolean;\n  /** Called when it is pressed, or Escape puts it down. */\n  onOpenChange?: (open: boolean) => void;\n  /** Shows it while the answer is still arriving, for marks that land as they are found. Default `false`. */\n  early?: boolean;\n}\n\n/**\n * A strip at the bubble",
+  ". */\n  label?: ReactNode;\n  /** The line on the back",
+  "../thinking-orbs"
+ ],
+ "exports": [
+  "CitationMark",
+  "CitationSource",
+  "Citations",
+  "CitationsBubble",
+  "CitationsBubbleProps",
+  "CitationsCitation",
+  "CitationsCitationProps",
+  "CitationsCite",
+  "CitationsCiteProps",
+  "CitationsContent",
+  "CitationsContentProps",
+  "CitationsDock",
+  "CitationsDockProps",
+  "CitationsFlip",
+  "CitationsFlipProps",
+  "CitationsMargin",
+  "CitationsMarginProps",
+  "CitationsProps",
+  "CitationsProvider",
+  "CitationsProviderProps",
+  "CitationsStatus",
+  "CitationsStatusProps",
+  "CitationsTray",
+  "CitationsTrayProps",
+  "citationDomain",
+  "useCitations"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/citations/index.tsx",
+ "source_path": "packages/web/src/components/citations/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/citations",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

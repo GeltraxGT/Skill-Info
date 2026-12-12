@@ -1,0 +1,37 @@
+{
+ "slug": "choice-cards",
+ "name": "Choice Cards",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "One option chosen from a few, each shown as a picture of what it does.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "ChoiceCards",
+  "ChoiceCardsColor",
+  "ChoiceCardsDescription",
+  "ChoiceCardsDescriptionProps",
+  "ChoiceCardsItem",
+  "ChoiceCardsItemProps",
+  "ChoiceCardsLabel",
+  "ChoiceCardsLabelProps",
+  "ChoiceCardsMedia",
+  "ChoiceCardsMediaProps",
+  "ChoiceCardsProps",
+  "choiceCardsVariants"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/choice-cards/index.tsx",
+ "source_path": "packages/web/src/components/choice-cards/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/choice-cards",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "ring-chart",
+ "name": "Ring Chart",
+ "category": "Charts",
+ "platform": "Web",
+ "description": "Progress towards several targets, as concentric arcs.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./ring-layout"
+ ],
+ "exports": [
+  "RingChart",
+  "RingChartCenter",
+  "RingChartCenterProps",
+  "RingChartColor",
+  "RingChartHandle",
+  "RingChartHeader",
+  "RingChartHeaderProps",
+  "RingChartLegend",
+  "RingChartLegendProps",
+  "RingChartProps",
+  "RingChartRing",
+  "RingChartRingProps",
+  "RingDatum",
+  "useRingChart"
+ ],
+ "files": [
+  "index.tsx",
+  "ring-layout.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/ring-chart/index.tsx",
+ "source_path": "packages/web/src/components/ring-chart/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/ring-chart",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

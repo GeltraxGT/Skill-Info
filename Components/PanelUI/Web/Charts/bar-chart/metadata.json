@@ -1,0 +1,51 @@
+{
+ "slug": "bar-chart",
+ "name": "Bar Chart",
+ "category": "Charts",
+ "platform": "Web",
+ "description": "Categories compared by length, grouped or stacked.",
+ "dependencies": [
+  "@base-ui/react",
+  "@tanstack/charts",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "BarChart",
+  "BarChartBar",
+  "BarChartBarProps",
+  "BarChartColor",
+  "BarChartDatum",
+  "BarChartGrid",
+  "BarChartGridProps",
+  "BarChartHandle",
+  "BarChartHeader",
+  "BarChartHeaderProps",
+  "BarChartLegend",
+  "BarChartLegendProps",
+  "BarChartOrientation",
+  "BarChartProps",
+  "BarChartSkeleton",
+  "BarChartSkeletonProps",
+  "BarChartStatus",
+  "BarChartTexture",
+  "BarChartTooltip",
+  "BarChartTooltipProps",
+  "BarChartXAxis",
+  "BarChartXAxisProps",
+  "BarChartYAxis",
+  "BarChartYAxisProps",
+  "useBarChart"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/bar-chart/index.tsx",
+ "source_path": "packages/web/src/components/bar-chart/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/bar-chart",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

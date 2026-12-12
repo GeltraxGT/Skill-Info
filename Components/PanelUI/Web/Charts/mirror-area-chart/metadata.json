@@ -1,0 +1,56 @@
+{
+ "slug": "mirror-area-chart",
+ "name": "Mirror Area Chart",
+ "category": "Charts",
+ "platform": "Web",
+ "description": "Two readings of one timeline, one above a baseline and one below it.",
+ "dependencies": [
+  "@base-ui/react",
+  "@tanstack/charts",
+  "d3-shape",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./mirror-scale"
+ ],
+ "exports": [
+  "MirrorAreaChart",
+  "MirrorAreaChartArea",
+  "MirrorAreaChartAreaProps",
+  "MirrorAreaChartBaseline",
+  "MirrorAreaChartBaselineProps",
+  "MirrorAreaChartColor",
+  "MirrorAreaChartCurve",
+  "MirrorAreaChartDatum",
+  "MirrorAreaChartGrid",
+  "MirrorAreaChartGridProps",
+  "MirrorAreaChartHandle",
+  "MirrorAreaChartHeader",
+  "MirrorAreaChartHeaderProps",
+  "MirrorAreaChartLegend",
+  "MirrorAreaChartLegendProps",
+  "MirrorAreaChartProps",
+  "MirrorAreaChartSkeleton",
+  "MirrorAreaChartSkeletonProps",
+  "MirrorAreaChartStatus",
+  "MirrorAreaChartTooltip",
+  "MirrorAreaChartTooltipProps",
+  "MirrorAreaChartXAxis",
+  "MirrorAreaChartXAxisProps",
+  "MirrorAreaChartYAxis",
+  "MirrorAreaChartYAxisProps",
+  "useMirrorAreaChart"
+ ],
+ "files": [
+  "index.tsx",
+  "mirror-scale.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/mirror-area-chart/index.tsx",
+ "source_path": "packages/web/src/components/mirror-area-chart/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/mirror-area-chart",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

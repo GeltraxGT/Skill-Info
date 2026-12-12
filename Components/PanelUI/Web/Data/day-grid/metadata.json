@@ -1,0 +1,41 @@
+{
+ "slug": "day-grid",
+ "name": "Day Grid",
+ "category": "Data",
+ "platform": "Web",
+ "description": "A run of days as a field of dots, each sized by how much happened on it.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [],
+ "exports": [
+  "DayCell",
+  "DayGrid",
+  "DayGridCaption",
+  "DayGridCaptionProps",
+  "DayGridColor",
+  "DayGridDescription",
+  "DayGridDescriptionProps",
+  "DayGridLegend",
+  "DayGridLegendProps",
+  "DayGridProps",
+  "DayGridSummaryCounts",
+  "DayGridTitle",
+  "DayGridTitleProps",
+  "DayGridWeekdays",
+  "DayGridWeekdaysProps",
+  "DayLevel"
+ ],
+ "files": [
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/day-grid/index.tsx",
+ "source_path": "packages/web/src/components/day-grid/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/day-grid",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

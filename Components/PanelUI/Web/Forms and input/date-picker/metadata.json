@@ -1,0 +1,46 @@
+{
+ "slug": "date-picker",
+ "name": "Date Picker",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "A month on a drum that turns on a ball, with the search, the months and the years on circles round it.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./calendar"
+ ],
+ "exports": [
+  "DatePicker",
+  "DatePickerContent",
+  "DatePickerContentProps",
+  "DatePickerFan",
+  "DatePickerFanProps",
+  "DatePickerField",
+  "DatePickerFieldProps",
+  "DatePickerPanel",
+  "DatePickerPanelProps",
+  "DatePickerProps",
+  "DatePickerSphere",
+  "DatePickerSphereProps",
+  "DatePickerStrip",
+  "DatePickerStripProps",
+  "DatePickerTrigger",
+  "DatePickerTriggerProps",
+  "DateRange",
+  "DateValue"
+ ],
+ "files": [
+  "calendar.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/date-picker/index.tsx",
+ "source_path": "packages/web/src/components/date-picker/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/date-picker",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

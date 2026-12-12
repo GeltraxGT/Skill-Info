@@ -1,0 +1,60 @@
+{
+ "slug": "line-chart",
+ "name": "Line Chart",
+ "category": "Charts",
+ "platform": "Web",
+ "description": "A series over time, drawn in from the left.",
+ "dependencies": [
+  "@base-ui/react",
+  "@tanstack/charts",
+  "d3-shape",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./line-scale"
+ ],
+ "exports": [
+  "LineChart",
+  "LineChartArea",
+  "LineChartAreaProps",
+  "LineChartColor",
+  "LineChartCurve",
+  "LineChartDatum",
+  "LineChartGrid",
+  "LineChartGridProps",
+  "LineChartHandle",
+  "LineChartHeader",
+  "LineChartHeaderProps",
+  "LineChartLegend",
+  "LineChartLegendProps",
+  "LineChartLine",
+  "LineChartLineProps",
+  "LineChartMarker",
+  "LineChartMarkerProps",
+  "LineChartProps",
+  "LineChartReferenceLine",
+  "LineChartReferenceLineProps",
+  "LineChartSkeleton",
+  "LineChartSkeletonProps",
+  "LineChartStatus",
+  "LineChartTooltip",
+  "LineChartTooltipProps",
+  "LineChartXAxis",
+  "LineChartXAxisProps",
+  "LineChartYAxis",
+  "LineChartYAxisProps",
+  "useLineChart"
+ ],
+ "files": [
+  "index.tsx",
+  "line-scale.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/line-chart/index.tsx",
+ "source_path": "packages/web/src/components/line-chart/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/line-chart",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

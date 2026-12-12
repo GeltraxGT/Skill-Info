@@ -1,0 +1,49 @@
+{
+ "slug": "color-picker",
+ "name": "Color Picker",
+ "category": "Forms and input",
+ "platform": "Web",
+ "description": "A colour disc as a ball, with the value, the swatches, the shades and the colour's name on circles round it.",
+ "dependencies": [
+  "@base-ui/react",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./color"
+ ],
+ "exports": [
+  "ColorPicker",
+  "ColorPickerContent",
+  "ColorPickerContentProps",
+  "ColorPickerFan",
+  "ColorPickerFanProps",
+  "ColorPickerField",
+  "ColorPickerFieldProps",
+  "ColorPickerMore",
+  "ColorPickerPanel",
+  "ColorPickerPanelProps",
+  "ColorPickerProps",
+  "ColorPickerSphere",
+  "ColorPickerSphereProps",
+  "ColorPickerSwatches",
+  "ColorPickerSwatchesProps",
+  "ColorPickerTrigger",
+  "ColorPickerTriggerProps",
+  "formatColor",
+  "nameOf",
+  "parseColor",
+  "toHex"
+ ],
+ "files": [
+  "color.ts",
+  "index.tsx"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/color-picker/index.tsx",
+ "source_path": "packages/web/src/components/color-picker/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/color-picker",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}

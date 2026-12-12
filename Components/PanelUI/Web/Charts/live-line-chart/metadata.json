@@ -1,0 +1,60 @@
+{
+ "slug": "live-line-chart",
+ "name": "Live Line Chart",
+ "category": "Charts",
+ "platform": "Web",
+ "description": "A reading that keeps arriving, against a window that keeps moving.",
+ "dependencies": [
+  "@base-ui/react",
+  "@tanstack/charts",
+  "d3-shape",
+  "tailwind-variants"
+ ],
+ "internal_imports": [
+  "./live-line-accessibility",
+  "./live-line-lifecycle"
+ ],
+ "exports": [
+  "LiveLineChart",
+  "LiveLineChartArea",
+  "LiveLineChartAreaProps",
+  "LiveLineChartColor",
+  "LiveLineChartCurve",
+  "LiveLineChartGrid",
+  "LiveLineChartGridProps",
+  "LiveLineChartHandle",
+  "LiveLineChartHeader",
+  "LiveLineChartHeaderProps",
+  "LiveLineChartLine",
+  "LiveLineChartLineProps",
+  "LiveLineChartProps",
+  "LiveLineChartSkeleton",
+  "LiveLineChartSkeletonProps",
+  "LiveLineChartStatus",
+  "LiveLineChartTip",
+  "LiveLineChartTipProps",
+  "LiveLineChartTooltip",
+  "LiveLineChartTooltipProps",
+  "LiveLineChartXAxis",
+  "LiveLineChartXAxisProps",
+  "LiveLineChartYAxis",
+  "LiveLineChartYAxisProps",
+  "LiveLineMomentum",
+  "LiveLineMomentumColors",
+  "LiveLinePoint",
+  "useLiveLineChart"
+ ],
+ "files": [
+  "index.tsx",
+  "live-line-accessibility.ts",
+  "live-line-lifecycle.ts"
+ ],
+ "reference": "reference.md",
+ "source": "https://github.com/panel-ui/PanelUI/blob/a52e645138fa22ce6eb1d6cc8534208f092e924e/packages/web/src/components/live-line-chart/index.tsx",
+ "source_path": "packages/web/src/components/live-line-chart/index.tsx",
+ "package": "panelui-web@0.21.0",
+ "install_command": "npx shadcn@latest add @panelui/live-line-chart",
+ "license": "MIT",
+ "fetched": "2026-12-12",
+ "commit": "a52e645138fa22ce6eb1d6cc8534208f092e924e"
+}
