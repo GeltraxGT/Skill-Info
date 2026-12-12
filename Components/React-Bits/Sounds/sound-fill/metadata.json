@@ -1,0 +1,24 @@
+{
+  "slug": "sound-fill",
+  "name": "SoundFill",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A smooth rising tick for accepting a suggestion.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundFill-TS",
+  "files": [
+    "fill.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundFill-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

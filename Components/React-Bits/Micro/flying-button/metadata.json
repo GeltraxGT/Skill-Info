@@ -1,0 +1,24 @@
+{
+  "slug": "flying-button",
+  "name": "FlyingButton",
+  "category": "Micro",
+  "categorySource": "inferred (not yet in upstream llms.txt)",
+  "description": "Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FlyingButton-TS-TW",
+  "files": [
+    "FlyingButton/FlyingButton.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FlyingButton-TS-TW.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

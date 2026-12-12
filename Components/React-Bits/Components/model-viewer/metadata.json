@@ -1,0 +1,28 @@
+{
+  "slug": "model-viewer",
+  "name": "ModelViewer",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A product-style 3D model viewer that frames itself and floats over a soft shadow.",
+  "dependencies": [
+    "@react-three/fiber@^9.3.0",
+    "@react-three/drei@^10.7.4",
+    "three@^0.180.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ModelViewer-TS-TW",
+  "files": [
+    "ModelViewer/ModelViewer.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ModelViewer-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/model-viewer",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

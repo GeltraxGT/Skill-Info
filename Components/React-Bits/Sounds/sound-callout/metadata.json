@@ -1,0 +1,24 @@
+{
+  "slug": "sound-callout",
+  "name": "SoundCallout",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A clear rising pair when you are mentioned.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundCallout-TS",
+  "files": [
+    "callout.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundCallout-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

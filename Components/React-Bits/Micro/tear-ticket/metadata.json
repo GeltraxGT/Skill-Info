@@ -1,0 +1,26 @@
+{
+  "slug": "tear-ticket",
+  "name": "TearTicket",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "TearTicket-TS-TW",
+  "files": [
+    "TearTicket/TearTicket.tsx"
+  ],
+  "source": "https://reactbits.dev/r/TearTicket-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/tear-ticket",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

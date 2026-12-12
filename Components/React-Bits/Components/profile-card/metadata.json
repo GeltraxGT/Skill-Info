@@ -1,0 +1,27 @@
+{
+  "slug": "profile-card",
+  "name": "ProfileCard",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A framed profile card that tilts toward the cursor, with holographic foil shining through a tiled pattern.",
+  "dependencies": [
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ProfileCard-TS-TW",
+  "files": [
+    "ProfileCard/ProfileCard.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ProfileCard-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/profile-card",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

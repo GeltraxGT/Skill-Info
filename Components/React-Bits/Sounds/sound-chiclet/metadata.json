@@ -1,0 +1,24 @@
+{
+  "slug": "sound-chiclet",
+  "name": "SoundChiclet",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "Light, low-profile key taps like a modern laptop.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundChiclet-TS",
+  "files": [
+    "chiclet.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundChiclet-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

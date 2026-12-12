@@ -1,0 +1,26 @@
+{
+  "slug": "squish-switch",
+  "name": "SquishSwitch",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Switch whose thumb stretches with speed and squashes against the end when you flick it.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SquishSwitch-TS-TW",
+  "files": [
+    "SquishSwitch/SquishSwitch.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SquishSwitch-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/squish-switch",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

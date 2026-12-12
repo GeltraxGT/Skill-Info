@@ -1,0 +1,24 @@
+{
+  "slug": "sound-ascent",
+  "name": "SoundAscent",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A soft four second rise of air and warm tone.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundAscent-TS",
+  "files": [
+    "ascent.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundAscent-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

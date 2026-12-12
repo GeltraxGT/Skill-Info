@@ -1,0 +1,24 @@
+{
+  "slug": "lattice-loader",
+  "name": "LatticeLoader",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LatticeLoader-TS-TW",
+  "files": [
+    "LatticeLoader/LatticeLoader.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LatticeLoader-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/lattice-loader",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "shredder",
+  "name": "Shredder",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "A list with a paper shredder at the bottom that cuts dragged rows into curling strips.",
+  "dependencies": [
+    "react-dom@^19.0.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Shredder-TS-TW",
+  "files": [
+    "Shredder/Shredder.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Shredder-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/shredder",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

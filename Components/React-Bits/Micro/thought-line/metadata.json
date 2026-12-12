@@ -1,0 +1,28 @@
+{
+  "slug": "thought-line",
+  "name": "ThoughtLine",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Reasoning trace header with a live clock that folds its steps into one line when done.",
+  "dependencies": [
+    "motion@^12.23.12",
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ThoughtLine-TS-TW",
+  "files": [
+    "ThoughtLine/ThoughtLine.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ThoughtLine-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/thought-line",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

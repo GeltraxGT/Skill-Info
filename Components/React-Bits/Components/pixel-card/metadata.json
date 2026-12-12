@@ -1,0 +1,24 @@
+{
+  "slug": "pixel-card",
+  "name": "PixelCard",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A card that fills with twinkling pixels on hover, rippling out from the center or the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PixelCard-TS-TW",
+  "files": [
+    "PixelCard/PixelCard.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PixelCard-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/pixel-card",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

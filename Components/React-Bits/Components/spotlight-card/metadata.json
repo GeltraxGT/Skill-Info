@@ -1,0 +1,24 @@
+{
+  "slug": "spotlight-card",
+  "name": "SpotlightCard",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SpotlightCard-TS-TW",
+  "files": [
+    "SpotlightCard/SpotlightCard.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SpotlightCard-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/spotlight-card",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

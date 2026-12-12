@@ -1,0 +1,24 @@
+{
+  "slug": "sound-appear",
+  "name": "SoundAppear",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A soft pop for text popping in.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundAppear-TS",
+  "files": [
+    "appear.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundAppear-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

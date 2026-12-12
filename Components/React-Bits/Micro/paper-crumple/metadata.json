@@ -1,0 +1,26 @@
+{
+  "slug": "paper-crumple",
+  "name": "PaperCrumple",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "An image that crumples into a textured 3D sheet while you hold and drag it.",
+  "dependencies": [
+    "three@^0.180.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PaperCrumple-TS-TW",
+  "files": [
+    "PaperCrumple/PaperCrumple.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PaperCrumple-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/paper-crumple",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

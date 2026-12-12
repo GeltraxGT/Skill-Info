@@ -1,0 +1,26 @@
+{
+  "slug": "rubber-segment",
+  "name": "RubberSegment",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Segmented control whose rubber thumb stretches across the gap and squashes into place.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "RubberSegment-TS-TW",
+  "files": [
+    "RubberSegment/RubberSegment.tsx"
+  ],
+  "source": "https://reactbits.dev/r/RubberSegment-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/rubber-segment",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

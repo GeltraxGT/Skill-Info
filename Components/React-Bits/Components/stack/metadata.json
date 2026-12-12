@@ -1,0 +1,26 @@
+{
+  "slug": "stack",
+  "name": "Stack",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Pile of cards you can drag, flick or click through, with thrown cards tucking underneath.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Stack-TS-TW",
+  "files": [
+    "Stack/Stack.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Stack-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/stack",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

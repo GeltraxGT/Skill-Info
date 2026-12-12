@@ -1,0 +1,26 @@
+{
+  "slug": "wake-slider",
+  "name": "WakeSlider",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "WakeSlider-TS-TW",
+  "files": [
+    "WakeSlider/WakeSlider.tsx"
+  ],
+  "source": "https://reactbits.dev/r/WakeSlider-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/wake-slider",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

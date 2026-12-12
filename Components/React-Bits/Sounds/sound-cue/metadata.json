@@ -1,0 +1,24 @@
+{
+  "slug": "sound-cue",
+  "name": "SoundCue",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A gentle three-note rise for upcoming events.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundCue-TS",
+  "files": [
+    "cue.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundCue-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

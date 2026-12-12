@@ -1,0 +1,24 @@
+{
+  "slug": "slosh-gauge",
+  "name": "SloshGauge",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Tank gauge whose liquid chases the value, tilts as it moves and splashes when it fills.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SloshGauge-TS-TW",
+  "files": [
+    "SloshGauge/SloshGauge.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SloshGauge-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/slosh-gauge",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "branched-menu",
+  "name": "BranchedMenu",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Collapsible menu that branches each section from a trunk and traces a line to your pick.",
+  "dependencies": [
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "BranchedMenu-TS-TW",
+  "files": [
+    "BranchedMenu/BranchedMenu.tsx"
+  ],
+  "source": "https://reactbits.dev/r/BranchedMenu-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/branched-menu",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

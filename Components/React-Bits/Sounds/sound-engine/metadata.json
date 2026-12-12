@@ -1,0 +1,22 @@
+{
+  "slug": "sound-engine",
+  "name": "SoundEngine",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "The tiny Web Audio engine that renders and plays React Bits sounds, with a useSound hook.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundEngine-TS",
+  "files": [
+    "react-bits-sound.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundEngine-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

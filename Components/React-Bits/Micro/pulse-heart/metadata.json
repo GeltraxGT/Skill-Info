@@ -1,0 +1,26 @@
+{
+  "slug": "pulse-heart",
+  "name": "PulseHeart",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Like button that contracts to a dot, flips colour and pulses back as the count ticks over.",
+  "dependencies": [
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PulseHeart-TS-TW",
+  "files": [
+    "PulseHeart/PulseHeart.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PulseHeart-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/pulse-heart",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

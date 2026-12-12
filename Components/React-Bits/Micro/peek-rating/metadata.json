@@ -1,0 +1,27 @@
+{
+  "slug": "peek-rating",
+  "name": "PeekRating",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Star rating that lifts a wave of stars up to the pointer, then commits with a pop on click.",
+  "dependencies": [
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PeekRating-TS-TW",
+  "files": [
+    "PeekRating/PeekRating.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PeekRating-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/peek-rating",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

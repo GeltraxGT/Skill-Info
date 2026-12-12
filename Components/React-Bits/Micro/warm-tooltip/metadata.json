@@ -1,0 +1,27 @@
+{
+  "slug": "warm-tooltip",
+  "name": "WarmTooltip",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Tooltip group where the first label waits, then its siblings open instantly while warm.",
+  "dependencies": [
+    "react-dom@^19.0.0",
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "WarmTooltip-TS-TW",
+  "files": [
+    "WarmTooltip/WarmTooltip.tsx"
+  ],
+  "source": "https://reactbits.dev/r/WarmTooltip-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/warm-tooltip",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

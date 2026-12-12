@@ -1,0 +1,26 @@
+{
+  "slug": "status-mark",
+  "name": "StatusMark",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Agent task status glyph that morphs from an idle ring to a progress arc, then a check.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "StatusMark-TS-TW",
+  "files": [
+    "StatusMark/StatusMark.tsx"
+  ],
+  "source": "https://reactbits.dev/r/StatusMark-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/status-mark",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sound-corrupt",
+  "name": "SoundCorrupt",
+  "category": "Sounds",
+  "categorySource": "upstream sound library (registry Sound* items)",
+  "description": "A crunchy digital error hit.",
+  "dependencies": [],
+  "registryDependencies": [
+    "SoundEngine-TS"
+  ],
+  "variants": [
+    "TS",
+    "JS"
+  ],
+  "chosenVariant": "TS",
+  "registryName": "SoundCorrupt-TS",
+  "files": [
+    "corrupt.ts"
+  ],
+  "source": "https://reactbits.dev/r/SoundCorrupt-TS.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

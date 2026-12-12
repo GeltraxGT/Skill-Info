@@ -1,0 +1,26 @@
+{
+  "slug": "comet-dial",
+  "name": "CometDial",
+  "category": "Micro",
+  "categorySource": "upstream llms.txt",
+  "description": "Tick-ring dial you flick by angle, with a comet that streaks behind the lit head.",
+  "dependencies": [
+    "motion@^12.23.12"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "CometDial-TS-TW",
+  "files": [
+    "CometDial/CometDial.tsx"
+  ],
+  "source": "https://reactbits.dev/r/CometDial-TS-TW.json",
+  "docs": "https://www.reactbits.dev/micro/comet-dial",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}
