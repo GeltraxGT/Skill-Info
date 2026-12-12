@@ -1,0 +1,24 @@
+{
+  "slug": "aurora",
+  "name": "Aurora",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A soft, calm aurora that flows across the top of the page and drifts toward the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Aurora-TS-TW",
+  "files": [
+    "Aurora/Aurora.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Aurora-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/aurora",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

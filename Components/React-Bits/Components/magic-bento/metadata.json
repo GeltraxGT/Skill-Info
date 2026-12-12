@@ -1,0 +1,27 @@
+{
+  "slug": "magic-bento",
+  "name": "MagicBento",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave.",
+  "dependencies": [
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "MagicBento-TS-TW",
+  "files": [
+    "MagicBento/MagicBento.tsx"
+  ],
+  "source": "https://reactbits.dev/r/MagicBento-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/magic-bento",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

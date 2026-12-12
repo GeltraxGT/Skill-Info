@@ -1,0 +1,24 @@
+{
+  "slug": "ribbons",
+  "name": "Ribbons",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Ribbons-TS-TW",
+  "files": [
+    "Ribbons/Ribbons.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Ribbons-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/ribbons",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

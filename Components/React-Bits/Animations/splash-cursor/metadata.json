@@ -1,0 +1,24 @@
+{
+  "slug": "splash-cursor",
+  "name": "SplashCursor",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A fluid simulation that trails the cursor in swirling ink and bursts into a splash on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SplashCursor-TS-TW",
+  "files": [
+    "SplashCursor/SplashCursor.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SplashCursor-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/splash-cursor",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

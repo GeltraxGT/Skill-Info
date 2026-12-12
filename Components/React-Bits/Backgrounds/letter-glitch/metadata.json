@@ -1,0 +1,24 @@
+{
+  "slug": "letter-glitch",
+  "name": "LetterGlitch",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A calm field of letters that flicker, scramble and glitch in color, stirred by the cursor and torn by clicks.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LetterGlitch-TS-TW",
+  "files": [
+    "LetterGlitch/LetterGlitch.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LetterGlitch-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/letter-glitch",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

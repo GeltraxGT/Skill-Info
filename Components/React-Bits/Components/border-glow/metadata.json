@@ -1,0 +1,24 @@
+{
+  "slug": "border-glow",
+  "name": "BorderGlow",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Glowing mesh-gradient border that follows cursor direction and intensifies near edges.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "BorderGlow-TS-TW",
+  "files": [
+    "BorderGlow/BorderGlow.tsx"
+  ],
+  "source": "https://reactbits.dev/r/BorderGlow-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/border-glow",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "infinite-menu",
+  "name": "InfiniteMenu",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A draggable sphere of image tiles that snaps the nearest one forward and shows its title.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "InfiniteMenu-TS-TW",
+  "files": [
+    "InfiniteMenu/InfiniteMenu.tsx"
+  ],
+  "source": "https://reactbits.dev/r/InfiniteMenu-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/infinite-menu",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

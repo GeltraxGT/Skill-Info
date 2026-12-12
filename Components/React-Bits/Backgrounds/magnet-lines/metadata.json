@@ -1,0 +1,24 @@
+{
+  "slug": "magnet-lines",
+  "name": "MagnetLines",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "MagnetLines-TS-TW",
+  "files": [
+    "MagnetLines/MagnetLines.tsx"
+  ],
+  "source": "https://reactbits.dev/r/MagnetLines-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/magnet-lines",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

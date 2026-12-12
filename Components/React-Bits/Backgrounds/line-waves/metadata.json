@@ -1,0 +1,24 @@
+{
+  "slug": "line-waves",
+  "name": "LineWaves",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Fine lines that flow in silky waves while a band of light drifts through them.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LineWaves-TS-TW",
+  "files": [
+    "LineWaves/LineWaves.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LineWaves-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/line-waves",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

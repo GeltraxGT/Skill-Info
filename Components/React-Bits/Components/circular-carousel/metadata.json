@@ -1,0 +1,24 @@
+{
+  "slug": "circular-carousel",
+  "name": "CircularCarousel",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A 3D ring of images with bendable cards, momentum drag, snapping and click to focus.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "CircularCarousel-TS-TW",
+  "files": [
+    "CircularCarousel/CircularCarousel.tsx"
+  ],
+  "source": "https://reactbits.dev/r/CircularCarousel-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/circular-carousel",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "acid-squares",
+  "name": "AcidSquares",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A rolling field of glossy squares that ripples under two drifting colored lights.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "AcidSquares-TS-TW",
+  "files": [
+    "AcidSquares/AcidSquares.tsx"
+  ],
+  "source": "https://reactbits.dev/r/AcidSquares-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/acid-squares",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

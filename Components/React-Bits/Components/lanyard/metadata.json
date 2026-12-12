@@ -1,0 +1,26 @@
+{
+  "slug": "lanyard",
+  "name": "Lanyard",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip.",
+  "dependencies": [
+    "three@^0.180.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Lanyard-TS-TW",
+  "files": [
+    "Lanyard/Lanyard.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Lanyard-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/lanyard",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

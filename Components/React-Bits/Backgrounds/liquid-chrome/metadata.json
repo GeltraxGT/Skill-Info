@@ -1,0 +1,24 @@
+{
+  "slug": "liquid-chrome",
+  "name": "LiquidChrome",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LiquidChrome-TS-TW",
+  "files": [
+    "LiquidChrome/LiquidChrome.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LiquidChrome-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/liquid-chrome",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

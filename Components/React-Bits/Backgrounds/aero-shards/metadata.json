@@ -1,0 +1,26 @@
+{
+  "slug": "aero-shards",
+  "name": "AeroShards",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges.",
+  "dependencies": [
+    "vgpu@^0.3.1"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "AeroShards-TS-TW",
+  "files": [
+    "AeroShards/AeroShards.tsx"
+  ],
+  "source": "https://reactbits.dev/r/AeroShards-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/aero-shards",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

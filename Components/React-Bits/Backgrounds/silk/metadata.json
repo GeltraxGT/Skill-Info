@@ -1,0 +1,24 @@
+{
+  "slug": "silk",
+  "name": "Silk",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Silk-TS-TW",
+  "files": [
+    "Silk/Silk.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Silk-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/silk",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

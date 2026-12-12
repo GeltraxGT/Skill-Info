@@ -1,0 +1,24 @@
+{
+  "slug": "gradient-ascii",
+  "name": "GradientASCII",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Soft gradient glows drawn in ASCII characters that scramble under the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GradientASCII-TS-TW",
+  "files": [
+    "GradientASCII/GradientASCII.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GradientASCII-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/gradient-ascii",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "bubble-menu",
+  "name": "BubbleMenu",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Floating circular expanding menu with staggered item reveal.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "BubbleMenu-TS-TW",
+  "files": [
+    "BubbleMenu/BubbleMenu.tsx"
+  ],
+  "source": "https://reactbits.dev/r/BubbleMenu-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/bubble-menu",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

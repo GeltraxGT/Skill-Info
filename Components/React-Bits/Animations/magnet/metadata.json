@@ -1,0 +1,24 @@
+{
+  "slug": "magnet",
+  "name": "Magnet",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Elements magnetically ease toward the cursor then settle back with spring physics.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Magnet-TS-TW",
+  "files": [
+    "Magnet/Magnet.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Magnet-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/magnet",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "animated-list",
+  "name": "AnimatedList",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A scrolling list whose rows spring into view, with a gliding selection and arrow keys.",
+  "dependencies": [
+    "@hugeicons/react@^1.1.10",
+    "@hugeicons/core-free-icons@^4.3.3"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "AnimatedList-TS-TW",
+  "files": [
+    "AnimatedList/AnimatedList.tsx"
+  ],
+  "source": "https://reactbits.dev/r/AnimatedList-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/animated-list",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

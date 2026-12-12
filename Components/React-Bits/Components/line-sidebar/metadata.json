@@ -1,0 +1,24 @@
+{
+  "slug": "line-sidebar",
+  "name": "LineSidebar",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Static list navigation with a cursor-proximity effect that shifts and highlights nearby items.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LineSidebar-TS-TW",
+  "files": [
+    "LineSidebar/LineSidebar.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LineSidebar-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/line-sidebar",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

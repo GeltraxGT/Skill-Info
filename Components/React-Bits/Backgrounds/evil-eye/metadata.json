@@ -1,0 +1,26 @@
+{
+  "slug": "evil-eye",
+  "name": "EvilEye",
+  "category": "Backgrounds",
+  "categorySource": "inferred (not yet in upstream llms.txt)",
+  "description": "Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow.",
+  "dependencies": [
+    "ogl@^1.0.11"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "EvilEye-TS-TW",
+  "files": [
+    "EvilEye/EvilEye.tsx"
+  ],
+  "source": "https://reactbits.dev/r/EvilEye-TS-TW.json",
+  "docs": null,
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

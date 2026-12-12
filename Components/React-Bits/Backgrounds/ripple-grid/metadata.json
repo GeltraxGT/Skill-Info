@@ -1,0 +1,24 @@
+{
+  "slug": "ripple-grid",
+  "name": "RippleGrid",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A crisp grid that ripples like water, bending and lighting up as waves pass through it.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "RippleGrid-TS-TW",
+  "files": [
+    "RippleGrid/RippleGrid.tsx"
+  ],
+  "source": "https://reactbits.dev/r/RippleGrid-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/ripple-grid",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

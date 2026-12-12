@@ -1,0 +1,24 @@
+{
+  "slug": "prismatic-burst",
+  "name": "PrismaticBurst",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A burst of prismatic light rays that leans toward the cursor and sends a wave of light outward on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PrismaticBurst-TS-TW",
+  "files": [
+    "PrismaticBurst/PrismaticBurst.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PrismaticBurst-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/prismatic-burst",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

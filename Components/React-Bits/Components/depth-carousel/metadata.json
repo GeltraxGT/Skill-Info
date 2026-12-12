@@ -1,0 +1,26 @@
+{
+  "slug": "depth-carousel",
+  "name": "DepthCarousel",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Cards recede into depth on a 3D rail, with drag, keyboard and auto-advance.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "DepthCarousel-TS-TW",
+  "files": [
+    "DepthCarousel/DepthCarousel.tsx"
+  ],
+  "source": "https://reactbits.dev/r/DepthCarousel-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/depth-carousel",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

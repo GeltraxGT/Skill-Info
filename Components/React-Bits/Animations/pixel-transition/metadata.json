@@ -1,0 +1,24 @@
+{
+  "slug": "pixel-transition",
+  "name": "PixelTransition",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PixelTransition-TS-TW",
+  "files": [
+    "PixelTransition/PixelTransition.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PixelTransition-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/pixel-transition",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

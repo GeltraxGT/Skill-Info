@@ -1,0 +1,24 @@
+{
+  "slug": "pixel-blast",
+  "name": "PixelBlast",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PixelBlast-TS-TW",
+  "files": [
+    "PixelBlast/PixelBlast.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PixelBlast-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/pixel-blast",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "neon-glyphs",
+  "name": "NeonGlyphs",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "NeonGlyphs-TS-TW",
+  "files": [
+    "NeonGlyphs/NeonGlyphs.tsx"
+  ],
+  "source": "https://reactbits.dev/r/NeonGlyphs-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/neon-glyphs",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

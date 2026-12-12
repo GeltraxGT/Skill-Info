@@ -1,0 +1,24 @@
+{
+  "slug": "curved-input",
+  "name": "CurvedInput",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Arc-bent input bar with text, caret and submit button all following the curve.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "CurvedInput-TS-TW",
+  "files": [
+    "CurvedInput/CurvedInput.tsx"
+  ],
+  "source": "https://reactbits.dev/r/CurvedInput-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/curved-input",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "fluid-glass",
+  "name": "FluidGlass",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A 3D glass object that refracts your headline, image or video, follows the cursor and melts between shapes.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FluidGlass-TS-TW",
+  "files": [
+    "FluidGlass/FluidGlass.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FluidGlass-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/fluid-glass",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

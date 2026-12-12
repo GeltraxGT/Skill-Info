@@ -1,0 +1,24 @@
+{
+  "slug": "light-tunnel",
+  "name": "LightTunnel",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LightTunnel-TS-TW",
+  "files": [
+    "LightTunnel/LightTunnel.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LightTunnel-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/light-tunnel",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

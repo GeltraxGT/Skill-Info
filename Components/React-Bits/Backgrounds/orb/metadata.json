@@ -1,0 +1,24 @@
+{
+  "slug": "orb",
+  "name": "Orb",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Orb-TS-TW",
+  "files": [
+    "Orb/Orb.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Orb-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/orb",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "light-rays",
+  "name": "LightRays",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LightRays-TS-TW",
+  "files": [
+    "LightRays/LightRays.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LightRays-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/light-rays",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

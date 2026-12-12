@@ -1,0 +1,24 @@
+{
+  "slug": "star-border",
+  "name": "StarBorder",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A twinkling star that travels the exact outline of any button, pill or card, trailing light and stardust.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "StarBorder-TS-TW",
+  "files": [
+    "StarBorder/StarBorder.tsx"
+  ],
+  "source": "https://reactbits.dev/r/StarBorder-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/star-border",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

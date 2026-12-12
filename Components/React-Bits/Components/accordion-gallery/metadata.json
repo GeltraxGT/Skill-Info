@@ -1,0 +1,26 @@
+{
+  "slug": "accordion-gallery",
+  "name": "AccordionGallery",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+  "dependencies": [
+    "gsap@^3.13.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "AccordionGallery-TS-TW",
+  "files": [
+    "AccordionGallery/AccordionGallery.tsx"
+  ],
+  "source": "https://reactbits.dev/r/AccordionGallery-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/accordion-gallery",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

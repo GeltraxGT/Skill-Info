@@ -1,0 +1,24 @@
+{
+  "slug": "lightning",
+  "name": "Lightning",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Crackling, branching lightning that bends toward the cursor and strikes wherever you click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Lightning-TS-TW",
+  "files": [
+    "Lightning/Lightning.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Lightning-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/lightning",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

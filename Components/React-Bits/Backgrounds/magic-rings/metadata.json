@@ -1,0 +1,24 @@
+{
+  "slug": "magic-rings",
+  "name": "MagicRings",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "MagicRings-TS-TW",
+  "files": [
+    "MagicRings/MagicRings.tsx"
+  ],
+  "source": "https://reactbits.dev/r/MagicRings-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/magic-rings",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

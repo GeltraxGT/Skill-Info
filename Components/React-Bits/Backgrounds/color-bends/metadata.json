@@ -1,0 +1,26 @@
+{
+  "slug": "color-bends",
+  "name": "ColorBends",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Vibrant color bends with smooth flowing animation.",
+  "dependencies": [
+    "three@^0.180.0"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ColorBends-TS-TW",
+  "files": [
+    "ColorBends/ColorBends.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ColorBends-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/color-bends",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

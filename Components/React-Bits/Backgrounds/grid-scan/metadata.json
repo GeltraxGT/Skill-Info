@@ -1,0 +1,24 @@
+{
+  "slug": "grid-scan",
+  "name": "GridScan",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A 3D grid room swept by a scanning light that follows your view.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GridScan-TS-TW",
+  "files": [
+    "GridScan/GridScan.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GridScan-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/grid-scan",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

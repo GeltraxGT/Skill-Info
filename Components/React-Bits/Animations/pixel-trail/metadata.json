@@ -1,0 +1,24 @@
+{
+  "slug": "pixel-trail",
+  "name": "PixelTrail",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "PixelTrail-TS-TW",
+  "files": [
+    "PixelTrail/PixelTrail.tsx"
+  ],
+  "source": "https://reactbits.dev/r/PixelTrail-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/pixel-trail",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

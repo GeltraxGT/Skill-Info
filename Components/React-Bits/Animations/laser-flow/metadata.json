@@ -1,0 +1,24 @@
+{
+  "slug": "laser-flow",
+  "name": "LaserFlow",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A beam of light that splashes onto your content and pours over its corners.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LaserFlow-TS-TW",
+  "files": [
+    "LaserFlow/LaserFlow.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LaserFlow-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/laser-flow",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

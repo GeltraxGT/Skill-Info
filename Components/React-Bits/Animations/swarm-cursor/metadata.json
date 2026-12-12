@@ -1,0 +1,24 @@
+{
+  "slug": "swarm-cursor",
+  "name": "SwarmCursor",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SwarmCursor-TS-TW",
+  "files": [
+    "SwarmCursor/SwarmCursor.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SwarmCursor-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/swarm-cursor",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

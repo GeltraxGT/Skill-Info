@@ -1,0 +1,24 @@
+{
+  "slug": "grid-distortion",
+  "name": "GridDistortion",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Image background that breaks into a grid of blocks under the cursor and settles back into place.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GridDistortion-TS-TW",
+  "files": [
+    "GridDistortion/GridDistortion.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GridDistortion-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/grid-distortion",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

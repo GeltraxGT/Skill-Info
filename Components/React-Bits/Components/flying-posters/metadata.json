@@ -1,0 +1,24 @@
+{
+  "slug": "flying-posters",
+  "name": "FlyingPosters",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "3D posters that twist and flip as you scroll or drag through an endless column.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FlyingPosters-TS-TW",
+  "files": [
+    "FlyingPosters/FlyingPosters.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FlyingPosters-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/flying-posters",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

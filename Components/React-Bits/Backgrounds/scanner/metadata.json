@@ -1,0 +1,24 @@
+{
+  "slug": "scanner",
+  "name": "Scanner",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Scanner-TS-TW",
+  "files": [
+    "Scanner/Scanner.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Scanner-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/scanner",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

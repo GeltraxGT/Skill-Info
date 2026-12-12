@@ -1,0 +1,24 @@
+{
+  "slug": "lightfall",
+  "name": "Lightfall",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Lightfall-TS-TW",
+  "files": [
+    "Lightfall/Lightfall.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Lightfall-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/lightfall",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

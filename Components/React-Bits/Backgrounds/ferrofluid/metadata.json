@@ -1,0 +1,24 @@
+{
+  "slug": "ferrofluid",
+  "name": "Ferrofluid",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "A glossy sea of magnetic fluid where swells of spikes roll in and the cursor raises a crown.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Ferrofluid-TS-TW",
+  "files": [
+    "Ferrofluid/Ferrofluid.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Ferrofluid-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/ferrofluid",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

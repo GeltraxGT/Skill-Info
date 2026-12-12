@@ -1,0 +1,24 @@
+{
+  "slug": "logo-loop",
+  "name": "LogoLoop",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Continuously looping marquee of brand or tech logos with seamless repeat and hover pause.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LogoLoop-TS-TW",
+  "files": [
+    "LogoLoop/LogoLoop.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LogoLoop-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/logo-loop",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

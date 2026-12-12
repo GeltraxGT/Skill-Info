@@ -1,0 +1,24 @@
+{
+  "slug": "chroma-grid",
+  "name": "ChromaGrid",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "A grid of grayscale photo cards where a spotlight follows the cursor and brings back color.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "ChromaGrid-TS-TW",
+  "files": [
+    "ChromaGrid/ChromaGrid.tsx"
+  ],
+  "source": "https://reactbits.dev/r/ChromaGrid-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/chroma-grid",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

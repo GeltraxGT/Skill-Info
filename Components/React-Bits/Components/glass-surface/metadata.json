@@ -1,0 +1,24 @@
+{
+  "slug": "glass-surface",
+  "name": "GlassSurface",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Apple-style liquid glass that bends what is behind it, in a rounded panel or any logo shape.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "GlassSurface-TS-TW",
+  "files": [
+    "GlassSurface/GlassSurface.tsx"
+  ],
+  "source": "https://reactbits.dev/r/GlassSurface-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/glass-surface",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

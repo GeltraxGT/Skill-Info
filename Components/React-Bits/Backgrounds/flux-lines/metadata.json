@@ -1,0 +1,24 @@
+{
+  "slug": "flux-lines",
+  "name": "FluxLines",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Glowing flux lines tracing a churning magnetic fluid. The cursor magnet reveals and curls them.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FluxLines-TS-TW",
+  "files": [
+    "FluxLines/FluxLines.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FluxLines-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/flux-lines",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

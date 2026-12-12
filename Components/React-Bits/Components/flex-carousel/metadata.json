@@ -1,0 +1,26 @@
+{
+  "slug": "flex-carousel",
+  "name": "FlexCarousel",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "An infinite image row that flows through invisible liquid glass at its edges.",
+  "dependencies": [
+    "ogl@^1.0.11"
+  ],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FlexCarousel-TS-TW",
+  "files": [
+    "FlexCarousel/FlexCarousel.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FlexCarousel-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/flex-carousel",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

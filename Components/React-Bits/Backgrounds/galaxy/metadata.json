@@ -1,0 +1,24 @@
+{
+  "slug": "galaxy",
+  "name": "Galaxy",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Galaxy-TS-TW",
+  "files": [
+    "Galaxy/Galaxy.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Galaxy-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/galaxy",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

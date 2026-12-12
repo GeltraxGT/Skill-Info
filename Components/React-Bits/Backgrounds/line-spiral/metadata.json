@@ -1,0 +1,24 @@
+{
+  "slug": "line-spiral",
+  "name": "LineSpiral",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Glowing lines that spiral down an endless 3D tunnel, brighten around the cursor and send a wave of light on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "LineSpiral-TS-TW",
+  "files": [
+    "LineSpiral/LineSpiral.tsx"
+  ],
+  "source": "https://reactbits.dev/r/LineSpiral-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/line-spiral",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

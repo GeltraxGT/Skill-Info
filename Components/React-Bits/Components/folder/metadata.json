@@ -1,0 +1,24 @@
+{
+  "slug": "folder",
+  "name": "Folder",
+  "category": "Components",
+  "categorySource": "upstream llms.txt",
+  "description": "Folder that drops its flap open or swings open like a book, with pages you can pick.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Folder-TS-TW",
+  "files": [
+    "Folder/Folder.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Folder-TS-TW.json",
+  "docs": "https://www.reactbits.dev/components/folder",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

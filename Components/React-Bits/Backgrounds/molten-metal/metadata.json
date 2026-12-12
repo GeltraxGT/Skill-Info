@@ -1,0 +1,24 @@
+{
+  "slug": "molten-metal",
+  "name": "MoltenMetal",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "MoltenMetal-TS-TW",
+  "files": [
+    "MoltenMetal/MoltenMetal.tsx"
+  ],
+  "source": "https://reactbits.dev/r/MoltenMetal-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/molten-metal",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sliced-waves",
+  "name": "SlicedWaves",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "SlicedWaves-TS-TW",
+  "files": [
+    "SlicedWaves/SlicedWaves.tsx"
+  ],
+  "source": "https://reactbits.dev/r/SlicedWaves-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/sliced-waves",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

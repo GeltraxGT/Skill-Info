@@ -1,0 +1,24 @@
+{
+  "slug": "noise",
+  "name": "Noise",
+  "category": "Animations",
+  "categorySource": "upstream llms.txt",
+  "description": "Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "Noise-TS-TW",
+  "files": [
+    "Noise/Noise.tsx"
+  ],
+  "source": "https://reactbits.dev/r/Noise-TS-TW.json",
+  "docs": "https://www.reactbits.dev/animations/noise",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}

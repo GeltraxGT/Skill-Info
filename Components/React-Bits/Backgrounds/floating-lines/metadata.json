@@ -1,0 +1,24 @@
+{
+  "slug": "floating-lines",
+  "name": "FloatingLines",
+  "category": "Backgrounds",
+  "categorySource": "upstream llms.txt",
+  "description": "Ribbons of fine glowing lines that drift in waves, part around the cursor and curl when clicked.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "variants": [
+    "TS-TW",
+    "TS-CSS",
+    "JS-TW",
+    "JS-CSS"
+  ],
+  "chosenVariant": "TS-TW",
+  "registryName": "FloatingLines-TS-TW",
+  "files": [
+    "FloatingLines/FloatingLines.tsx"
+  ],
+  "source": "https://reactbits.dev/r/FloatingLines-TS-TW.json",
+  "docs": "https://www.reactbits.dev/backgrounds/floating-lines",
+  "license": "MIT + Commons Clause License Condition v1.0 (Copyright (c) 2026 David Haz); source not redistributed here \u2014 install from upstream",
+  "fetched": "2026-12-12"
+}
