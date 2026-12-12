@@ -1,0 +1,293 @@
+---
+title: Switch
+description: A toggle switch built on Base UI
+links:
+  source: registry/ui/switch.tsx
+  baseui: https://base-ui.com/react/components/switch
+---
+
+<ComponentPreview name="switch-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add switch",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/switch.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/switch.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/switch.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/switch.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/switch.tsx`
+
+## Usage
+
+```tsx
+import { Switch, SwitchTrack, SwitchThumb } from "@/components/ui/switch";
+
+<Switch>
+  <SwitchTrack>
+    <SwitchThumb />
+  </SwitchTrack>
+  Airplane Mode
+</Switch>;
+```
+
+## Anatomy
+
+```tsx
+<Switch>
+  <SwitchTrack>
+    <SwitchThumb>
+      <SwitchIcon /> {/* optional */}
+    </SwitchThumb>
+  </SwitchTrack>
+  {/* label text */}
+</Switch>
+```
+
+| Sub-component | `data-slot`    | Purpose                                      | Required |
+| ------------- | -------------- | -------------------------------------------- | -------- |
+| `Switch`      | `switch`       | Root component with label and switch control | Yes      |
+| `SwitchTrack` | `switch-track` | The sliding track background                 | Yes      |
+| `SwitchThumb` | `switch-thumb` | The draggable thumb indicator                | Yes      |
+| `SwitchIcon`  | `switch-icon`  | Optional icon wrapper inside the thumb       | No       |
+
+## Examples
+
+### Sizes
+
+<ComponentPreview name="switch-sizes" />
+
+### With Icon
+
+<ComponentPreview name="switch-with-icon" />
+
+### Label Left
+
+<ComponentPreview name="switch-label-left" />
+
+### Disabled
+
+<ComponentPreview name="switch-disabled" />
+
+### Read Only
+
+<ComponentPreview name="switch-readonly" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the switch:
+
+| Slot name      | Element                      |
+| -------------- | ---------------------------- |
+| `switch`       | Root wrapper (label + track) |
+| `switch-track` | The sliding track background |
+| `switch-thumb` | The circular thumb indicator |
+
+### Customization Examples
+
+```css
+/* Make the switch track wider */
+[data-slot="switch-track"] {
+  @apply w-12 h-6;
+}
+
+/* Custom checked track color */
+[data-slot="switch"] [data-slot="switch-track"] {
+  @apply group-data-checked:bg-green-600;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Switch className="gap-4">Wide gap label</Switch>;
+```
+
+## API Reference
+
+### Switch
+
+Root component that manages on/off state and renders a track with thumb.
+
+<TypeTable
+  type={{
+    checked: {
+      type: "boolean",
+      description: "Controlled checked state",
+    },
+    defaultChecked: {
+      type: "boolean",
+      default: "false",
+      description: "Initial checked state for uncontrolled usage",
+    },
+    onCheckedChange: {
+      type: "(checked: boolean, event: Event) => void",
+      description: "Callback when checked state changes",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the switch is disabled",
+    },
+    readOnly: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the switch is read-only",
+    },
+    required: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the switch is required",
+    },
+    name: {
+      type: "string",
+      description: "Name attribute for form submission",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Label content rendered next to the switch",
+    },
+  }}
+/>
+
+All [Base UI Switch.Root props](https://base-ui.com/react/components/switch) are forwarded via `...props`.
+
+### SwitchTrack
+
+The sliding track background container that holds the thumb.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"sm" | "md" | "lg"',
+      default: '"md"',
+      description: "Track size, defaults to size set on Switch root",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Content inside the track (typically SwitchThumb)",
+    },
+  }}
+/>
+
+All standard HTML `div` props are supported via `...props`.
+
+### SwitchThumb
+
+The circular thumb indicator that slides inside the track.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Content inside the thumb (typically SwitchIcon)",
+    },
+  }}
+/>
+
+All [Base UI Switch.Thumb props](https://base-ui.com/react/components/switch) are forwarded via `...props`.
+
+### SwitchIcon
+
+Optional icon wrapper for displaying icons inside the thumb.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Icon elements to display",
+    },
+  }}
+/>
+
+All standard HTML `span` props are supported via `...props`. The component automatically hides from screen readers with `aria-hidden="true"`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                                |
+| ------- | ------------------------------------- |
+| `Space` | Toggles the switch on/off             |
+| `Tab`   | Moves focus to / away from the switch |
+
+### ARIA Attributes
+
+- Renders with `role="switch"` via Base UI.
+- `aria-checked` is set to `true` or `false` based on the switch state.
+- `aria-disabled` is set when the switch is disabled.
+- `aria-readonly` is set when the switch is read-only.
+- Screen readers announce the label and the on/off state.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="switch.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A toggle switch for on/off states",
+  props: z.object({
+    label: z.string().optional().describe("Label displayed next to the switch"),
+    checked: z.boolean().optional().describe("Whether the switch is on"),
+    disabled: z.boolean().optional().describe("Whether the switch is disabled"),
+    size: z.enum(["sm", "md", "lg"]).optional().describe("Switch size variant"),
+  }),
+  events: ["change"],
+  example: { label: "Enable notifications", checked: false, size: "md" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "notifSwitch",
+  "elements": {
+    "notifSwitch": {
+      "type": "Switch",
+      "props": {
+        "label": "Enable notifications",
+        "checked": false,
+        "size": "md"
+      },
+      "$bindState": { "path": "/notificationsEnabled", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="switch" />

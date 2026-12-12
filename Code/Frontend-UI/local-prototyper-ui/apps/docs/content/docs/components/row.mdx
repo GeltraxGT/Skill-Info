@@ -1,0 +1,141 @@
+---
+title: Row
+description: A horizontal flex layout with gap, alignment, and justify options.
+links:
+  source: registry/ui/row.tsx
+---
+
+<ComponentPreview name="row-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add row",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/row.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/row.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/row.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/row.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/row.tsx`
+
+## Usage
+
+```tsx
+import { Row } from "@/components/ui/row";
+```
+
+```tsx
+<Row gap={4} align="center" justify="between">
+  <span>Left</span>
+  <span>Right</span>
+</Row>
+```
+
+Row is a horizontal flex container with props for `gap`, `align`, `justify`, and `wrap`. Use it for toolbars, header layouts, button groups, and tag lists.
+
+## Examples
+
+### Space Between
+
+A common header pattern with logo on the left and navigation on the right.
+
+<ComponentPreview name="row-between" />
+
+### Centered
+
+Centered button group, useful for dialog footers and form actions.
+
+<ComponentPreview name="row-centered" />
+
+### Wrapping
+
+Wrapping row for tags, badges, or chips that overflow to the next line.
+
+<ComponentPreview name="row-wrap" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the row in CSS:
+
+| Slot name | Element          |
+| --------- | ---------------- |
+| `row`     | The `<div>` root |
+
+### Customization Examples
+
+```css
+/* Add a bottom border to all rows */
+[data-slot="row"] {
+  @apply border-b border-border pb-2;
+}
+```
+
+```tsx
+<Row className="border-b border-border pb-2" gap={4}>
+  Custom styled row
+</Row>
+```
+
+## API Reference
+
+### Row
+
+A horizontal flex container with layout props.
+
+<TypeTable
+  type={{
+    gap: {
+      type: "number",
+      default: "3",
+      description:
+        "Gap between items. Maps to Tailwind gap utilities (0, 1, 2, 3, 4, 5, 6, 8, 10, 12).",
+    },
+    align: {
+      type: '"start" | "center" | "end" | "stretch" | "baseline"',
+      default: '"center"',
+      description: "Vertical alignment of items (items-*).",
+    },
+    justify: {
+      type: '"start" | "center" | "end" | "between" | "around" | "evenly"',
+      default: '"start"',
+      description: "Horizontal distribution of items (justify-*).",
+    },
+    wrap: {
+      type: "boolean",
+      default: "false",
+      description: "Whether items wrap to the next line when they overflow.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Row content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Row is a non-interactive layout container and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Renders as a plain `<div>` with no implicit ARIA role.
+- No additional ARIA attributes are needed for a flex layout container.
+
+## Related
+
+<RelatedComponents name="row" />

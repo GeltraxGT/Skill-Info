@@ -1,0 +1,36 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "title": "Heads up!",
+      "variant": "info"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    title: z.string().describe(\"Alert heading text\"),\n    description: z\n      .string()\n      .optional()\n      .describe(\"Optional description below the title\"),\n    variant: z\n      .enum([\"default\", \"destructive\", \"success\", \"warning\", \"info\"])\n      .optional()\n      .describe(\"Visual style variant controlling color and icon\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Feedback",
+  "dependencies": [
+    "class-variance-authority"
+  ],
+  "description": "A callout for important messages with status variants.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { cva, type VariantProps } from \"class-variance-authority\";\n\nimport { cn } from \"@/lib/utils\";\n\nconst alertVariants = cva(\n  [\n    \"relative flex w-full gap-3 rounded-lg border p-4 text-sm\",\n    \"[&>svg]:size-4 [&>svg]:shrink-0 [&>svg]:translate-y-0.5\",\n  ],\n  {\n    variants: {\n      variant: {\n        default: \"bg-background text-foreground border-border\",\n        destructive:\n          \"bg-destructive/5 text-destructive border-destructive/20 [&>svg]:text-destructive\",\n        success:\n          \"bg-success/5 text-success border-success/20 [&>svg]:text-success\",\n        warning:\n          \"bg-warning/5 text-warning border-warning/20 [&>svg]:text-warning\",\n      },\n    },\n    defaultVariants: {\n      variant: \"default\",\n    },\n  },\n);\n\nfunction Alert({\n  className,\n  variant,\n  ...props\n}: React.ComponentProps<\"div\"> & VariantProps<typeof alertVariants>) {\n  return (\n    <div\n      data-slot=\"alert\"\n      role=\"alert\"\n      className={cn(alertVariants({ variant }), className)}\n      {...props}\n    />\n  );\n}\n\nfunction AlertTitle({ className, ...props }: React.ComponentProps<\"h5\">) {\n  return (\n    <h5\n      data-slot=\"alert-title\"\n      className={cn(\"font-medium leading-none tracking-tight\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AlertDescription({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"alert-description\"\n      className={cn(\"text-sm [&_p]:leading-relaxed\", className)}\n      {...props}\n    />\n  );\n}\n\nexport { Alert, AlertTitle, AlertDescription, alertVariants };\n\nexport type AlertProps = React.ComponentProps<typeof Alert>;\nexport type AlertTitleProps = React.ComponentProps<typeof AlertTitle>;\nexport type AlertDescriptionProps = React.ComponentProps<\n  typeof AlertDescription\n>;\n",
+      "path": "ui/alert.tsx",
+      "target": "components/proto/alert.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "alert",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

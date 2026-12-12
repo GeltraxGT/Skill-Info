@@ -1,0 +1,100 @@
+---
+title: Changelog
+description: Version history and release notes for Prototyper UI.
+---
+
+## v0.5.6
+
+_CLI create install hardening_
+
+### CLI
+
+- Fixed pnpm 11 project creation by skipping create-next-app's early install and running dependency installation after Prototyper writes build approvals
+- New pnpm Next.js apps now install and start without requiring a manual `pnpm approve-builds`
+
+## v0.5.5
+
+_CLI project creation reliability_
+
+### CLI
+
+- Fixed pnpm 11 project creation by writing explicit build-script approvals for Next.js native dependencies
+- New apps created with pnpm now include `pnpm-workspace.yaml` approvals for `sharp` and `unrs-resolver`
+
+## v0.5.4
+
+_OSS readiness and release hardening_
+
+### Release
+
+- Added package-local MIT license files to all publishable packages
+- Added npm provenance to the publish workflow
+- Tightened CI so formatting is enforced instead of advisory
+- Updated publishable package versions for a coherent `0.5.4` release
+
+### Dependencies
+
+- Cleared the production audit with patched transitive dependency overrides
+- Updated the terminal UI runtime to the latest OpenTUI API
+- Refreshed docs and MCP dependencies used by the public site and AI tooling
+
+### Documentation
+
+- Updated CLI, Live Canvas, contributor, and environment guidance for the hosted bridge and Bun-powered terminal UI
+
+## v0.5.0
+
+_Initial public release_
+
+### Components
+
+- **46+ components** covering actions, forms, overlays, navigation, layout, data display, and feedback
+- Built on [Base UI](https://base-ui.com) primitives — accessible, unstyled foundations with Prototyper UI's design layer on top
+- Compound component pattern with flat named exports
+- `data-slot` attributes on every element for targeted CSS customization
+
+### Design System
+
+- **OKLCH color tokens** — perceptually uniform colors with automatic derived states via `color-mix()`
+- **Role-based surfaces** — `surface`, `surface-secondary`, `surface-tertiary`, `field-background`, `overlay`
+- **Semantic shadows** — three tiers (`surface`, `field`, `overlay`) that adapt to dark mode
+- **Dark mode** — full token overrides via `.dark` class, with zeroed shadows and inset glow effects
+- **CSS utilities** — `focus-ring`, `focus-field-ring`, `invalid-field-ring`, `status-disabled`, `status-pending`
+- **Fluid easing** — signature `--ease-out-fluid` curve, CSS-first animations (no framer-motion)
+
+### CLI (`@prototyperco/cli`)
+
+- `init` — Set up tokens, utilities, and project config
+- `add` — Install components with interactive picker and dependency resolution
+- `update` — Check and apply component updates from the registry
+- `doctor` — Verify project health and configuration
+- `machine-mode init` — Scaffold URL-driven machine mode endpoints
+- JSON mode (`--json`) for LLM-driven setup workflows
+- Compose scaffolding (`--compose`, `add compose`)
+
+### MCP Server (`@prototyperco/mcp`)
+
+- 10 tools for AI assistants: `list_components`, `get_component_docs`, `get_component_source`, `get_theme`, `search_docs`, and more
+- Works with Claude Code, Cursor, and other MCP-compatible tools
+- Caching with TTL for fast repeated queries
+
+### Compose (`@prototyperco/compose`)
+
+- JSON-patch streaming renderer for AI-generated interfaces
+- Anthropic and OpenAI provider support
+- Catalog system for component props, events, and slots
+- Real-time state management with optimistic updates
+
+### LLM Endpoints
+
+- `/llms.txt` — Project overview for LLMs
+- `/llms-full.txt` — Complete documentation in plain text
+- `/llms-components.txt` — All component docs concatenated
+- `/llms/[component]` — Individual component documentation
+- `/prototyper-tokens.css` — Extractable design tokens
+
+### Registry
+
+- shadcn-compatible registry at `prototyper-ui.com/r/{component}.json`
+- Works with both `bunx @prototyperco/cli add` and `npx shadcn@latest add`
+- Automatic dependency resolution for inter-component dependencies

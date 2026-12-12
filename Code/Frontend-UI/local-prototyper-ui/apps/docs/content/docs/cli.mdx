@@ -1,0 +1,864 @@
+---
+title: CLI Reference
+description: Complete reference for the Prototyper UI CLI — init, add, search, update, browse, diff, inspect, props, suggest, audit, scaffold, migrate, registry, theme, mcp, doctor, and machine-mode commands.
+---
+
+The Prototyper UI CLI (`@prototyperco/cli`) is your gateway into the ecosystem — components, registries, AI skills, themes, and more.
+
+```bash
+bunx @prototyperco/cli <command> [options]
+```
+
+The CLI requires Bun 1.1 or newer. Inside an initialized project, running without a subcommand opens the full-screen terminal app with mouse support, component browser, and health dashboard.
+
+> **Note:** Bun is the supported runtime for the CLI. Use `bunx @prototyperco/cli ...` for both interactive and scripted flows.
+> `bunx prototyper` is not a shorthand for this package; it resolves to an unrelated npm package without a CLI executable.
+
+## Terminal app
+
+Run the CLI without a subcommand inside a project that already has `package.json` and `prototyper.json`:
+
+```bash
+bunx @prototyperco/cli
+```
+
+The CLI detects the current project state:
+
+| Project state                        | Behavior                                     |
+| ------------------------------------ | -------------------------------------------- |
+| No `package.json`                    | Opens the create flow, or prints create help |
+| `package.json`, no `prototyper.json` | Runs `init`                                  |
+| `package.json` and `prototyper.json` | Opens the full-screen terminal app           |
+
+For a direct jump into the component catalog:
+
+```bash
+bunx @prototyperco/cli browse
+```
+
+The full-screen app uses OpenTUI and needs Bun, a real TTY, color output, and a non-dumb terminal. It falls back to a Clack picker or plain output in CI, piped output, `TERM=dumb`, or when `NO_COLOR` is set.
+
+| Key      | Action                      |
+| -------- | --------------------------- |
+| `1`      | Home                        |
+| `2`      | Browse                      |
+| `3`      | Health                      |
+| `4`      | Theme                       |
+| `5`      | Compose                     |
+| `6`      | Create                      |
+| `7`      | Settings                    |
+| `Ctrl+K` | Command palette             |
+| `Tab`    | Switch tabs in detail views |
+| `Esc`    | Close overlays or go back   |
+| `q`      | Quit                        |
+
+## create
+
+Scaffold a brand new project with Prototyper UI pre-configured.
+
+```bash
+bunx @prototyperco/cli create my-app
+```
+
+### What it does
+
+1. Runs `create-next-app` with TypeScript, Tailwind, ESLint, App Router, and src directory
+2. Runs `init` inside the new project (tokens, utils, config)
+3. Installs starter components: button, input, card, dialog, field
+4. Runs a single `install` at the end
+
+### Options
+
+| Flag                | Description                                                               |
+| ------------------- | ------------------------------------------------------------------------- |
+| `--template <name>` | Project template (`nextjs`, `vite`, `remix`, `astro` — default: `nextjs`) |
+| `--demo`            | Include a demo page showcasing the starter components                     |
+
+### Example
+
+```bash
+# Default Next.js project
+bunx @prototyperco/cli create my-app --demo
+cd my-app
+pnpm dev
+
+# Vite project
+bunx @prototyperco/cli create my-app --template vite
+
+# Remix project
+bunx @prototyperco/cli create my-app --template remix
+
+# Astro project
+bunx @prototyperco/cli create my-app --template astro
+```
+
+---
+
+## init
+
+Add design tokens, utilities, and base styles to your project.
+
+```bash
+bunx @prototyperco/cli init
+```
+
+### What it does
+
+1. Finds your `globals.css` (checks `app/globals.css`, `src/app/globals.css`, `styles/globals.css`, `src/styles/globals.css`)
+2. Merges OKLCH design tokens into it (or replaces existing tokens)
+3. Creates `lib/utils.ts` with the `cn()` utility (clsx + tailwind-merge)
+4. Writes a `prototyper.json` manifest with your project config
+5. Optionally installs AI skills for Claude Code or Cursor
+
+### Options
+
+| Flag           | Description                                          |
+| -------------- | ---------------------------------------------------- |
+| `--css <path>` | Path to your globals.css file (skips auto-detection) |
+| `--force`      | Skip confirmation prompts                            |
+| `--dry-run`    | Preview changes without writing files                |
+| `--skills`     | Install Claude Code / Cursor skills                  |
+| `--no-skills`  | Skip skills installation                             |
+| `--compose`    | Scaffold Compose integration files                   |
+| `--json`       | Output JSON (for LLM-driven setup)                   |
+
+### Examples
+
+```bash
+# Standard setup
+bunx @prototyperco/cli init
+
+# Custom CSS path
+bunx @prototyperco/cli init --css src/styles/globals.css
+
+# Non-interactive with Compose
+bunx @prototyperco/cli init --force --compose
+
+# Preview what would change
+bunx @prototyperco/cli init --dry-run
+```
+
+---
+
+## add
+
+Add components or integrations to your project.
+
+```bash
+bunx @prototyperco/cli add [components...]
+```
+
+### Behavior
+
+- **With arguments**: installs the named components and their dependencies
+- **Without arguments**: opens an interactive picker (grouped by category)
+- **With `--all`**: installs every available component
+
+Components are written to `components/ui/` (or `src/components/ui/` if a `src/` directory exists). Use `--dir` to override.
+
+### Options
+
+| Flag                    | Description                                                        |
+| ----------------------- | ------------------------------------------------------------------ |
+| `--dir <path>`          | Components directory (default: `components/` or `src/components/`) |
+| `--all`                 | Install all available components                                   |
+| `--force`               | Overwrite existing files without asking                            |
+| `--dry-run`             | Preview changes without writing files                              |
+| `--no-install`          | Skip automatic dependency installation                             |
+| `--provider <provider>` | AI provider for compose scaffold (`anthropic` or `openai`)         |
+| `--json`                | Output JSON (for LLM-driven setup)                                 |
+
+### Examples
+
+```bash
+# Add a single component
+bunx @prototyperco/cli add button
+
+# Add multiple components
+bunx @prototyperco/cli add button card dialog select text-field
+
+# Add a component from another registry
+bunx @prototyperco/cli add @acme/fancy-card
+
+# Interactive picker
+bunx @prototyperco/cli add
+
+# Install everything
+bunx @prototyperco/cli add --all
+
+# Preview without writing
+bunx @prototyperco/cli add button --dry-run
+
+# Scaffold Compose endpoint
+bunx @prototyperco/cli add compose --provider anthropic
+```
+
+### Dependency resolution
+
+When you install a component, the CLI automatically resolves and installs any registry dependencies. For example, `text-field` depends on `field` — both will be installed.
+
+After writing files, the CLI prompts to install npm dependencies (like `@base-ui/react`) unless `--no-install` is passed.
+
+---
+
+## update
+
+Check installed components for updates and apply them.
+
+```bash
+bunx @prototyperco/cli update
+```
+
+### Behavior
+
+1. Scans your `components/ui/` directory for installed `.tsx` files
+2. Fetches the latest version of each from the registry
+3. Compares local content against the registry version
+4. Prompts to update each changed component (or updates all with `--force`)
+
+### Options
+
+| Flag           | Description                     |
+| -------------- | ------------------------------- |
+| `--dir <path>` | Components directory            |
+| `--force`      | Update all without prompting    |
+| `--dry-run`    | Preview changes without writing |
+| `--json`       | Output JSON                     |
+
+### Examples
+
+```bash
+# Interactive update
+bunx @prototyperco/cli update
+
+# Update all without prompting
+bunx @prototyperco/cli update --force
+
+# Check what would change
+bunx @prototyperco/cli update --dry-run
+```
+
+> **Note:** If you've customized a component, updating will overwrite your changes. Use `--dry-run` first to see what would change.
+
+---
+
+## search
+
+Search for components across registries by name or description.
+
+```bash
+bunx @prototyperco/cli search [query...]
+```
+
+### Behavior
+
+- Fuzzy matches against component name and description
+- Shows name, description, category, registry, and an installed marker for components already in your project
+- By default, searches your configured registries. Use `--all` to search all known registries.
+
+### Options
+
+| Flag     | Description                                           |
+| -------- | ----------------------------------------------------- |
+| `--all`  | Search all known registries, not just configured ones |
+| `--json` | Output JSON                                           |
+
+### Examples
+
+```bash
+# Search for button components
+bunx @prototyperco/cli search button
+
+# Search a specific registry
+bunx @prototyperco/cli search @acme button
+
+# Search all registries
+bunx @prototyperco/cli search --all button
+```
+
+---
+
+## doctor
+
+Check your project health and configuration.
+
+```bash
+bunx @prototyperco/cli doctor
+```
+
+### Checks
+
+The doctor command verifies:
+
+| Check          | What it verifies                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------ |
+| `globals.css`  | CSS file exists and is found                                                               |
+| `Tailwind v4`  | `@import "tailwindcss"` is present                                                         |
+| `Tokens`       | Prototyper UI token block is installed                                                     |
+| `lib/utils.ts` | Utility file exists                                                                        |
+| `Dependencies` | `@base-ui/react`, `clsx`, `tailwind-merge`, `class-variance-authority` are in package.json |
+| `Components`   | Count of installed components (info only)                                                  |
+
+### Options
+
+| Flag     | Description |
+| -------- | ----------- |
+| `--json` | Output JSON |
+
+### Example
+
+```bash
+bunx @prototyperco/cli doctor
+```
+
+```
+ ✓ Found globals.css at app/globals.css
+ ✓ Tailwind v4 detected
+ ✓ Tokens installed
+ ✓ lib/utils.ts exists
+ ✓ All peer dependencies installed
+ ℹ 12 components installed
+
+ 4 of 5 checks passed
+```
+
+---
+
+## browse
+
+Interactive component catalog browser. Opens the full-screen terminal app directly on Browse when the terminal supports OpenTUI.
+
+```bash
+bunx @prototyperco/cli browse
+```
+
+### Behavior
+
+- Loads the registry catalog and marks installed components when it can read your project config
+- Shows a component list, category grouping, dependencies, props, variants, import path, and docs where available
+- Uses the same rich terminal requirements as the no-subcommand app
+- Falls back to a plain component list when rich terminal rendering is unavailable
+
+```bash
+bunx @prototyperco/cli browse
+```
+
+---
+
+## diff
+
+Show differences between your local components and the latest registry versions.
+
+```bash
+bunx @prototyperco/cli diff [components...]
+```
+
+### Behavior
+
+- **With arguments**: diffs only the named components
+- **Without arguments**: diffs all installed components
+
+### Options
+
+| Flag           | Description          |
+| -------------- | -------------------- |
+| `--dir <path>` | Components directory |
+| `--json`       | Output JSON          |
+
+### Example
+
+```bash
+# Diff all installed components
+bunx @prototyperco/cli diff
+
+# Diff specific components
+bunx @prototyperco/cli diff button dialog
+```
+
+---
+
+## inspect
+
+Deep analysis of a single component — variants, props, tokens, Base UI primitive, exports, and reverse dependencies.
+
+```bash
+bunx @prototyperco/cli inspect <component>
+```
+
+### Options
+
+| Flag     | Description |
+| -------- | ----------- |
+| `--json` | Output JSON |
+
+### Example
+
+```bash
+bunx @prototyperco/cli inspect button
+```
+
+```
+Button
+  Category: actions
+  Base UI: @base-ui/react — Button
+  Variants: variant (solid, outline, ghost, link), size (sm, md, lg)
+  Exports: Button
+  Used by: alert-dialog, dialog, form
+```
+
+---
+
+## props
+
+Quick reference for a component's props, variants, events, and import path.
+
+```bash
+bunx @prototyperco/cli props <components...>
+```
+
+### Options
+
+| Flag     | Description            |
+| -------- | ---------------------- |
+| `--json` | Output structured JSON |
+
+### Example
+
+```bash
+# Single component
+bunx @prototyperco/cli props button
+
+# Multiple components
+bunx @prototyperco/cli props button select dialog
+```
+
+---
+
+## suggest
+
+Scan your source code for raw HTML patterns that could be replaced with Prototyper UI components.
+
+```bash
+bunx @prototyperco/cli suggest
+```
+
+### Behavior
+
+Scans files in `src/` for common patterns (e.g. `<button>`, `<input>`, `<dialog>`) and suggests matching Prototyper UI components.
+
+### Options
+
+| Flag     | Description |
+| -------- | ----------- |
+| `--json` | Output JSON |
+
+### Example
+
+```bash
+bunx @prototyperco/cli suggest
+```
+
+---
+
+## audit
+
+Scan page or component files and check which Prototyper UI imports are installed. Optionally auto-install missing components.
+
+```bash
+bunx @prototyperco/cli audit <files...>
+```
+
+### Options
+
+| Flag     | Description                     |
+| -------- | ------------------------------- |
+| `--fix`  | Auto-install missing components |
+| `--json` | Output structured JSON results  |
+
+### Example
+
+```bash
+# Audit a page file
+bunx @prototyperco/cli audit app/settings/page.tsx
+
+# Audit and auto-fix
+bunx @prototyperco/cli audit app/settings/page.tsx --fix
+```
+
+---
+
+## scaffold
+
+Scaffold a full page from a template with pre-selected Prototyper UI components.
+
+```bash
+bunx @prototyperco/cli scaffold [template]
+```
+
+### Templates
+
+| Template    | Description                                    |
+| ----------- | ---------------------------------------------- |
+| `form-page` | Form page with validation and field components |
+| `dashboard` | Dashboard layout with cards and data display   |
+| `settings`  | Settings page with grouped form sections       |
+
+### Options
+
+| Flag              | Description                          |
+| ----------------- | ------------------------------------ |
+| `--output <path>` | Custom output path for the page file |
+| `--json`          | Output JSON                          |
+
+### Example
+
+```bash
+# Interactive template picker
+bunx @prototyperco/cli scaffold
+
+# Scaffold a specific template
+bunx @prototyperco/cli scaffold form-page
+
+# Custom output path
+bunx @prototyperco/cli scaffold dashboard --output app/dashboard/page.tsx
+```
+
+---
+
+## migrate
+
+Run automated transforms on installed components.
+
+```bash
+bunx @prototyperco/cli migrate <transform>
+```
+
+### Transforms
+
+| Transform  | Description                                                                          |
+| ---------- | ------------------------------------------------------------------------------------ |
+| `icons`    | Switch icon library on installed components                                          |
+| `rtl`      | Map physical CSS properties to logical (`ml-` to `ms-`, `text-left` to `text-start`) |
+| `prefix`   | Add Tailwind prefix to all utility classes                                           |
+| `css-vars` | Map hardcoded Tailwind colors to token classes                                       |
+
+### Options
+
+| Flag        | Description                           |
+| ----------- | ------------------------------------- |
+| `--force`   | Apply transform without prompting     |
+| `--dry-run` | Preview changes without writing files |
+| `--json`    | Output JSON                           |
+
+### Examples
+
+```bash
+# Switch to a different icon library
+bunx @prototyperco/cli migrate icons
+
+# Preview RTL migration
+bunx @prototyperco/cli migrate rtl --dry-run
+
+# Add Tailwind prefix to all components
+bunx @prototyperco/cli migrate prefix --force
+
+# Convert hardcoded colors to CSS tokens
+bunx @prototyperco/cli migrate css-vars
+```
+
+---
+
+## registry
+
+Manage component registries and create your own.
+
+### registry add / remove / list
+
+Configure which registries you install components from.
+
+```bash
+bunx @prototyperco/cli registry add <alias>=<url>
+bunx @prototyperco/cli registry remove <alias>
+bunx @prototyperco/cli registry list
+```
+
+#### Options for `registry add`
+
+| Flag                     | Description                                        |
+| ------------------------ | -------------------------------------------------- |
+| `--header <key>=<value>` | Add an authorization header for private registries |
+
+#### Examples
+
+```bash
+# Add a third-party registry
+bunx @prototyperco/cli registry add @acme=https://registry.acme.com/r/{name}.json
+
+# Add a private registry with auth
+bunx @prototyperco/cli registry add @acme=https://registry.acme.com/r/{name}.json --header "Authorization=Bearer ${TOKEN}"
+
+# Remove a registry
+bunx @prototyperco/cli registry remove @acme
+
+# List configured registries
+bunx @prototyperco/cli registry list
+```
+
+### registry init / validate / build
+
+Create and publish your own component registry.
+
+```bash
+bunx @prototyperco/cli registry init
+bunx @prototyperco/cli registry validate [registry.json]
+bunx @prototyperco/cli registry build [registry.json] --output public/r
+```
+
+#### Examples
+
+```bash
+# Initialize a new registry manifest
+bunx @prototyperco/cli registry init
+
+# Validate a registry manifest
+bunx @prototyperco/cli registry validate
+
+# Validate a specific file
+bunx @prototyperco/cli registry validate custom-registry.json
+
+# Build registry JSON files for distribution
+bunx @prototyperco/cli registry build --output public/r
+```
+
+---
+
+## export:context
+
+Generate a single AI context file containing your project's installed components, theme, and structure.
+
+```bash
+bunx @prototyperco/cli export:context
+```
+
+### Options
+
+| Flag              | Description                       |
+| ----------------- | --------------------------------- |
+| `--output <path>` | Write to a file instead of stdout |
+| `--json`          | Output structured JSON            |
+| `--clipboard`     | Copy to clipboard (macOS)         |
+
+### Example
+
+```bash
+# Print to stdout
+bunx @prototyperco/cli export:context
+
+# Write to file
+bunx @prototyperco/cli export:context --output context.md
+
+# Copy to clipboard
+bunx @prototyperco/cli export:context --clipboard
+```
+
+---
+
+## theme export
+
+Generate OKLCH CSS tokens from theme parameters.
+
+```bash
+bunx @prototyperco/cli theme export
+```
+
+### Options
+
+| Flag              | Description                                         |
+| ----------------- | --------------------------------------------------- |
+| `--output <path>` | Write tokens to a CSS file (e.g. `app/globals.css`) |
+| `--json`          | Output JSON with params and CSS                     |
+
+### Example
+
+```bash
+# Print tokens to stdout
+bunx @prototyperco/cli theme export
+
+# Write to globals.css
+bunx @prototyperco/cli theme export --output app/globals.css
+```
+
+---
+
+## mcp init
+
+Auto-configure the Prototyper UI MCP server in Claude Code, Cursor, and VS Code.
+
+```bash
+bunx @prototyperco/cli mcp init
+```
+
+### Options
+
+| Flag     | Description |
+| -------- | ----------- |
+| `--json` | Output JSON |
+
+### Example
+
+```bash
+bunx @prototyperco/cli mcp init
+```
+
+---
+
+## machine-mode init
+
+Scaffold machine mode for a Next.js App Router project. Machine mode provides URL-driven endpoints for programmatic component rendering.
+
+```bash
+bunx @prototyperco/cli machine-mode init
+```
+
+### Options
+
+| Flag                         | Description                                                |
+| ---------------------------- | ---------------------------------------------------------- |
+| `--dir <path>`               | Project directory (default: current directory)             |
+| `--machine-base-path <path>` | Base route path for machine endpoints (default: `machine`) |
+| `--force`                    | Skip confirmation prompts                                  |
+| `--dry-run`                  | Preview changes without writing files                      |
+| `--json`                     | Output JSON (for LLM-driven setup)                         |
+
+See the [Machine Mode](/docs/machine-mode) guide for full documentation.
+
+---
+
+## JSON mode
+
+Every command supports a `--json` flag that outputs structured JSON instead of interactive prompts. This is designed for LLM-driven workflows where an AI agent runs CLI commands programmatically.
+
+```bash
+# List available components as JSON
+bunx @prototyperco/cli add --json
+
+# Install and get structured result
+bunx @prototyperco/cli add button --json
+
+# Check project health as JSON
+bunx @prototyperco/cli doctor --json
+```
+
+---
+
+## Configuration
+
+### prototyper.json
+
+The `init` command creates a `prototyper.json` manifest in your project root. The CLI still reads legacy `.prototyper-ui.json` files, but new projects use `prototyper.json`.
+
+```json
+{
+  "$schema": "https://prototyper-ui.com/schema.json",
+  "$version": "1.0",
+  "aliases": {
+    "proto": "@/components/proto",
+    "utils": "@/lib/utils",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "tailwind": {
+    "css": "app/globals.css",
+    "prefix": ""
+  },
+  "ai": {
+    "mcp": true,
+    "skills": true,
+    "endpoints": {
+      "docs": "https://prototyper-ui.com/docs",
+      "llms": "https://prototyper-ui.com/llms.txt"
+    }
+  },
+  "registries": {
+    "@prototyper": "https://prototyper-ui.com/r/{name}.json"
+  }
+}
+```
+
+`compose`, `theme`, `iconLibrary`, `preset`, and `shadcn` sections are added when you enable those features:
+
+```json
+{
+  "compose": {
+    "provider": "anthropic",
+    "endpoint": "/api/compose",
+    "catalog": "auto"
+  },
+  "theme": {
+    "hue": 240,
+    "chroma": 0.08,
+    "radius": 8
+  },
+  "iconLibrary": "lucide",
+  "preset": "default",
+  "shadcn": {
+    "extends": true
+  }
+}
+```
+
+| Field             | Description                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------- |
+| `$schema`         | JSON schema URL                                                                        |
+| `$version`        | Config schema version                                                                  |
+| `aliases`         | Import aliases for generated files and helper utilities                                |
+| `tailwind.css`    | Relative path to your globals.css file                                                 |
+| `tailwind.prefix` | Custom Tailwind prefix applied to all utility classes                                  |
+| `ai`              | AI tooling defaults for MCP, skills, and documentation endpoints                       |
+| `registries`      | Map of registry aliases to URL templates for multi-registry support                    |
+| `compose`         | Compose provider, endpoint, and catalog settings                                       |
+| `theme`           | Optional theme defaults used by the theme command                                      |
+| `iconLibrary`     | Icon library used in components (`lucide`, `tabler`, `phosphor`, `heroicons`, `remix`) |
+| `preset`          | Design preset name                                                                     |
+| `shadcn.extends`  | Marks projects that extend an existing shadcn setup                                    |
+
+Defaults are applied automatically when optional sections are omitted.
+
+Legacy `.prototyper-ui.json` files used this older shape:
+
+```json
+{
+  "version": "0.5.0",
+  "css": "app/globals.css",
+  "componentsDir": "components",
+  "endpoints": {
+    "docs": "https://prototyper-ui.com/docs",
+    "llms": "https://prototyper-ui.com/llms.txt",
+    "components": "https://prototyper-ui.com/llms-components.txt"
+  }
+}
+```
+
+### Package manager detection
+
+The CLI auto-detects your package manager by checking for lock files in the current directory:
+
+| Lock file           | Package manager |
+| ------------------- | --------------- |
+| `pnpm-lock.yaml`    | pnpm            |
+| `yarn.lock`         | yarn            |
+| `bun.lock`          | bun             |
+| `bun.lockb`         | bun             |
+| `package-lock.json` | npm             |
+
+The detected package manager is used for dependency installation commands.
+
+### Using with shadcn CLI
+
+Prototyper UI components are compatible with the shadcn CLI. You can install any component directly:
+
+```bash
+npx shadcn@latest add https://prototyper-ui.com/r/button.json
+```
+
+This works because Prototyper UI publishes registry JSON at `prototyper-ui.com/r/{component}.json` in the shadcn registry format.

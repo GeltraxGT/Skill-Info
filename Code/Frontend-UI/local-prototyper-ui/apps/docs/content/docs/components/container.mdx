@@ -1,0 +1,120 @@
+---
+title: Container
+description: A content constraint wrapper with max-width and padding options.
+links:
+  source: registry/ui/container.tsx
+---
+
+<ComponentPreview name="container-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add container",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/container.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/container.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/container.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/container.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/container.tsx`
+
+## Usage
+
+```tsx
+import { Container } from "@/components/ui/container";
+```
+
+```tsx
+<Container maxWidth="4xl" padding="md">
+  <p>Content is constrained and centered.</p>
+</Container>
+```
+
+Container is a simple `<div>` that constrains its children to a max-width and adds horizontal padding. Use it inside a Section or on its own when you need to center page content.
+
+## Examples
+
+### Narrow Content
+
+<ComponentPreview name="container-narrow" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the container in CSS:
+
+| Slot name   | Element          |
+| ----------- | ---------------- |
+| `container` | The `<div>` root |
+
+### Customization Examples
+
+```css
+/* Add vertical padding to all containers */
+[data-slot="container"] {
+  @apply py-8;
+}
+```
+
+```tsx
+<Container className="py-12" maxWidth="2xl">
+  Custom styled container
+</Container>
+```
+
+## API Reference
+
+### Container
+
+A centered, width-constrained content wrapper.
+
+<TypeTable
+  type={{
+    maxWidth: {
+      type: '"sm" | "md" | "lg" | "xl" | "2xl" | "4xl" | "5xl" | "full"',
+      default: '"5xl"',
+      description: "Maximum width constraint.",
+    },
+    padding: {
+      type: '"none" | "sm" | "md" | "lg"',
+      default: '"md"',
+      description: "Horizontal padding.",
+    },
+    centered: {
+      type: "boolean",
+      default: "true",
+      description: "Whether to center the container with mx-auto.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Container content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Container is a non-interactive presentational wrapper and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Renders as a plain `<div>` with no implicit ARIA role.
+- No additional ARIA attributes are needed for a layout container.
+
+## Related
+
+<RelatedComponents name="container" />

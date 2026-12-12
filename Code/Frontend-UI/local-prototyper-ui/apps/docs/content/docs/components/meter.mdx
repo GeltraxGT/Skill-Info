@@ -1,0 +1,279 @@
+---
+title: Meter
+description: A meter displaying a value within a known range
+links:
+  source: registry/ui/meter.tsx
+  baseui: https://base-ui.com/react/components/meter
+---
+
+<ComponentPreview name="meter-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add meter",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/meter.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/meter.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/meter.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/meter.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/meter.tsx`
+
+## Usage
+
+```tsx
+import {
+  Meter,
+  MeterTrack,
+  MeterIndicator,
+  MeterLabel,
+  MeterValue,
+} from "@/components/ui/meter";
+
+<Meter value={60}>
+  <MeterLabel>Storage</MeterLabel>
+  <MeterTrack>
+    <MeterIndicator />
+  </MeterTrack>
+</Meter>;
+```
+
+## Anatomy
+
+```tsx
+<Meter>
+  <MeterLabel />
+  <MeterValue />
+  <MeterTrack>
+    <MeterIndicator />
+  </MeterTrack>
+</Meter>
+```
+
+| Sub-component    | `data-slot`       | Purpose                               | Required |
+| ---------------- | ----------------- | ------------------------------------- | -------- |
+| `Meter`          | `meter`           | Root provider, manages value state    | Yes      |
+| `MeterTrack`     | `meter-track`     | Background track for the indicator    | Yes      |
+| `MeterIndicator` | `meter-indicator` | Filled portion representing the value | Yes      |
+| `MeterLabel`     | `meter-label`     | Accessible label for the meter        | No       |
+| `MeterValue`     | `meter-value`     | Displays the current value as text    | No       |
+
+## Examples
+
+### Custom Format
+
+<ComponentPreview name="meter-custom-format" />
+
+### Reusable
+
+<ComponentPreview name="meter-reusable" />
+
+### Value Format
+
+<ComponentPreview name="meter-value-format" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the meter:
+
+| Slot name         | Element              |
+| ----------------- | -------------------- |
+| `meter`           | Root wrapper         |
+| `meter-track`     | Background track bar |
+| `meter-indicator` | Filled indicator bar |
+| `meter-label`     | Label text           |
+| `meter-value`     | Value text           |
+
+### Customization Examples
+
+```css
+/* Make the meter track taller */
+[data-slot="meter-track"] {
+  @apply h-4 rounded-lg;
+}
+
+/* Custom indicator color */
+[data-slot="meter-indicator"] {
+  @apply bg-gradient-to-r from-blue-500 to-purple-500;
+}
+```
+
+```tsx
+{
+  /* Override track color via className */
+}
+<MeterTrack className="bg-blue-100" color="default">
+  <MeterIndicator className="bg-blue-500" />
+</MeterTrack>;
+```
+
+## API Reference
+
+### Meter
+
+Root component that provides meter value context.
+
+<TypeTable
+  type={{
+    value: {
+      type: "number",
+      description: "Current value of the meter",
+    },
+    min: {
+      type: "number",
+      default: "0",
+      description: "Minimum value",
+    },
+    max: {
+      type: "number",
+      default: "100",
+      description: "Maximum value",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Meter content",
+    },
+  }}
+/>
+
+All [Base UI Meter.Root props](https://base-ui.com/react/components/meter) are forwarded via `...props`.
+
+### MeterTrack
+
+Background track that contains the indicator.
+
+<TypeTable
+  type={{
+    color: {
+      type: '"default" | "success" | "warning" | "destructive" | "info"',
+      default: '"default"',
+      description: "Color variant for the track",
+    },
+    size: {
+      type: '"sm" | "md" | "lg" | "xl"',
+      default: '"md"',
+      description: "Track height variant",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Track content (typically MeterIndicator)",
+    },
+  }}
+/>
+
+All [Base UI Meter.Track props](https://base-ui.com/react/components/meter) are forwarded via `...props`.
+
+### MeterIndicator
+
+The filled portion of the track representing the current value.
+
+<TypeTable
+  type={{
+    color: {
+      type: '"default" | "success" | "warning" | "destructive"',
+      default: '"default"',
+      description: "Color variant for the indicator",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Meter.Indicator props](https://base-ui.com/react/components/meter) are forwarded via `...props`.
+
+### MeterLabel
+
+Accessible label for the meter.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Label text",
+    },
+  }}
+/>
+
+All [Base UI Meter.Label props](https://base-ui.com/react/components/meter) are forwarded via `...props`.
+
+### MeterValue
+
+Displays the current meter value as formatted text.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom value rendering",
+    },
+  }}
+/>
+
+All [Base UI Meter.Value props](https://base-ui.com/react/components/meter) are forwarded via `...props`.
+
+### meterTrackVariants
+
+A `cva` helper exported for applying meter track styles outside of the `<MeterTrack>` component.
+
+```tsx
+import { meterTrackVariants } from "@/components/ui/meter";
+
+<div className={meterTrackVariants({ color: "success", size: "lg" })}>
+  Custom track
+</div>;
+```
+
+### meterIndicatorVariants
+
+A `cva` helper exported for applying meter indicator styles outside of the `<MeterIndicator>` component.
+
+```tsx
+import { meterIndicatorVariants } from "@/components/ui/meter";
+
+<div className={meterIndicatorVariants({ color: "warning" })}>
+  Custom indicator
+</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+The meter is a non-interactive display element and does not have keyboard interactions. Focus management is handled by surrounding interactive elements.
+
+### ARIA Attributes
+
+- The meter renders with `role="meter"` via the Base UI primitive.
+- `aria-valuenow` reflects the current value.
+- `aria-valuemin` and `aria-valuemax` define the range.
+- `aria-labelledby` is automatically linked to `MeterLabel` when present.
+- Screen readers announce the meter value and its label.
+
+## Related
+
+<RelatedComponents name="meter" />

@@ -1,0 +1,249 @@
+---
+title: Toggle Group
+description: group of toggles with single or multiple selection
+links:
+  source: registry/ui/toggle-group.tsx
+  baseui: https://base-ui.com/react/components/toggle-group
+---
+
+<ComponentPreview name="toggle-group-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add toggle-group",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/toggle-group.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/toggle-group.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/toggle-group.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/toggle-group.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/toggle-group.tsx`
+
+## Usage
+
+```tsx
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+
+<ToggleGroup defaultValue={["center"]} aria-label="Text alignment">
+  <ToggleGroupItem value="left" aria-label="Align left">
+    Left
+  </ToggleGroupItem>
+  <ToggleGroupItem value="center" aria-label="Align center">
+    Center
+  </ToggleGroupItem>
+  <ToggleGroupItem value="right" aria-label="Align right">
+    Right
+  </ToggleGroupItem>
+</ToggleGroup>;
+```
+
+## Anatomy
+
+```tsx
+<ToggleGroup>
+  <ToggleGroupItem />
+  <ToggleGroupItem />
+  <ToggleGroupItem />
+</ToggleGroup>
+```
+
+| Sub-component     | `data-slot`         | Purpose                                   | Required |
+| ----------------- | ------------------- | ----------------------------------------- | -------- |
+| `ToggleGroup`     | `toggle-group`      | Root container, manages selection state   | Yes      |
+| `ToggleGroupItem` | `toggle-group-item` | Individual toggle button within the group | Yes      |
+
+## Examples
+
+### Outline
+
+<ComponentPreview name="toggle-group-outline" />
+
+### Multiple
+
+<ComponentPreview name="toggle-group-multiple" />
+
+### Vertical
+
+<ComponentPreview name="toggle-group-vertical" />
+
+### Small
+
+<ComponentPreview name="toggle-group-sm" />
+
+### Large
+
+<ComponentPreview name="toggle-group-lg" />
+
+### Disabled
+
+<ComponentPreview name="toggle-group-disabled" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the toggle group:
+
+| Slot name           | Element                             |
+| ------------------- | ----------------------------------- |
+| `toggle-group`      | Root container for all toggle items |
+| `toggle-group-item` | Individual toggle button            |
+
+### Customization Examples
+
+```css
+/* Style all pressed items in a toggle group */
+[data-slot="toggle-group-item"][data-state="on"] {
+  @apply bg-primary text-primary-foreground;
+}
+
+/* Add spacing between items */
+[data-slot="toggle-group"] {
+  @apply gap-1;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<ToggleGroup className="rounded-lg border bg-background p-1">
+  <ToggleGroupItem value="a">A</ToggleGroupItem>
+  <ToggleGroupItem value="b">B</ToggleGroupItem>
+</ToggleGroup>;
+```
+
+## API Reference
+
+### ToggleGroup
+
+Root container that manages which toggle items are pressed.
+
+<TypeTable
+  type={{
+    value: {
+      type: "string[]",
+      description: "Controlled pressed values",
+    },
+    defaultValue: {
+      type: "string[]",
+      description: "Initial pressed values for uncontrolled usage",
+    },
+    onValueChange: {
+      type: "(value: string[]) => void",
+      description: "Callback when pressed values change",
+    },
+    multiple: {
+      type: "boolean",
+      default: "false",
+      description: "Whether multiple items can be pressed simultaneously",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether all toggle items are disabled",
+    },
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "Layout direction of the toggle group",
+    },
+    variant: {
+      type: '"default" | "outline"',
+      default: '"default"',
+      description: "Visual style variant applied to all items",
+    },
+    size: {
+      type: '"default" | "sm" | "lg"',
+      default: '"default"',
+      description: "Size applied to all items",
+    },
+    spacing: {
+      type: "number",
+      default: "0",
+      description: "Gap between items (0 creates a joined look)",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Toggle group content",
+    },
+  }}
+/>
+
+All [Base UI ToggleGroup props](https://base-ui.com/react/components/toggle-group) are forwarded via `...props`.
+
+### ToggleGroupItem
+
+An individual toggle button within the group.
+
+<TypeTable
+  type={{
+    value: {
+      type: "string",
+      description: "Unique value for this toggle item (required)",
+    },
+    variant: {
+      type: '"default" | "outline"',
+      default: '"default"',
+      description: "Visual style variant (overridden by group variant)",
+    },
+    size: {
+      type: '"default" | "sm" | "lg"',
+      default: '"default"',
+      description: "Size of the toggle item (overridden by group size)",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether this individual item is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Toggle item content",
+    },
+  }}
+/>
+
+All [Base UI Toggle props](https://base-ui.com/react/components/toggle) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                                    |
+| ------------ | --------------------------------------------------------- |
+| `Space`      | Toggles the pressed state of the focused item             |
+| `Enter`      | Toggles the pressed state of the focused item             |
+| `Tab`        | Moves focus into / out of the toggle group                |
+| `ArrowRight` | Moves focus to the next item (horizontal orientation)     |
+| `ArrowLeft`  | Moves focus to the previous item (horizontal orientation) |
+| `ArrowDown`  | Moves focus to the next item (vertical orientation)       |
+| `ArrowUp`    | Moves focus to the previous item (vertical orientation)   |
+| `Home`       | Moves focus to the first item                             |
+| `End`        | Moves focus to the last item                              |
+
+### ARIA Attributes
+
+- `ToggleGroup` renders as a `group` with `aria-label` describing the group purpose.
+- Each `ToggleGroupItem` renders as a `<button>` with `aria-pressed` attribute.
+- `aria-pressed="true"` when the item is in the pressed state, `aria-pressed="false"` when unpressed.
+- `aria-disabled` is set when the group or an individual item is disabled.
+- `aria-orientation` is set to match the `orientation` prop.
+- Focus management follows the roving tabindex pattern so only one item is tabbable at a time.
+
+## Related
+
+<RelatedComponents name="toggle-group" />

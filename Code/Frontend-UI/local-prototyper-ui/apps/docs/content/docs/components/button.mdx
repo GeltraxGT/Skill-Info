@@ -1,0 +1,184 @@
+---
+title: Button
+description: A button with gradient variants built on Base UI
+links:
+  source: registry/ui/button.tsx
+  baseui: https://base-ui.com/react/components/button
+---
+
+<ComponentPreview name="button-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add button",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/button.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/button.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/button.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/button.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/button.tsx`
+
+## Usage
+
+```tsx
+import { Button } from "@/components/ui/button";
+
+<Button>Click me</Button>;
+```
+
+## Examples
+
+### Destructive
+
+<ComponentPreview name="button-destructive" />
+
+### Outline
+
+<ComponentPreview name="button-outline" />
+
+### Secondary
+
+<ComponentPreview name="button-secondary" />
+
+### Ghost
+
+<ComponentPreview name="button-ghost" />
+
+### Primary Soft
+
+<ComponentPreview name="button-primary-soft" />
+
+### Destructive Soft
+
+<ComponentPreview name="button-destructive-soft" />
+
+### Success
+
+<ComponentPreview name="button-success" />
+
+### Warning
+
+<ComponentPreview name="button-warning" />
+
+### Link
+
+<ComponentPreview name="button-link" />
+
+### Icon
+
+<ComponentPreview name="button-icon" />
+
+### With Icon
+
+<ComponentPreview name="button-with-icon" />
+
+### Loading
+
+<ComponentPreview name="button-loading" />
+
+### Press
+
+<ComponentPreview name="button-press" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the button in CSS:
+
+| Slot name | Element             |
+| --------- | ------------------- |
+| `button`  | The `<button>` root |
+
+### Customization Examples
+
+```css
+/* Make all buttons pill-shaped */
+[data-slot="button"] {
+  @apply rounded-full;
+}
+```
+
+```tsx
+{
+  /* Use className for one-off overrides */
+}
+<Button className="rounded-full px-8">Pill Button</Button>;
+```
+
+## API Reference
+
+### Button
+
+A clickable button element with gradient variants.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "destructive" | "outline" | "secondary" | "ghost" | "primary-soft" | "destructive-soft" | "success" | "warning" | "link"',
+      default: '"default"',
+      description: "Visual style variant",
+    },
+    size: {
+      type: '"default" | "xs" | "sm" | "lg" | "icon" | "icon-xs" | "icon-sm" | "icon-lg"',
+      default: '"default"',
+      description: "Size of the button",
+    },
+    isPending: {
+      type: "boolean",
+      description: "Shows pending state and sets aria-disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Button content",
+    },
+  }}
+/>
+
+All [Base UI Button props](https://base-ui.com/react/components/button) are forwarded via `...props`.
+
+### buttonVariants
+
+A `cva` helper exported for use outside of the `<Button>` component (e.g., applying button styles to links).
+
+```tsx
+import { buttonVariants } from "@/components/ui/button";
+
+<a className={buttonVariants({ variant: "outline" })}>Link styled as button</a>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                                |
+| ------- | ------------------------------------- |
+| `Space` | Activates the button                  |
+| `Enter` | Activates the button                  |
+| `Tab`   | Moves focus to / away from the button |
+
+### ARIA Attributes
+
+- Renders as a native `<button>` element by default via Base UI.
+- `aria-disabled="true"` is set when `isPending` is `true`.
+- `data-pending` attribute is set during the pending state for styling.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+<ComposeUsage component="Button" />
+
+## Related
+
+<RelatedComponents name="button" />

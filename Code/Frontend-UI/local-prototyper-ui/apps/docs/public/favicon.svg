@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="655px" height="655px"><svg width="655px" height="655px" viewBox="0 0 655 655" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group 2</title>
+    <g id="SvgjsG1013" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="SvgjsG1012" transform="translate(-172, -172)">
+            <g id="SvgjsG1011" transform="translate(172, 172)">
+                <rect id="SvgjsRect1010" fill="#18181B" x="0" y="0" width="655" height="655"></rect>
+                <g id="SvgjsG1009" transform="translate(132, 113)" fill="#FAFAFA">
+                    <path d="M64.7359955,64.6049509 L345.263817,344.564902 C360.094295,359.365359 360.118632,383.385978 345.318175,398.216457 C338.220134,405.328895 328.590326,409.334837 318.542015,409.355178 L38.0141936,409.923048 C17.0619905,409.965462 0.0424910954,393.014728 7.77288613e-05,372.062525 C2.59096337e-05,372.036926 0,372.011327 0,371.985729 L-2.84217094e-14,91.4579072 C-2.13162821e-14,70.5056612 16.9851514,53.5205098 37.9373974,53.5205098 C47.9857021,53.5205098 57.6235759,57.506929 64.7359955,64.6049509 Z" id="SvgjsPath1008"></path>
+                    <path d="M195.760882,30.3594575 C297.369206,30.3594575 379.739028,112.807359 379.739028,214.512 C379.739028,247.815341 370.906964,279.053887 355.45943,306.008945 L104.026445,54.8486222 C131.029556,39.2710205 162.355501,30.3594575 195.760882,30.3594575 Z" id="SvgjsPath1007"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>

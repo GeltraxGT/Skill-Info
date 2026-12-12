@@ -1,0 +1,251 @@
+---
+title: Tree View
+description: A hierarchical tree view with collapsible nodes and keyboard navigation built on Base UI
+links:
+  source: registry/ui/tree-view.tsx
+  baseui: https://base-ui.com/react/components/collapsible
+---
+
+<ComponentPreview name="tree-view-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add tree-view",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/tree-view.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/tree-view.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/tree-view.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/tree-view.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/tree-view.tsx`
+
+## Usage
+
+```tsx
+import {
+  TreeView,
+  TreeViewItem,
+  TreeViewGroup,
+  TreeViewLeaf,
+} from "@/components/ui/tree-view";
+
+<TreeView>
+  <TreeViewItem itemKey="src" label="src">
+    <TreeViewGroup>
+      <TreeViewLeaf>index.tsx</TreeViewLeaf>
+      <TreeViewLeaf>app.tsx</TreeViewLeaf>
+    </TreeViewGroup>
+  </TreeViewItem>
+  <TreeViewLeaf>package.json</TreeViewLeaf>
+</TreeView>;
+```
+
+## Anatomy
+
+```tsx
+<TreeView>
+  <TreeViewItem itemKey="..." label="...">
+    <TreeViewGroup>
+      <TreeViewItem itemKey="..." label="...">
+        <TreeViewGroup>
+          <TreeViewLeaf />
+        </TreeViewGroup>
+      </TreeViewItem>
+      <TreeViewLeaf />
+    </TreeViewGroup>
+  </TreeViewItem>
+</TreeView>
+```
+
+| Sub-component   | `data-slot`       | Purpose                                     | Required |
+| --------------- | ----------------- | ------------------------------------------- | -------- |
+| `TreeView`      | `tree-view`       | Root container with keyboard navigation     | Yes      |
+| `TreeViewItem`  | `tree-view-item`  | Collapsible node with chevron and label     | Yes      |
+| `TreeViewGroup` | `tree-view-group` | Animated collapsible container for children | Yes      |
+| `TreeViewLeaf`  | `tree-view-leaf`  | Terminal node (no children)                 | No       |
+
+## Examples
+
+### Default expanded
+
+```tsx
+<TreeView defaultExpandAll>
+  <TreeViewItem itemKey="docs" label="docs">
+    <TreeViewGroup>
+      <TreeViewLeaf>getting-started.md</TreeViewLeaf>
+      <TreeViewLeaf>api-reference.md</TreeViewLeaf>
+    </TreeViewGroup>
+  </TreeViewItem>
+</TreeView>
+```
+
+### Controlled expanded keys
+
+```tsx
+const [expandedKeys, setExpandedKeys] = useState(new Set(["src"]))
+
+<TreeView expandedKeys={expandedKeys} onExpandedKeysChange={setExpandedKeys}>
+  <TreeViewItem itemKey="src" label="src">
+    <TreeViewGroup>
+      <TreeViewLeaf>index.tsx</TreeViewLeaf>
+    </TreeViewGroup>
+  </TreeViewItem>
+</TreeView>
+```
+
+## Styling
+
+### Data Slots
+
+| Slot name              | Element                                 |
+| ---------------------- | --------------------------------------- |
+| `tree-view`            | Root `div` with `role="tree"`           |
+| `tree-view-item`       | Collapsible node row with chevron       |
+| `tree-view-item-icon`  | Chevron icon (rotates when expanded)    |
+| `tree-view-item-label` | Label text                              |
+| `tree-view-group`      | Animated collapsible panel for children |
+| `tree-view-leaf`       | Terminal item row                       |
+
+### Customization Examples
+
+```css
+/* Custom item hover color */
+[data-slot="tree-view-item"]:hover,
+[data-slot="tree-view-leaf"]:hover {
+  @apply bg-primary/10;
+}
+
+/* Custom chevron color */
+[data-slot="tree-view-item-icon"] {
+  @apply text-primary;
+}
+```
+
+## API Reference
+
+### TreeView
+
+Root container that provides context, keyboard navigation, and expanded state management.
+
+<TypeTable
+  type={{
+    expandedKeys: {
+      type: "Set<string>",
+      description: "Controlled set of expanded item keys",
+    },
+    onExpandedKeysChange: {
+      type: "(keys: Set<string>) => void",
+      description: "Callback when expanded keys change",
+    },
+    defaultExpandedKeys: {
+      type: "Set<string>",
+      description: "Default expanded keys (uncontrolled)",
+    },
+    defaultExpandAll: {
+      type: "boolean",
+      default: "false",
+      description: "Expand all nodes by default",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded.
+
+### TreeViewItem
+
+Collapsible node with a chevron icon and label. Uses Base UI `Collapsible.Root` internally.
+
+<TypeTable
+  type={{
+    itemKey: {
+      type: "string",
+      required: true,
+      description:
+        "Unique key for this item (used for expand/collapse tracking)",
+    },
+    label: {
+      type: "React.ReactNode",
+      required: true,
+      description: "Label content displayed next to the chevron",
+    },
+    depth: {
+      type: "number",
+      description: "Depth level (auto-managed, can override)",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded.
+
+### TreeViewGroup
+
+Animated collapsible container for child items. Uses Base UI `Collapsible.Panel`.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded.
+
+### TreeViewLeaf
+
+Terminal node (no children). Renders with extra left padding to align with item labels.
+
+<TypeTable
+  type={{
+    depth: {
+      type: "number",
+      description: "Depth level (auto-managed, can override)",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key             | Action                                                        |
+| --------------- | ------------------------------------------------------------- |
+| `ArrowDown`     | Moves focus to the next visible item                          |
+| `ArrowUp`       | Moves focus to the previous visible item                      |
+| `ArrowRight`    | Expands a collapsed item, or moves to first child if expanded |
+| `ArrowLeft`     | Collapses an expanded item, or moves to parent                |
+| `Home`          | Moves focus to the first visible item                         |
+| `End`           | Moves focus to the last visible item                          |
+| `Enter`/`Space` | Toggles expand/collapse on a tree item                        |
+
+### ARIA Attributes
+
+- The root element has `role="tree"`.
+- Each `TreeViewItem` and `TreeViewLeaf` has `role="treeitem"`.
+- `TreeViewItem` has `aria-expanded` reflecting its expand state.
+- `TreeViewGroup` has `role="group"`.
+- Depth-based indentation provides visual hierarchy.
+
+## Related
+
+<RelatedComponents name="tree-view" />

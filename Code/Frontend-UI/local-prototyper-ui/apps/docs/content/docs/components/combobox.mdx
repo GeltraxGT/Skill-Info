@@ -1,0 +1,591 @@
+---
+title: Combobox
+description: Autocomplete input with filtering and selection built on Base UI
+links:
+  source: registry/ui/combobox.tsx
+  baseui: https://base-ui.com/react/components/combobox
+---
+
+<ComponentPreview name="combobox-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add combobox",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/combobox.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/combobox.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/combobox.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/combobox.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/combobox.tsx`
+
+## Usage
+
+```tsx
+import {
+  Combobox,
+  ComboboxInput,
+  ComboboxContent,
+  ComboboxList,
+  ComboboxItem,
+  ComboboxEmpty,
+} from "@/components/ui/combobox";
+
+<Combobox items={items}>
+  <ComboboxInput placeholder="Search..." />
+  <ComboboxContent>
+    <ComboboxEmpty>No results found.</ComboboxEmpty>
+    <ComboboxList>
+      {(item) => (
+        <ComboboxItem key={item} value={item}>
+          {item}
+        </ComboboxItem>
+      )}
+    </ComboboxList>
+  </ComboboxContent>
+</Combobox>;
+```
+
+## Anatomy
+
+```tsx
+<Combobox>
+  <ComboboxInput />
+  <ComboboxContent>
+    <ComboboxEmpty />
+    <ComboboxGroup>
+      <ComboboxGroupLabel />
+      <ComboboxList>
+        <ComboboxItem />
+      </ComboboxList>
+    </ComboboxGroup>
+  </ComboboxContent>
+</Combobox>
+```
+
+Or with chips for multi-select:
+
+```tsx
+<Combobox>
+  <ComboboxChips>
+    <ComboboxChip>
+      <ComboboxChipRemove />
+    </ComboboxChip>
+    <ComboboxChipsInput />
+  </ComboboxChips>
+  <ComboboxContent>
+    <ComboboxList>
+      <ComboboxItem />
+    </ComboboxList>
+  </ComboboxContent>
+</Combobox>
+```
+
+| Sub-component        | `data-slot`            | Purpose                                            | Required |
+| -------------------- | ---------------------- | -------------------------------------------------- | -------- |
+| `Combobox`           | -                      | Root provider, manages state and filtering         | Yes      |
+| `ComboboxInput`      | `input-group-control`  | Text input with optional trigger and clear buttons | Yes\*    |
+| `ComboboxChipsInput` | `combobox-chips-input` | Text input for use inside `ComboboxChips`          | Yes\*    |
+| `ComboboxTrigger`    | `combobox-trigger`     | Button that toggles the popup open/closed          | No       |
+| `ComboboxClear`      | `combobox-clear`       | Button that clears the current selection           | No       |
+| `ComboboxValue`      | `combobox-value`       | Displays the selected value                        | No       |
+| `ComboboxContent`    | `combobox-content`     | Positioned popup containing the list               | Yes      |
+| `ComboboxList`       | `combobox-list`        | Scrollable list of items                           | Yes      |
+| `ComboboxItem`       | `combobox-item`        | Individual selectable option                       | Yes      |
+| `ComboboxEmpty`      | `combobox-empty`       | Shown when no items match the filter               | No       |
+| `ComboboxGroup`      | `combobox-group`       | Groups related items together                      | No       |
+| `ComboboxGroupLabel` | `combobox-group-label` | Label for a group of items                         | No       |
+| `ComboboxSeparator`  | `combobox-separator`   | Visual separator between groups                    | No       |
+| `ComboboxIcon`       | `combobox-icon`        | Icon element inside the combobox                   | No       |
+| `ComboboxChips`      | `combobox-chips`       | Container for selected chips in multi-select mode  | No       |
+| `ComboboxChip`       | `combobox-chip`        | Individual chip representing a selected value      | No       |
+| `ComboboxChipRemove` | `combobox-chip-remove` | Button to remove a chip                            | No       |
+| `ComboboxStatus`     | `combobox-status`      | Screen-reader-only status message                  | No       |
+| `ComboboxArrow`      | `combobox-arrow`       | Arrow pointing from popup to trigger               | No       |
+| `ComboboxBackdrop`   | `combobox-backdrop`    | Full-screen backdrop behind the popup              | No       |
+
+\* Use either `ComboboxInput` or `ComboboxChipsInput`, not both.
+
+## Examples
+
+### Content
+
+<ComponentPreview name="combobox-content" />
+
+### Description
+
+<ComponentPreview name="combobox-description" />
+
+### Disabled
+
+<ComponentPreview name="combobox-disabled" />
+
+### Disabled Items
+
+<ComponentPreview name="combobox-disabled-items" />
+
+### Filtering
+
+<ComponentPreview name="combobox-filtering" />
+
+### Links
+
+<ComponentPreview name="combobox-links" />
+
+### Multiple
+
+<ComponentPreview name="combobox-multiple" />
+
+### Sections
+
+<ComponentPreview name="combobox-sections" />
+
+### Text Slots
+
+<ComponentPreview name="combobox-text-slots" />
+
+### Validation
+
+<ComponentPreview name="combobox-validation" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the combobox:
+
+| Slot name              | Element                                |
+| ---------------------- | -------------------------------------- |
+| `input-group-control`  | The text input element                 |
+| `combobox-trigger`     | Dropdown trigger button                |
+| `combobox-clear`       | Clear selection button                 |
+| `combobox-content`     | Positioned popup panel                 |
+| `combobox-list`        | Scrollable list container              |
+| `combobox-item`        | Individual option                      |
+| `combobox-empty`       | Empty state message                    |
+| `combobox-group`       | Group container                        |
+| `combobox-group-label` | Group label                            |
+| `combobox-separator`   | Separator line between groups          |
+| `combobox-chips`       | Chips container for multi-select       |
+| `combobox-chip`        | Individual chip                        |
+| `combobox-chip-remove` | Chip remove button                     |
+| `combobox-chips-input` | Input within chips container           |
+| `combobox-value`       | Selected value display                 |
+| `combobox-icon`        | Icon element                           |
+| `combobox-status`      | Screen-reader status (visually hidden) |
+| `combobox-arrow`       | Popup arrow                            |
+| `combobox-backdrop`    | Full-screen backdrop                   |
+
+### Customization Examples
+
+```css
+/* Widen the popup */
+[data-slot="combobox-content"] {
+  @apply min-w-[20rem];
+}
+
+/* Custom highlighted item style */
+[data-slot="combobox-item"][data-highlighted] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Override popup alignment */
+}
+<ComboboxContent align="center" sideOffset={8}>
+  {/* ... */}
+</ComboboxContent>;
+```
+
+## API Reference
+
+### Combobox
+
+Root component that manages filtering, selection, and open/close state.
+
+All [Base UI Combobox.Root props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxInput
+
+Text input with optional trigger and clear buttons, wrapped in an `InputGroup`.
+
+<TypeTable
+  type={{
+    showTrigger: {
+      type: "boolean",
+      default: "true",
+      description: "Show the dropdown trigger button",
+    },
+    showClear: {
+      type: "boolean",
+      default: "false",
+      description: "Show the clear selection button",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Additional content after the input",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Input props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxChipsInput
+
+Minimal text input for use within the `ComboboxChips` container.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Input props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxTrigger
+
+Button that toggles the popup open or closed. Renders a chevron-down icon by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom icon (replaces default chevron)",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Trigger props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxClear
+
+Button that clears the current selection. Renders an X icon by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom icon (replaces default X)",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Clear props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxValue
+
+Displays the selected value text.
+
+All [Base UI Combobox.Value props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxContent
+
+Positioned popup that contains the list. Wraps `Combobox.Portal`, `Combobox.Positioner`, and `Combobox.Popup`.
+
+<TypeTable
+  type={{
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Side of the anchor to position on",
+    },
+    sideOffset: {
+      type: "number",
+      default: "4",
+      description: "Distance from the anchor",
+    },
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment along the side axis",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset along the alignment axis",
+    },
+    anchor: {
+      type: 'ComboboxPrimitive.Positioner.Props["anchor"]',
+      description: "Custom anchor element",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Popup props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxList
+
+Scrollable list container for combobox items.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.List props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxItem
+
+Individual selectable option. Includes a check icon indicator when selected.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item content",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Item props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxEmpty
+
+Message shown when no items match the current filter.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Empty props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxGroup
+
+Groups related combobox items together.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Group props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxGroupLabel
+
+Label for a group of items.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.GroupLabel props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxSeparator
+
+Visual separator between groups.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Separator props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxIcon
+
+Icon element within the combobox.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Icon props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxChips
+
+Container for selected value chips in multi-select mode.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Chips props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxChip
+
+Individual chip representing a selected value.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Chip props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxChipRemove
+
+Button to remove a chip. Renders an X icon by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom icon (replaces default X)",
+    },
+  }}
+/>
+
+All [Base UI Combobox.ChipRemove props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxStatus
+
+Screen-reader-only status message that announces changes.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Status props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxArrow
+
+Arrow element pointing from the popup to the trigger.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Arrow props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxBackdrop
+
+Full-screen backdrop rendered behind the popup.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Combobox.Backdrop props](https://base-ui.com/react/components/combobox) are forwarded via `...props`.
+
+### ComboboxCollection
+
+Re-export of `ComboboxPrimitive.Collection` for defining static item collections.
+
+### useComboboxFilter
+
+Re-export of `ComboboxPrimitive.useFilter` hook for custom filtering logic.
+
+### useComboboxAnchor
+
+Utility hook that returns a ref for anchoring the combobox popup to a custom element.
+
+```tsx
+import { useComboboxAnchor } from "@/components/ui/combobox";
+
+const anchorRef = useComboboxAnchor();
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                                    |
+| ----------- | --------------------------------------------------------- |
+| `ArrowDown` | Opens the popup (if closed) or moves to the next item     |
+| `ArrowUp`   | Opens the popup (if closed) or moves to the previous item |
+| `Enter`     | Selects the highlighted item and closes the popup         |
+| `Escape`    | Closes the popup                                          |
+| `Home`      | Moves to the first item in the list                       |
+| `End`       | Moves to the last item in the list                        |
+| `Tab`       | Closes the popup and moves focus to the next element      |
+| `Backspace` | Removes the last chip (in multi-select chips mode)        |
+
+### ARIA Attributes
+
+- The input has `role="combobox"` with `aria-expanded` indicating popup state.
+- `aria-activedescendant` tracks the currently highlighted item.
+- `aria-autocomplete` indicates the filtering behavior.
+- `ComboboxContent` has `role="listbox"` for the list of options.
+- `ComboboxItem` has `role="option"` with `aria-selected` for selected state and `aria-disabled` for disabled items.
+- `ComboboxGroup` uses `role="group"` with `aria-labelledby` linked to the group label.
+- `ComboboxStatus` provides a live region for screen reader announcements.
+- `ComboboxClear` has `aria-label="Clear selection"` for screen reader users.
+
+## Related
+
+<RelatedComponents name="combobox" />

@@ -1,0 +1,352 @@
+---
+title: Tabs
+description: Tabbed content panels built on Base UI
+links:
+  source: registry/ui/tabs.tsx
+  baseui: https://base-ui.com/react/components/tabs
+---
+
+<ComponentPreview name="tabs-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add tabs",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/tabs.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/tabs.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/tabs.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/tabs.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/tabs.tsx`
+
+## Usage
+
+```tsx
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+
+<Tabs defaultValue="tab-1">
+  <TabsList>
+    <TabsTrigger value="tab-1">Tab 1</TabsTrigger>
+    <TabsTrigger value="tab-2">Tab 2</TabsTrigger>
+  </TabsList>
+  <TabsContent value="tab-1">Content 1</TabsContent>
+  <TabsContent value="tab-2">Content 2</TabsContent>
+</Tabs>;
+```
+
+## Anatomy
+
+```tsx
+<Tabs>
+  <TabsList>
+    <TabsTrigger />
+    <TabsTrigger />
+  </TabsList>
+  <TabsContent />
+  <TabsContent />
+</Tabs>
+```
+
+| Sub-component | `data-slot`    | Purpose                                 | Required |
+| ------------- | -------------- | --------------------------------------- | -------- |
+| `Tabs`        | `tabs`         | Root provider, manages active tab state | Yes      |
+| `TabsList`    | `tabs-list`    | Container for tab triggers              | Yes      |
+| `TabsTrigger` | `tabs-trigger` | Button that activates a tab panel       | Yes      |
+| `TabsContent` | `tabs-content` | Content panel associated with a trigger | Yes      |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="tabs-disabled" />
+
+### Disabled Dynamic
+
+<ComponentPreview name="tabs-disabled-dynamic" />
+
+### Disabled Items
+
+<ComponentPreview name="tabs-disabled-items" />
+
+### Dynamic
+
+<ComponentPreview name="tabs-dynamic" />
+
+### Focus
+
+<ComponentPreview name="tabs-focus" />
+
+### Vertical
+
+<ComponentPreview name="tabs-vertical" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the tabs:
+
+| Slot name      | Element                    |
+| -------------- | -------------------------- |
+| `tabs`         | Root wrapper               |
+| `tabs-list`    | Container for tab triggers |
+| `tabs-trigger` | Individual tab button      |
+| `tabs-content` | Tab panel content area     |
+
+### Customization Examples
+
+```css
+/* Make the tab list full-width */
+[data-slot="tabs-list"] {
+  @apply w-full;
+}
+
+/* Custom active tab style */
+[data-slot="tabs-trigger"][data-active] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Override list variant via className */
+}
+<TabsList className="bg-transparent gap-2">
+  <TabsTrigger value="tab-1">Tab 1</TabsTrigger>
+  <TabsTrigger value="tab-2">Tab 2</TabsTrigger>
+</TabsList>;
+```
+
+## API Reference
+
+### Tabs
+
+Root component that manages active tab state and context.
+
+<TypeTable
+  type={{
+    defaultValue: {
+      type: "any",
+      description: "Initial active tab for uncontrolled usage",
+    },
+    value: {
+      type: "any",
+      description: "Controlled active tab value",
+    },
+    onValueChange: {
+      type: "(value: any) => void",
+      description: "Callback when the active tab changes",
+    },
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "Layout direction of the tabs",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Tabs content",
+    },
+  }}
+/>
+
+All [Base UI Tabs.Root props](https://base-ui.com/react/components/tabs) are forwarded via `...props`.
+
+### TabsList
+
+Container for tab triggers with variant styling.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "line"',
+      default: '"default"',
+      description: "Visual style variant for the tab list",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Tab triggers",
+    },
+  }}
+/>
+
+All [Base UI Tabs.List props](https://base-ui.com/react/components/tabs) are forwarded via `...props`.
+
+### TabsTrigger
+
+Button that activates a tab panel when clicked.
+
+<TypeTable
+  type={{
+    value: {
+      type: "any",
+      description: "Value linking this trigger to a panel",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the trigger is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Tab label content",
+    },
+  }}
+/>
+
+All [Base UI Tabs.Tab props](https://base-ui.com/react/components/tabs) are forwarded via `...props`.
+
+### TabsContent
+
+Content panel that is shown when its associated trigger is active.
+
+<TypeTable
+  type={{
+    value: {
+      type: "any",
+      description: "Value linking this panel to a trigger",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Panel content",
+    },
+  }}
+/>
+
+All [Base UI Tabs.Panel props](https://base-ui.com/react/components/tabs) are forwarded via `...props`.
+
+### tabsListVariants
+
+A `cva` helper exported for use outside of the `<TabsList>` component (e.g., applying tab list styles to custom elements).
+
+```tsx
+import { tabsListVariants } from "@/components/ui/tabs";
+
+<div className={tabsListVariants({ variant: "line" })}>Custom tab list</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                                           |
+| ------------ | ---------------------------------------------------------------- |
+| `ArrowRight` | Moves focus to the next tab trigger (horizontal orientation)     |
+| `ArrowLeft`  | Moves focus to the previous tab trigger (horizontal orientation) |
+| `ArrowDown`  | Moves focus to the next tab trigger (vertical orientation)       |
+| `ArrowUp`    | Moves focus to the previous tab trigger (vertical orientation)   |
+| `Home`       | Moves focus to the first tab trigger                             |
+| `End`        | Moves focus to the last tab trigger                              |
+| `Space`      | Activates the focused tab trigger                                |
+| `Enter`      | Activates the focused tab trigger                                |
+| `Tab`        | Moves focus into the active tab panel, then to the next element  |
+
+### ARIA Attributes
+
+- The tab list renders with `role="tablist"`.
+- Each trigger renders with `role="tab"` and `aria-selected` indicating whether it is active.
+- Each content panel renders with `role="tabpanel"`.
+- `aria-controls` on each trigger links to its corresponding panel.
+- `aria-labelledby` on each panel links back to its corresponding trigger.
+- `aria-orientation` is set on the tab list based on the `orientation` prop.
+- `aria-disabled` is set on disabled tab triggers.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="tabs.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A tabbed interface for switching between content panels",
+  props: z.object({
+    tabs: z
+      .array(
+        z.object({
+          label: z.string().describe("Tab button label"),
+          value: z.string().describe("Tab identifier value"),
+        }),
+      )
+      .describe("Tab definitions"),
+    value: z.string().optional().describe("Active tab value (bindable)"),
+    variant: z
+      .enum(["default", "line"])
+      .optional()
+      .describe("Visual style variant"),
+  }),
+  events: ["change"],
+  example: {
+    tabs: [
+      { label: "Account", value: "account" },
+      { label: "Settings", value: "settings" },
+      { label: "Billing", value: "billing" },
+    ],
+    value: "account",
+  },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "tabsContainer",
+  "elements": {
+    "tabsContainer": {
+      "type": "Tabs",
+      "props": {
+        "tabs": [
+          { "label": "Account", "value": "account" },
+          { "label": "Settings", "value": "settings" },
+          { "label": "Billing", "value": "billing" }
+        ],
+        "value": "account"
+      },
+      "children": ["accountContent", "settingsContent", "billingContent"],
+      "$bindState": { "path": "/activeTab", "event": "change" }
+    },
+    "accountContent": {
+      "type": "Text",
+      "props": { "content": "Manage your account details here." }
+    },
+    "settingsContent": {
+      "type": "Text",
+      "props": { "content": "Configure your preferences." }
+    },
+    "billingContent": {
+      "type": "Text",
+      "props": { "content": "View and manage your billing." }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="tabs" />

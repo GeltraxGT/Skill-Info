@@ -1,0 +1,339 @@
+---
+title: NumberField
+description: A number input with increment/decrement controls built on Base UI
+links:
+  source: registry/ui/number-field.tsx
+  baseui: https://base-ui.com/react/components/number-field
+---
+
+<ComponentPreview name="number-field-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add number-field",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/number-field.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/number-field.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/number-field.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/number-field.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/number-field.tsx`
+
+> **Note:** This component depends on [Field](/docs/components/field). It will be installed automatically.
+
+## Usage
+
+```tsx
+import {
+  NumberField,
+  NumberFieldGroup,
+  NumberFieldInput,
+  NumberFieldSteppers,
+} from "@/components/ui/number-field";
+
+<NumberField>
+  <NumberFieldGroup>
+    <NumberFieldInput />
+    <NumberFieldSteppers />
+  </NumberFieldGroup>
+</NumberField>;
+```
+
+## Anatomy
+
+```tsx
+<NumberField>
+  <FieldLabel />
+  <NumberFieldGroup>
+    <NumberFieldInput />
+    <NumberFieldSteppers />
+  </NumberFieldGroup>
+  <FieldDescription />
+  <FieldError />
+</NumberField>
+```
+
+Or with individual step buttons:
+
+```tsx
+<NumberField>
+  <NumberFieldGroup>
+    <NumberFieldDecrement />
+    <NumberFieldInput />
+    <NumberFieldIncrement />
+  </NumberFieldGroup>
+</NumberField>
+```
+
+| Sub-component                | `data-slot`                      | Purpose                                      | Required |
+| ---------------------------- | -------------------------------- | -------------------------------------------- | -------- |
+| `NumberField`                | `number-field`                   | Root provider, manages value state           | Yes      |
+| `NumberFieldGroup`           | `number-field-group`             | Visual container for input and steppers      | Yes      |
+| `NumberFieldInput`           | `number-field-input`             | The numeric input element                    | Yes      |
+| `NumberFieldIncrement`       | `number-field-increment`         | Button to increase the value                 | No       |
+| `NumberFieldDecrement`       | `number-field-decrement`         | Button to decrease the value                 | No       |
+| `NumberFieldSteppers`        | `number-field-steppers`          | Convenience wrapper with increment/decrement | No       |
+| `NumberFieldScrubArea`       | `number-field-scrub-area`        | Drag-to-scrub area for value adjustment      | No       |
+| `NumberFieldScrubAreaCursor` | `number-field-scrub-area-cursor` | Custom cursor for the scrub area             | No       |
+
+## Examples
+
+### Currency
+
+<ComponentPreview name="number-field-currency" />
+
+### Description
+
+<ComponentPreview name="number-field-description" />
+
+### Disabled
+
+<ComponentPreview name="number-field-disabled" />
+
+### Formatting
+
+<ComponentPreview name="number-field-formatting" />
+
+### Percentages
+
+<ComponentPreview name="number-field-percentages" />
+
+### Read Only
+
+<ComponentPreview name="number-field-readonly" />
+
+### Reusable
+
+<ComponentPreview name="number-field-reusable" />
+
+### Step Values
+
+<ComponentPreview name="number-field-step-values" />
+
+### Units
+
+<ComponentPreview name="number-field-units" />
+
+### Validation
+
+<ComponentPreview name="number-field-validation" />
+
+### Validation Error
+
+<ComponentPreview name="number-field-validation-error" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the number field:
+
+| Slot name                        | Element                                    |
+| -------------------------------- | ------------------------------------------ |
+| `number-field`                   | Root wrapper                               |
+| `number-field-group`             | Visual container for input and controls    |
+| `number-field-input`             | The `<input>` element                      |
+| `number-field-increment`         | Increment button                           |
+| `number-field-decrement`         | Decrement button                           |
+| `number-field-steppers`          | Steppers container (increment + decrement) |
+| `number-field-scrub-area`        | Drag-to-scrub interaction area             |
+| `number-field-scrub-area-cursor` | Custom cursor for scrub area               |
+
+### Customization Examples
+
+```css
+/* Make the number field group larger */
+[data-slot="number-field-group"] {
+  @apply h-12;
+}
+
+/* Style the stepper buttons */
+[data-slot="number-field-increment"],
+[data-slot="number-field-decrement"] {
+  @apply px-2 text-primary;
+}
+```
+
+```tsx
+{
+  /* Override size via className on the group */
+}
+<NumberFieldGroup size="lg" className="rounded-lg">
+  <NumberFieldInput />
+  <NumberFieldSteppers />
+</NumberFieldGroup>;
+```
+
+## API Reference
+
+### NumberField
+
+Root component that manages the number field state. Built on Base UI `NumberField.Root`.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NumberField props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldGroup
+
+Visual container that wraps the input and stepper controls.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"sm" | "default" | "lg"',
+      default: '"default"',
+      description: "Height of the group container",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NumberField.Group props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldInput
+
+The numeric input element.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NumberField.Input props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldIncrement
+
+Button that increments the value. Renders a chevron-up icon by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom icon (replaces default chevron-up)",
+    },
+  }}
+/>
+
+All [Base UI NumberField.Increment props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldDecrement
+
+Button that decrements the value. Renders a chevron-down icon by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom icon (replaces default chevron-down)",
+    },
+  }}
+/>
+
+All [Base UI NumberField.Decrement props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldSteppers
+
+Convenience wrapper that renders increment and decrement buttons in a vertical stack.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### NumberFieldScrubArea
+
+A drag-to-scrub interaction area for adjusting the value by dragging.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NumberField.ScrubArea props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### NumberFieldScrubAreaCursor
+
+Custom cursor element rendered within the scrub area.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NumberField.ScrubAreaCursor props](https://base-ui.com/react/components/number-field) are forwarded via `...props`.
+
+### numberFieldGroupVariants
+
+A `cva` helper exported for applying number field group styles outside the component.
+
+```tsx
+import { numberFieldGroupVariants } from "@/components/ui/number-field";
+
+<div className={numberFieldGroupVariants({ size: "lg" })}>...</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                          |
+| ----------- | ----------------------------------------------- |
+| `ArrowUp`   | Increments the value by one step                |
+| `ArrowDown` | Decrements the value by one step                |
+| `Home`      | Sets the value to the minimum (if `min` is set) |
+| `End`       | Sets the value to the maximum (if `max` is set) |
+| `Tab`       | Moves focus into or out of the number field     |
+
+### ARIA Attributes
+
+- The input renders with `role="spinbutton"` via Base UI.
+- `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` are set automatically based on the current value and constraints.
+- `aria-invalid` is set when validation fails.
+- `data-disabled` is set on the group and controls when the field is disabled.
+- Increment and decrement buttons are labeled for screen readers.
+
+## Related
+
+<RelatedComponents name="number-field" />

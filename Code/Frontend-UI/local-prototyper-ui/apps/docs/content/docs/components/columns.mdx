@@ -1,0 +1,181 @@
+---
+title: Columns
+description: A responsive column grid with configurable count, gap, and collapse breakpoint.
+links:
+  source: registry/ui/columns.tsx
+---
+
+<ComponentPreview name="columns-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add columns",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/columns.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/columns.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/columns.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/columns.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/columns.tsx`
+
+## Usage
+
+```tsx
+import { Columns, Column } from "@/components/ui/columns";
+```
+
+```tsx
+<Columns count={3} gap={4}>
+  <div>Column 1</div>
+  <div>Column 2</div>
+  <div>Column 3</div>
+</Columns>
+```
+
+Columns creates a responsive CSS grid that starts as a single column and expands to `count` columns above the `collapse` breakpoint. Use `Column` for items that need to span multiple grid tracks.
+
+## Anatomy
+
+```tsx
+<Columns count={3} gap={4} collapse="md">
+  <Column span={2}>Wide column</Column>
+  <Column>Normal column</Column>
+</Columns>
+```
+
+| Sub-component | `data-slot` | Purpose                                | Required |
+| ------------- | ----------- | -------------------------------------- | -------- |
+| `Columns`     | `columns`   | Grid container with responsive columns | Yes      |
+| `Column`      | `column`    | Grid item with optional span           | No       |
+
+## Examples
+
+### Two Columns
+
+<ComponentPreview name="columns-two" />
+
+### Asymmetric Layout
+
+Use `Column` with `span` to create uneven splits like a sidebar layout.
+
+<ComponentPreview name="columns-asymmetric" />
+
+### Responsive Collapse
+
+Columns collapse to a single column below the `collapse` breakpoint. Compare `md` (default) and `lg` collapse points.
+
+<ComponentPreview name="columns-responsive" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target Columns parts in CSS:
+
+| Slot name | Element               |
+| --------- | --------------------- |
+| `columns` | The grid `<div>` root |
+| `column`  | A grid item `<div>`   |
+
+### Customization Examples
+
+```css
+/* Add a border between columns */
+[data-slot="column"] + [data-slot="column"] {
+  @apply border-l border-border pl-4;
+}
+```
+
+```tsx
+<Columns className="rounded-lg bg-muted p-4" count={2} gap={6}>
+  Custom styled grid
+</Columns>
+```
+
+## API Reference
+
+### Columns
+
+A responsive grid container.
+
+<TypeTable
+  type={{
+    count: {
+      type: "1 | 2 | 3 | 4 | 5 | 6",
+      default: "3",
+      description: "Number of columns above the collapse breakpoint.",
+    },
+    gap: {
+      type: "number",
+      default: "4",
+      description:
+        "Gap between columns. Maps to Tailwind gap utilities (0, 1, 2, 3, 4, 5, 6, 8, 10, 12).",
+    },
+    collapse: {
+      type: '"sm" | "md" | "lg" | "never"',
+      default: '"md"',
+      description:
+        'Breakpoint below which columns collapse to a single column. Use "never" to always show the grid.',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Column children.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+### Column
+
+A grid item with optional span control.
+
+<TypeTable
+  type={{
+    span: {
+      type: "1 | 2 | 3 | 4 | 5 | 6",
+      default: "1",
+      description: "Number of grid columns this item spans.",
+    },
+    collapse: {
+      type: '"sm" | "md" | "lg" | "never"',
+      default: '"md"',
+      description:
+        "Breakpoint at which the span takes effect. Should match the parent Columns collapse prop.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Column content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Columns is a non-interactive layout container and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Renders as a plain `<div>` with CSS Grid, no implicit ARIA role.
+- No additional ARIA attributes are needed for a grid layout container.
+
+## Related
+
+<RelatedComponents name="columns" />

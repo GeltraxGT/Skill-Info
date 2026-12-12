@@ -1,0 +1,349 @@
+---
+title: Navigation Menu
+description: site navigation component with dropdown menus on Base UI
+links:
+  source: registry/ui/navigation-menu.tsx
+  baseui: https://base-ui.com/react/components/navigation-menu
+---
+
+<ComponentPreview name="navigation-menu-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add navigation-menu",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/navigation-menu.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/navigation-menu.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/navigation-menu.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/navigation-menu.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/navigation-menu.tsx`
+
+## Usage
+
+```tsx
+import {
+  NavigationMenu,
+  NavigationMenuContent,
+  NavigationMenuItem,
+  NavigationMenuLink,
+  NavigationMenuList,
+  NavigationMenuTrigger,
+} from "@/components/ui/navigation-menu";
+
+<NavigationMenu>
+  <NavigationMenuList>
+    <NavigationMenuItem>
+      <NavigationMenuTrigger>Item One</NavigationMenuTrigger>
+      <NavigationMenuContent>
+        <NavigationMenuLink href="/docs">Documentation</NavigationMenuLink>
+      </NavigationMenuContent>
+    </NavigationMenuItem>
+    <NavigationMenuItem>
+      <NavigationMenuLink href="/about">About</NavigationMenuLink>
+    </NavigationMenuItem>
+  </NavigationMenuList>
+</NavigationMenu>;
+```
+
+## Anatomy
+
+```tsx
+<NavigationMenu>
+  <NavigationMenuList>
+    <NavigationMenuItem>
+      <NavigationMenuTrigger />
+      <NavigationMenuContent>
+        <NavigationMenuLink />
+      </NavigationMenuContent>
+    </NavigationMenuItem>
+  </NavigationMenuList>
+</NavigationMenu>
+```
+
+| Sub-component              | `data-slot`                  | Purpose                                                        | Required |
+| -------------------------- | ---------------------------- | -------------------------------------------------------------- | -------- |
+| `NavigationMenu`           | `navigation-menu`            | Root provider, manages open state and renders the positioner   | Yes      |
+| `NavigationMenuList`       | `navigation-menu-list`       | Container for menu items                                       | Yes      |
+| `NavigationMenuItem`       | `navigation-menu-item`       | Wraps a single trigger + content pair or a standalone link     | Yes      |
+| `NavigationMenuTrigger`    | `navigation-menu-trigger`    | Button that opens a dropdown content area                      | No       |
+| `NavigationMenuContent`    | `navigation-menu-content`    | Dropdown panel associated with a trigger                       | No       |
+| `NavigationMenuLink`       | `navigation-menu-link`       | Link item inside the content or used standalone                | No       |
+| `NavigationMenuPositioner` | `navigation-menu-positioner` | Positions the popup relative to the trigger (rendered by root) | Auto     |
+| `NavigationMenuIndicator`  | `navigation-menu-indicator`  | Optional visual indicator arrow                                | No       |
+
+## Examples
+
+### With Dropdowns
+
+<ComponentPreview name="navigation-menu-demo" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the navigation menu:
+
+| Slot name                         | Element                               |
+| --------------------------------- | ------------------------------------- |
+| `navigation-menu`                 | Root wrapper                          |
+| `navigation-menu-list`            | Container for items                   |
+| `navigation-menu-item`            | Individual item wrapper               |
+| `navigation-menu-trigger`         | Trigger button that opens content     |
+| `navigation-menu-content`         | Dropdown content panel                |
+| `navigation-menu-link`            | Link inside content or standalone     |
+| `navigation-menu-positioner`      | Floating positioner element           |
+| `navigation-menu-popup`           | Popup container within the positioner |
+| `navigation-menu-viewport`        | Viewport inside the popup             |
+| `navigation-menu-indicator`       | Optional indicator arrow              |
+| `navigation-menu-indicator-arrow` | Arrow element inside the indicator    |
+
+### Customization Examples
+
+```css
+/* Wider dropdown content */
+[data-slot="navigation-menu-content"] {
+  @apply p-4;
+}
+
+/* Custom trigger active state */
+[data-slot="navigation-menu-trigger"][data-popup-open] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Style the navigation menu list with additional gap */
+}
+<NavigationMenuList className="gap-1">
+  <NavigationMenuItem>
+    <NavigationMenuTrigger>Item</NavigationMenuTrigger>
+    <NavigationMenuContent>...</NavigationMenuContent>
+  </NavigationMenuItem>
+</NavigationMenuList>;
+```
+
+## API Reference
+
+### NavigationMenu
+
+Root component that manages navigation state and renders the popup positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment of the popup relative to the trigger",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Navigation menu content",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Root props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuList
+
+Container for navigation menu items.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Navigation menu items",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.List props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuItem
+
+Wraps a trigger + content pair or a standalone link.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger and content, or a standalone link",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Item props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuTrigger
+
+Button that opens the associated dropdown content.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger label content",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Trigger props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuContent
+
+Dropdown panel shown when its associated trigger is activated.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Content items, typically NavigationMenuLink elements",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Content props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuLink
+
+A link element inside the navigation menu. Can be used within content dropdowns or as a standalone item.
+
+<TypeTable
+  type={{
+    href: {
+      type: "string",
+      description: "URL the link points to",
+    },
+    active: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the link is the currently active page",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Link label content",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Link props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### NavigationMenuPositioner
+
+Controls the position of the popup. Rendered automatically by `NavigationMenu`; you do not need to add it manually.
+
+<TypeTable
+  type={{
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Which side of the trigger to place the popup",
+    },
+    sideOffset: {
+      type: "number",
+      default: "8",
+      description: "Distance from the trigger in pixels",
+    },
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment of the popup along the trigger edge",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset along the alignment axis in pixels",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+### NavigationMenuIndicator
+
+Optional visual indicator arrow displayed below the active trigger.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI NavigationMenu.Icon props](https://base-ui.com/react/components/navigation-menu) are forwarded via `...props`.
+
+### navigationMenuTriggerStyle
+
+A `cva` helper exported for use outside of the `<NavigationMenuTrigger>` component (e.g., applying trigger styles to standalone links).
+
+```tsx
+import { navigationMenuTriggerStyle } from "@/components/ui/navigation-menu";
+
+<NavigationMenuLink href="/docs" className={navigationMenuTriggerStyle()}>
+  Documentation
+</NavigationMenuLink>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                                            |
+| ------------ | ----------------------------------------------------------------- |
+| `Space`      | Opens the dropdown when a trigger is focused                      |
+| `Enter`      | Opens the dropdown when a trigger is focused, activates links     |
+| `ArrowDown`  | Opens the dropdown from a trigger; moves focus within content     |
+| `ArrowUp`    | Moves focus within content                                        |
+| `ArrowRight` | Moves focus to the next trigger in the list                       |
+| `ArrowLeft`  | Moves focus to the previous trigger in the list                   |
+| `Home`       | Moves focus to the first trigger                                  |
+| `End`        | Moves focus to the last trigger                                   |
+| `Escape`     | Closes the open dropdown and returns focus to the trigger         |
+| `Tab`        | Moves focus out of the navigation menu, closing any open dropdown |
+
+### ARIA Attributes
+
+- The root element renders with `role="navigation"`.
+- Each trigger renders with `aria-expanded` and `aria-haspopup` attributes.
+- The content panel is linked to its trigger via `aria-controls`.
+- Links render with `role="link"`.
+- Active links can be marked with `data-active="true"` for `aria-current` behavior.
+
+## Related
+
+<RelatedComponents name="navigation-menu" />

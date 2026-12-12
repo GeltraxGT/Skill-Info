@@ -1,0 +1,336 @@
+---
+title: Accordion
+description: vertically stacked collapsible content panels
+links:
+  source: registry/ui/accordion.tsx
+  baseui: https://base-ui.com/react/components/accordion
+---
+
+<ComponentPreview name="accordion-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add accordion",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/accordion.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/accordion.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/accordion.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/accordion.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/accordion.tsx`
+
+## Usage
+
+```tsx
+import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/ui/accordion";
+
+<Accordion>
+  <AccordionItem>
+    <AccordionTrigger>Is it accessible?</AccordionTrigger>
+    <AccordionContent>
+      Yes. It adheres to the WAI-ARIA Accordion pattern.
+    </AccordionContent>
+  </AccordionItem>
+</Accordion>;
+```
+
+## Anatomy
+
+```tsx
+<Accordion>
+  <AccordionItem>
+    <AccordionTrigger />
+    <AccordionContent />
+  </AccordionItem>
+</Accordion>
+```
+
+| Sub-component      | `data-slot`         | Purpose                                   | Required |
+| ------------------ | ------------------- | ----------------------------------------- | -------- |
+| `Accordion`        | `accordion`         | Root provider, manages expanded state     | Yes      |
+| `AccordionItem`    | `accordion-item`    | Wrapper for a single collapsible section  | Yes      |
+| `AccordionTrigger` | `accordion-trigger` | Button that toggles the panel open/closed | Yes      |
+| `AccordionContent` | `accordion-content` | Collapsible content panel                 | Yes      |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="accordion-disabled" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the accordion:
+
+| Slot name                | Element                          |
+| ------------------------ | -------------------------------- |
+| `accordion`              | Root wrapper                     |
+| `accordion-item`         | Individual collapsible section   |
+| `accordion-trigger`      | Toggle button (includes chevron) |
+| `accordion-trigger-icon` | Chevron icon inside the trigger  |
+| `accordion-content`      | Collapsible content panel        |
+
+### Customization Examples
+
+```css
+/* Remove border between items */
+[data-slot="accordion-item"] {
+  @apply border-b-0;
+}
+
+/* Custom trigger icon color */
+[data-slot="accordion-trigger-icon"] {
+  @apply text-primary;
+}
+```
+
+```tsx
+{
+  /* Override content padding via className */
+}
+<AccordionContent className="pb-6">{/* ... */}</AccordionContent>;
+```
+
+## API Reference
+
+### Accordion
+
+Root component that manages the expanded/collapsed state of all items.
+
+<TypeTable
+  type={{
+    multiple: {
+      type: "boolean",
+      default: "false",
+      description: "Whether multiple items can be open at the same time",
+    },
+    loopFocus: {
+      type: "boolean",
+      default: "true",
+      description:
+        "Whether to loop keyboard focus back to the first item when the end is reached",
+    },
+    keepMounted: {
+      type: "boolean",
+      default: "false",
+      description: "Whether panels should remain in the DOM when closed",
+    },
+    hiddenUntilFound: {
+      type: "boolean",
+      default: "false",
+      description: "Enables browser search to find and expand panel contents",
+    },
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"vertical"',
+      description: "Direction of roving focus navigation",
+    },
+    defaultValue: {
+      type: "number[]",
+      description: "Initially open item indices for uncontrolled usage",
+    },
+    value: {
+      type: "number[]",
+      description: "Controlled open item indices",
+    },
+    onValueChange: {
+      type: "(value: number[]) => void",
+      description: "Callback when the set of open items changes",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether all items are disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Accordion items",
+    },
+  }}
+/>
+
+All [Base UI Accordion.Root props](https://base-ui.com/react/components/accordion) are forwarded via `...props`.
+
+### AccordionItem
+
+Wrapper for a single collapsible section containing a trigger and content panel.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger and content elements",
+    },
+  }}
+/>
+
+All [Base UI Accordion.Item props](https://base-ui.com/react/components/accordion) are forwarded via `...props`.
+
+### AccordionTrigger
+
+Button that toggles the visibility of the associated content panel.
+
+<TypeTable
+  type={{
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the trigger is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger label content",
+    },
+  }}
+/>
+
+All [Base UI Accordion.Trigger props](https://base-ui.com/react/components/accordion) are forwarded via `...props`.
+
+### AccordionContent
+
+Collapsible content panel that animates open and closed.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Panel content",
+    },
+  }}
+/>
+
+All [Base UI Accordion.Panel props](https://base-ui.com/react/components/accordion) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                         |
+| ----------- | ---------------------------------------------- |
+| `Space`     | Toggles the focused accordion item open/closed |
+| `Enter`     | Toggles the focused accordion item open/closed |
+| `ArrowDown` | Moves focus to the next accordion trigger      |
+| `ArrowUp`   | Moves focus to the previous accordion trigger  |
+| `Home`      | Moves focus to the first accordion trigger     |
+| `End`       | Moves focus to the last accordion trigger      |
+| `Tab`       | Moves focus to the next focusable element      |
+
+### ARIA Attributes
+
+- Each trigger renders with `role="button"` inside a heading element.
+- `aria-expanded` indicates whether the associated panel is open.
+- `aria-controls` on each trigger links to its corresponding content panel.
+- `aria-disabled` is set on disabled triggers.
+- Each content panel renders with `role="region"`.
+- `aria-labelledby` on each panel links back to its corresponding trigger.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="accordion.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A collapsible accordion with expandable sections",
+  props: z.object({
+    items: z
+      .array(
+        z.object({
+          title: z.string().describe("Header text for the accordion item"),
+          value: z.string().describe("Unique identifier for the item"),
+        }),
+      )
+      .describe("Accordion items"),
+    type: z
+      .enum(["single", "multiple"])
+      .optional()
+      .describe("Whether one or multiple items can be open at once"),
+    collapsible: z
+      .boolean()
+      .optional()
+      .describe("Whether an open item can be collapsed"),
+  }),
+  example: {
+    items: [
+      { title: "What is your refund policy?", value: "refund" },
+      { title: "How do I contact support?", value: "support" },
+      { title: "Can I change my plan?", value: "plan" },
+    ],
+    type: "single",
+    collapsible: true,
+  },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "faq",
+  "elements": {
+    "faq": {
+      "type": "Accordion",
+      "props": {
+        "items": [
+          { "title": "What is your refund policy?", "value": "refund" },
+          { "title": "How do I contact support?", "value": "support" },
+          { "title": "Can I change my plan?", "value": "plan" }
+        ],
+        "type": "single",
+        "collapsible": true
+      },
+      "children": ["refund_content", "support_content", "plan_content"]
+    },
+    "refund_content": {
+      "type": "Text",
+      "props": { "content": "We offer a 30-day money-back guarantee." }
+    },
+    "support_content": {
+      "type": "Text",
+      "props": { "content": "Email us at support@example.com." }
+    },
+    "plan_content": {
+      "type": "Text",
+      "props": { "content": "Yes, you can upgrade or downgrade at any time." }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="accordion" />

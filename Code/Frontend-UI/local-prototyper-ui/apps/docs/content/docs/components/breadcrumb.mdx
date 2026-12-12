@@ -1,0 +1,270 @@
+---
+title: Breadcrumb
+description: A navigation trail showing the current page location
+links:
+  source: registry/ui/breadcrumb.tsx
+---
+
+<ComponentPreview name="breadcrumb-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add breadcrumb",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/breadcrumb.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/breadcrumb.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/breadcrumb.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/breadcrumb.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/breadcrumb.tsx`
+
+## Usage
+
+```tsx
+import {
+  Breadcrumb,
+  BreadcrumbList,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbSeparator,
+  BreadcrumbPage,
+} from "@/components/ui/breadcrumb";
+
+<Breadcrumb>
+  <BreadcrumbList>
+    <BreadcrumbItem>
+      <BreadcrumbLink href="/">Home</BreadcrumbLink>
+    </BreadcrumbItem>
+    <BreadcrumbSeparator />
+    <BreadcrumbItem>
+      <BreadcrumbPage>Current Page</BreadcrumbPage>
+    </BreadcrumbItem>
+  </BreadcrumbList>
+</Breadcrumb>;
+```
+
+## Anatomy
+
+```tsx
+<Breadcrumb>
+  <BreadcrumbList>
+    <BreadcrumbItem>
+      <BreadcrumbLink />
+    </BreadcrumbItem>
+    <BreadcrumbSeparator />
+    <BreadcrumbItem>
+      <BreadcrumbEllipsis />
+    </BreadcrumbItem>
+    <BreadcrumbSeparator />
+    <BreadcrumbItem>
+      <BreadcrumbPage />
+    </BreadcrumbItem>
+  </BreadcrumbList>
+</Breadcrumb>
+```
+
+| Sub-component         | `data-slot`            | Purpose                                  | Required |
+| --------------------- | ---------------------- | ---------------------------------------- | -------- |
+| `Breadcrumb`          | `breadcrumb`           | Root `<nav>` with aria-label             | Yes      |
+| `BreadcrumbList`      | `breadcrumb-list`      | Ordered list of breadcrumb items         | Yes      |
+| `BreadcrumbItem`      | `breadcrumb-item`      | Individual breadcrumb entry              | Yes      |
+| `BreadcrumbLink`      | `breadcrumb-link`      | Clickable navigation link                | No       |
+| `BreadcrumbPage`      | `breadcrumb-page`      | Current page indicator (non-interactive) | No       |
+| `BreadcrumbSeparator` | `breadcrumb-separator` | Visual separator between items           | No       |
+| `BreadcrumbEllipsis`  | `breadcrumb-ellipsis`  | Collapsed items indicator                | No       |
+
+## Examples
+
+### With Ellipsis
+
+<ComponentPreview name="breadcrumb-ellipsis" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the breadcrumb:
+
+| Slot name              | Element                     |
+| ---------------------- | --------------------------- |
+| `breadcrumb`           | Root `<nav>` wrapper        |
+| `breadcrumb-list`      | The `<ol>` list             |
+| `breadcrumb-item`      | Each `<li>` item            |
+| `breadcrumb-link`      | Clickable `<a>` link        |
+| `breadcrumb-page`      | Current page `<span>`       |
+| `breadcrumb-separator` | Separator `<li>`            |
+| `breadcrumb-ellipsis`  | Ellipsis indicator `<span>` |
+
+### Customization Examples
+
+```css
+/* Change separator color */
+[data-slot="breadcrumb-separator"] {
+  @apply text-foreground;
+}
+```
+
+```tsx
+{
+  /* Custom separator character */
+}
+<BreadcrumbSeparator>/</BreadcrumbSeparator>;
+```
+
+## API Reference
+
+### Breadcrumb
+
+Root navigation element with `aria-label="breadcrumb"`.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Breadcrumb content (BreadcrumbList).",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"nav">`. All standard nav props are forwarded via `...props`.
+
+### BreadcrumbList
+
+Ordered list container for breadcrumb items.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "BreadcrumbItem and BreadcrumbSeparator elements.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"ol">`. All standard ol props are forwarded via `...props`.
+
+### BreadcrumbItem
+
+Individual breadcrumb entry wrapping a link or page indicator.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "BreadcrumbLink, BreadcrumbPage, or BreadcrumbEllipsis.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"li">`. All standard li props are forwarded via `...props`.
+
+### BreadcrumbLink
+
+Clickable navigation link within a breadcrumb item.
+
+<TypeTable
+  type={{
+    href: {
+      type: "string",
+      description: "URL to navigate to.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Link text.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"a">`. All standard anchor props are forwarded via `...props`.
+
+### BreadcrumbPage
+
+Current page indicator rendered as a non-interactive span.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Page name text.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"span">`. All standard span props are forwarded via `...props`.
+
+### BreadcrumbSeparator
+
+Visual separator between breadcrumb items. Defaults to a chevron icon.
+
+<TypeTable
+  type={{
+    children: {
+      type: "React.ReactNode",
+      description: "Custom separator content (defaults to ChevronRight icon).",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"li">`. All standard li props are forwarded via `...props`.
+
+### BreadcrumbEllipsis
+
+Collapsed items indicator showing a "more" icon.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"span">`. All standard span props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                               |
+| ----- | ------------------------------------ |
+| `Tab` | Moves focus between breadcrumb links |
+
+### ARIA Attributes
+
+- `Breadcrumb` renders as a `<nav>` with `aria-label="breadcrumb"`.
+- `BreadcrumbPage` has `aria-current="page"` to indicate the current location.
+- `BreadcrumbSeparator` has `aria-hidden="true"` to hide decorative separators from screen readers.
+
+## Related
+
+<RelatedComponents name="breadcrumb" />

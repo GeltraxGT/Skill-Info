@@ -1,0 +1,66 @@
+---
+title: LLMs.txt
+description: Machine-readable documentation endpoints for AI assistants
+---
+
+Prototyper UI exposes several plain-text endpoints optimized for LLM consumption, following the [llms.txt convention](https://llmstxt.org).
+
+These endpoints exist because rich HTML docs are not the friendliest format for a language model. Stripping the navigation, sidebars, JavaScript, and visual chrome leaves the model with the parts it actually uses: prose, code examples, and TypeScript signatures. Pointing your AI assistant at `/llms-full.txt` or `/llms-components.txt` gives it an accurate, low-token snapshot of the entire library, so suggestions stay grounded in the real API instead of drifting toward best-guess pattern matching. The endpoints are regenerated on every build, so the model always has the current version of the docs and component source — no manual sync step required.
+
+## Endpoints
+
+| URL                                                | Purpose                                                                                           |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| [`/llms.txt`](/llms.txt)                           | Index of all docs pages and components                                                            |
+| [`/llms-full.txt`](/llms-full.txt)                 | Complete documentation — all pages in one file                                                    |
+| [`/llms-components.txt`](/llms-components.txt)     | All components with full TypeScript source and examples                                           |
+| `/llms/{slug}`                                     | Individual page LLM text (e.g. [`/llms/button`](/llms/button))                                    |
+| `/llms/components/{name}`                          | Component docs + source via full path (e.g. [`/llms/components/button`](/llms/components/button)) |
+| [`/prototyper-tokens.css`](/prototyper-tokens.css) | Complete OKLCH design tokens as a downloadable CSS file                                           |
+
+The `/llms/{slug}` endpoint is a catch-all: any docs page slug works, not just component names.
+
+## Usage
+
+**Claude Code — reference in conversation:**
+
+```
+@https://prototyper-ui.com/llms.txt
+```
+
+**Claude Code — add to CLAUDE.md:**
+
+```markdown
+## UI Library
+
+See @https://prototyper-ui.com/llms.txt for available components.
+```
+
+**Cursor — add to `.cursorrules`:**
+
+```
+@Docs https://prototyper-ui.com/llms-full.txt
+```
+
+**OpenCode — add to rules file:**
+
+```
+#docs https://prototyper-ui.com/llms-full.txt
+```
+
+**Direct fetch:**
+
+```bash
+curl https://prototyper-ui.com/llms/button
+curl https://prototyper-ui.com/llms-components.txt
+```
+
+## Response Format
+
+All endpoints return `text/plain; charset=utf-8`. Component endpoints include:
+
+- Frontmatter (title, description, docs URL, Base UI reference link)
+- Full MDX documentation converted to plain markdown
+- All `<ComponentPreview>` examples inlined as `tsx` code blocks
+- Full TypeScript component source
+- Additional examples not already shown in docs

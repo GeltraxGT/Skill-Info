@@ -1,0 +1,147 @@
+---
+title: Separator
+description: a horizontal or vertical divider built on Base UI
+links:
+  source: registry/ui/separator.tsx
+  baseui: https://base-ui.com/react/components/separator
+---
+
+<ComponentPreview name="separator-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add separator",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/separator.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/separator.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/separator.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/separator.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/separator.tsx`
+
+## Usage
+
+```tsx
+import { Separator } from "@/components/ui/separator";
+```
+
+```tsx
+<Separator />
+```
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the separator in CSS:
+
+| Slot name   | Element                    |
+| ----------- | -------------------------- |
+| `separator` | The separator `<div>` root |
+
+### Customization Examples
+
+```css
+/* Custom separator color */
+[data-slot="separator"] {
+  @apply bg-primary/20;
+}
+
+/* Thicker horizontal separator */
+[data-slot="separator"][data-horizontal] {
+  @apply h-0.5;
+}
+```
+
+```tsx
+<Separator className="bg-primary/20" />
+```
+
+## API Reference
+
+### Separator
+
+A visual divider between content sections.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "The orientation of the separator.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+  }}
+/>
+
+All [Base UI Separator props](https://base-ui.com/react/components/separator) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Separator is a non-interactive display element and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Renders with `role="separator"` via Base UI.
+- `aria-orientation` is set to `"horizontal"` or `"vertical"` based on the `orientation` prop.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="separator.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A visual divider between sections of content",
+  props: z.object({
+    orientation: z
+      .enum(["horizontal", "vertical"])
+      .optional()
+      .describe("Direction of the separator line, defaults to horizontal"),
+    decorative: z
+      .boolean()
+      .optional()
+      .describe(
+        "If true, the separator is purely decorative and hidden from assistive technology",
+      ),
+  }),
+  events: [],
+  example: { orientation: "horizontal" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "sep",
+  "elements": {
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="separator" />

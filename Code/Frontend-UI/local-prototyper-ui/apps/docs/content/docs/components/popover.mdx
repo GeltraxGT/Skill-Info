@@ -1,0 +1,280 @@
+---
+title: Popover
+description: A popup anchored to a trigger element built on Base UI
+links:
+  source: registry/ui/popover.tsx
+  baseui: https://base-ui.com/react/components/popover
+---
+
+<ComponentPreview name="popover-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add popover",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/popover.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/popover.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/popover.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/popover.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/popover.tsx`
+
+## Usage
+
+```tsx
+import {
+  Popover,
+  PopoverTrigger,
+  PopoverContent,
+} from "@/components/ui/popover";
+
+<Popover>
+  <PopoverTrigger>Open</PopoverTrigger>
+  <PopoverContent>
+    <p>Popover content here.</p>
+  </PopoverContent>
+</Popover>;
+```
+
+## Anatomy
+
+```tsx
+<Popover>
+  <PopoverTrigger />
+  <PopoverContent>
+    <PopoverHeader>
+      <PopoverTitle />
+      <PopoverDescription />
+    </PopoverHeader>
+    {/* your content */}
+  </PopoverContent>
+</Popover>
+```
+
+| Sub-component        | `data-slot`           | Purpose                                  | Required |
+| -------------------- | --------------------- | ---------------------------------------- | -------- |
+| `Popover`            | `popover`             | Root provider, manages open/close state  | Yes      |
+| `PopoverTrigger`     | `popover-trigger`     | Element that toggles the popover         | Yes      |
+| `PopoverContent`     | `popover-content`     | The popup panel anchored to the trigger  | Yes      |
+| `PopoverHeader`      | `popover-header`      | Flex container for title and description | No       |
+| `PopoverTitle`       | `popover-title`       | Accessible title for the popover         | No       |
+| `PopoverDescription` | `popover-description` | Accessible description for the popover   | No       |
+
+## Examples
+
+### Container Padding
+
+<ComponentPreview name="popover-container-padding" />
+
+### Cross Offset
+
+<ComponentPreview name="popover-cross-offset" />
+
+### Flipping
+
+<ComponentPreview name="popover-flipping" />
+
+### Offset
+
+<ComponentPreview name="popover-offset" />
+
+### Position
+
+<ComponentPreview name="popover-position" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the popover:
+
+| Slot name             | Element                         |
+| --------------------- | ------------------------------- |
+| `popover`             | Root provider (no DOM rendered) |
+| `popover-trigger`     | The trigger element             |
+| `popover-content`     | The popup panel                 |
+| `popover-header`      | Header container                |
+| `popover-title`       | Title heading                   |
+| `popover-description` | Description text                |
+
+### Customization Examples
+
+```css
+/* Make popover wider */
+[data-slot="popover-content"] {
+  @apply min-w-[16rem];
+}
+
+/* Style the popover title */
+[data-slot="popover-title"] {
+  @apply text-base font-bold;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<PopoverContent className="w-80 p-4">
+  <PopoverHeader className="mb-4">
+    <PopoverTitle>Settings</PopoverTitle>
+  </PopoverHeader>
+  {/* ... */}
+</PopoverContent>;
+```
+
+## API Reference
+
+### Popover
+
+Root component that manages open/close state.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+    defaultOpen: {
+      type: "boolean",
+      default: "false",
+      description: "Initial open state for uncontrolled usage",
+    },
+  }}
+/>
+
+All [Base UI Popover.Root props](https://base-ui.com/react/components/popover) are forwarded via `...props`.
+
+### PopoverTrigger
+
+Element that toggles the popover when clicked.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Popover.Trigger props](https://base-ui.com/react/components/popover) are forwarded via `...props`.
+
+### PopoverContent
+
+The popup panel rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"center"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset from the alignment edge",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "4",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Popover content",
+    },
+  }}
+/>
+
+All [Base UI Popover.Popup props](https://base-ui.com/react/components/popover) are forwarded via `...props`.
+
+### PopoverHeader
+
+Flex column container for title and description.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Header content",
+    },
+  }}
+/>
+
+Standard div props are forwarded via `...props`.
+
+### PopoverTitle
+
+Accessible title for the popover.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Popover.Title props](https://base-ui.com/react/components/popover) are forwarded via `...props`.
+
+### PopoverDescription
+
+Accessible description for the popover.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Popover.Description props](https://base-ui.com/react/components/popover) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                                           |
+| ----------- | ---------------------------------------------------------------- |
+| `Escape`    | Closes the popover                                               |
+| `Tab`       | Moves focus to the next focusable element within the popover     |
+| `Shift+Tab` | Moves focus to the previous focusable element within the popover |
+
+### ARIA Attributes
+
+- `PopoverContent` receives `role="dialog"` by default via Base UI.
+- `aria-labelledby` is automatically linked to `PopoverTitle` when present.
+- `aria-describedby` is automatically linked to `PopoverDescription` when present.
+- Focus moves into the popover when it opens.
+- Focus returns to the trigger element when the popover closes.
+
+## Related
+
+<RelatedComponents name="popover" />

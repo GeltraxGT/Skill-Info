@@ -1,0 +1,51 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [],
+    "example": {
+      "collapsible": true,
+      "items": [
+        {
+          "title": "What is your refund policy?",
+          "value": "refund"
+        },
+        {
+          "title": "How do I contact support?",
+          "value": "support"
+        },
+        {
+          "title": "Can I change my plan?",
+          "value": "plan"
+        }
+      ],
+      "type": "single"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    items: z\n      .array(\n        z.object({\n          title: z.string().describe(\"Header text for the accordion item\"),\n          value: z.string().describe(\"Unique identifier for the item\"),\n        }),\n      )\n      .describe(\"Accordion items\"),\n    type: z\n      .enum([\"single\", \"multiple\"])\n      .optional()\n      .describe(\"Whether one or multiple items can be open at once\"),\n    collapsible: z\n      .boolean()\n      .optional()\n      .describe(\"Whether an open item can be collapsed\"),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Layout",
+  "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+  ],
+  "description": "A vertically stacked set of collapsible content panels built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport { Accordion as AccordionPrimitive } from \"@base-ui/react/accordion\";\nimport { ChevronDownIcon } from \"lucide-react\";\n\nimport { cn } from \"@/lib/utils\";\n\nfunction Accordion({ className, ...props }: AccordionPrimitive.Root.Props) {\n  return (\n    <AccordionPrimitive.Root\n      data-slot=\"accordion\"\n      className={cn(\"flex w-full flex-col\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AccordionItem({ className, ...props }: AccordionPrimitive.Item.Props) {\n  return (\n    <AccordionPrimitive.Item\n      data-slot=\"accordion-item\"\n      className={cn(\n        \"not-last:border-b not-last:border-border-light\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction AccordionTrigger({\n  className,\n  children,\n  ...props\n}: AccordionPrimitive.Trigger.Props) {\n  return (\n    <AccordionPrimitive.Header className=\"flex\">\n      <AccordionPrimitive.Trigger\n        data-slot=\"accordion-trigger\"\n        className={cn(\n          // Base\n          \"no-highlight group/accordion-trigger relative flex flex-1 cursor-pointer items-start justify-between\",\n          \"rounded-md py-4 text-left text-sm font-medium outline-none\",\n          // Transitions\n          \"transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth\",\n          \"motion-reduce:transition-none\",\n          // Hover & focus\n          \"hover-only:hover:underline\",\n          \"focus-visible:focus-ring\",\n          // Press feedback\n          \"motion-safe:active:scale-[0.98]\",\n          // Icon positioning\n          \"**:data-[slot=accordion-trigger-icon]:ml-auto\",\n          \"**:data-[slot=accordion-trigger-icon]:size-4\",\n          \"**:data-[slot=accordion-trigger-icon]:text-muted-foreground\",\n          // Disabled\n          \"aria-disabled:status-disabled\",\n          className,\n        )}\n        {...props}\n      >\n        {children}\n        <ChevronDownIcon\n          data-slot=\"accordion-trigger-icon\"\n          className={cn(\n            \"pointer-events-none shrink-0\",\n            \"transition-transform duration-200 ease-smooth\",\n            \"motion-reduce:transition-none\",\n            \"group-data-[panel-open]/accordion-trigger:rotate-180\",\n          )}\n        />\n      </AccordionPrimitive.Trigger>\n    </AccordionPrimitive.Header>\n  );\n}\n\nfunction AccordionContent({\n  className,\n  children,\n  ...props\n}: AccordionPrimitive.Panel.Props) {\n  return (\n    <AccordionPrimitive.Panel\n      data-slot=\"accordion-content\"\n      className={cn(\n        // Height animation (Base UI provides --accordion-panel-height)\n        \"h-(--accordion-panel-height) overflow-hidden text-sm\",\n        \"transition-[height] duration-200 ease-smooth\",\n        \"motion-reduce:transition-none\",\n        // Starting/ending at 0 height\n        \"data-starting-style:h-0\",\n        \"data-ending-style:h-0\",\n      )}\n      {...props}\n    >\n      <div\n        className={cn(\n          \"pt-0 pb-4\",\n          \"[&_a]:underline [&_a]:underline-offset-3 [&_a]:hover-only:hover:text-foreground\",\n          \"[&_p:not(:last-child)]:mb-4\",\n          className,\n        )}\n      >\n        {children}\n      </div>\n    </AccordionPrimitive.Panel>\n  );\n}\n\nexport { Accordion, AccordionItem, AccordionTrigger, AccordionContent };\n\nexport type AccordionProps = React.ComponentProps<typeof Accordion>;\nexport type AccordionItemProps = React.ComponentProps<typeof AccordionItem>;\nexport type AccordionTriggerProps = React.ComponentProps<\n  typeof AccordionTrigger\n>;\nexport type AccordionContentProps = React.ComponentProps<\n  typeof AccordionContent\n>;\n",
+      "path": "ui/accordion.tsx",
+      "target": "components/proto/accordion.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "accordion",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

@@ -1,0 +1,280 @@
+---
+title: Toolbar
+description: A toolbar with keyboard navigation built on Base UI
+links:
+  source: registry/ui/toolbar.tsx
+  baseui: https://base-ui.com/react/components/toolbar
+---
+
+<ComponentPreview name="toolbar-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add toolbar",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/toolbar.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/toolbar.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/toolbar.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/toolbar.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/toolbar.tsx`
+
+## Usage
+
+```tsx
+import {
+  Toolbar,
+  ToolbarButton,
+  ToolbarSeparator,
+} from "@/components/ui/toolbar";
+
+<Toolbar>
+  <ToolbarButton>Bold</ToolbarButton>
+  <ToolbarButton>Italic</ToolbarButton>
+  <ToolbarSeparator />
+  <ToolbarButton>Link</ToolbarButton>
+</Toolbar>;
+```
+
+## Anatomy
+
+```tsx
+<Toolbar>
+  <ToolbarGroup>
+    <ToolbarButton />
+    <ToolbarButton />
+  </ToolbarGroup>
+  <ToolbarSeparator />
+  <ToolbarGroup>
+    <ToolbarLink />
+  </ToolbarGroup>
+  <ToolbarInput />
+</Toolbar>
+```
+
+| Sub-component      | `data-slot`         | Purpose                                 | Required |
+| ------------------ | ------------------- | --------------------------------------- | -------- |
+| `Toolbar`          | `toolbar`           | Root container with keyboard navigation | Yes      |
+| `ToolbarButton`    | `toolbar-button`    | A button within the toolbar             | No       |
+| `ToolbarLink`      | `toolbar-link`      | A link within the toolbar               | No       |
+| `ToolbarGroup`     | `toolbar-group`     | Groups related toolbar items together   | No       |
+| `ToolbarSeparator` | `toolbar-separator` | Visual separator between toolbar items  | No       |
+| `ToolbarInput`     | `toolbar-input`     | A text input within the toolbar         | No       |
+
+## Examples
+
+### Vertical
+
+<ComponentPreview name="toolbar-vertical" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the toolbar:
+
+| Slot name           | Element                           |
+| ------------------- | --------------------------------- |
+| `toolbar`           | Root toolbar container            |
+| `toolbar-button`    | Button element within the toolbar |
+| `toolbar-link`      | Link element within the toolbar   |
+| `toolbar-group`     | Group wrapper for related items   |
+| `toolbar-separator` | Separator line between items      |
+| `toolbar-input`     | Text input within the toolbar     |
+
+### Customization Examples
+
+```css
+/* Add a border around the toolbar */
+[data-slot="toolbar"] {
+  @apply rounded-lg border bg-background p-1;
+}
+
+/* Style toolbar buttons with more padding */
+[data-slot="toolbar-button"] {
+  @apply px-4;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Toolbar className="rounded-lg border bg-background p-1">
+  <ToolbarButton className="px-4">Bold</ToolbarButton>
+</Toolbar>;
+```
+
+## API Reference
+
+### Toolbar
+
+Root container that provides keyboard navigation between toolbar items.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "Layout direction of the toolbar",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Disables all items in the toolbar",
+    },
+    loop: {
+      type: "boolean",
+      default: "true",
+      description: "Whether keyboard navigation loops around",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Toolbar content",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Root props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+### ToolbarButton
+
+A button within the toolbar that participates in keyboard navigation.
+
+<TypeTable
+  type={{
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the button is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Button content",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Button props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+### ToolbarLink
+
+A link within the toolbar that participates in keyboard navigation.
+
+<TypeTable
+  type={{
+    href: {
+      type: "string",
+      description: "The URL the link points to",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Link content",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Link props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+### ToolbarGroup
+
+Groups related toolbar items together visually and semantically.
+
+<TypeTable
+  type={{
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Disables all items in the group",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Group content",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Group props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+### ToolbarSeparator
+
+A visual separator between toolbar items or groups.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"vertical"',
+      description: "Direction of the separator line",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Separator props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+### ToolbarInput
+
+A text input within the toolbar that participates in keyboard navigation.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Toolbar.Input props](https://base-ui.com/react/components/toolbar) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key               | Action                                                            |
+| ----------------- | ----------------------------------------------------------------- |
+| `Tab`             | Moves focus into the toolbar (focuses the first/last active item) |
+| `ArrowRight`      | Moves focus to the next toolbar item (horizontal orientation)     |
+| `ArrowLeft`       | Moves focus to the previous toolbar item (horizontal orientation) |
+| `ArrowDown`       | Moves focus to the next toolbar item (vertical orientation)       |
+| `ArrowUp`         | Moves focus to the previous toolbar item (vertical orientation)   |
+| `Home`            | Moves focus to the first toolbar item                             |
+| `End`             | Moves focus to the last toolbar item                              |
+| `Space` / `Enter` | Activates the focused toolbar button or link                      |
+
+### ARIA Attributes
+
+- `Toolbar` renders with `role="toolbar"` by default via Base UI.
+- `aria-orientation` is set to match the `orientation` prop.
+- `aria-disabled` is set on the toolbar when `disabled` is `true`.
+- Toolbar items are part of a single tab stop; arrow keys navigate between items within the toolbar.
+- Focus management follows the roving tabindex pattern so only one item is tabbable at a time.
+
+## Related
+
+<RelatedComponents name="toolbar" />

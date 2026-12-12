@@ -1,0 +1,332 @@
+---
+title: Progress
+description: A progress bar showing completion status
+links:
+  source: registry/ui/progress.tsx
+  baseui: https://base-ui.com/react/components/progress
+---
+
+<ComponentPreview name="progress-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add progress",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/progress.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/progress.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/progress.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/progress.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/progress.tsx`
+
+## Usage
+
+```tsx
+import { Progress, ProgressLabel } from "@/components/ui/progress";
+
+<Progress value={50}>
+  <ProgressLabel>Loading...</ProgressLabel>
+</Progress>;
+```
+
+## Anatomy
+
+```tsx
+<Progress>
+  <ProgressLabel />
+  <ProgressValue />
+  {/* ProgressTrack and ProgressIndicator are rendered internally by Progress */}
+</Progress>
+```
+
+| Sub-component       | `data-slot`          | Purpose                                     | Required |
+| ------------------- | -------------------- | ------------------------------------------- | -------- |
+| `Progress`          | `progress`           | Root provider with built-in track/indicator | Yes      |
+| `ProgressTrack`     | `progress-track`     | Background track for the indicator          | Yes      |
+| `ProgressIndicator` | `progress-indicator` | Filled portion representing progress        | Yes      |
+| `ProgressLabel`     | `progress-label`     | Accessible label for the progress bar       | No       |
+| `ProgressValue`     | `progress-value`     | Displays the current value as text          | No       |
+
+> **Note:** `ProgressTrack` and `ProgressIndicator` are rendered automatically inside the `Progress` component. You do not need to include them manually.
+
+## Examples
+
+### Custom Format
+
+<ComponentPreview name="progress-custom-format" />
+
+### Reusable
+
+<ComponentPreview name="progress-reusable" />
+
+### Value Format
+
+<ComponentPreview name="progress-value-format" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the progress bar:
+
+| Slot name            | Element              |
+| -------------------- | -------------------- |
+| `progress`           | Root wrapper         |
+| `progress-track`     | Background track bar |
+| `progress-indicator` | Filled indicator bar |
+| `progress-label`     | Label text           |
+| `progress-value`     | Value text           |
+
+### Customization Examples
+
+```css
+/* Make the progress track taller */
+[data-slot="progress-track"] {
+  @apply h-4 rounded-lg;
+}
+
+/* Custom indicator with gradient */
+[data-slot="progress-indicator"] {
+  @apply bg-gradient-to-r from-green-500 to-emerald-500;
+}
+```
+
+```tsx
+{
+  /* Override color via the color prop */
+}
+<Progress value={75} color="success">
+  <ProgressLabel>Upload</ProgressLabel>
+</Progress>;
+```
+
+## API Reference
+
+### Progress
+
+Root component that provides progress value context and renders the track and indicator internally.
+
+<TypeTable
+  type={{
+    value: {
+      type: "number | null",
+      description: "Current progress value, null for indeterminate",
+    },
+    min: {
+      type: "number",
+      default: "0",
+      description: "Minimum value",
+    },
+    max: {
+      type: "number",
+      default: "100",
+      description: "Maximum value",
+    },
+    color: {
+      type: '"default" | "success" | "warning" | "destructive"',
+      default: '"default"',
+      description: "Color variant for the track and indicator",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Progress content (label, value)",
+    },
+  }}
+/>
+
+All [Base UI Progress.Root props](https://base-ui.com/react/components/progress) are forwarded via `...props`.
+
+### ProgressTrack
+
+Background track that contains the indicator. Rendered automatically by `Progress`.
+
+<TypeTable
+  type={{
+    color: {
+      type: '"default" | "success" | "warning" | "destructive"',
+      default: '"default"',
+      description: "Color variant for the track",
+    },
+    size: {
+      type: '"sm" | "md" | "lg" | "xl"',
+      default: '"md"',
+      description: "Size variant for the track height",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Track content (typically ProgressIndicator)",
+    },
+  }}
+/>
+
+All [Base UI Progress.Track props](https://base-ui.com/react/components/progress) are forwarded via `...props`.
+
+### ProgressIndicator
+
+The filled portion of the track representing current progress. Rendered automatically by `Progress`.
+
+<TypeTable
+  type={{
+    color: {
+      type: '"default" | "success" | "warning" | "destructive"',
+      default: '"default"',
+      description: "Color variant for the indicator",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Progress.Indicator props](https://base-ui.com/react/components/progress) are forwarded via `...props`.
+
+### ProgressLabel
+
+Accessible label for the progress bar.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Label text",
+    },
+  }}
+/>
+
+All [Base UI Progress.Label props](https://base-ui.com/react/components/progress) are forwarded via `...props`.
+
+### ProgressValue
+
+Displays the current progress value as formatted text.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom value rendering",
+    },
+  }}
+/>
+
+All [Base UI Progress.Value props](https://base-ui.com/react/components/progress) are forwarded via `...props`.
+
+### progressTrackVariants
+
+A `cva` helper exported for applying progress track styles outside of the `<ProgressTrack>` component.
+
+```tsx
+import { progressTrackVariants } from "@/components/ui/progress";
+
+<div className={progressTrackVariants({ color: "success" })}>Custom track</div>;
+```
+
+### progressIndicatorVariants
+
+A `cva` helper exported for applying progress indicator styles outside of the `<ProgressIndicator>` component.
+
+```tsx
+import { progressIndicatorVariants } from "@/components/ui/progress";
+
+<div className={progressIndicatorVariants({ color: "warning" })}>
+  Custom indicator
+</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+The progress bar is a non-interactive display element and does not have keyboard interactions. Focus management is handled by surrounding interactive elements.
+
+### ARIA Attributes
+
+- The progress bar renders with `role="progressbar"` via the Base UI primitive.
+- `aria-valuenow` reflects the current value.
+- `aria-valuemin` and `aria-valuemax` define the range.
+- When `value` is `null`, the progress bar enters indeterminate mode and `aria-valuenow` is removed.
+- `aria-labelledby` is automatically linked to `ProgressLabel` when present.
+- The `data-indeterminate` attribute is set when value is `null`, and `data-complete` is set when value equals max.
+- Screen readers announce the progress value and its label.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="progress.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A progress bar indicating completion status",
+  props: z.object({
+    value: z.number().min(0).max(100).describe("Progress value from 0 to 100"),
+    label: z
+      .string()
+      .optional()
+      .describe("Label displayed above the progress bar"),
+    color: z
+      .enum(["default", "success", "warning", "destructive", "info"])
+      .optional()
+      .describe("Color variant of the progress fill"),
+    size: z
+      .enum(["sm", "md", "lg", "xl"])
+      .optional()
+      .describe("Height of the progress bar"),
+  }),
+  example: {
+    value: 65,
+    label: "Upload progress",
+    color: "default",
+    size: "md",
+  },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "progress",
+  "elements": {
+    "progress": {
+      "type": "Progress",
+      "props": {
+        "value": 65,
+        "label": "Upload progress",
+        "color": "default",
+        "size": "md"
+      }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="progress" />

@@ -1,0 +1,472 @@
+---
+title: Menubar
+description: A horizontal menu bar with multiple dropdown menus, built on Base UI
+links:
+  source: registry/ui/menubar.tsx
+  baseui: https://base-ui.com/react/components/menubar
+---
+
+<ComponentPreview name="menubar-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add menubar",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/menubar.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/menubar.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/menubar.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/menubar.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/menubar.tsx`
+- `components/ui/menu.tsx` (dependency)
+
+## Usage
+
+```tsx
+import {
+  Menubar,
+  MenubarMenu,
+  MenubarTrigger,
+  MenubarContent,
+  MenubarItem,
+} from "@/components/ui/menubar";
+
+<Menubar>
+  <MenubarMenu>
+    <MenubarTrigger>File</MenubarTrigger>
+    <MenubarContent>
+      <MenubarItem>New File</MenubarItem>
+      <MenubarItem>Open</MenubarItem>
+      <MenubarItem>Save</MenubarItem>
+    </MenubarContent>
+  </MenubarMenu>
+</Menubar>;
+```
+
+## Anatomy
+
+```tsx
+<Menubar>
+  <MenubarMenu>
+    <MenubarTrigger />
+    <MenubarContent>
+      <MenubarLabel />
+      <MenubarSeparator />
+      <MenubarGroup>
+        <MenubarItem>
+          <MenubarShortcut />
+        </MenubarItem>
+      </MenubarGroup>
+      <MenubarCheckboxItem />
+      <MenubarRadioGroup>
+        <MenubarRadioItem />
+      </MenubarRadioGroup>
+      <MenubarSub>
+        <MenubarSubTrigger />
+        <MenubarSubContent>
+          <MenubarItem />
+        </MenubarSubContent>
+      </MenubarSub>
+    </MenubarContent>
+  </MenubarMenu>
+</Menubar>
+```
+
+| Sub-component         | `data-slot`             | Purpose                               | Required |
+| --------------------- | ----------------------- | ------------------------------------- | -------- |
+| `Menubar`             | `menubar`               | Root container, horizontal bar        | Yes      |
+| `MenubarMenu`         | `menubar-menu`          | Individual menu within the bar        | Yes      |
+| `MenubarTrigger`      | `menubar-trigger`       | Button that opens a menu              | Yes      |
+| `MenubarPortal`       | `menubar-portal`        | Renders children into a portal        | No       |
+| `MenubarContent`      | `menubar-content`       | The popup panel containing menu items | Yes      |
+| `MenubarGroup`        | `menubar-group`         | Groups related menu items             | No       |
+| `MenubarLabel`        | `menubar-label`         | Non-interactive label for a group     | No       |
+| `MenubarItem`         | `menubar-item`          | Individual actionable menu item       | Yes      |
+| `MenubarCheckboxItem` | `menubar-checkbox-item` | Toggleable checkbox menu item         | No       |
+| `MenubarRadioGroup`   | `menubar-radio-group`   | Groups radio menu items               | No       |
+| `MenubarRadioItem`    | `menubar-radio-item`    | Radio-selectable menu item            | No       |
+| `MenubarSeparator`    | `menubar-separator`     | Visual separator between items        | No       |
+| `MenubarShortcut`     | `menubar-shortcut`      | Keyboard shortcut hint text           | No       |
+| `MenubarSub`          | `menubar-sub`           | Root for a submenu                    | No       |
+| `MenubarSubTrigger`   | `menubar-sub-trigger`   | Item that opens a submenu             | No       |
+| `MenubarSubContent`   | `menubar-sub-content`   | Popup panel for a submenu             | No       |
+
+## Examples
+
+### Application Menu
+
+<ComponentPreview name="menubar-demo" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the menubar:
+
+| Slot name               | Element                      |
+| ----------------------- | ---------------------------- |
+| `menubar`               | The horizontal bar container |
+| `menubar-menu`          | Individual menu root         |
+| `menubar-trigger`       | The trigger button           |
+| `menubar-portal`        | Portal wrapper               |
+| `menubar-content`       | The popup panel              |
+| `menubar-group`         | Group wrapper                |
+| `menubar-label`         | Group label                  |
+| `menubar-item`          | Individual menu item         |
+| `menubar-checkbox-item` | Checkbox menu item           |
+| `menubar-radio-group`   | Radio group wrapper          |
+| `menubar-radio-item`    | Radio menu item              |
+| `menubar-separator`     | Visual separator line        |
+| `menubar-shortcut`      | Keyboard shortcut text       |
+| `menubar-sub`           | Submenu root                 |
+| `menubar-sub-trigger`   | Submenu trigger item         |
+| `menubar-sub-content`   | Submenu popup panel          |
+
+### Customization Examples
+
+```css
+/* Change menubar background */
+[data-slot="menubar"] {
+  @apply bg-muted;
+}
+
+/* Change menu item highlight color */
+[data-slot="menubar-item"][data-highlighted] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Menubar className="rounded-lg">
+  <MenubarMenu>
+    <MenubarTrigger className="font-bold">File</MenubarTrigger>
+    <MenubarContent className="w-64">
+      <MenubarItem className="font-medium">Custom Item</MenubarItem>
+    </MenubarContent>
+  </MenubarMenu>
+</Menubar>;
+```
+
+## API Reference
+
+### Menubar
+
+Root container that renders a horizontal menu bar.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menubar props](https://base-ui.com/react/components/menubar) are forwarded via `...props`.
+
+### MenubarMenu
+
+Individual menu within the menu bar. Wraps `DropdownMenu`.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Root props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarTrigger
+
+Button within the menu bar that opens a dropdown menu.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Trigger props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarContent
+
+The popup panel containing menu items, rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "-4",
+      description: "Offset from the alignment edge",
+    },
+    sideOffset: {
+      type: "number",
+      default: "8",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Menu content",
+    },
+  }}
+/>
+
+All [Base UI Menu.Popup props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarGroup
+
+Groups related menu items together.
+
+All [Base UI Menu.Group props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarLabel
+
+Non-interactive label for a group of menu items.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.GroupLabel props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarItem
+
+Individual actionable menu item.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "destructive"',
+      default: '"default"',
+      description: "Visual style variant",
+    },
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Item props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarCheckboxItem
+
+Toggleable checkbox menu item with a check indicator.
+
+<TypeTable
+  type={{
+    checked: {
+      type: "boolean",
+      description: "Whether the item is checked",
+    },
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item content",
+    },
+  }}
+/>
+
+All [Base UI Menu.CheckboxItem props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarRadioGroup
+
+Groups radio menu items for single-selection behavior.
+
+All [Base UI Menu.RadioGroup props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarRadioItem
+
+Radio-selectable menu item within a radio group.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item content",
+    },
+  }}
+/>
+
+All [Base UI Menu.RadioItem props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarSeparator
+
+Visual separator between menu items or groups.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Separator props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarShortcut
+
+Displays a keyboard shortcut hint aligned to the right of a menu item.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `span` props are forwarded via `...props`.
+
+### MenubarSub
+
+Root provider for a submenu.
+
+All [Base UI Menu.SubmenuRoot props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarSubTrigger
+
+Menu item that opens a submenu on hover or keyboard navigation.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger content",
+    },
+  }}
+/>
+
+All [Base UI Menu.SubmenuTrigger props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### MenubarSubContent
+
+Popup panel for a submenu, rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "-3",
+      description: "Offset from the alignment edge",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"right"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "0",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.SubmenuPopup props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                      |
+| ------------ | ------------------------------------------- |
+| `Space`      | Activates the focused menu item             |
+| `Enter`      | Activates the focused menu item             |
+| `ArrowDown`  | Moves focus to the next menu item           |
+| `ArrowUp`    | Moves focus to the previous menu item       |
+| `ArrowRight` | Opens the next menu or a submenu            |
+| `ArrowLeft`  | Opens the previous menu or closes a submenu |
+| `Escape`     | Closes the currently open menu              |
+| `Home`       | Moves focus to the first menu item          |
+| `End`        | Moves focus to the last menu item           |
+
+### ARIA Attributes
+
+- `Menubar` receives `role="menubar"`.
+- `MenubarTrigger` receives `role="menuitem"` within the menubar context.
+- `MenubarContent` receives `role="menu"`.
+- `MenubarItem` receives `role="menuitem"`.
+- `MenubarCheckboxItem` receives `role="menuitemcheckbox"` with `aria-checked`.
+- `MenubarRadioItem` receives `role="menuitemradio"` with `aria-checked`.
+- `MenubarSub` content receives `role="menu"` for nested menus.
+- `data-disabled` is set on disabled items, which sets `aria-disabled`.
+- Focus is managed within the menu bar and returns to the trigger when a menu closes.
+
+## Related
+
+<RelatedComponents name="menubar" />

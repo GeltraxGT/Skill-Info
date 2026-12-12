@@ -1,0 +1,285 @@
+---
+title: Checkbox
+description: A checkbox with label and validation support built on Base UI
+links:
+  source: registry/ui/checkbox.tsx
+  baseui: https://base-ui.com/react/components/checkbox
+---
+
+<ComponentPreview name="checkbox-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add checkbox",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/checkbox.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/checkbox.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/checkbox.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/checkbox.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/checkbox.tsx`
+
+## Usage
+
+```tsx
+import {
+  Checkbox,
+  CheckboxControl,
+  CheckboxIndicator,
+} from "@/components/ui/checkbox";
+
+<Checkbox>
+  <CheckboxControl>
+    <CheckboxIndicator />
+  </CheckboxControl>
+  Accept terms and conditions
+</Checkbox>;
+```
+
+## Anatomy
+
+```tsx
+<Checkbox>
+  <CheckboxControl>
+    <CheckboxIndicator />
+  </CheckboxControl>
+  {/* label text */}
+</Checkbox>
+```
+
+| Sub-component       | `data-slot`          | Purpose                                      | Required |
+| ------------------- | -------------------- | -------------------------------------------- | -------- |
+| `Checkbox`          | `checkbox`           | Root provider, manages checked state         | Yes      |
+| `CheckboxControl`   | `checkbox-control`   | Visual box that displays the check indicator | Yes      |
+| `CheckboxIndicator` | `checkbox-indicator` | Checkmark or indeterminate icon              | Yes      |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="checkbox-disabled" />
+
+### Indeterminate
+
+<ComponentPreview name="checkbox-indeterminate" />
+
+### Read Only
+
+<ComponentPreview name="checkbox-readonly" />
+
+### Validation
+
+<ComponentPreview name="checkbox-validation" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the checkbox:
+
+| Slot name            | Element                                  |
+| -------------------- | ---------------------------------------- |
+| `checkbox`           | Root wrapper (label + control container) |
+| `checkbox-control`   | The visual box element                   |
+| `checkbox-indicator` | The checkmark / indeterminate icon       |
+
+### Customization Examples
+
+```css
+/* Make all checkbox controls larger */
+[data-slot="checkbox-control"] {
+  @apply size-5 rounded-md;
+}
+
+/* Custom checked color */
+[data-slot="checkbox-control"] {
+  @apply group-data-checked:bg-green-600 group-data-checked:border-green-600;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Checkbox className="gap-4">
+  <CheckboxControl className="size-5 rounded-md">
+    <CheckboxIndicator />
+  </CheckboxControl>
+  Larger checkbox
+</Checkbox>;
+```
+
+## API Reference
+
+### Checkbox
+
+Root component that manages checked/unchecked/indeterminate state and renders as a label.
+
+<TypeTable
+  type={{
+    checked: {
+      type: "boolean",
+      description: "Controlled checked state",
+    },
+    defaultChecked: {
+      type: "boolean",
+      default: "false",
+      description: "Initial checked state for uncontrolled usage",
+    },
+    onCheckedChange: {
+      type: "(checked: boolean, event: Event) => void",
+      description: "Callback when checked state changes",
+    },
+    indeterminate: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the checkbox is in an indeterminate state",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the checkbox is disabled",
+    },
+    readOnly: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the checkbox is read-only",
+    },
+    required: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the checkbox is required",
+    },
+    name: {
+      type: "string",
+      description: "Name attribute for form submission",
+    },
+    value: {
+      type: "string",
+      description: "Value attribute for form submission",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Checkbox label and control content",
+    },
+  }}
+/>
+
+All [Base UI Checkbox.Root props](https://base-ui.com/react/components/checkbox) are forwarded via `...props`.
+
+### CheckboxControl
+
+The visual box element that displays the check indicator.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom content (typically CheckboxIndicator)",
+    },
+  }}
+/>
+
+All standard `span` props are forwarded via `...props`.
+
+### CheckboxIndicator
+
+The checkmark or indeterminate icon rendered inside the control.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom indicator icon (defaults to SVG checkmark)",
+    },
+  }}
+/>
+
+All [Base UI Checkbox.Indicator props](https://base-ui.com/react/components/checkbox) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                                  |
+| ------- | --------------------------------------- |
+| `Space` | Toggles the checkbox checked state      |
+| `Tab`   | Moves focus to / away from the checkbox |
+
+### ARIA Attributes
+
+- Renders with `role="checkbox"` via Base UI.
+- `aria-checked` is set to `true`, `false`, or `mixed` (indeterminate) based on state.
+- `aria-disabled` is set when the checkbox is disabled.
+- `aria-readonly` is set when the checkbox is read-only.
+- `aria-required` is set when the checkbox is required.
+- Screen readers announce the checkbox label and its checked/unchecked/mixed state.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="checkbox.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A checkbox toggle for boolean values",
+  props: z.object({
+    label: z
+      .string()
+      .optional()
+      .describe("Label displayed next to the checkbox"),
+    checked: z.boolean().optional().describe("Whether the checkbox is checked"),
+    disabled: z
+      .boolean()
+      .optional()
+      .describe("Whether the checkbox is disabled"),
+  }),
+  events: ["change"],
+  example: { label: "I agree to the terms", checked: false },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "check",
+  "elements": {
+    "check": {
+      "type": "Checkbox",
+      "props": {
+        "label": "I agree to the terms",
+        "checked": false
+      },
+      "$bindState": { "path": "/agreed", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="checkbox" />

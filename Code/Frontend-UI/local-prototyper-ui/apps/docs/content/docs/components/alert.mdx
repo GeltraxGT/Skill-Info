@@ -1,0 +1,183 @@
+---
+title: Alert
+description: A callout for important messages with status variants
+links:
+  source: registry/ui/alert.tsx
+---
+
+<ComponentPreview name="alert-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add alert",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/alert.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/alert.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/alert.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/alert.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/alert.tsx`
+
+## Usage
+
+```tsx
+import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
+
+<Alert>
+  <AlertTitle>Heads up!</AlertTitle>
+  <AlertDescription>
+    You can add components to your app using the CLI.
+  </AlertDescription>
+</Alert>;
+```
+
+## Anatomy
+
+```tsx
+<Alert>
+  <Icon />
+  <div>
+    <AlertTitle />
+    <AlertDescription />
+  </div>
+</Alert>
+```
+
+| Sub-component      | `data-slot`         | Purpose                          | Required |
+| ------------------ | ------------------- | -------------------------------- | -------- |
+| `Alert`            | `alert`             | Root container with role="alert" | Yes      |
+| `AlertTitle`       | `alert-title`       | Heading for the alert            | No       |
+| `AlertDescription` | `alert-description` | Supporting message text          | No       |
+
+## Examples
+
+### Destructive
+
+<ComponentPreview name="alert-destructive" />
+
+### Success
+
+<ComponentPreview name="alert-success" />
+
+### Warning
+
+<ComponentPreview name="alert-warning" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the alert:
+
+| Slot name           | Element              |
+| ------------------- | -------------------- |
+| `alert`             | Root `<div>` wrapper |
+| `alert-title`       | Title `<h5>`         |
+| `alert-description` | Description `<div>`  |
+
+### Customization Examples
+
+```css
+/* Make all alerts have a thicker left border */
+[data-slot="alert"] {
+  @apply border-l-4;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Alert className="border-l-4">
+  <AlertTitle>Note</AlertTitle>
+  <AlertDescription>With left accent border.</AlertDescription>
+</Alert>;
+```
+
+## API Reference
+
+### Alert
+
+The root container with variant styles and `role="alert"`.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "destructive" | "success" | "warning"',
+      default: '"default"',
+      description: "Visual style variant.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Alert content (icon, title, description).",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+### AlertTitle
+
+Heading for the alert message.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Title text.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"h5">`. All standard h5 props are forwarded via `...props`.
+
+### AlertDescription
+
+Supporting text rendered below the title.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Description content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+### alertVariants
+
+A `cva` helper exported for use outside of the `<Alert>` component.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Alert is a non-interactive presentational element and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Alert renders with `role="alert"`, which causes screen readers to announce the content when it appears.
+- For non-urgent notifications, consider using `role="status"` instead.
+
+## Related
+
+<RelatedComponents name="alert" />

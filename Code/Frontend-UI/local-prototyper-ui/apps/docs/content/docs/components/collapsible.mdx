@@ -1,0 +1,201 @@
+---
+title: Collapsible
+description: a collapsible section for revealing or hiding content
+links:
+  source: registry/ui/collapsible.tsx
+  baseui: https://base-ui.com/react/components/collapsible
+---
+
+<ComponentPreview name="collapsible-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add collapsible",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/collapsible.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/collapsible.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/collapsible.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/collapsible.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/collapsible.tsx`
+
+## Usage
+
+```tsx
+import {
+  Collapsible,
+  CollapsibleTrigger,
+  CollapsibleContent,
+} from "@/components/ui/collapsible";
+
+<Collapsible>
+  <CollapsibleTrigger>Toggle</CollapsibleTrigger>
+  <CollapsibleContent>
+    Content that can be collapsed or expanded.
+  </CollapsibleContent>
+</Collapsible>;
+```
+
+## Anatomy
+
+```tsx
+<Collapsible>
+  <CollapsibleTrigger />
+  <CollapsibleContent>{/* your content */}</CollapsibleContent>
+</Collapsible>
+```
+
+| Sub-component        | `data-slot`           | Purpose                                   | Required |
+| -------------------- | --------------------- | ----------------------------------------- | -------- |
+| `Collapsible`        | `collapsible`         | Root provider, manages open/close state   | Yes      |
+| `CollapsibleTrigger` | `collapsible-trigger` | Button that toggles the collapsible panel | Yes      |
+| `CollapsibleContent` | `collapsible-content` | The panel that is shown or hidden         | Yes      |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="collapsible-disabled" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the collapsible:
+
+| Slot name             | Element                          |
+| --------------------- | -------------------------------- |
+| `collapsible`         | Root provider (wrapping element) |
+| `collapsible-trigger` | The trigger button               |
+| `collapsible-content` | The collapsible panel            |
+
+### Customization Examples
+
+```css
+/* Animate the collapsible panel height */
+[data-slot="collapsible-content"] {
+  overflow: hidden;
+  transition: height 250ms var(--ease-out-fluid);
+}
+
+[data-slot="collapsible-content"][data-open] {
+  height: var(--collapsible-panel-height);
+}
+
+[data-slot="collapsible-content"][data-closed] {
+  height: 0;
+}
+```
+
+```tsx
+{
+  /* Override styling via className */
+}
+<CollapsibleContent className="mt-4 space-y-2">{/* ... */}</CollapsibleContent>;
+```
+
+## API Reference
+
+### Collapsible
+
+Root component that manages the open/close state of the collapsible section.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+    defaultOpen: {
+      type: "boolean",
+      default: "false",
+      description: "Initial open state for uncontrolled usage",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the collapsible should ignore user interaction",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Collapsible.Root props](https://base-ui.com/react/components/collapsible) are forwarded via `...props`.
+
+### CollapsibleTrigger
+
+Button that toggles the collapsible panel open and closed.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Collapsible.Trigger props](https://base-ui.com/react/components/collapsible) are forwarded via `...props`.
+
+### CollapsibleContent
+
+The panel that is shown or hidden when the collapsible is toggled.
+
+<TypeTable
+  type={{
+    hiddenUntilFound: {
+      type: "boolean",
+      default: "false",
+      description:
+        'Uses hidden="until-found" to allow browser search to reveal the content',
+    },
+    keepMounted: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the panel stays in the DOM when closed",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Panel content",
+    },
+  }}
+/>
+
+All [Base UI Collapsible.Panel props](https://base-ui.com/react/components/collapsible) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                                 |
+| ------- | -------------------------------------- |
+| `Space` | Toggles the collapsible panel          |
+| `Enter` | Toggles the collapsible panel          |
+| `Tab`   | Moves focus to / away from the trigger |
+
+### ARIA Attributes
+
+- `CollapsibleTrigger` renders as a `<button>` element with `aria-expanded` reflecting the open state.
+- `aria-controls` on the trigger is automatically linked to the `CollapsibleContent` panel.
+- `CollapsibleContent` has `role="region"` for screen reader discoverability.
+- When `disabled` is set, the trigger receives the `disabled` attribute and interaction is prevented.
+
+## Related
+
+<RelatedComponents name="collapsible" />

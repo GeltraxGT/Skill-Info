@@ -1,0 +1,131 @@
+---
+title: Badge
+description: A small status indicator with color variants
+links:
+  source: registry/ui/badge.tsx
+---
+
+<ComponentPreview name="badge-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add badge",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/badge.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/badge.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/badge.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/badge.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/badge.tsx`
+
+## Usage
+
+```tsx
+import { Badge } from "@/components/ui/badge";
+
+<Badge>Badge</Badge>;
+```
+
+## Examples
+
+### Secondary
+
+<ComponentPreview name="badge-secondary" />
+
+### Destructive
+
+<ComponentPreview name="badge-destructive" />
+
+### Outline
+
+<ComponentPreview name="badge-outline" />
+
+### Success
+
+<ComponentPreview name="badge-success" />
+
+### Warning
+
+<ComponentPreview name="badge-warning" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the badge in CSS:
+
+| Slot name | Element           |
+| --------- | ----------------- |
+| `badge`   | The `<span>` root |
+
+### Customization Examples
+
+```css
+/* Make all badges square */
+[data-slot="badge"] {
+  @apply rounded-md;
+}
+```
+
+```tsx
+{
+  /* Use className for one-off overrides */
+}
+<Badge className="rounded-md px-4">Custom</Badge>;
+```
+
+## API Reference
+
+### Badge
+
+A small inline status indicator.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "secondary" | "destructive" | "outline" | "success" | "warning"',
+      default: '"default"',
+      description: "Visual style variant.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Badge content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"span">`. All standard span props are forwarded via `...props`.
+
+### badgeVariants
+
+A `cva` helper exported for use outside of the `<Badge>` component:
+
+```tsx
+import { badgeVariants } from "@/components/ui/badge";
+
+<span className={badgeVariants({ variant: "success" })}>Active</span>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+Badge is a non-interactive presentational element and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Badge renders as a `<span>` with no implicit ARIA role.
+- For status indicators, consider adding `role="status"` and an appropriate `aria-label`.
+
+## Related
+
+<RelatedComponents name="badge" />

@@ -1,0 +1,496 @@
+---
+title: Menu
+description: dropdown menu with submenus and selection built on base ui
+links:
+  source: registry/ui/menu.tsx
+  baseui: https://base-ui.com/react/components/menu
+---
+
+<ComponentPreview name="menu-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add menu",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/menu.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/menu.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/menu.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/menu.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/menu.tsx`
+
+## Usage
+
+```tsx
+import {
+  DropdownMenu,
+  DropdownMenuTrigger,
+  DropdownMenuContent,
+  DropdownMenuItem,
+} from "@/components/ui/menu";
+
+<DropdownMenu>
+  <DropdownMenuTrigger>Open Menu</DropdownMenuTrigger>
+  <DropdownMenuContent>
+    <DropdownMenuItem>Item 1</DropdownMenuItem>
+    <DropdownMenuItem>Item 2</DropdownMenuItem>
+  </DropdownMenuContent>
+</DropdownMenu>;
+```
+
+## Anatomy
+
+```tsx
+<DropdownMenu>
+  <DropdownMenuTrigger />
+  <DropdownMenuContent>
+    <DropdownMenuLabel />
+    <DropdownMenuSeparator />
+    <DropdownMenuGroup>
+      <DropdownMenuItem />
+    </DropdownMenuGroup>
+    <DropdownMenuCheckboxItem />
+    <DropdownMenuRadioGroup>
+      <DropdownMenuRadioItem />
+    </DropdownMenuRadioGroup>
+    <DropdownMenuSub>
+      <DropdownMenuSubTrigger />
+      <DropdownMenuSubContent>
+        <DropdownMenuItem />
+      </DropdownMenuSubContent>
+    </DropdownMenuSub>
+  </DropdownMenuContent>
+</DropdownMenu>
+```
+
+| Sub-component              | `data-slot`                   | Purpose                                 | Required |
+| -------------------------- | ----------------------------- | --------------------------------------- | -------- |
+| `DropdownMenu`             | `dropdown-menu`               | Root provider, manages open/close state | Yes      |
+| `DropdownMenuTrigger`      | `dropdown-menu-trigger`       | Button that opens the menu              | Yes      |
+| `DropdownMenuPortal`       | `dropdown-menu-portal`        | Renders children into a portal          | No       |
+| `DropdownMenuContent`      | `dropdown-menu-content`       | The popup panel containing menu items   | Yes      |
+| `DropdownMenuGroup`        | `dropdown-menu-group`         | Groups related menu items               | No       |
+| `DropdownMenuLabel`        | `dropdown-menu-label`         | Non-interactive label for a group       | No       |
+| `DropdownMenuItem`         | `dropdown-menu-item`          | Individual actionable menu item         | Yes      |
+| `DropdownMenuCheckboxItem` | `dropdown-menu-checkbox-item` | Toggleable checkbox menu item           | No       |
+| `DropdownMenuRadioGroup`   | `dropdown-menu-radio-group`   | Groups radio menu items                 | No       |
+| `DropdownMenuRadioItem`    | `dropdown-menu-radio-item`    | Radio-selectable menu item              | No       |
+| `DropdownMenuSeparator`    | `dropdown-menu-separator`     | Visual separator between items          | No       |
+| `DropdownMenuShortcut`     | `dropdown-menu-shortcut`      | Keyboard shortcut hint text             | No       |
+| `DropdownMenuSub`          | `dropdown-menu-sub`           | Root for a submenu                      | No       |
+| `DropdownMenuSubTrigger`   | `dropdown-menu-sub-trigger`   | Item that opens a submenu               | No       |
+| `DropdownMenuSubContent`   | `dropdown-menu-sub-content`   | Popup panel for a submenu               | No       |
+
+## Examples
+
+### Content
+
+<ComponentPreview name="menu-content" />
+
+### Disabled Items
+
+<ComponentPreview name="menu-disabled-items" />
+
+### Disabled Keys
+
+<ComponentPreview name="menu-disabled-keys" />
+
+### Links
+
+<ComponentPreview name="menu-links" />
+
+### Long Press
+
+<ComponentPreview name="menu-long-press" />
+
+### Reusable
+
+<ComponentPreview name="menu-reusable" />
+
+### Sections
+
+<ComponentPreview name="menu-sections" />
+
+### Sections Dynamic
+
+<ComponentPreview name="menu-sections-dynamic" />
+
+### Selection Multiple
+
+<ComponentPreview name="menu-selection-multiple" />
+
+### Selection Single
+
+<ComponentPreview name="menu-selection-single" />
+
+### Separators
+
+<ComponentPreview name="menu-separators" />
+
+### Sub Menu
+
+<ComponentPreview name="menu-sub-menu" />
+
+### Sub Menu Dynamic
+
+<ComponentPreview name="menu-sub-menu-dynamic" />
+
+### Text Slots
+
+<ComponentPreview name="menu-text-slots" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the menu:
+
+| Slot name                     | Element                         |
+| ----------------------------- | ------------------------------- |
+| `dropdown-menu`               | Root provider (no DOM rendered) |
+| `dropdown-menu-trigger`       | The trigger button              |
+| `dropdown-menu-portal`        | Portal wrapper                  |
+| `dropdown-menu-content`       | The popup panel                 |
+| `dropdown-menu-group`         | Group wrapper                   |
+| `dropdown-menu-label`         | Group label                     |
+| `dropdown-menu-item`          | Individual menu item            |
+| `dropdown-menu-checkbox-item` | Checkbox menu item              |
+| `dropdown-menu-radio-group`   | Radio group wrapper             |
+| `dropdown-menu-radio-item`    | Radio menu item                 |
+| `dropdown-menu-separator`     | Visual separator line           |
+| `dropdown-menu-shortcut`      | Keyboard shortcut text          |
+| `dropdown-menu-sub`           | Submenu root                    |
+| `dropdown-menu-sub-trigger`   | Submenu trigger item            |
+| `dropdown-menu-sub-content`   | Submenu popup panel             |
+
+### Customization Examples
+
+```css
+/* Change menu item highlight color */
+[data-slot="dropdown-menu-item"][data-highlighted] {
+  @apply bg-primary text-primary-foreground;
+}
+
+/* Wider menu popup */
+[data-slot="dropdown-menu-content"] {
+  @apply min-w-[12rem];
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<DropdownMenuContent className="w-64">
+  <DropdownMenuItem className="font-medium">Custom Item</DropdownMenuItem>
+</DropdownMenuContent>;
+```
+
+## API Reference
+
+### DropdownMenu
+
+Root component that manages open/close state.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Root props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuTrigger
+
+Button that opens the menu when clicked.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Trigger props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuContent
+
+The popup panel containing menu items, rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset from the alignment edge",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "4",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Menu content",
+    },
+  }}
+/>
+
+All [Base UI Menu.Popup props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuGroup
+
+Groups related menu items together.
+
+All [Base UI Menu.Group props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuLabel
+
+Non-interactive label for a group of menu items.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.GroupLabel props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuItem
+
+Individual actionable menu item.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "destructive"',
+      default: '"default"',
+      description: "Visual style variant",
+    },
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Item props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuCheckboxItem
+
+Toggleable checkbox menu item with a check indicator.
+
+<TypeTable
+  type={{
+    checked: {
+      type: "boolean",
+      description: "Whether the item is checked",
+    },
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item content",
+    },
+  }}
+/>
+
+All [Base UI Menu.CheckboxItem props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuRadioGroup
+
+Groups radio menu items for single-selection behavior.
+
+All [Base UI Menu.RadioGroup props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuRadioItem
+
+Radio-selectable menu item within a radio group.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item content",
+    },
+  }}
+/>
+
+All [Base UI Menu.RadioItem props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuSeparator
+
+Visual separator between menu items or groups.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Menu.Separator props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuShortcut
+
+Displays a keyboard shortcut hint aligned to the right of a menu item.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All standard `span` props are forwarded via `...props`.
+
+### DropdownMenuSub
+
+Root provider for a submenu.
+
+All [Base UI Menu.SubmenuRoot props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuSubTrigger
+
+Menu item that opens a submenu on hover or keyboard navigation.
+
+<TypeTable
+  type={{
+    inset: {
+      type: "boolean",
+      description: "Adds left padding to align with items that have icons",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger content",
+    },
+  }}
+/>
+
+All [Base UI Menu.SubmenuTrigger props](https://base-ui.com/react/components/menu) are forwarded via `...props`.
+
+### DropdownMenuSubContent
+
+Popup panel for a submenu, rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"start"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "-3",
+      description: "Offset from the alignment edge",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"right"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "0",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All `DropdownMenuContent` props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                                   |
+| ------------ | -------------------------------------------------------- |
+| `Space`      | Activates the focused menu item                          |
+| `Enter`      | Activates the focused menu item                          |
+| `ArrowDown`  | Moves focus to the next menu item                        |
+| `ArrowUp`    | Moves focus to the previous menu item                    |
+| `ArrowRight` | Opens a submenu when focused on a sub-trigger            |
+| `ArrowLeft`  | Closes a submenu and returns focus to the parent trigger |
+| `Escape`     | Closes the menu                                          |
+| `Home`       | Moves focus to the first menu item                       |
+| `End`        | Moves focus to the last menu item                        |
+
+### ARIA Attributes
+
+- `DropdownMenuContent` receives `role="menu"`.
+- `DropdownMenuItem` receives `role="menuitem"`.
+- `DropdownMenuCheckboxItem` receives `role="menuitemcheckbox"` with `aria-checked`.
+- `DropdownMenuRadioItem` receives `role="menuitemradio"` with `aria-checked`.
+- `DropdownMenuSub` content receives `role="menu"` for nested menus.
+- `data-disabled` is set on disabled items, which sets `aria-disabled`.
+- Focus is managed within the menu and returns to the trigger when the menu closes.
+
+## Related
+
+<RelatedComponents name="menu" />

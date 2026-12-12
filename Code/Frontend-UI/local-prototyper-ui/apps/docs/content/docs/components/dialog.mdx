@@ -1,0 +1,395 @@
+---
+title: Dialog
+description: A modal dialog with sheet variant built on Base UI
+links:
+  source: registry/ui/dialog.tsx
+  baseui: https://base-ui.com/react/components/dialog
+---
+
+<ComponentPreview name="dialog-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add dialog",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/dialog.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/dialog.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/dialog.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/dialog.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/dialog.tsx`
+
+## Usage
+
+```tsx
+import {
+  Dialog,
+  DialogTrigger,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogDescription,
+} from "@/components/ui/dialog";
+
+<Dialog>
+  <DialogTrigger>Open</DialogTrigger>
+  <DialogContent>
+    <DialogHeader>
+      <DialogTitle>Dialog Title</DialogTitle>
+      <DialogDescription>Dialog description.</DialogDescription>
+    </DialogHeader>
+  </DialogContent>
+</Dialog>;
+```
+
+## Anatomy
+
+```tsx
+<Dialog>
+  <DialogTrigger />
+  <DialogContent>
+    <DialogHeader>
+      <DialogTitle />
+      <DialogDescription />
+    </DialogHeader>
+    {/* your content */}
+    <DialogFooter>
+      <DialogClose />
+    </DialogFooter>
+  </DialogContent>
+</Dialog>
+```
+
+| Sub-component       | `data-slot`          | Purpose                                  | Required |
+| ------------------- | -------------------- | ---------------------------------------- | -------- |
+| `Dialog`            | `dialog`             | Root provider, manages open/close state  | Yes      |
+| `DialogTrigger`     | `dialog-trigger`     | Button that opens the dialog             | Yes      |
+| `DialogPortal`      | `dialog-portal`      | Renders children into a portal           | No       |
+| `DialogOverlay`     | `dialog-overlay`     | Backdrop behind the dialog               | No       |
+| `DialogContent`     | `dialog-content`     | The dialog popup panel                   | Yes      |
+| `DialogHeader`      | `dialog-header`      | Flex container for title and description | No       |
+| `DialogTitle`       | `dialog-title`       | Accessible title for the dialog          | Yes      |
+| `DialogDescription` | `dialog-description` | Accessible description for the dialog    | No       |
+| `DialogFooter`      | `dialog-footer`      | Flex container for action buttons        | No       |
+| `DialogClose`       | `dialog-close`       | Button that closes the dialog            | No       |
+
+## Examples
+
+### Alert Dialog
+
+<ComponentPreview name="dialog-alert-demo" />
+
+### Sheet
+
+<ComponentPreview name="dialog-sheet" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the dialog:
+
+| Slot name            | Element                                 |
+| -------------------- | --------------------------------------- |
+| `dialog`             | Root provider (no DOM element rendered) |
+| `dialog-trigger`     | The trigger button                      |
+| `dialog-portal`      | Portal wrapper                          |
+| `dialog-overlay`     | Backdrop overlay                        |
+| `dialog-content`     | The popup panel                         |
+| `dialog-header`      | Header container (title + description)  |
+| `dialog-title`       | Title heading                           |
+| `dialog-description` | Description paragraph                   |
+| `dialog-footer`      | Footer container (action buttons)       |
+| `dialog-close`       | Close button(s)                         |
+
+### Customization Examples
+
+```css
+/* Make dialogs wider by default */
+[data-slot="dialog-content"] {
+  @apply sm:max-w-lg;
+}
+
+/* Custom overlay color */
+[data-slot="dialog-overlay"] {
+  @apply bg-black/30;
+}
+```
+
+```tsx
+{
+  /* Override width via className */
+}
+<DialogContent className="sm:max-w-2xl">{/* ... */}</DialogContent>;
+```
+
+## API Reference
+
+### Dialog
+
+Root component that manages open/close state.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+    defaultOpen: {
+      type: "boolean",
+      default: "false",
+      description: "Initial open state for uncontrolled usage",
+    },
+    modal: {
+      type: "boolean",
+      default: "true",
+      description: "Whether the dialog is modal",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Root props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogTrigger
+
+Button that opens the dialog when clicked.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Trigger props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogContent
+
+The popup panel rendered inside a portal with an overlay backdrop.
+
+<TypeTable
+  type={{
+    showCloseButton: {
+      type: "boolean",
+      default: "true",
+      description: "Whether to show the X close button",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      description: "Turns the dialog into a sheet from this side",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Dialog content",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Popup props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogHeader
+
+Flex column container for title and description.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Header content",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### DialogFooter
+
+Flex row container for action buttons.
+
+<TypeTable
+  type={{
+    showCloseButton: {
+      type: "boolean",
+      default: "false",
+      description: 'Whether to render a "Close" button',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Footer content",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### DialogTitle
+
+Accessible title for the dialog, rendered as a heading.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Title props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogDescription
+
+Accessible description rendered below the title.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Description props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogClose
+
+Button that closes the dialog when clicked.
+
+All [Base UI Dialog.Close props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogOverlay
+
+Backdrop overlay behind the dialog.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Dialog.Backdrop props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+### DialogPortal
+
+Renders children into a React portal.
+
+All [Base UI Dialog.Portal props](https://base-ui.com/react/components/dialog) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                                          |
+| ----------- | --------------------------------------------------------------- |
+| `Escape`    | Closes the dialog                                               |
+| `Tab`       | Moves focus to the next focusable element within the dialog     |
+| `Shift+Tab` | Moves focus to the previous focusable element within the dialog |
+
+### ARIA Attributes
+
+- `DialogContent` receives `role="dialog"` (or `role="alertdialog"` when used as an alert dialog).
+- `aria-modal="true"` is set when the dialog is modal.
+- `aria-labelledby` is automatically linked to `DialogTitle`.
+- `aria-describedby` is automatically linked to `DialogDescription`.
+- Focus is trapped inside the dialog while it is open.
+- Focus returns to the trigger element when the dialog closes.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="dialog.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description:
+    "A modal dialog or side sheet overlay. Open/close is controlled via a state binding path.",
+  props: z.object({
+    title: z.string().describe("Dialog heading text"),
+    description: z
+      .string()
+      .optional()
+      .describe("Optional description below the title"),
+    openPath: z
+      .string()
+      .describe("State path (JSON Pointer) for the open/close boolean"),
+    side: z
+      .enum(["top", "bottom", "left", "right"])
+      .optional()
+      .describe(
+        "When set, renders as a sheet/drawer anchored to this edge instead of a centered modal",
+      ),
+  }),
+  events: [],
+  example: { title: "Confirm action", openPath: "/dialogOpen" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "layout",
+  "elements": {
+    "layout": {
+      "type": "Card",
+      "props": { "title": "Dialog Example" },
+      "children": ["openBtn", "dialog"]
+    },
+    "openBtn": {
+      "type": "Button",
+      "props": { "label": "Open Dialog" },
+      "$bindState": { "path": "/dialogOpen", "event": "press", "value": true }
+    },
+    "dialog": {
+      "type": "Dialog",
+      "props": {
+        "title": "Confirm action",
+        "description": "Are you sure you want to proceed?",
+        "openPath": "/dialogOpen"
+      },
+      "children": ["confirmBtn"]
+    },
+    "confirmBtn": {
+      "type": "Button",
+      "props": { "label": "Confirm", "variant": "default" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="dialog" />

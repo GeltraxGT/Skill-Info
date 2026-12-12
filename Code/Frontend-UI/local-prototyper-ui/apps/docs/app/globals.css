@@ -1,0 +1,698 @@
+@import "tailwindcss";
+@import "fumadocs-ui/style.css";
+@import "../../../packages/machine-mode/styles.css";
+@import "../registry/prototyper-tokens.css";
+
+@source "../registry/**/*.tsx";
+@source "../components/**/*.tsx";
+@source "../app/**/*.tsx";
+@source "../../../packages/ui/src/**/*.tsx";
+@source "../../../packages/compose/src/**/*.tsx";
+@source "../../../packages/compose/dist/**/*.js";
+
+/* ============================================
+   FUMADOCS BRIDGE — Maps our tokens to fd vars
+   ============================================ */
+
+:root {
+  /* Sidebar width */
+  --fd-sidebar-width: 220px;
+  --fd-font-mono: var(--font-geist-mono);
+
+  /* Fumadocs UI — bridge our tokens to the docs chrome */
+  --color-fd-background: oklch(var(--background));
+  --color-fd-foreground: oklch(var(--foreground));
+  --color-fd-muted: oklch(var(--muted));
+  --color-fd-muted-foreground: oklch(var(--muted-foreground));
+  --color-fd-popover: oklch(var(--popover));
+  --color-fd-popover-foreground: oklch(var(--popover-foreground));
+  --color-fd-card: oklch(var(--card));
+  --color-fd-card-foreground: oklch(var(--card-foreground));
+  --color-fd-border: oklch(var(--border));
+  --color-fd-primary: oklch(var(--primary));
+  --color-fd-primary-foreground: oklch(var(--primary-foreground));
+  --color-fd-secondary: oklch(var(--secondary));
+  --color-fd-secondary-foreground: oklch(var(--secondary-foreground));
+  --color-fd-accent: oklch(var(--accent));
+  --color-fd-accent-foreground: oklch(var(--accent-foreground));
+  --color-fd-ring: oklch(var(--ring));
+  --color-fd-overlay: oklch(0% 0 0 / 20%);
+  --color-fd-info: oklch(var(--info));
+  --color-fd-warning: oklch(var(--warning));
+  --color-fd-error: oklch(var(--destructive));
+  --color-fd-success: oklch(var(--success));
+  --color-fd-idea: oklch(70.5% 0.209 60.849);
+  --color-fd-diff-add: oklch(85% 0.12 150 / 0.15);
+  --color-fd-diff-add-symbol: oklch(var(--success));
+  --color-fd-diff-remove: oklch(65% 0.15 25 / 0.15);
+  --color-fd-diff-remove-symbol: oklch(var(--destructive));
+}
+
+@layer base {
+  code,
+  kbd,
+  pre,
+  samp,
+  tt {
+    font-family:
+      var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco,
+      Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
+
+/* Agent terminal demo animations */
+@keyframes fadeInRow {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes selectCheck {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.dark {
+  /* Fumadocs UI — dark mode overrides */
+  --color-fd-background: oklch(var(--background));
+  --color-fd-foreground: oklch(var(--foreground));
+  --color-fd-muted: oklch(var(--muted));
+  --color-fd-muted-foreground: oklch(var(--muted-foreground));
+  --color-fd-popover: oklch(var(--popover));
+  --color-fd-popover-foreground: oklch(var(--popover-foreground));
+  --color-fd-card: oklch(var(--card));
+  --color-fd-card-foreground: oklch(var(--card-foreground));
+  --color-fd-border: oklch(var(--border));
+  --color-fd-primary: oklch(var(--primary));
+  --color-fd-primary-foreground: oklch(var(--primary-foreground));
+  --color-fd-secondary: oklch(var(--secondary));
+  --color-fd-secondary-foreground: oklch(var(--secondary-foreground));
+  --color-fd-accent: oklch(var(--accent));
+  --color-fd-accent-foreground: oklch(var(--accent-foreground));
+  --color-fd-ring: oklch(var(--ring));
+  --color-fd-overlay: oklch(0% 0 0 / 40%);
+  --color-fd-info: oklch(var(--info));
+  --color-fd-warning: oklch(var(--warning));
+  --color-fd-error: oklch(var(--destructive));
+  --color-fd-success: oklch(var(--success));
+  --color-fd-idea: oklch(75% 0.18 60);
+  --color-fd-diff-add: oklch(45% 0.12 150 / 0.2);
+  --color-fd-diff-add-symbol: oklch(var(--success));
+  --color-fd-diff-remove: oklch(40% 0.12 25 / 0.2);
+  --color-fd-diff-remove-symbol: oklch(var(--destructive));
+}
+
+/* ============================================
+   FUMADOCS UTILITIES
+   ============================================ */
+
+/* Fumadocs steps — numbered list with connecting line */
+@utility fd-steps {
+  counter-reset: step;
+  position: relative;
+  @apply pl-6 ml-2 border-l sm:ml-4 sm:pl-7;
+}
+
+@utility fd-step {
+  &:before {
+    background-color: var(--color-fd-secondary);
+    color: var(--color-fd-secondary-foreground);
+    content: counter(step);
+    counter-increment: step;
+    @apply flex size-8 -start-4 items-center justify-center rounded-full text-sm;
+  }
+}
+
+/* Checkerboard pattern for alpha transparency backgrounds */
+@utility checkerboard {
+  background-image: repeating-conic-gradient(
+    oklch(85% 0 0) 0% 25%,
+    oklch(100% 0 0) 0% 50%
+  );
+  background-size: 8px 8px;
+}
+
+/* Strip top/bottom margins from first/last children in prose contexts */
+@utility prose-no-margin {
+  & > :first-child {
+    margin-top: 0;
+  }
+  & > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* ============================================
+   FUMADOCS CHROME — Docs Shell Styling
+   Applies our design tokens to the Fumadocs UI
+   elements (sidebar, nav, TOC, search, code).
+   ============================================ */
+
+/* --- Navigation --- */
+#nd-nav {
+  border: none;
+  background-color: transparent;
+
+  > div {
+    border-bottom: 1px solid oklch(var(--border));
+  }
+}
+
+#nd-nav li > a {
+  color: oklch(var(--muted-foreground));
+}
+
+/* Home layout — cleaner nav on landing page */
+#nd-home-layout #nd-nav {
+  background: oklch(var(--background));
+  backdrop-filter: none;
+
+  > div {
+    border-bottom: none;
+  }
+}
+
+/* --- Sidebar --- */
+
+/* Hide empty sidebar sections */
+[data-fd-if-empty] {
+  @apply hidden;
+}
+
+#nd-sidebar {
+  @apply pt-4;
+  transition: none;
+
+  [data-radix-scroll-area-viewport] {
+    @apply px-1 pt-2;
+
+    /* Category headings */
+    p {
+      @apply text-xs font-medium text-muted-foreground;
+    }
+
+    p:not(:first-child) {
+      @apply mt-5;
+    }
+  }
+}
+
+#nd-sidebar > div {
+  width: 100% !important;
+  max-width: var(--fd-sidebar-width);
+}
+
+/* Mobile sidebar — match desktop category heading styles */
+#nd-sidebar-mobile {
+  /* Category headings */
+  p {
+    @apply text-xs font-medium text-muted-foreground;
+  }
+
+  p:not(:first-child) {
+    @apply mt-5;
+  }
+}
+
+#nd-sidebar a,
+#nd-sidebar-mobile a {
+  border-radius: var(--radius-md);
+  transition:
+    background-color 150ms var(--ease-smooth),
+    box-shadow 150ms var(--ease-smooth);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+
+  &:hover {
+    background: oklch(var(--accent));
+  }
+
+  &[data-active="true"] {
+    background-color: var(--color-background) !important;
+    box-shadow: var(--shadow-surface);
+    color: oklch(var(--foreground)) !important;
+    font-weight: 500;
+  }
+}
+
+/* External link arrow icon on sidebar links */
+#nd-sidebar a[rel="noreferrer noopener"]::after,
+#nd-sidebar-mobile a[rel="noreferrer noopener"]::after {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-left: 4px;
+  flex-shrink: 0;
+  opacity: 0.5;
+  background: currentColor;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7'/%3E%3Cpath d='M7 7h10v10'/%3E%3C/svg%3E");
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  transition: opacity 150ms var(--ease-smooth);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+#nd-sidebar a[rel="noreferrer noopener"]:hover::after,
+#nd-sidebar-mobile a[rel="noreferrer noopener"]:hover::after {
+  opacity: 1;
+}
+
+/* Nested group indentation — improve visual hierarchy for nested folders */
+#nd-sidebar [data-state="open"] > [data-state="open"],
+#nd-sidebar-mobile [data-state="open"] > [data-state="open"] {
+  padding: 4px 16px;
+
+  a {
+    padding-left: 14px;
+  }
+
+  /* Hide the vertical line indicator on deeply nested items */
+  a::before {
+    display: none;
+  }
+}
+
+/* --- Dark sidebar overrides --- */
+.dark #nd-sidebar a,
+.dark #nd-sidebar-mobile a {
+  &:hover {
+    background: oklch(100% 0 0 / 0.04);
+  }
+
+  &[data-active="true"] {
+    background: oklch(100% 0 0 / 0.08) !important;
+    box-shadow: var(--shadow-surface);
+    color: oklch(var(--foreground)) !important;
+    font-weight: 500;
+  }
+}
+
+/* --- Search bar --- */
+[data-search-full] {
+  background: oklch(var(--field-background));
+  border: 1px solid oklch(var(--field-border));
+  box-shadow: var(--shadow-field);
+  border-radius: var(--radius-md);
+  transition:
+    border-color 150ms var(--ease-smooth),
+    box-shadow 150ms var(--ease-smooth);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+
+  @media (min-width: 640px) {
+    max-width: 300px;
+  }
+  @media (min-width: 768px) {
+    max-width: 400px;
+  }
+
+  kbd {
+    @apply border-none bg-muted px-1.5 text-xs font-medium text-muted-foreground;
+    border-radius: var(--radius-sm);
+  }
+}
+
+#nd-nav [data-search-full] {
+  border: none;
+  background: oklch(var(--muted) / 0.8);
+}
+
+.dark [data-search-full] {
+  backdrop-filter: blur(12px);
+}
+
+.dark [data-search-full] kbd {
+  background: oklch(var(--surface));
+}
+
+/* --- Table of contents --- */
+#nd-toc {
+  @apply pt-6 pl-4;
+  transition: none;
+
+  /* Active indicator line — use primary color */
+  [role="none"] {
+    background: oklch(var(--primary));
+  }
+
+  /* Link truncation — prevent long headings from overflowing */
+  [data-active] {
+    @apply truncate pr-2 text-[13px];
+  }
+
+  /* TOC links */
+  [data-active="true"] {
+    color: oklch(var(--foreground));
+    font-weight: 500;
+  }
+
+  [data-active="false"] {
+    color: oklch(var(--muted-foreground));
+    transition: color 150ms var(--ease-smooth);
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+
+    &:hover {
+      color: oklch(var(--foreground));
+    }
+  }
+}
+
+/* --- Mobile TOC popover --- */
+[data-toc-popover] {
+  border-radius: 0;
+
+  /* Inner header container */
+  > header {
+    background: oklch(var(--background));
+    backdrop-filter: none;
+    border-left: none;
+    border-right: none;
+    border-top: 1px solid oklch(var(--border));
+    border-bottom: 1px solid oklch(var(--border));
+    box-shadow: none;
+  }
+}
+
+/* TOC popover trigger */
+[data-toc-popover-trigger] {
+  color: oklch(var(--muted-foreground));
+  transition: color 150ms var(--ease-smooth);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+
+  &:hover {
+    color: oklch(var(--foreground));
+  }
+}
+
+/* TOC popover content */
+[data-toc-popover-content] {
+  border-bottom: 1px solid oklch(var(--border));
+  background: oklch(var(--surface));
+}
+
+/* --- Mobile TOC nav wrapper --- */
+#nd-tocnav {
+  border-radius: 0;
+  background: oklch(var(--background));
+  backdrop-filter: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-top: 1px solid oklch(var(--border)) !important;
+  border-bottom: 1px solid oklch(var(--border)) !important;
+}
+
+/* --- Code blocks --- */
+
+/* Shiki base — transparent outer wrapper so our scroll container bg shows */
+.prose .shiki {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+
+  /* Code block figure wrapper — no extra padding */
+  figure {
+    padding: 0;
+  }
+
+  /* Copy button container — transparent bg, no border */
+  div:first-of-type {
+    border: none;
+    background: transparent;
+
+    button:hover {
+      background: transparent;
+    }
+  }
+
+  /* Scroll container — subtle background, rounded, horizontal padding */
+  .fd-scroll-container {
+    border: none;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+    background: oklch(0% 0 0 / 0.04);
+    border-radius: var(--radius-md);
+    max-height: fit-content;
+  }
+
+  /* Inline code inside lists */
+  li > code {
+    background: oklch(var(--muted));
+    border-radius: var(--radius-sm);
+    padding: 0.125rem 0.25rem;
+  }
+}
+
+/*
+ * .docs-code-block — Used inside ComponentPreview and other embedded contexts.
+ * Strips margin, border-radius, and border so the code block sits flush
+ * within its parent container.
+ */
+.docs-code-block {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  padding: 1rem 0.5rem 0 0.5rem;
+
+  .fd-scroll-container {
+    border: none;
+    border-radius: 0;
+    background: transparent !important;
+    padding: 0;
+  }
+
+  .line {
+    padding-left: 0 !important;
+  }
+
+  [role="region"] {
+    max-height: 75vh;
+  }
+}
+
+/* Code highlighting — .highlighted class on individual lines */
+.shiki code .highlighted {
+  border-radius: 4px;
+  background-color: oklch(88% 0.01 270) !important;
+}
+
+/* Line numbers — CSS counter system for .docs-code-block-line-numbers */
+.docs-code-block-line-numbers {
+  code {
+    counter-reset: step;
+    counter-increment: step 0;
+  }
+
+  code .line::before {
+    content: counter(step);
+    counter-increment: step;
+    width: 1rem;
+    margin-right: 1.5rem;
+    display: inline-block;
+    text-align: right;
+    color: oklch(var(--muted-foreground) / 0.4);
+  }
+}
+
+/* Dark mode — all code block variants */
+.dark {
+  .prose .shiki {
+    background: transparent;
+
+    .fd-scroll-container {
+      background: oklch(20% 0 0 / 0.4);
+    }
+  }
+
+  .docs-code-block {
+    background: oklch(20% 0 0 / 0.4);
+
+    .fd-scroll-container {
+      background: transparent !important;
+    }
+  }
+
+  .shiki code .highlighted {
+    background-color: oklch(22% 0 0) !important;
+  }
+}
+
+/* --- Callouts --- */
+[data-callout] {
+  border-radius: var(--radius-md);
+  border: 1px solid oklch(var(--border));
+  background: oklch(var(--surface));
+  padding: 1rem 1.25rem;
+}
+
+[data-callout] [data-callout-title] {
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+[data-callout] [data-callout-body] {
+  font-size: 0.875rem;
+  color: oklch(var(--muted-foreground));
+}
+
+[data-callout][data-callout-type="warn"] {
+  border-color: oklch(var(--warning) / 0.3);
+  background: oklch(var(--warning) / 0.05);
+}
+
+[data-callout][data-callout-type="error"] {
+  border-color: oklch(var(--destructive) / 0.3);
+  background: oklch(var(--destructive) / 0.05);
+}
+
+/* --- Fumadocs animations — use our easing curves --- */
+@keyframes custom-fd-fade-in {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0px) saturate(100%);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(8px) saturate(180%);
+  }
+}
+@keyframes custom-fd-fade-out {
+  from {
+    opacity: 1;
+    backdrop-filter: blur(8px) saturate(180%);
+  }
+  to {
+    opacity: 0;
+    backdrop-filter: blur(0px) saturate(100%);
+  }
+}
+
+:root {
+  --animate-fd-fade-in: custom-fd-fade-in 200ms var(--ease-smooth) forwards;
+  --animate-fd-fade-out: custom-fd-fade-out 150ms var(--ease-smooth) forwards;
+  --animate-fd-dialog-in: fd-dialog-in 200ms var(--ease-out-fluid);
+  --animate-fd-dialog-out: fd-dialog-out 150ms var(--ease-in-quart);
+  --animate-fd-popover-in: fd-popover-in 150ms var(--ease-out-fluid);
+  --animate-fd-popover-out: fd-popover-out 100ms var(--ease-in-quart);
+
+  /* Additional Fumadocs animation overrides */
+  --animate-fd-collapsible-down: fd-collapsible-down 150ms var(--ease-smooth);
+  --animate-fd-collapsible-up: fd-collapsible-up 150ms var(--ease-smooth);
+  --animate-fd-accordion-down: fd-accordion-down 200ms var(--ease-out-fluid);
+  --animate-fd-accordion-up: fd-accordion-up 200ms var(--ease-smooth);
+  --animate-fd-nav-menu-in: fd-nav-menu-in 200ms var(--ease-out-fluid);
+  --animate-fd-nav-menu-out: fd-nav-menu-out 200ms var(--ease-smooth);
+  --animate-fd-sidebar-in: fd-sidebar-in 250ms var(--ease-out-fluid);
+  --animate-fd-sidebar-out: fd-sidebar-out 250ms var(--ease-smooth);
+  --animate-fd-enterFromLeft: fd-enterFromLeft 250ms var(--ease-out-fluid);
+  --animate-fd-enterFromRight: fd-enterFromRight 250ms var(--ease-out-fluid);
+  --animate-fd-exitToLeft: fd-exitToLeft 250ms var(--ease-smooth);
+  --animate-fd-exitToRight: fd-exitToRight 250ms var(--ease-smooth);
+
+  /* Sidebar drawer offset — RTL-aware */
+  --fd-sidebar-drawer-offset: 100%;
+}
+
+[dir="rtl"] {
+  --fd-sidebar-drawer-offset: -100%;
+}
+
+/* ============================================
+   THEME BUILDER — Viewport-contained layout
+   Only applies when the theme builder is mounted.
+   ============================================ */
+
+body:has(#theme-builder-page) {
+  /* Reset fumadocs body layout (flex column min-h-screen) */
+  display: block;
+  min-height: auto;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* ============================================
+   VIEW TRANSITIONS
+   ============================================ */
+
+/* Default cross-fade for root snapshot */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: var(--ease-smooth);
+}
+
+/* Docs content — fade + subtle vertical slide */
+::view-transition-old(docs-content) {
+  animation: docs-content-out 150ms var(--ease-smooth) forwards;
+}
+
+::view-transition-new(docs-content) {
+  animation: docs-content-in 200ms var(--ease-smooth) forwards;
+}
+
+@keyframes docs-content-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@keyframes docs-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-old(docs-content),
+  ::view-transition-new(docs-content) {
+    animation-duration: 0s;
+  }
+}

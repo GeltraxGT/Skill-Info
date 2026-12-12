@@ -1,0 +1,90 @@
+---
+title: Compose
+description: AI-generated interfaces powered by Prototyper UI
+---
+
+Compose lets AI models generate live, interactive user interfaces using Prototyper UI components. Models output streaming JSON patches, and Compose progressively renders them into real React components.
+
+## How It Works
+
+1. An AI model receives a system prompt describing available UI components
+2. The model outputs JSONL (one JSON Patch operation per line)
+3. Compose applies patches progressively, building a component tree
+4. The rendered UI is fully interactive — forms bind to state, buttons trigger actions
+
+## Quick Example
+
+```tsx
+import { Renderer } from "@prototyperco/compose"
+import { prototyperComponents } from "@prototyperco/compose/components"
+
+const spec = {
+  root: "card",
+  elements: {
+    card: { type: "Card", props: {}, children: ["heading", "btn"] },
+    heading: { type: "Heading", props: { text: "Hello World", level: 2 } },
+    btn: {
+      type: "Button",
+      props: { label: "Click me" },
+      on: { press: { action: "setState", params: { path: "/clicked", value: true } } },
+    },
+  },
+  state: { clicked: false },
+}
+
+<Renderer spec={spec} registry={prototyperComponents} />
+```
+
+## Key Features
+
+- **20 components** — Button, Card, Input, Tabs, Dialog, and more
+- **Streaming** — UI builds progressively as the model generates
+- **State management** — Two-way data binding with `$bindState`
+- **Actions** — Built-in setState, pushState, removeState, toggleState, navigate
+- **Dynamic expressions** — `$state`, `$cond`, `$template`, `$item` for data binding
+- **Visibility** — Conditional rendering based on state
+- **Validation** — 14 built-in field validators
+- **DX helpers** — Builder functions for actions, visibility, and validation with full autocomplete
+- **Type safety** — Infer spec types from catalog definitions with zero manual typing
+- **Store adapters** — Sync Compose state with Zustand, Redux, or Jotai
+- **Prompt engineering** — Modes, templates, and structured output for OpenAI and Anthropic
+- **Code export** — Convert any spec to copy-paste JSX with `specToJSX()`
+
+## Architecture
+
+Compose is a standalone package (`@prototyperco/compose`) with zero AI SDK dependencies:
+
+- **Core engine** — Framework-agnostic TypeScript: types, state, patching, expressions
+- **React renderer** — Providers, hooks, and component wrappers
+- **Catalog system** — Zod-based component definitions with prompt generation
+- **Codegen** — Spec to JSX code export
+
+```
+@prototyperco/compose
+├── /core       — Types, state store, JSON Patch, expressions, visibility, validation
+├── /react      — Renderer, ComposeProvider, hooks (useUIStream, useBoundProp, etc.)
+├── /components — 20 component wrappers + prototyperComponents registry
+├── /catalog    — Component catalog builder + LLM prompt generation
+└── /codegen    — specToJSX() converter
+```
+
+## Live Canvas
+
+Want real-time AI-powered design? The [Live Canvas](/design) connects AI agents (via MCP) directly to the browser. Changes to specs and themes are pushed over WebSocket and rendered instantly — no manual copy-paste needed. See the [MCP Integration](/docs/compose/mcp) page for setup details.
+
+## Next Steps
+
+- [Getting Started](/docs/compose/getting-started) — Install and render your first spec
+- [Spec Format](/docs/compose/spec-format) — Understand the flat spec structure
+- [Streaming](/docs/compose/streaming) — Connect to an AI model
+- [Expressions](/docs/compose/expressions) — Dynamic values and data binding
+- [Actions](/docs/compose/actions) — Built-in actions and event handling
+- [Visibility](/docs/compose/visibility) — Conditional rendering based on state
+- [Validation](/docs/compose/validation) — Field validation rules and error messages
+- [DX Helpers](/docs/compose/helpers) — Convenience builders for actions, checks, and visibility
+- [Type Safety](/docs/compose/type-safety) — TypeScript inference and type-safe spec building
+- [Store Adapters](/docs/compose/store-adapters) — Integrate with Zustand, Redux, or Jotai
+- [Prompt Engineering](/docs/compose/prompts) — Customize AI prompts and structured outputs
+- [Catalog](/docs/compose/catalog) — Define and register component catalogs
+- [Code Export](/docs/compose/code-export) — Convert specs to copy-paste JSX
+- [API Reference](/docs/compose/api-reference) — Complete API documentation

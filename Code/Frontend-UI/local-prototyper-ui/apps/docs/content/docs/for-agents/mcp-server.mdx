@@ -1,0 +1,143 @@
+---
+title: MCP Server
+description: Give your AI assistant structured access to Prototyper UI components via the Model Context Protocol
+---
+
+The `@prototyperco/mcp` package provides structured access to components, docs, and design tokens via the [Model Context Protocol](https://modelcontextprotocol.io).
+
+## Setup
+
+### Claude Code
+
+```bash
+claude mcp add prototyper-ui -- npx -y @prototyperco/mcp@latest
+```
+
+Or add to `.claude/settings.local.json` in your project:
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### Cursor
+
+Add to `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### OpenCode
+
+Add to your MCP config (e.g. `.opencode/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### VS Code
+
+Add to `.vscode/settings.json`:
+
+```json
+{
+  "mcp.servers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### Gemini CLI
+
+Add to `.gemini/settings.json` in your project, or `~/.gemini/settings.json` globally:
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### Zed
+
+Add to `.zed/settings.json`:
+
+```json
+{
+  "context_servers": {
+    "prototyper-ui": {
+      "command": {
+        "path": "npx",
+        "args": ["-y", "@prototyperco/mcp@latest"]
+      }
+    }
+  }
+}
+```
+
+## Available Tools
+
+| Tool                   | Description                                           |
+| ---------------------- | ----------------------------------------------------- |
+| `list_components`      | List all available components with descriptions       |
+| `get_component_docs`   | Full documentation, API reference, and usage examples |
+| `get_component_source` | Full TypeScript source code for a component           |
+| `get_theme`            | Complete OKLCH design tokens CSS                      |
+| `search_docs`          | Full-text search across all documentation             |
+
+## Resources
+
+The server also exposes MCP resources for direct access:
+
+| Resource URI                          | Content                 |
+| ------------------------------------- | ----------------------- |
+| `prototyper://tokens/css`             | Full design tokens CSS  |
+| `prototyper://docs/components/{name}` | Component documentation |
+
+## Environment Variables
+
+| Variable                 | Default                     | Description                                          |
+| ------------------------ | --------------------------- | ---------------------------------------------------- |
+| `PROTOTYPER_UI_BASE_URL` | `https://prototyper-ui.com` | Override the base URL (useful for local development) |
+
+## Local Development
+
+Point the MCP server at your local docs instance:
+
+```bash
+PROTOTYPER_UI_BASE_URL=http://localhost:3333 npx -y @prototyperco/mcp@latest
+```
+
+## Troubleshooting
+
+- Use `@prototyperco/mcp`, not `@prototyperco/cli mcp`. The MCP package is the supported entrypoint and does not require Bun.
+- Gemini CLI MCP setup and agent skills are separate. Adding a skill does not register an MCP server, and MCP config does not install skills.
+- If Gemini CLI still shows the server as disconnected after editing `settings.json`, run `/mcp refresh` or restart the session.

@@ -1,0 +1,163 @@
+---
+title: Toggle
+description: A two-state toggle button built on Base UI
+links:
+  source: registry/ui/toggle.tsx
+  baseui: https://base-ui.com/react/components/toggle
+---
+
+<ComponentPreview name="toggle-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add toggle",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/toggle.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/toggle.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/toggle.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/toggle.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/toggle.tsx`
+
+## Usage
+
+```tsx
+import { Toggle } from "@/components/ui/toggle";
+
+<Toggle>Bold</Toggle>;
+```
+
+## Examples
+
+### Outline
+
+<ComponentPreview name="toggle-outline" />
+
+### Small
+
+<ComponentPreview name="toggle-sm" />
+
+### Large
+
+<ComponentPreview name="toggle-lg" />
+
+### Disabled
+
+<ComponentPreview name="toggle-disabled" />
+
+### With Text
+
+<ComponentPreview name="toggle-with-text" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the toggle in CSS:
+
+| Slot name | Element             |
+| --------- | ------------------- |
+| `toggle`  | The `<button>` root |
+
+### Customization Examples
+
+```css
+/* Style all pressed toggles */
+[data-slot="toggle"][aria-pressed="true"] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Use className for one-off overrides */
+}
+<Toggle className="rounded-full">Pill Toggle</Toggle>;
+```
+
+## API Reference
+
+### Toggle
+
+A two-state toggle button that can be pressed or unpressed.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "outline"',
+      default: '"default"',
+      description: "Visual style variant",
+    },
+    size: {
+      type: '"default" | "sm" | "lg"',
+      default: '"default"',
+      description: "Size of the toggle",
+    },
+    pressed: {
+      type: "boolean",
+      description: "Controlled pressed state",
+    },
+    onPressedChange: {
+      type: "(pressed: boolean) => void",
+      description: "Callback when pressed state changes",
+    },
+    defaultPressed: {
+      type: "boolean",
+      default: "false",
+      description: "Initial pressed state for uncontrolled usage",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the toggle is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Toggle content",
+    },
+  }}
+/>
+
+All [Base UI Toggle props](https://base-ui.com/react/components/toggle) are forwarded via `...props`.
+
+### toggleVariants
+
+A `cva` helper exported for use outside of the `<Toggle>` component.
+
+```tsx
+import { toggleVariants } from "@/components/ui/toggle";
+
+<button className={toggleVariants({ variant: "outline", size: "sm" })}>
+  Custom Toggle
+</button>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                                |
+| ------- | ------------------------------------- |
+| `Space` | Toggles the pressed state             |
+| `Enter` | Toggles the pressed state             |
+| `Tab`   | Moves focus to / away from the toggle |
+
+### ARIA Attributes
+
+- Renders as a `<button>` element with `aria-pressed` attribute.
+- `aria-pressed="true"` when the toggle is in the pressed state, `aria-pressed="false"` when unpressed.
+- Screen readers announce the toggle as a toggle button with its current pressed/unpressed state.
+- `disabled` attribute is set when the toggle is disabled.
+
+## Related
+
+<RelatedComponents name="toggle" />

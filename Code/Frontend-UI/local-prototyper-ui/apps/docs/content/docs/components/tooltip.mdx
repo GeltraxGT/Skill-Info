@@ -1,0 +1,277 @@
+---
+title: Tooltip
+description: a tooltip that appears on hover built on Base UI
+links:
+  source: registry/ui/tooltip.tsx
+  baseui: https://base-ui.com/react/components/tooltip
+---
+
+<ComponentPreview name="tooltip-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add tooltip",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/tooltip.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/tooltip.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/tooltip.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/tooltip.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/tooltip.tsx`
+
+## Usage
+
+```tsx
+import {
+  Tooltip,
+  TooltipTrigger,
+  TooltipContent,
+  TooltipProvider,
+} from "@/components/ui/tooltip";
+
+<TooltipProvider>
+  <Tooltip>
+    <TooltipTrigger>Hover me</TooltipTrigger>
+    <TooltipContent>Tooltip text</TooltipContent>
+  </Tooltip>
+</TooltipProvider>;
+```
+
+## Anatomy
+
+```tsx
+<TooltipProvider>
+  <Tooltip>
+    <TooltipTrigger />
+    <TooltipContent />
+  </Tooltip>
+</TooltipProvider>
+```
+
+| Sub-component     | `data-slot`        | Purpose                                     | Required |
+| ----------------- | ------------------ | ------------------------------------------- | -------- |
+| `TooltipProvider` | `tooltip-provider` | Shared delay and configuration for tooltips | Yes      |
+| `Tooltip`         | `tooltip`          | Root provider, manages open/close state     | Yes      |
+| `TooltipTrigger`  | `tooltip-trigger`  | Element that triggers the tooltip on hover  | Yes      |
+| `TooltipContent`  | `tooltip-content`  | The popup displaying tooltip text           | Yes      |
+
+## Examples
+
+### Cross Offset
+
+<ComponentPreview name="tooltip-cross-offset" />
+
+### Disabled
+
+<ComponentPreview name="tooltip-disabled" />
+
+### Offset
+
+<ComponentPreview name="tooltip-offset" />
+
+### Position
+
+<ComponentPreview name="tooltip-position" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the tooltip:
+
+| Slot name          | Element                           |
+| ------------------ | --------------------------------- |
+| `tooltip-provider` | Shared provider (no DOM rendered) |
+| `tooltip`          | Root provider (no DOM rendered)   |
+| `tooltip-trigger`  | The trigger element               |
+| `tooltip-content`  | The popup panel                   |
+| `tooltip-arrow`    | Arrow element pointing to trigger |
+
+### Customization Examples
+
+```css
+/* Change tooltip background */
+[data-slot="tooltip-content"] {
+  @apply bg-primary text-primary-foreground;
+}
+
+/* Style the tooltip arrow */
+[data-slot="tooltip-arrow"] {
+  @apply bg-primary fill-primary;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<TooltipContent className="bg-destructive text-destructive-foreground">
+  This action is destructive
+</TooltipContent>;
+```
+
+## API Reference
+
+### TooltipProvider
+
+Shared provider that configures delay and grouping behavior for all child tooltips.
+
+<TypeTable
+  type={{
+    delay: {
+      type: "number",
+      default: "0",
+      description: "Delay in ms before tooltips appear",
+    },
+  }}
+/>
+
+All [Base UI Tooltip.Provider props](https://base-ui.com/react/components/tooltip) are forwarded via `...props`.
+
+### Tooltip
+
+Root component that manages open/close state for a single tooltip.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+    defaultOpen: {
+      type: "boolean",
+      default: "false",
+      description: "Initial open state for uncontrolled usage",
+    },
+  }}
+/>
+
+All [Base UI Tooltip.Root props](https://base-ui.com/react/components/tooltip) are forwarded via `...props`.
+
+### TooltipTrigger
+
+Element that triggers the tooltip on hover and focus.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Tooltip.Trigger props](https://base-ui.com/react/components/tooltip) are forwarded via `...props`.
+
+### TooltipContent
+
+The popup panel displaying the tooltip text, rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"top"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "8",
+      description: "Gap between trigger and popup",
+    },
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"center"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset from the alignment edge",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Tooltip content",
+    },
+  }}
+/>
+
+All [Base UI Tooltip.Popup props](https://base-ui.com/react/components/tooltip) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key      | Action                                          |
+| -------- | ----------------------------------------------- |
+| `Tab`    | Moves focus to the trigger, showing the tooltip |
+| `Escape` | Closes the tooltip                              |
+
+### ARIA Attributes
+
+- `TooltipContent` receives `role="tooltip"` via Base UI.
+- The trigger element receives `aria-describedby` pointing to the tooltip content.
+- Tooltips appear on both hover and focus, ensuring keyboard accessibility.
+- The tooltip includes an arrow element for visual connection to the trigger.
+- Screen readers announce tooltip content when the trigger receives focus.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="tooltip.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description:
+    "A tooltip that displays informational text when hovering over its trigger content",
+  props: z.object({
+    content: z.string().describe("Tooltip text to display on hover"),
+  }),
+  events: [],
+  example: { content: "More information" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "tip",
+  "elements": {
+    "tip": {
+      "type": "Tooltip",
+      "props": {
+        "content": "More information"
+      },
+      "children": ["triggerBtn"]
+    },
+    "triggerBtn": {
+      "type": "Button",
+      "props": { "label": "Hover me", "variant": "outline" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="tooltip" />

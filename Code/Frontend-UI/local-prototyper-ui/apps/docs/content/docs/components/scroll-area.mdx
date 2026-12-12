@@ -1,0 +1,163 @@
+---
+title: Scroll Area
+description: A scrollable container with custom styled scrollbars
+links:
+  source: registry/ui/scroll-area.tsx
+  baseui: https://base-ui.com/react/components/scroll-area
+---
+
+<ComponentPreview name="scroll-area-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add scroll-area",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/scroll-area.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/scroll-area.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/scroll-area.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/scroll-area.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/scroll-area.tsx`
+
+## Usage
+
+```tsx
+import { ScrollArea } from "@/components/ui/scroll-area";
+
+<ScrollArea className="h-72 w-48 rounded-md border">
+  <div className="p-4">{/* Long content here */}</div>
+</ScrollArea>;
+```
+
+## Anatomy
+
+```tsx
+<ScrollArea>
+  {/* ScrollArea.Viewport, ScrollBar, and ScrollArea.Corner are rendered internally */}
+  <div>Your scrollable content</div>
+</ScrollArea>
+```
+
+| Sub-component | `data-slot`             | Purpose                                         | Required |
+| ------------- | ----------------------- | ----------------------------------------------- | -------- |
+| `ScrollArea`  | `scroll-area`           | Root container with built-in viewport/scrollbar | Yes      |
+| `ScrollBar`   | `scroll-area-scrollbar` | Scrollbar track (vertical or horizontal)        | Internal |
+| Viewport      | `scroll-area-viewport`  | Scrollable viewport container                   | Internal |
+| Thumb         | `scroll-area-thumb`     | Draggable scrollbar indicator                   | Internal |
+
+> **Note:** The viewport, scrollbar, thumb, and corner are rendered automatically inside the `ScrollArea` component. You only need to provide child content.
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the scroll area:
+
+| Slot name               | Element                   |
+| ----------------------- | ------------------------- |
+| `scroll-area`           | Root wrapper              |
+| `scroll-area-viewport`  | Scrollable viewport       |
+| `scroll-area-scrollbar` | Scrollbar track           |
+| `scroll-area-thumb`     | Scrollbar thumb indicator |
+
+### Customization Examples
+
+```css
+/* Make the scrollbar wider */
+[data-slot="scroll-area-scrollbar"] {
+  @apply w-3.5;
+}
+
+/* Custom thumb color */
+[data-slot="scroll-area-thumb"] {
+  @apply bg-primary/50;
+}
+```
+
+```tsx
+{
+  /* Add horizontal scrollbar with the ScrollBar component */
+}
+import { ScrollArea, ScrollBar } from "@/components/ui/scroll-area";
+
+<ScrollArea className="w-96 whitespace-nowrap rounded-md border">
+  <div className="flex w-max space-x-4 p-4">
+    {items.map((item) => (
+      <div key={item} className="w-40 shrink-0">
+        {item}
+      </div>
+    ))}
+  </div>
+  <ScrollBar orientation="horizontal" />
+</ScrollArea>;
+```
+
+## API Reference
+
+### ScrollArea
+
+Root component that provides a scrollable viewport with custom scrollbars. Renders a vertical scrollbar by default.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes for the root container",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Scrollable content",
+    },
+  }}
+/>
+
+All [Base UI ScrollArea.Root props](https://base-ui.com/react/components/scroll-area) are forwarded via `...props`.
+
+### ScrollBar
+
+A scrollbar track with a draggable thumb. One vertical scrollbar is rendered by default inside `ScrollArea`. Use this component to add an additional horizontal scrollbar.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"vertical" | "horizontal"',
+      default: '"vertical"',
+      description: "The axis the scrollbar controls",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes for the scrollbar",
+    },
+  }}
+/>
+
+All [Base UI ScrollArea.Scrollbar props](https://base-ui.com/react/components/scroll-area) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key                        | Description                                           |
+| -------------------------- | ----------------------------------------------------- |
+| `Tab`                      | Moves focus into the scroll area viewport             |
+| `ArrowUp` / `ArrowDown`    | Scrolls content vertically when viewport is focused   |
+| `ArrowLeft` / `ArrowRight` | Scrolls content horizontally when viewport is focused |
+| `PageUp` / `PageDown`      | Scrolls content by one page                           |
+| `Home` / `End`             | Scrolls to the start or end of content                |
+
+### ARIA Attributes
+
+- The viewport is focusable with `tabindex="0"` and includes a `focus-visible` ring for keyboard users.
+- Scroll position is managed natively by the browser, providing standard scrolling behavior and screen reader compatibility.
+- The custom scrollbars are decorative overlays; actual scrolling relies on native browser scroll mechanics.
+- `data-has-overflow-x` and `data-has-overflow-y` attributes on the root indicate when content exceeds the viewport.
+- `data-scrolling` is present on the root during active scrolling.
+
+## Related
+
+<RelatedComponents name="scroll-area" />

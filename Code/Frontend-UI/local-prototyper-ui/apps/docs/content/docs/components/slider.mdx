@@ -1,0 +1,351 @@
+---
+title: Slider
+description: A slider input for selecting values within a range
+links:
+  source: registry/ui/slider.tsx
+  baseui: https://base-ui.com/react/components/slider
+---
+
+<ComponentPreview name="slider-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add slider",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/slider.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/slider.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/slider.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/slider.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/slider.tsx`
+
+## Usage
+
+```tsx
+import {
+  Slider,
+  SliderControl,
+  SliderTrack,
+  SliderIndicator,
+  SliderThumb,
+} from "@/components/ui/slider";
+
+<Slider defaultValue={50}>
+  <SliderControl>
+    <SliderTrack>
+      <SliderIndicator />
+      <SliderThumb />
+    </SliderTrack>
+  </SliderControl>
+</Slider>;
+```
+
+## Anatomy
+
+```tsx
+<Slider>
+  <SliderOutput />
+  <SliderControl>
+    <SliderTrack>
+      <SliderIndicator />
+      <SliderThumb />
+    </SliderTrack>
+  </SliderControl>
+</Slider>
+```
+
+| Sub-component     | `data-slot`        | Purpose                            | Required |
+| ----------------- | ------------------ | ---------------------------------- | -------- |
+| `Slider`          | `slider`           | Root provider, manages value state | Yes      |
+| `SliderControl`   | `slider-control`   | Touch/pointer interaction area     | Yes      |
+| `SliderTrack`     | `slider-track`     | The visible track bar              | Yes      |
+| `SliderIndicator` | `slider-indicator` | Filled portion of the track        | Yes      |
+| `SliderThumb`     | `slider-thumb`     | Draggable thumb handle             | Yes      |
+| `SliderOutput`    | `slider-output`    | Displays the current value         | No       |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="slider-disabled" />
+
+### Step Values
+
+<ComponentPreview name="slider-step-values" />
+
+### Values
+
+<ComponentPreview name="slider-values" />
+
+### Vertical
+
+<ComponentPreview name="slider-vertical" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the slider:
+
+| Slot name          | Element                        |
+| ------------------ | ------------------------------ |
+| `slider`           | Root wrapper                   |
+| `slider-control`   | Touch/pointer interaction area |
+| `slider-track`     | The visible track bar          |
+| `slider-indicator` | Filled portion of the track    |
+| `slider-thumb`     | Draggable thumb handle         |
+| `slider-output`    | Current value display          |
+
+### Customization Examples
+
+```css
+/* Custom track height */
+[data-slot="slider-track"] {
+  @apply h-3 rounded-lg;
+}
+
+/* Custom indicator color */
+[data-slot="slider-indicator"] {
+  @apply bg-green-600;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Slider className="w-64" defaultValue={50}>
+  <SliderControl>
+    <SliderTrack className="h-3">
+      <SliderIndicator />
+      <SliderThumb />
+    </SliderTrack>
+  </SliderControl>
+</Slider>;
+```
+
+## API Reference
+
+### Slider
+
+Root component that manages value state and layout.
+
+<TypeTable
+  type={{
+    value: {
+      type: "number | number[]",
+      description: "Controlled value",
+    },
+    defaultValue: {
+      type: "number | number[]",
+      description: "Initial value for uncontrolled usage",
+    },
+    onValueChange: {
+      type: "(value: number | number[], event: Event) => void",
+      description: "Callback when value changes",
+    },
+    onValueCommitted: {
+      type: "(value: number | number[], event: Event) => void",
+      description: "Callback when interaction ends (e.g. pointer up)",
+    },
+    min: {
+      type: "number",
+      default: "0",
+      description: "Minimum value",
+    },
+    max: {
+      type: "number",
+      default: "100",
+      description: "Maximum value",
+    },
+    step: {
+      type: "number",
+      default: "1",
+      description: "Step increment",
+    },
+    largeStep: {
+      type: "number",
+      default: "10",
+      description: "Step increment for Page Up / Page Down",
+    },
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "Orientation of the slider",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the slider is disabled",
+    },
+    name: {
+      type: "string",
+      description: "Name attribute for form submission",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+### SliderControl
+
+The area that receives touch and pointer events for dragging.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider.Control props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+### SliderTrack
+
+The visible bar that represents the full range.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider.Track props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+### SliderIndicator
+
+The filled portion of the track that shows the current value.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider.Indicator props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+### SliderThumb
+
+The draggable handle that the user interacts with.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider.Thumb props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+### SliderOutput
+
+Displays the current slider value as text.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Slider.Value props](https://base-ui.com/react/components/slider) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                |
+| ------------ | ------------------------------------- |
+| `ArrowRight` | Increases the value by one step       |
+| `ArrowUp`    | Increases the value by one step       |
+| `ArrowLeft`  | Decreases the value by one step       |
+| `ArrowDown`  | Decreases the value by one step       |
+| `PageUp`     | Increases the value by one large step |
+| `PageDown`   | Decreases the value by one large step |
+| `Home`       | Sets the value to the minimum         |
+| `End`        | Sets the value to the maximum         |
+| `Tab`        | Moves focus to / away from the thumb  |
+
+### ARIA Attributes
+
+- `Slider` renders with `role="group"` via Base UI.
+- `SliderThumb` renders with `role="slider"`.
+- `aria-valuenow`, `aria-valuemin`, and `aria-valuemax` are set on the thumb.
+- `aria-orientation` is set based on the `orientation` prop.
+- `aria-disabled` is set when the slider is disabled.
+- `SliderOutput` is linked to the thumb via `aria-describedby` for screen reader announcements.
+- Screen readers announce the current value and range when the thumb receives focus.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="slider.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description:
+    "A range slider input for selecting a numeric value within a range",
+  props: z.object({
+    label: z.string().optional().describe("Label displayed above the slider"),
+    min: z.number().optional().describe("Minimum value"),
+    max: z.number().optional().describe("Maximum value"),
+    step: z.number().optional().describe("Step increment"),
+    value: z.number().optional().describe("Current slider value (bindable)"),
+    disabled: z.boolean().optional().describe("Whether the slider is disabled"),
+  }),
+  events: ["change"],
+  example: { label: "Volume", min: 0, max: 100, step: 1, value: 50 },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "volumeSlider",
+  "elements": {
+    "volumeSlider": {
+      "type": "Slider",
+      "props": {
+        "label": "Volume",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 50
+      },
+      "$bindState": { "path": "/volume", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="slider" />

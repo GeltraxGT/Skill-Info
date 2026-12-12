@@ -1,0 +1,196 @@
+---
+title: Hover Card
+description: popup showing content preview on link hover
+links:
+  source: registry/ui/preview-card.tsx
+  baseui: https://base-ui.com/react/components/preview-card
+---
+
+<ComponentPreview name="preview-card-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add preview-card",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/preview-card.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/preview-card.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/preview-card.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/preview-card.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/preview-card.tsx`
+
+## Usage
+
+```tsx
+import {
+  HoverCard,
+  HoverCardTrigger,
+  HoverCardContent,
+} from "@/components/ui/preview-card";
+
+<HoverCard>
+  <HoverCardTrigger href="https://example.com">@example</HoverCardTrigger>
+  <HoverCardContent>
+    <p>Preview content here.</p>
+  </HoverCardContent>
+</HoverCard>;
+```
+
+## Anatomy
+
+```tsx
+<HoverCard>
+  <HoverCardTrigger />
+  <HoverCardContent>{/* your preview content */}</HoverCardContent>
+</HoverCard>
+```
+
+| Sub-component      | `data-slot`          | Purpose                                   | Required |
+| ------------------ | -------------------- | ----------------------------------------- | -------- |
+| `HoverCard`        | `hover-card`         | Root provider, manages open/close state   | Yes      |
+| `HoverCardTrigger` | `hover-card-trigger` | Link element that shows the card on hover | Yes      |
+| `HoverCardContent` | `hover-card-content` | The popup panel anchored to the trigger   | Yes      |
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the hover card:
+
+| Slot name            | Element                         |
+| -------------------- | ------------------------------- |
+| `hover-card`         | Root provider (no DOM rendered) |
+| `hover-card-trigger` | The trigger link element        |
+| `hover-card-portal`  | Portal container                |
+| `hover-card-content` | The popup panel                 |
+
+### Customization Examples
+
+```css
+/* Make hover card wider */
+[data-slot="hover-card-content"] {
+  @apply w-80;
+}
+
+/* Style the trigger link */
+[data-slot="hover-card-trigger"] {
+  @apply underline decoration-foreground/30 underline-offset-4;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<HoverCardContent className="w-96 p-6">
+  {/* Rich preview content */}
+</HoverCardContent>;
+```
+
+## API Reference
+
+### HoverCard
+
+Root component that manages open/close state. The card opens when the trigger is hovered.
+
+<TypeTable
+  type={{
+    open: {
+      type: "boolean",
+      description: "Controlled open state",
+    },
+    onOpenChange: {
+      type: "(open: boolean) => void",
+      description: "Callback when open state changes",
+    },
+    defaultOpen: {
+      type: "boolean",
+      default: "false",
+      description: "Initial open state for uncontrolled usage",
+    },
+  }}
+/>
+
+All [Base UI PreviewCard.Root props](https://base-ui.com/react/components/preview-card) are forwarded via `...props`.
+
+### HoverCardTrigger
+
+The link element that shows the hover card when hovered. Renders an `<a>` element by default.
+
+<TypeTable
+  type={{
+    href: {
+      type: "string",
+      description: "URL the link points to",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI PreviewCard.Trigger props](https://base-ui.com/react/components/preview-card) are forwarded via `...props`.
+
+### HoverCardContent
+
+The popup panel rendered inside a portal with a positioner.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"center"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "4",
+      description: "Offset from the alignment edge",
+    },
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Preferred side relative to trigger",
+    },
+    sideOffset: {
+      type: "number",
+      default: "4",
+      description: "Gap between trigger and popup",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Hover card content",
+    },
+  }}
+/>
+
+All [Base UI PreviewCard.Popup props](https://base-ui.com/react/components/preview-card) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key      | Action                |
+| -------- | --------------------- |
+| `Escape` | Closes the hover card |
+
+### ARIA Attributes
+
+- The trigger renders as an `<a>` element, providing native link semantics.
+- The hover card is intended for sighted users as a progressive enhancement -- the link remains functional without the card.
+- Content inside the card is not announced to screen readers unless focused.
+- The card opens on hover with a default delay of 600ms and closes with a 300ms delay.
+
+## Related
+
+<RelatedComponents name="preview-card" />

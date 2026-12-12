@@ -1,0 +1,171 @@
+---
+title: Checkbox Group
+description: group of checkboxes with shared state and select-all support
+links:
+  source: registry/ui/checkbox-group.tsx
+  baseui: https://base-ui.com/react/components/checkbox-group
+---
+
+<ComponentPreview name="checkbox-group-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add checkbox-group",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/checkbox-group.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/checkbox-group.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/checkbox-group.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/checkbox-group.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/checkbox-group.tsx`
+
+## Usage
+
+```tsx
+import { CheckboxGroup } from "@/components/ui/checkbox-group";
+import {
+  Checkbox,
+  CheckboxControl,
+  CheckboxIndicator,
+} from "@/components/ui/checkbox";
+
+<CheckboxGroup defaultValue={["option-1"]}>
+  <Checkbox value="option-1">
+    <CheckboxControl>
+      <CheckboxIndicator />
+    </CheckboxControl>
+    Option 1
+  </Checkbox>
+  <Checkbox value="option-2">
+    <CheckboxControl>
+      <CheckboxIndicator />
+    </CheckboxControl>
+    Option 2
+  </Checkbox>
+</CheckboxGroup>;
+```
+
+## Anatomy
+
+```tsx
+<CheckboxGroup>
+  <Checkbox>
+    <CheckboxControl>
+      <CheckboxIndicator />
+    </CheckboxControl>
+    {/* label text */}
+  </Checkbox>
+</CheckboxGroup>
+```
+
+| Sub-component       | `data-slot`          | Purpose                                       | Required |
+| ------------------- | -------------------- | --------------------------------------------- | -------- |
+| `CheckboxGroup`     | `checkbox-group`     | Root container, manages group state           | Yes      |
+| `Checkbox`          | `checkbox`           | Individual checkbox (from checkbox component) | Yes      |
+| `CheckboxControl`   | `checkbox-control`   | Visual box (from checkbox component)          | Yes      |
+| `CheckboxIndicator` | `checkbox-indicator` | Checkmark icon (from checkbox component)      | Yes      |
+
+## Examples
+
+### Parent (Select All)
+
+<ComponentPreview name="checkbox-group-parent" />
+
+### Disabled
+
+<ComponentPreview name="checkbox-group-disabled" />
+
+### Controlled
+
+<ComponentPreview name="checkbox-group-controlled" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the checkbox group:
+
+| Slot name        | Element                           |
+| ---------------- | --------------------------------- |
+| `checkbox-group` | Root container for all checkboxes |
+
+### Customization Examples
+
+```css
+/* Horizontal layout */
+[data-slot="checkbox-group"] {
+  @apply flex-row gap-4;
+}
+```
+
+```tsx
+{
+  /* Override layout via className */
+}
+<CheckboxGroup className="flex-row gap-6">{/* ... */}</CheckboxGroup>;
+```
+
+## API Reference
+
+### CheckboxGroup
+
+Root container that manages which checkboxes are checked.
+
+<TypeTable
+  type={{
+    value: {
+      type: "string[]",
+      description: "Controlled array of checked checkbox values",
+    },
+    defaultValue: {
+      type: "string[]",
+      description: "Initial checked values for uncontrolled usage",
+    },
+    onValueChange: {
+      type: "(value: string[], eventDetails: ChangeEventDetails) => void",
+      description: "Callback when the checked values change",
+    },
+    allValues: {
+      type: "string[]",
+      description:
+        "All checkbox values in the group. Required for the parent (select-all) pattern.",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether all checkboxes in the group are disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI CheckboxGroup props](https://base-ui.com/react/components/checkbox-group) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key     | Action                         |
+| ------- | ------------------------------ |
+| `Space` | Toggles the focused checkbox   |
+| `Tab`   | Moves focus between checkboxes |
+
+### ARIA Attributes
+
+- `CheckboxGroup` renders with `role="group"`.
+- Each `Checkbox` within renders with `role="checkbox"`.
+- `aria-checked` is set to `true`, `false`, or `mixed` (for parent checkbox) based on state.
+- `aria-disabled` is set when the group or an individual checkbox is disabled.
+- The parent checkbox shows `mixed` state when some but not all children are checked.
+
+## Related
+
+<RelatedComponents name="checkbox-group" />

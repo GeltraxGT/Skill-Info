@@ -1,0 +1,109 @@
+---
+title: Spinner
+description: An SVG loading spinner with size variants
+links:
+  source: registry/ui/spinner.tsx
+---
+
+<ComponentPreview name="spinner-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add spinner",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/spinner.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/spinner.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/spinner.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/spinner.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/spinner.tsx`
+
+## Usage
+
+```tsx
+import { Spinner } from "@/components/ui/spinner";
+
+<Spinner />;
+```
+
+## Examples
+
+### Sizes
+
+<ComponentPreview name="spinner-sizes" />
+
+### In Button
+
+<ComponentPreview name="spinner-button" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the spinner in CSS:
+
+| Slot name | Element          |
+| --------- | ---------------- |
+| `spinner` | The `<svg>` root |
+
+### Customization Examples
+
+```css
+/* Change spinner color */
+[data-slot="spinner"] {
+  @apply text-primary;
+}
+```
+
+```tsx
+{
+  /* Custom color via className */
+}
+<Spinner className="text-primary" size="lg" />;
+```
+
+## API Reference
+
+### Spinner
+
+An SVG loading spinner with rotation animation.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"sm" | "md" | "lg"',
+      default: '"md"',
+      description: "Size of the spinner (sm=16px, md=24px, lg=32px).",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"svg">`. All standard SVG props are forwarded via `...props`.
+
+### spinnerVariants
+
+A `cva` helper exported for use outside of the `<Spinner>` component.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Spinner is a non-interactive presentational element and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Add `role="status"` and `aria-label="Loading"` when the spinner indicates an ongoing operation.
+- Use `aria-busy="true"` on the parent container while loading.
+
+## Related
+
+<RelatedComponents name="spinner" />

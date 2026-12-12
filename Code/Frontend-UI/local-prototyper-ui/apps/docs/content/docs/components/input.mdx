@@ -1,0 +1,148 @@
+---
+title: Input
+description: a styled text input field built on Base UI
+links:
+  source: registry/ui/input.tsx
+  baseui: https://base-ui.com/react/components/input
+---
+
+<ComponentPreview name="input-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add input",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/input.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/input.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/input.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/input.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/input.tsx`
+
+## Usage
+
+```tsx
+import { Input } from "@/components/ui/input";
+
+<Input type="email" placeholder="Email" />;
+```
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the input in CSS:
+
+| Slot name | Element            |
+| --------- | ------------------ |
+| `input`   | The `<input>` root |
+
+### Customization Examples
+
+```css
+/* Make all inputs taller */
+[data-slot="input"] {
+  @apply h-12 text-lg;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Input className="rounded-full px-5" placeholder="Pill input" />;
+```
+
+## API Reference
+
+### Input
+
+A styled text input built on Base UI `Input`.
+
+<TypeTable
+  type={{
+    type: {
+      type: "string",
+      description: 'HTML input type (e.g. "text", "email", "password")',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All native `input` props and [Base UI Input props](https://base-ui.com/react/components/input) are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                               |
+| ----- | ------------------------------------ |
+| `Tab` | Moves focus into or out of the input |
+
+### ARIA Attributes
+
+- Renders as a native `<input>` element via Base UI `Input`.
+- `aria-invalid` styling is applied when the input has validation errors.
+- Pair with a `<label>` or `aria-label` to ensure the input is accessible to screen readers.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="input.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A text input field for user data entry",
+  props: z.object({
+    label: z.string().optional().describe("Label displayed above the input"),
+    name: z.string().optional().describe("Field name for form submission"),
+    placeholder: z.string().optional().describe("Placeholder text"),
+    type: z
+      .enum(["text", "email", "password", "number", "search", "tel", "url"])
+      .optional()
+      .describe("Input type"),
+    disabled: z.boolean().optional().describe("Whether the input is disabled"),
+    readOnly: z.boolean().optional().describe("Whether the input is read-only"),
+    value: z.string().optional().describe("Controlled input value"),
+  }),
+  events: ["change", "focus", "blur", "submit"],
+  example: { label: "Name", placeholder: "Enter your name...", type: "text" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "nameInput",
+  "elements": {
+    "nameInput": {
+      "type": "Input",
+      "props": {
+        "label": "Name",
+        "placeholder": "Enter your name...",
+        "type": "text"
+      },
+      "$bindState": { "path": "/name", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="input" />

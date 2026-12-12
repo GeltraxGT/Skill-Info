@@ -1,0 +1,200 @@
+---
+title: Segmented Control
+description: a segmented control for switching between options built on Base UI
+links:
+  source: registry/ui/segmented-control.tsx
+  baseui: https://base-ui.com/react/components/radio-group
+---
+
+<ComponentPreview name="segmented-control-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add segmented-control",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/segmented-control.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/segmented-control.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/segmented-control.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/segmented-control.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/segmented-control.tsx`
+
+## Usage
+
+```tsx
+import {
+  SegmentedControl,
+  SegmentedControlItem,
+} from "@/components/ui/segmented-control";
+```
+
+```tsx
+<SegmentedControl defaultValue="option-1">
+  <SegmentedControlItem value="option-1">Option 1</SegmentedControlItem>
+  <SegmentedControlItem value="option-2">Option 2</SegmentedControlItem>
+  <SegmentedControlItem value="option-3">Option 3</SegmentedControlItem>
+</SegmentedControl>
+```
+
+## Anatomy
+
+```tsx
+<SegmentedControl>
+  <SegmentedControlItem />
+</SegmentedControl>
+```
+
+| Sub-component          | `data-slot`              | Purpose                        | Required |
+| ---------------------- | ------------------------ | ------------------------------ | -------- |
+| `SegmentedControl`     | `segmented-control`      | Root container and radio group | Yes      |
+| `SegmentedControlItem` | `segmented-control-item` | Individual selectable option   | Yes      |
+
+## Examples
+
+### Small
+
+<ComponentPreview name="segmented-control-small" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the segmented control:
+
+| Slot name                     | Element                          |
+| ----------------------------- | -------------------------------- |
+| `segmented-control`           | Root container                   |
+| `segmented-control-item`      | Individual option button         |
+| `segmented-control-indicator` | Check indicator inside each item |
+
+### Customization Examples
+
+```css
+/* Squared segmented control */
+[data-slot="segmented-control"] {
+  @apply rounded-lg;
+}
+
+[data-slot="segmented-control-item"] {
+  @apply rounded-md;
+}
+```
+
+```tsx
+<SegmentedControl className="rounded-lg">
+  <SegmentedControlItem className="rounded-md" value="a">
+    A
+  </SegmentedControlItem>
+  <SegmentedControlItem className="rounded-md" value="b">
+    B
+  </SegmentedControlItem>
+</SegmentedControl>
+```
+
+## API Reference
+
+### SegmentedControl
+
+Root container that manages selection state. Built on Base UI RadioGroup.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"sm" | "md"',
+      default: '"md"',
+      description: "Size of the segmented control.",
+    },
+    value: {
+      type: "string",
+      description: "Controlled selected value.",
+    },
+    defaultValue: {
+      type: "string",
+      description: "Initial selected value for uncontrolled usage.",
+    },
+    onValueChange: {
+      type: "(value: string, event: Event) => void",
+      description: "Callback when the selected value changes.",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the entire control is disabled.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "SegmentedControlItem elements.",
+    },
+  }}
+/>
+
+All [Base UI RadioGroup props](https://base-ui.com/react/components/radio-group) are forwarded via `...props`.
+
+### SegmentedControlItem
+
+An individual selectable option within the segmented control.
+
+<TypeTable
+  type={{
+    value: {
+      type: "string",
+      description: "The value of this option.",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether this item is disabled.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item label content.",
+    },
+  }}
+/>
+
+All [Base UI Radio props](https://base-ui.com/react/components/radio-group) are forwarded via `...props`.
+
+### segmentedControlVariants
+
+A `cva` helper exported for applying segmented control styles outside the component.
+
+```tsx
+import { segmentedControlVariants } from "@/components/ui/segmented-control";
+
+<div className={segmentedControlVariants({ size: "sm" })}>Custom element</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                         |
+| ------------ | ---------------------------------------------- |
+| `Tab`        | Moves focus to the segmented control           |
+| `ArrowRight` | Moves focus and selection to the next item     |
+| `ArrowLeft`  | Moves focus and selection to the previous item |
+| `Space`      | Selects the focused item                       |
+
+### ARIA Attributes
+
+- The root renders with `role="radiogroup"` via Base UI.
+- Each item renders with `role="radio"`.
+- `aria-checked` is set to `true` on the selected item, `false` on others.
+- `aria-disabled` is set when the control or individual items are disabled.
+
+## Related
+
+<RelatedComponents name="segmented-control" />

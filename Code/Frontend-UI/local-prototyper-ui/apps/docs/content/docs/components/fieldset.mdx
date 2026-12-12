@@ -1,0 +1,151 @@
+---
+title: Fieldset
+description: A fieldset with accessible legend for grouping related form controls
+links:
+  source: registry/ui/fieldset.tsx
+  baseui: https://base-ui.com/react/components/fieldset
+---
+
+<ComponentPreview name="fieldset-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add fieldset",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/fieldset.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/fieldset.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/fieldset.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/fieldset.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/fieldset.tsx`
+
+## Usage
+
+```tsx
+import { Fieldset, FieldsetLegend } from "@/components/ui/fieldset";
+
+<Fieldset>
+  <FieldsetLegend>Preferences</FieldsetLegend>
+  {/* form controls */}
+</Fieldset>;
+```
+
+## Anatomy
+
+```tsx
+<Fieldset>
+  <FieldsetLegend />
+  {/* Field, Checkbox, RadioGroup, or other controls */}
+</Fieldset>
+```
+
+| Sub-component    | `data-slot`       | Purpose                                          | Required |
+| ---------------- | ----------------- | ------------------------------------------------ | -------- |
+| `Fieldset`       | `fieldset`        | Root container, renders `<fieldset>` with ARIA   | Yes      |
+| `FieldsetLegend` | `fieldset-legend` | Accessible legend, renders `<div>` with ARIA tie | Yes      |
+
+## Examples
+
+### Disabled
+
+<ComponentPreview name="fieldset-disabled" />
+
+### With Fields
+
+<ComponentPreview name="fieldset-with-fields" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the fieldset:
+
+| Slot name         | Element                 |
+| ----------------- | ----------------------- |
+| `fieldset`        | Root fieldset container |
+| `fieldset-legend` | Legend text             |
+
+### Customization Examples
+
+```css
+/* Tighter fieldset spacing */
+[data-slot="fieldset"] {
+  @apply gap-4;
+}
+
+/* Style the legend as a smaller label */
+[data-slot="fieldset-legend"] {
+  @apply text-sm text-muted-foreground;
+}
+```
+
+```tsx
+{
+  /* Label-sized legend variant */
+}
+<Fieldset>
+  <FieldsetLegend variant="label">Settings</FieldsetLegend>
+  {/* ... */}
+</Fieldset>;
+```
+
+## API Reference
+
+### Fieldset
+
+Root container that groups related form controls. Renders a `<fieldset>` element.
+
+<TypeTable
+  type={{
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether all controls within the fieldset are disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Fieldset.Root props](https://base-ui.com/react/components/fieldset) are forwarded via `...props`.
+
+### FieldsetLegend
+
+Accessible legend that is automatically associated with the fieldset. Renders a `<div>` element.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"legend" | "label"',
+      default: '"legend"',
+      description:
+        'Size variant — "legend" for section headings, "label" for smaller inline labels',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Fieldset.Legend props](https://base-ui.com/react/components/fieldset) are forwarded via `...props`.
+
+## Accessibility
+
+### ARIA Attributes
+
+- `Fieldset` renders a `<fieldset>` element with native grouping semantics.
+- `FieldsetLegend` renders a `<div>` but is automatically associated with the fieldset via `aria-labelledby`.
+- When `disabled` is set on the fieldset, all nested controls inherit the disabled state.
+- Screen readers announce the legend as the group label when navigating into the fieldset.
+
+## Related
+
+<RelatedComponents name="fieldset" />

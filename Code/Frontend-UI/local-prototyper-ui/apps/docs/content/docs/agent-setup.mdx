@@ -1,0 +1,129 @@
+---
+title: Agent Setup
+description: One-page setup guide for AI agents to install and configure Prototyper UI.
+---
+
+## What is Prototyper UI?
+
+A component library designed end-to-end for generative UI. 59 accessible React components built on Base UI, Tailwind CSS v4, and OKLCH design tokens. Every component is a file — agents can read, compose, and render them in real time through structured MCP access. Humans can read the source, change anything, and ship it as their own.
+
+The **Live Canvas** is a live browser preview powered by Yjs. It lets agents and humans see the same UI in real time.
+
+## Install the MCP server
+
+The `@prototyperco/mcp` package gives your agent structured access to components, docs, tokens, and the Live Canvas. Any MCP-compatible agent works — Claude Code, Cursor, OpenCode, Codex, VS Code, and more.
+
+### Claude Code
+
+```bash
+claude mcp add prototyper-ui -- npx -y @prototyperco/mcp@latest
+```
+
+### Cursor
+
+Add to `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### VS Code
+
+Add to `.vscode/settings.json`:
+
+```json
+{
+  "mcp.servers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### Gemini CLI
+
+Add to `.gemini/settings.json` in your project, or `~/.gemini/settings.json` globally:
+
+```json
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+```
+
+### Codex CLI
+
+```bash
+mkdir -p ~/.codex && cat >> ~/.codex/config.json << 'EOF'
+{
+  "mcpServers": {
+    "prototyper-ui": {
+      "command": "npx",
+      "args": ["-y", "@prototyperco/mcp@latest"]
+    }
+  }
+}
+EOF
+```
+
+### Other agents
+
+Any agent that supports MCP can use the same config. The command is always `npx -y @prototyperco/mcp@latest`.
+
+## Set up the project
+
+If the workspace doesn't already have Prototyper UI configured, run:
+
+```bash
+bunx @prototyperco/cli setup
+```
+
+This installs dependencies, writes design tokens, configures Tailwind, adds MCP config for detected editors and Gemini CLI, and syncs skills for supported agents.
+
+## Verify
+
+After installing the MCP server, call `list_components`. If it returns a list of components, the server is working.
+
+For Gemini CLI, run `/mcp refresh` or restart the session after editing `settings.json`. If Gemini asks you to trust the workspace before starting the server, accept the prompt first.
+
+## Start designing
+
+Call `design_create` to open a live Live Canvas session. The bridge server starts automatically on the first call.
+
+```
+design_create({ title: "Login Page" })
+```
+
+This returns a `previewUrl` — open it in a browser to see live updates as the agent builds UI.
+
+## Key MCP tools
+
+| Tool              | Purpose                                         |
+| ----------------- | ----------------------------------------------- |
+| `list_components` | List all 56 components                          |
+| `get_component`   | Full source, docs, and examples for a component |
+| `get_theme`       | OKLCH design tokens CSS                         |
+| `design_create`   | Start a new Live Canvas session                 |
+| `design_update`   | Push component changes to the live preview      |
+| `design_theme`    | Update the theme in real time                   |
+| `design_get`      | Read the current design state                   |
+
+## Further reading
+
+- [MCP Server docs](/docs/for-agents/mcp-server) — full tool reference and environment variables
+- [Agent Skills docs](/docs/for-agents/skills) — Gemini CLI and Antigravity skill installs
+- [Live Canvas docs](/docs/design-bridge/getting-started) — architecture, sessions, and advanced usage
+- [Component list](/docs/components/button) — browse all components

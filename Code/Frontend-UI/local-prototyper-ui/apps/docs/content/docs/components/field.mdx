@@ -1,0 +1,398 @@
+---
+title: Field
+description: Form field wrapper with label, description, and error message
+links:
+  source: registry/ui/field.tsx
+  baseui: https://base-ui.com/react/components/field
+---
+
+<ComponentPreview name="field-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add field",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/field.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/field.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/field.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/field.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/field.tsx`
+
+## Usage
+
+```tsx
+import { Field, FieldLabel, FieldDescription } from "@/components/ui/field";
+```
+
+```tsx
+<Field>
+  <FieldLabel>Email</FieldLabel>
+  <input />
+  <FieldDescription>Enter your email address.</FieldDescription>
+</Field>
+```
+
+## Anatomy
+
+```tsx
+<FieldSet>
+  <FieldLegend />
+  <Field>
+    <FieldLabel>{/* input, checkbox, or other control */}</FieldLabel>
+    <FieldContent>
+      <FieldDescription />
+      <FieldError />
+    </FieldContent>
+  </Field>
+  <FieldSeparator />
+</FieldSet>
+```
+
+Or with `FieldGroup` for grouped inputs:
+
+```tsx
+<Field>
+  <FieldLabel />
+  <FieldGroup>{/* grouped inputs or controls */}</FieldGroup>
+  <FieldDescription />
+  <FieldError />
+</Field>
+```
+
+| Sub-component      | `data-slot`         | Purpose                                       | Required |
+| ------------------ | ------------------- | --------------------------------------------- | -------- |
+| `Field`            | `field`             | Root wrapper, provides layout and orientation | Yes      |
+| `FieldLabel`       | `field-label`       | Label for the field control                   | No       |
+| `FieldTitle`       | `field-label`       | Non-interactive label text (renders as `div`) | No       |
+| `FieldDescription` | `field-description` | Helper/description text                       | No       |
+| `FieldError`       | `field-error`       | Validation error message with `role="alert"`  | No       |
+| `FieldGroup`       | `field-group`       | Styled group container for composed inputs    | No       |
+| `FieldContent`     | `field-content`     | Content wrapper for description and error     | No       |
+| `FieldSet`         | `field-set`         | Fieldset element for grouping multiple fields | No       |
+| `FieldLegend`      | `field-legend`      | Legend for a fieldset                         | No       |
+| `FieldSeparator`   | `field-separator`   | Visual separator between fields               | No       |
+
+## Examples
+
+### Horizontal
+
+<ComponentPreview name="field-horizontal" />
+
+### Required
+
+<ComponentPreview name="field-required" />
+
+### Error
+
+<ComponentPreview name="field-error" />
+
+### With Select
+
+<ComponentPreview name="field-with-select" />
+
+### With Checkbox
+
+<ComponentPreview name="field-with-checkbox" />
+
+### Field Group
+
+<ComponentPreview name="field-group" />
+
+### Fieldset
+
+<ComponentPreview name="field-fieldset" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the field:
+
+| Slot name                 | Element                               |
+| ------------------------- | ------------------------------------- |
+| `field`                   | Root wrapper div                      |
+| `field-label`             | Label element                         |
+| `field-description`       | Description paragraph                 |
+| `field-error`             | Error message container               |
+| `field-group`             | Grouped input container               |
+| `field-content`           | Content wrapper (description + error) |
+| `field-set`               | Fieldset element                      |
+| `field-legend`            | Legend element                        |
+| `field-separator`         | Visual separator                      |
+| `field-separator-content` | Text inside separator                 |
+
+### Customization Examples
+
+```css
+/* Change label styling globally */
+[data-slot="field-label"] {
+  @apply text-base font-semibold;
+}
+
+/* Style error messages */
+[data-slot="field-error"] {
+  @apply text-xs font-medium;
+}
+
+/* Make field groups pill-shaped */
+[data-slot="field-group"] {
+  @apply rounded-full;
+}
+```
+
+```tsx
+{
+  /* Override field orientation */
+}
+<Field orientation="horizontal">
+  <FieldLabel>Name</FieldLabel>
+  <input />
+</Field>;
+```
+
+## API Reference
+
+### Field
+
+Root wrapper that provides layout direction and grouping for form controls.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"vertical" | "horizontal" | "responsive"',
+      default: '"vertical"',
+      description:
+        'Layout direction of the field. "responsive" switches from vertical to horizontal at the @md container breakpoint.',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Field content.",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### FieldLabel
+
+Label element that wraps or precedes a form control. Built on the `Label` component.
+
+<TypeTable
+  type={{
+    required: {
+      type: "boolean",
+      description: "Displays a red asterisk (*) after the label text.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Label content.",
+    },
+  }}
+/>
+
+All `Label` props are forwarded via `...props`.
+
+### FieldTitle
+
+Non-interactive label text rendered as a `div` instead of a `<label>`. Useful when the field does not contain a single focusable control.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Title content.",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### FieldDescription
+
+Descriptive helper text rendered below the control. Automatically hidden when the field is in an invalid state.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Description content.",
+    },
+  }}
+/>
+
+All standard `p` props are forwarded via `...props`.
+
+### FieldError
+
+Validation error message with animated reveal and live-region semantics.
+
+<TypeTable
+  type={{
+    errors: {
+      type: "Array<{ message?: string } | undefined>",
+      description:
+        "Array of error objects to display. Duplicate messages are deduplicated. Multiple errors render as a list.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom error content (overrides the errors prop).",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### FieldGroup
+
+Styled container for grouping multiple inputs or addon elements into a single bordered row.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"default" | "ghost"',
+      default: '"default"',
+      description:
+        'Visual style. "default" shows a bordered, shadowed input container. "ghost" removes all styling.',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Grouped content.",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### FieldContent
+
+Flex column wrapper for description and error message content. Useful in horizontal layouts to keep description and error stacked beside the control.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Content.",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### FieldSet
+
+A `<fieldset>` element for grouping related fields. Automatically adjusts gap for checkbox-group and radio-group children.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Fieldset content.",
+    },
+  }}
+/>
+
+All standard `fieldset` props are forwarded via `...props`.
+
+### FieldLegend
+
+Legend element for a fieldset with size variant support.
+
+<TypeTable
+  type={{
+    variant: {
+      type: '"legend" | "label"',
+      default: '"legend"',
+      description:
+        '"legend" renders at base text size, "label" renders at small text size matching FieldLabel.',
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Legend content.",
+    },
+  }}
+/>
+
+All standard `legend` props are forwarded via `...props`.
+
+### FieldSeparator
+
+Visual separator between fields, optionally displaying centered text content.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description:
+        "Optional text content displayed centered on the separator line.",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                                    |
+| ----- | ----------------------------------------- |
+| `Tab` | Moves focus to the next focusable control |
+
+### ARIA Attributes
+
+- `Field` renders with `role="group"` to semantically group the label, control, and messages.
+- `FieldError` renders with `role="alert"` and `aria-live="polite"` so error messages are announced by screen readers when they appear.
+- `data-orientation` is set on the field root to indicate layout direction.
+- `data-invalid` can be set to indicate validation errors, propagating destructive text color to children.
+- `data-disabled` is set when the field is disabled, and disabled styling propagates to child labels.
+- `FieldLabel` with `required` adds a visual asterisk indicator.
+
+## Related
+
+<RelatedComponents name="field" />

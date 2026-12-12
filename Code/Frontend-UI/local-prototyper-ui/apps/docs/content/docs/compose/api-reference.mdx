@@ -1,0 +1,1016 @@
+---
+title: Compose API Reference
+description: Complete API reference for @prototyperco/compose
+---
+
+This is the full API reference for `@prototyperco/compose`, organized by import path.
+
+## Main Entry
+
+```ts
+import { ... } from "@prototyperco/compose"
+```
+
+The main entry re-exports everything from `core`, `catalog`, and `react`, plus:
+
+| Export                      | Type                | Description                                                |
+| --------------------------- | ------------------- | ---------------------------------------------------------- |
+| `prototyperComponents`      | `ComponentRegistry` | Pre-built registry of 20 Prototyper UI component renderers |
+| `specToJSX(spec, options?)` | Function            | Convert a spec to copy-paste JSX code                      |
+
+---
+
+## Core
+
+```ts
+import { ... } from "@prototyperco/compose/core"
+```
+
+### Types
+
+#### Spec & Elements
+
+<TypeTable
+  type={{
+    root: { type: "string", description: "Key of the root element" },
+    elements: {
+      type: "Record<string, UIElement>",
+      description: "Flat map of elements by key",
+    },
+    state: {
+      type: "Record<string, unknown>",
+      description: "Optional initial state model",
+    },
+  }}
+/>
+
+#### UIElement
+
+<TypeTable
+  type={{
+    type: { type: "string", description: "Component type from the catalog" },
+    props: {
+      type: "Record<string, unknown>",
+      description: "Component props (may contain dynamic expressions)",
+    },
+    children: {
+      type: "string[]",
+      description: "Child element keys (flat references)",
+    },
+    visible: {
+      type: "VisibilityCondition",
+      description: "Conditional rendering condition",
+    },
+    on: {
+      type: "Record<string, ActionBinding>",
+      description: "Event-to-action bindings",
+    },
+    repeat: {
+      type: "RepeatBinding",
+      description: "Repeat over items in a state array",
+    },
+    watch: {
+      type: "string[]",
+      description: "State paths to watch for changes",
+    },
+  }}
+/>
+
+#### Expression Types
+
+All 8 expression types that can appear in prop values:
+
+| Type                  | Shape                          | Description                                         |
+| --------------------- | ------------------------------ | --------------------------------------------------- |
+| `StateExpression`     | `{ $state: string }`           | Read from global state by JSON Pointer path         |
+| `ItemExpression`      | `{ $item: string }`            | Read from current repeat item (`""` for whole item) |
+| `IndexExpression`     | `{ $index: true }`             | Current repeat index (zero-based)                   |
+| `BindStateExpression` | `{ $bindState: string }`       | Two-way binding to global state path                |
+| `BindItemExpression`  | `{ $bindItem: string }`        | Two-way binding to repeat item field                |
+| `CondExpression`      | `{ $cond, $then, $else? }`     | Conditional value based on a visibility condition   |
+| `ComputedExpression`  | `{ $computed: string, args? }` | Call a registered computed function                 |
+| `TemplateExpression`  | `{ $template: string }`        | String interpolation with `${/path}` references     |
+
+The union type `Expression` includes all 8. `DynamicValue<T>` is `T | Expression`. Convenience aliases: `DynamicString`, `DynamicNumber`, `DynamicBoolean`.
+
+#### VisibilityCondition
+
+```ts
+type VisibilityCondition =
+  | boolean
+  | SingleCondition
+  | SingleCondition[] // implicit AND
+  | { $and: VisibilityCondition[] }
+  | { $or: VisibilityCondition[] };
+```
+
+`SingleCondition` is `StateCondition | ItemCondition | IndexCondition`, each supporting comparison operators: `eq`, `neq`, `gt`, `gte`, `lt`, `lte`, `not`.
+
+#### RepeatBinding
+
+<TypeTable
+  type={{
+    source: {
+      type: "string",
+      description: "JSON Pointer path to a state array",
+    },
+    itemKey: {
+      type: "string",
+      description: "Field on each item to use as the React key",
+    },
+  }}
+/>
+
+#### ComparisonValue
+
+A numeric comparison value used in visibility conditions. Can be a literal number or a dynamic state reference:
+
+```ts
+type ComparisonValue = number | { $state: string };
+```
+
+Used by the `gt`, `gte`, `lt`, and `lte` operators on visibility conditions and in the `visibility` helper functions.
+
+#### ActionBinding
+
+<TypeTable
+  type={{
+    action: { type: "string", description: "Action handler name" },
+    params: {
+      type: "Record<string, unknown>",
+      description: "Parameters (may contain expressions)",
+    },
+    confirm: {
+      type: "ActionConfirm",
+      description: "Confirmation dialog before execution",
+    },
+    onSuccess: {
+      type: "ActionOnSuccess",
+      description: "Follow-up on success: navigate, set state, or chain action",
+    },
+    onError: {
+      type: "ActionOnError",
+      description: "Follow-up on error: set state or chain action",
+    },
+    preventDefault: {
+      type: "boolean",
+      description: "Call event.preventDefault() before executing the action",
+    },
+  }}
+/>
+
+#### ActionOnSuccess
+
+Follow-up action to run on success. One of three variants:
+
+```ts
+type ActionOnSuccess =
+  | { navigate: string } // Redirect to a URL
+  | { set: Record<string, unknown> } // Set state values
+  | { action: string; params?: Record<string, DynamicValue<unknown>> }; // Chain another action
+```
+
+#### ActionOnError
+
+Follow-up action to run on error. One of two variants:
+
+```ts
+type ActionOnError =
+  | { set: Record<string, unknown> } // Set state values
+  | { action: string; params?: Record<string, DynamicValue<unknown>> }; // Chain another action
+```
+
+#### FlatElement
+
+A `UIElement` enriched with its own key and optional parent key. Useful for tree traversal and debugging:
+
+```ts
+interface FlatElement extends UIElement {
+  key: string;
+  parentKey?: string | null;
+}
+```
+
+#### ActionConfirm
+
+<TypeTable
+  type={{
+    title: { type: "string", description: "Dialog title" },
+    message: { type: "string", description: "Dialog message body" },
+    confirmLabel: { type: "string", description: "Confirm button label" },
+    cancelLabel: { type: "string", description: "Cancel button label" },
+  }}
+/>
+
+#### ValidationCheck
+
+<TypeTable
+  type={{
+    validator: {
+      type: "string",
+      description: "Validator function name (built-in or custom)",
+    },
+    message: { type: "string", description: "Error message on failure" },
+    args: {
+      type: "Record<string, DynamicValue<unknown>>",
+      description:
+        "Arguments passed to the validator. Values can be literals or { $state } references for cross-field validation",
+    },
+    enabled: {
+      type: "VisibilityCondition",
+      description: "Condition for this check to run",
+    },
+  }}
+/>
+
+#### ValidationConfig
+
+<TypeTable
+  type={{
+    checks: {
+      type: "ValidationCheck[]",
+      description: "Array of validation checks",
+    },
+    validateOn: {
+      type: '"change" | "blur" | "submit"',
+      description: "When to run validation",
+      default: '"change"',
+    },
+  }}
+/>
+
+#### StateStore
+
+<TypeTable
+  type={{
+    "get(path)": {
+      type: "(path: string) => unknown",
+      description: "Read a value by JSON Pointer path",
+    },
+    "set(path, value)": {
+      type: "(path: string, value: unknown) => void",
+      description: "Write a value and notify subscribers",
+    },
+    "update(updates)": {
+      type: "(updates: Record<string, unknown>) => void",
+      description: "Write multiple values with a single notification",
+    },
+    "getSnapshot()": {
+      type: "() => StateModel",
+      description: "Return the full state object",
+    },
+    "subscribe(listener)": {
+      type: "(listener: () => void) => () => void",
+      description: "Register a change listener. Returns unsubscribe function",
+    },
+  }}
+/>
+
+#### JsonPatch
+
+<TypeTable
+  type={{
+    op: {
+      type: '"add" | "replace" | "remove" | "move" | "copy" | "test"',
+      description: "RFC 6902 operation",
+    },
+    path: { type: "string", description: "JSON Pointer target path" },
+    value: { type: "unknown", description: "Required for add, replace, test" },
+    from: {
+      type: "string",
+      description: "Required for move, copy (source location)",
+    },
+  }}
+/>
+
+### Path Utilities
+
+| Function           | Signature                                             | Description                                  |
+| ------------------ | ----------------------------------------------------- | -------------------------------------------- |
+| `getByPath`        | `(obj: unknown, path: string) => unknown`             | Get a value by JSON Pointer path             |
+| `setByPath`        | `(obj: Record, path: string, value: unknown) => void` | Set a value by path (mutating)               |
+| `addByPath`        | `(obj: Record, path: string, value: unknown) => void` | Add per RFC 6902 semantics (array splice)    |
+| `removeByPath`     | `(obj: Record, path: string) => void`                 | Remove per RFC 6902 semantics                |
+| `parseJsonPointer` | `(pointer: string) => string[]`                       | Parse a JSON Pointer into unescaped segments |
+
+### Patch Utilities
+
+| Function       | Signature                                        | Description                                     |
+| -------------- | ------------------------------------------------ | ----------------------------------------------- |
+| `applyPatch`   | `(target: Record, patch: JsonPatch) => void`     | Apply a single RFC 6902 patch operation         |
+| `applyPatches` | `(target: Record, patches: JsonPatch[]) => void` | Apply multiple patches in order                 |
+| `deepEqual`    | `(a: unknown, b: unknown) => boolean`            | Deep equality check (used by `test` operations) |
+
+### State
+
+| Function             | Signature                                                                      | Description                                                             |
+| -------------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| `createStateStore`   | `(initialState: Record) => StateStore`                                         | Create an in-memory state store with change notification                |
+| `immutableSetByPath` | `(obj: Record, path: string, value: unknown) => Record`                        | Immutable set (returns new object)                                      |
+| `flattenToPointers`  | `(obj: Record, prefix?: string, maxDepth?: number) => Record<string, unknown>` | Flatten a nested object into a flat map of JSON Pointer paths to values |
+
+### Store Adapter
+
+Bridge an external state store (Zustand, Redux, Jotai, etc.) to the `StateStore` interface:
+
+| Function             | Signature                                    | Description                                            |
+| -------------------- | -------------------------------------------- | ------------------------------------------------------ |
+| `createStoreAdapter` | `(config: StoreAdapterConfig) => StateStore` | Create a StateStore adapter wrapping an external store |
+
+#### StoreAdapterConfig
+
+<TypeTable
+  type={{
+    getSnapshot: {
+      type: "() => StateModel",
+      description: "Return the current state snapshot",
+    },
+    setSnapshot: {
+      type: "(state: StateModel) => void",
+      description: "Replace the state snapshot",
+    },
+    subscribe: {
+      type: "(listener: () => void) => () => void",
+      description: "Subscribe to state changes. Returns unsubscribe function",
+    },
+  }}
+/>
+
+### Prop Resolution
+
+| Function              | Signature                                                                | Description                                                  |
+| --------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------ |
+| `resolvePropValue`    | `(value: unknown, ctx: PropResolutionContext) => unknown`                | Resolve a single prop value (handles all 8 expression types) |
+| `resolveElementProps` | `(props: Record, ctx: PropResolutionContext) => Record`                  | Resolve all props in an element                              |
+| `resolveBindings`     | `(props: Record, ctx?: PropResolutionContext) => Record<string, string>` | Extract `$bindState`/`$bindItem` paths from props            |
+| `resolveActionParam`  | `(value: unknown, ctx: PropResolutionContext) => unknown`                | Resolve action param (`$item` yields path, not value)        |
+
+#### PropResolutionContext
+
+<TypeTable
+  type={{
+    stateModel: { type: "StateModel", description: "Global state model" },
+    repeatItem: { type: "unknown", description: "Current repeat item" },
+    repeatIndex: { type: "number", description: "Current repeat array index" },
+    repeatBasePath: {
+      type: "string",
+      description: "Absolute state path to current repeat item",
+    },
+    functions: {
+      type: "Record<string, ComputedFunction>",
+      description: "Named functions for $computed expressions",
+    },
+  }}
+/>
+
+Type guard functions are exported for each expression type: `isStateExpression`, `isItemExpression`, `isIndexExpression`, `isBindStateExpression`, `isBindItemExpression`, `isCondExpression`, `isComputedExpression`, `isTemplateExpression`.
+
+### Visibility
+
+| Function             | Signature                                                             | Description                     |
+| -------------------- | --------------------------------------------------------------------- | ------------------------------- |
+| `evaluateVisibility` | `(condition: VisibilityCondition, ctx: VisibilityContext) => boolean` | Evaluate a visibility condition |
+| `evaluateCondition`  | `(condition: SingleCondition, ctx: VisibilityContext) => boolean`     | Evaluate a single condition     |
+
+#### VisibilityContext
+
+<TypeTable
+  type={{
+    stateModel: { type: "StateModel", description: "Global state model" },
+    repeatItem: { type: "unknown", description: "Current repeat item" },
+    repeatIndex: { type: "number", description: "Current repeat index" },
+  }}
+/>
+
+Type guards: `isStateCondition`, `isItemCondition`, `isIndexCondition`, `isAndCondition`, `isOrCondition`, `isSingleCondition`.
+
+#### visibility.item
+
+Convenience helpers for building `ItemCondition` objects inside repeat contexts:
+
+| Method                   | Signature                                                  | Description                   |
+| ------------------------ | ---------------------------------------------------------- | ----------------------------- |
+| `visibility.item.when`   | `(field: string) => ItemCondition`                         | Truthy check on an item field |
+| `visibility.item.unless` | `(field: string) => ItemCondition`                         | Falsy check (not: true)       |
+| `visibility.item.eq`     | `(field: string, value: unknown) => ItemCondition`         | Item field equals value       |
+| `visibility.item.neq`    | `(field: string, value: unknown) => ItemCondition`         | Item field not equal          |
+| `visibility.item.gt`     | `(field: string, value: ComparisonValue) => ItemCondition` | Greater than                  |
+| `visibility.item.gte`    | `(field: string, value: ComparisonValue) => ItemCondition` | Greater than or equal         |
+| `visibility.item.lt`     | `(field: string, value: ComparisonValue) => ItemCondition` | Less than                     |
+| `visibility.item.lte`    | `(field: string, value: ComparisonValue) => ItemCondition` | Less than or equal            |
+
+#### visibility.index
+
+Convenience helpers for building `IndexCondition` objects inside repeat contexts:
+
+| Method                 | Signature                           | Description                 |
+| ---------------------- | ----------------------------------- | --------------------------- |
+| `visibility.index.eq`  | `(value: number) => IndexCondition` | Index equals value          |
+| `visibility.index.neq` | `(value: number) => IndexCondition` | Index not equal             |
+| `visibility.index.gt`  | `(value: number) => IndexCondition` | Index greater than          |
+| `visibility.index.gte` | `(value: number) => IndexCondition` | Index greater than or equal |
+| `visibility.index.lt`  | `(value: number) => IndexCondition` | Index less than             |
+| `visibility.index.lte` | `(value: number) => IndexCondition` | Index less than or equal    |
+
+### Actions
+
+| Function            | Signature                                                                                    | Description                                                                         |
+| ------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `resolveAction`     | `(binding: ActionBinding, stateModel: StateModel) => ResolvedAction`                         | Resolve dynamic params and interpolate strings                                      |
+| `executeAction`     | `(resolved: ResolvedAction, handlers: Record, ctx: ActionExecutionContext) => Promise<void>` | Execute a resolved action with chaining                                             |
+| `interpolateString` | `(template: string, stateModel: StateModel) => string`                                       | Replace `${/path}` references in a string                                           |
+| `builtInActions`    | `Record<string, ActionHandler>`                                                              | Default handlers: `setState`, `pushState`, `removeState`, `toggleState`, `navigate` |
+
+#### ActionExecutionContext
+
+<TypeTable
+  type={{
+    getState: {
+      type: "(path: string) => unknown",
+      description: "Read a value from state",
+    },
+    setState: {
+      type: "(path: string, value: unknown) => void",
+      description: "Write a value to state",
+    },
+    navigate: {
+      type: "(url: string) => void",
+      description: "Navigate to a URL (optional)",
+    },
+  }}
+/>
+
+#### Built-in Actions
+
+| Action        | Params            | Description                        |
+| ------------- | ----------------- | ---------------------------------- |
+| `setState`    | `{ path, value }` | Set a value at a state path        |
+| `pushState`   | `{ path, value }` | Append to a state array            |
+| `removeState` | `{ path, index }` | Remove from a state array by index |
+| `toggleState` | `{ path }`        | Toggle a boolean at a state path   |
+| `navigate`    | `{ url }`         | Navigate via `ctx.navigate`        |
+
+### Action Helpers
+
+The `actionBinding` object provides convenience constructors for building `ActionBinding` objects:
+
+| Method                      | Signature                                                                        | Description                        |
+| --------------------------- | -------------------------------------------------------------------------------- | ---------------------------------- |
+| `actionBinding.simple`      | `(action: string, params?: Record) => ActionBinding`                             | Simple action with optional params |
+| `actionBinding.withConfirm` | `(action: string, confirm: ActionConfirm, params?: Record) => ActionBinding`     | Action with confirmation dialog    |
+| `actionBinding.withSuccess` | `(action: string, onSuccess: ActionOnSuccess, params?: Record) => ActionBinding` | Action with success handler        |
+| `actionBinding.withError`   | `(action: string, onError: ActionOnError, params?: Record) => ActionBinding`     | Action with error handler          |
+| `actionBinding.setState`    | `(path: string, value: unknown) => ActionBinding`                                | Set a state value                  |
+| `actionBinding.pushState`   | `(path: string, value: unknown) => ActionBinding`                                | Append to a state array            |
+| `actionBinding.removeState` | `(path: string, index: unknown) => ActionBinding`                                | Remove from a state array by index |
+| `actionBinding.toggleState` | `(path: string) => ActionBinding`                                                | Toggle a boolean                   |
+| `actionBinding.navigate`    | `(url: string) => ActionBinding`                                                 | Navigate to a URL                  |
+
+### Check Helpers
+
+The `check` object provides convenience constructors for building `ValidationCheck` objects with sensible default messages:
+
+| Method              | Signature                                                                  | Description                              |
+| ------------------- | -------------------------------------------------------------------------- | ---------------------------------------- |
+| `check.required`    | `(message?: string) => ValidationCheck`                                    | Required field                           |
+| `check.email`       | `(message?: string) => ValidationCheck`                                    | Email format                             |
+| `check.minLength`   | `(min: number, message?: string) => ValidationCheck`                       | Minimum string/array length              |
+| `check.maxLength`   | `(max: number, message?: string) => ValidationCheck`                       | Maximum string/array length              |
+| `check.pattern`     | `(pattern: string, message?: string) => ValidationCheck`                   | Regex pattern match                      |
+| `check.min`         | `(min: number \| { $state: string }, message?: string) => ValidationCheck` | Minimum numeric value (supports dynamic) |
+| `check.max`         | `(max: number \| { $state: string }, message?: string) => ValidationCheck` | Maximum numeric value (supports dynamic) |
+| `check.numeric`     | `(message?: string) => ValidationCheck`                                    | Must be a number                         |
+| `check.url`         | `(message?: string) => ValidationCheck`                                    | URL format                               |
+| `check.matches`     | `(statePath: string, message?: string) => ValidationCheck`                 | Must match value at state path           |
+| `check.equalTo`     | `(value: unknown, message?: string) => ValidationCheck`                    | Must equal a specific value              |
+| `check.lessThan`    | `(statePath: string, message?: string) => ValidationCheck`                 | Must be less than value at state path    |
+| `check.greaterThan` | `(statePath: string, message?: string) => ValidationCheck`                 | Must be greater than value at state path |
+| `check.requiredIf`  | `(fieldPath: string, message?: string) => ValidationCheck`                 | Required when field is truthy            |
+
+### Validation
+
+| Function             | Signature                                                                            | Description                       |
+| -------------------- | ------------------------------------------------------------------------------------ | --------------------------------- |
+| `runValidation`      | `(checks, value, customValidators?, ctx?, evaluateEnabled?) => ValidationResult`     | Run all checks and collect errors |
+| `runValidationCheck` | `(check, value, customValidators?, ctx?, evaluateEnabled?) => ValidationCheckResult` | Run a single check                |
+| `builtInValidators`  | `Record<string, ValidationFunction>`                                                 | 14 built-in validator functions   |
+
+#### ValidationResult
+
+<TypeTable
+  type={{
+    valid: { type: "boolean", description: "Whether all checks passed" },
+    errors: {
+      type: "string[]",
+      description: "Error messages from failed checks",
+    },
+  }}
+/>
+
+### Streaming
+
+| Function / Type        | Signature                             | Description                                       |
+| ---------------------- | ------------------------------------- | ------------------------------------------------- |
+| `createStreamCompiler` | `() => StreamCompiler`                | Create a stateful JSONL stream compiler           |
+| `parseStreamLine`      | `(line: string) => JsonPatch \| null` | Parse a single JSONL line into a patch            |
+| `nestedToFlat`         | `(tree: Record) => Spec`              | Convert a nested element tree to flat spec format |
+
+#### StreamCompiler
+
+<TypeTable
+  type={{
+    "push(chunk)": {
+      type: "(chunk: string) => Spec | null",
+      description: "Push a text chunk. Returns updated spec if patches applied",
+    },
+    "getSpec()": { type: "() => Spec | null", description: "Get current spec" },
+    "reset()": { type: "() => void", description: "Reset to initial state" },
+  }}
+/>
+
+---
+
+## React
+
+```ts
+import { ... } from "@prototyperco/compose/react"
+// or from the main entry:
+import { ... } from "@prototyperco/compose"
+```
+
+### Renderer
+
+The top-level component that renders a spec.
+
+```tsx
+<Renderer
+  spec={spec}
+  registry={registry}
+  handlers={customHandlers}
+  functions={computedFunctions}
+  navigate={(url) => router.push(url)}
+  onConfirm={(confirm) => window.confirm(confirm.message)}
+  onStateChange={(state) => console.log(state)}
+  loading={isStreaming}
+/>
+```
+
+<TypeTable
+  type={{
+    spec: {
+      type: "Spec | null",
+      description: "The UI spec to render. Renders nothing when null",
+    },
+    registry: {
+      type: "ComponentRegistry",
+      description: "Map of component type names to renderer functions",
+    },
+    handlers: {
+      type: "Record<string, ActionHandler>",
+      description: "Custom action handlers (merged with built-ins)",
+    },
+    functions: {
+      type: "Record<string, ComputedFunction>",
+      description: "Named functions for $computed expressions",
+    },
+    navigate: {
+      type: "(url: string) => void",
+      description: "Navigation callback for the navigate action",
+    },
+    onConfirm: {
+      type: "(confirm: ActionConfirm) => Promise<boolean>",
+      description: "Confirmation dialog handler",
+    },
+    onStateChange: {
+      type: "(state: StateModel) => void",
+      description: "Called on every state change",
+    },
+    loading: {
+      type: "boolean",
+      description: "Passed to component renderers during streaming",
+    },
+  }}
+/>
+
+### ComposeProvider
+
+Composes all context providers. Use this when you need to render elements manually or access hooks outside the Renderer.
+
+```tsx
+<ComposeProvider spec={spec} registry={registry} handlers={handlers}>
+  <ElementRenderer elementKey={spec.root} />
+</ComposeProvider>
+```
+
+Props are the same as `RendererProps` plus `children`, minus `loading`.
+
+### ElementRenderer
+
+Renders a single element by its key. Must be used inside a `ComposeProvider`.
+
+```tsx
+<ElementRenderer elementKey="myElement" loading={false} />
+```
+
+### ComponentRenderProps
+
+Props passed to each component renderer function:
+
+<TypeTable
+  type={{
+    props: {
+      type: "P",
+      description: "Resolved prop values (expressions evaluated)",
+    },
+    children: { type: "ReactNode", description: "Rendered child elements" },
+    emit: {
+      type: "(event: string) => void",
+      description: "Fire an event's action binding",
+    },
+    on: {
+      type: "(event: string) => EventHandle",
+      description: "Check if an event has a binding",
+    },
+    bindings: {
+      type: "Record<string, string>",
+      description: "Map of prop names to bound state paths",
+    },
+    loading: {
+      type: "boolean",
+      description: "Whether the spec is still streaming",
+    },
+  }}
+/>
+
+### Hooks
+
+#### useUIStream
+
+Connect to a streaming JSONL endpoint:
+
+```tsx
+const { spec, isStreaming, error, send, clear } = useUIStream({
+  url: "/api/generate-ui",
+  method: "POST",
+  autoStart: false,
+});
+```
+
+<TypeTable
+  type={{
+    url: { type: "string", description: "Endpoint URL" },
+    method: {
+      type: '"GET" | "POST"',
+      description: "HTTP method",
+      default: '"POST"',
+    },
+    headers: {
+      type: "Record<string, string>",
+      description: "Additional request headers",
+    },
+    body: { type: "unknown", description: "Default request body" },
+    autoStart: {
+      type: "boolean",
+      description: "Start streaming on mount",
+      default: "false",
+    },
+  }}
+/>
+
+Returns:
+
+<TypeTable
+  type={{
+    spec: { type: "Spec | null", description: "The progressively-built spec" },
+    isStreaming: {
+      type: "boolean",
+      description: "Whether a stream is in progress",
+    },
+    error: { type: "Error | null", description: "Last error, if any" },
+    send: {
+      type: "(body?: unknown) => void",
+      description: "Start or restart the stream",
+    },
+    clear: { type: "() => void", description: "Abort stream and reset spec" },
+  }}
+/>
+
+#### useBoundProp
+
+Two-way binding for a single prop value:
+
+```tsx
+const [value, setValue] = useBoundProp<string>(propValue, bindingPath);
+```
+
+When `bindingPath` is provided and the component is inside a `ComposeProvider`, reads/writes go through the state store. Otherwise, falls back to local state.
+
+#### useStateBinding
+
+Direct two-way binding to a state path:
+
+```tsx
+const [value, setValue] = useStateBinding<number>("/counter");
+```
+
+Must be used inside a `ComposeProvider`.
+
+#### useFieldValidation
+
+Client-side field validation tied to a state path:
+
+```tsx
+const { errors, validate, touch, clear } = useFieldValidation("/form/email", {
+  checks: [
+    { validator: "required", message: "Required" },
+    { validator: "email", message: "Invalid email" },
+  ],
+  validateOn: "change",
+});
+```
+
+See the [Validation](/docs/compose/validation) page for full documentation.
+
+### DevTools
+
+#### ComposeDevTools
+
+Debug overlay with spec tree, state inspector, and action log.
+
+```tsx
+<ComposeDevTools defaultOpen={false} actionLog={externalLog} />
+```
+
+See the [DevTools](/docs/compose/devtools) page for full documentation.
+
+#### useDevToolsActionLog
+
+Hook for external action logging:
+
+```tsx
+const { log, record, clear } = useDevToolsActionLog();
+```
+
+### Context Hooks
+
+| Hook                        | Returns                                               | Description                                     |
+| --------------------------- | ----------------------------------------------------- | ----------------------------------------------- |
+| `useComposeState()`         | `{ store, snapshot }`                                 | Access the state store and current snapshot     |
+| `useComposeStateOptional()` | `{ store, snapshot } \| null`                         | Safe version that returns null outside provider |
+| `useComposeActions()`       | `ActionContextValue`                                  | Access action handlers and execution            |
+| `useRepeatScope()`          | `{ repeatItem, repeatIndex, repeatBasePath } \| null` | Access current repeat scope                     |
+| `useComposeFunctions()`     | `Record<string, ComputedFunction>`                    | Access registered computed functions            |
+| `useSpecContext()`          | `{ spec, registry }`                                  | Access the current spec and component registry  |
+
+---
+
+## Catalog
+
+```ts
+import { ... } from "@prototyperco/compose/catalog"
+```
+
+### Builder Functions
+
+| Function          | Signature                                                            | Description                            |
+| ----------------- | -------------------------------------------------------------------- | -------------------------------------- |
+| `defineComponent` | `(def: ComponentDefinition<T>) => ComponentDefinition<T>`            | Define a component with type inference |
+| `defineAction`    | `(def: ActionDefinition<T>) => ActionDefinition<T>`                  | Define an action with type inference   |
+| `defineCatalog`   | `(config: CatalogConfig) => Catalog`                                 | Create a compiled catalog              |
+| `defineRegistry`  | `(catalog: Catalog, componentMap: Record<string, R>) => Registry<R>` | Wire catalog to React renderers        |
+
+### Schema Utilities
+
+| Function / Type             | Signature                                                           | Description                                                                                 |
+| --------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `buildSpecZodSchema`        | `(catalog: Catalog) => z.ZodType`                                   | Build a Zod schema that validates a complete Spec against a catalog                         |
+| `validateElementProps`      | `(element: { type, props }, catalog: Catalog) => { valid, errors }` | Validate an element's literal props against its component schema (expressions are stripped) |
+| `expressionSchema`          | `z.ZodType`                                                         | Zod schema matching any of the 8 expression types                                           |
+| `visibilityConditionSchema` | `z.ZodType`                                                         | Zod schema matching any visibility condition                                                |
+| `dynamicOf`                 | `<T>(baseSchema: z.ZodType<T>) => z.ZodType`                        | Wrap a base schema to also accept expression objects                                        |
+
+### Type Inference
+
+Type-level utilities for extracting TypeScript types from catalog definitions:
+
+```ts
+import type {
+  InferCatalogComponents,
+  InferCatalogActions,
+  InferComponentProps,
+  InferActionParams,
+} from "@prototyperco/compose/catalog";
+```
+
+| Type                        | Description                                            |
+| --------------------------- | ------------------------------------------------------ |
+| `InferCatalogComponents<C>` | Extract the components map type from a Catalog         |
+| `InferCatalogActions<C>`    | Extract the actions map type from a Catalog            |
+| `InferComponentProps<C, K>` | Extract the inferred props type for component name `K` |
+| `InferActionParams<C, K>`   | Extract the inferred params type for action name `K`   |
+
+### Spec Builder
+
+```ts
+import { createSpecBuilder } from "@prototyperco/compose/catalog";
+
+const builder = createSpecBuilder(catalog);
+
+const { key, element } = builder.element(
+  "submitBtn",
+  "Button",
+  { label: "Submit" },
+  {
+    on: { press: { action: "submitForm" } },
+  },
+);
+
+const spec = builder.spec("root", { root: rootElement, submitBtn: element });
+```
+
+| Function            | Signature                           | Description                                                        |
+| ------------------- | ----------------------------------- | ------------------------------------------------------------------ |
+| `createSpecBuilder` | `(catalog: Catalog) => SpecBuilder` | Create a type-safe spec builder for programmatic spec construction |
+
+### Prompt Generation
+
+| Function            | Signature                                                 | Description                              |
+| ------------------- | --------------------------------------------------------- | ---------------------------------------- |
+| `buildSystemPrompt` | `(catalog: Catalog, options?: PromptOptions) => string`   | Generate a complete LLM system prompt    |
+| `buildUserPrompt`   | `(prompt: string, options?: UserPromptOptions) => string` | Wrap a user prompt with optional context |
+
+#### UserPromptOptions
+
+<TypeTable
+  type={{
+    currentSpec: {
+      type: "Spec | null",
+      description: "Include current spec for refinement mode (patches only)",
+    },
+    stateContext: {
+      type: "Record<string, unknown>",
+      description: "Application data for data-driven generation",
+    },
+    maxPromptLength: {
+      type: "number",
+      description: "Truncate the user's prompt text to this character length",
+    },
+  }}
+/>
+
+#### PromptOptions
+
+Options for customizing prompt generation:
+
+<TypeTable
+  type={{
+    mode: {
+      type: '"generate" | "chat"',
+      description: "Prompt mode",
+      default: '"generate"',
+    },
+    customRules: {
+      type: "string[]",
+      description: "Additional rules to include in the system prompt",
+    },
+    system: { type: "string", description: "Custom system prompt prefix" },
+    template: {
+      type: "PromptTemplate",
+      description: "Custom template function for full prompt control",
+    },
+  }}
+/>
+
+#### PromptTemplate
+
+A function that generates a prompt string from context:
+
+```ts
+type PromptTemplate = (context: PromptContext) => string;
+```
+
+#### PromptContext
+
+Context passed to a prompt template function:
+
+<TypeTable
+  type={{
+    catalog: { type: "Catalog", description: "The catalog instance" },
+    componentNames: {
+      type: "string[]",
+      description: "All registered component names",
+    },
+    actionNames: {
+      type: "string[]",
+      description: "All registered action names",
+    },
+    options: { type: "PromptOptions", description: "The prompt options" },
+    formatZodType: {
+      type: "(schema: z.ZodType) => string",
+      description: "Utility to format a Zod type as a string",
+    },
+    defaultPrompt: {
+      type: "string",
+      description: "The default generated prompt (for use in custom templates)",
+    },
+  }}
+/>
+
+#### CatalogValidationResult
+
+Result of `catalog.validate(spec)`:
+
+<TypeTable
+  type={{
+    valid: {
+      type: "boolean",
+      description: "Whether the spec is valid (no error-severity issues)",
+    },
+    data: {
+      type: "Spec | undefined",
+      description: "The validated spec (present when valid)",
+    },
+    issues: {
+      type: "SpecIssue[]",
+      description: "All issues found (errors and warnings)",
+    },
+  }}
+/>
+
+#### SpecIssue
+
+A single issue found during spec validation:
+
+<TypeTable
+  type={{
+    code: {
+      type: "string",
+      description:
+        'Machine-readable issue code (e.g., "missing-root", "unknown-component")',
+    },
+    message: { type: "string", description: "Human-readable description" },
+    severity: { type: '"error" | "warning"', description: "Severity level" },
+    elementKey: {
+      type: "string?",
+      description: "The element key where the issue was found",
+    },
+    path: {
+      type: "string?",
+      description: "Dot-separated path to the problematic field",
+    },
+  }}
+/>
+
+See the [Catalog](/docs/compose/catalog) page for full documentation.
+
+---
+
+## Codegen
+
+```ts
+import { specToJSX } from "@prototyperco/compose";
+// or
+import { specToJSX } from "@prototyperco/compose/codegen";
+```
+
+| Function    | Signature                                          | Description                       |
+| ----------- | -------------------------------------------------- | --------------------------------- |
+| `specToJSX` | `(spec: Spec, options?: CodegenOptions) => string` | Convert a spec to JSX source code |
+
+#### CodegenOptions
+
+<TypeTable
+  type={{
+    indent: {
+      type: "number",
+      description: "Indentation size in spaces",
+      default: "2",
+    },
+    componentName: {
+      type: "string",
+      description: "Exported function name",
+      default: '"GeneratedUI"',
+    },
+    importPrefix: {
+      type: "string",
+      description: "Import path prefix for components",
+      default: '"@/registry/ui"',
+    },
+  }}
+/>
+
+See the [Code Export](/docs/compose/code-export) page for full documentation.
+
+---
+
+## Components
+
+```ts
+import { prototyperComponents } from "@prototyperco/compose/components";
+```
+
+`prototyperComponents` is a `ComponentRegistry` containing renderers for 20 Prototyper UI components:
+
+Button, Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter, Heading, Text, Input, Textarea, Select, Checkbox, Switch, RadioGroup, Tabs, TabsList, TabsTrigger, TabsContent, Dialog, Accordion, Slider, Avatar, Separator, Progress, Tooltip, Badge, Alert.
+
+Each renderer wraps the corresponding Prototyper UI component, mapping the `ComponentRenderProps` interface to the component's native props, handling two-way bindings, and forwarding events.

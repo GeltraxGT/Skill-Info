@@ -1,0 +1,22 @@
+{
+  "title": "Compose",
+  "pages": [
+    "index",
+    "getting-started",
+    "spec-format",
+    "expressions",
+    "streaming",
+    "actions",
+    "visibility",
+    "validation",
+    "helpers",
+    "type-safety",
+    "store-adapters",
+    "prompts",
+    "catalog",
+    "devtools",
+    "code-export",
+    "mcp",
+    "api-reference"
+  ]
+}

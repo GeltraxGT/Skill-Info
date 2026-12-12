@@ -1,0 +1,148 @@
+---
+title: Section
+description: A full-width page section with background variants and constrained content.
+links:
+  source: registry/ui/section.tsx
+---
+
+<ComponentPreview name="section-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add section",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/section.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/section.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/section.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/section.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/section.tsx`
+
+## Usage
+
+```tsx
+import { Section } from "@/components/ui/section";
+```
+
+```tsx
+<Section background="surface" padding="lg">
+  <h2>Section heading</h2>
+  <p>Section content is automatically constrained and centered.</p>
+</Section>
+```
+
+Section wraps content in a full-bleed container with an optional background color. The inner content is automatically constrained to a `maxWidth` and centered with horizontal padding.
+
+## Examples
+
+### Primary Background
+
+<ComponentPreview name="section-primary" />
+
+### Narrow Content
+
+<ComponentPreview name="section-narrow" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target Section parts in CSS:
+
+| Slot name         | Element                       |
+| ----------------- | ----------------------------- |
+| `section`         | The outer `<section>` root    |
+| `section-content` | The inner constrained `<div>` |
+
+### Customization Examples
+
+```css
+/* Add a top border to surface sections */
+[data-slot="section"] {
+  @apply border-t border-border;
+}
+
+/* Override inner content max-width */
+[data-slot="section-content"] {
+  @apply max-w-3xl;
+}
+```
+
+```tsx
+<Section className="border-t border-border" background="muted" padding="lg">
+  Custom styled section
+</Section>
+```
+
+## API Reference
+
+### Section
+
+A full-bleed section with constrained inner content.
+
+<TypeTable
+  type={{
+    background: {
+      type: '"none" | "default" | "surface" | "surface-secondary" | "surface-tertiary" | "muted" | "primary"',
+      default: '"none"',
+      description: "Background color variant for the section.",
+    },
+    padding: {
+      type: '"none" | "sm" | "md" | "lg" | "xl"',
+      default: '"lg"',
+      description: "Vertical padding applied to the section.",
+    },
+    maxWidth: {
+      type: '"sm" | "md" | "lg" | "xl" | "2xl" | "4xl" | "5xl" | "full"',
+      default: '"5xl"',
+      description: "Max-width constraint for the inner content.",
+    },
+    centered: {
+      type: "boolean",
+      default: "true",
+      description: "Whether to center the inner content with mx-auto.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes applied to the outer section.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Section content.",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"section">`. All standard section props are forwarded via `...props`.
+
+### sectionVariants
+
+A `cva` helper exported for use outside of the `<Section>` component.
+
+```tsx
+import { sectionVariants } from "@/components/ui/section";
+
+<div className={sectionVariants({ background: "muted", padding: "lg" })}>
+  Custom element with section styles
+</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+Section is a non-interactive presentational container and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Renders as a native `<section>` element, which is treated as a landmark by assistive technology when given an accessible name.
+- Add `aria-label` or `aria-labelledby` to give the section a meaningful label for screen readers.
+
+## Related
+
+<RelatedComponents name="section" />

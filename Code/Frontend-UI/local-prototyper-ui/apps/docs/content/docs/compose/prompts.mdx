@@ -1,0 +1,360 @@
+---
+title: Prompt Engineering
+description: Customize AI prompts, use structured outputs, and optimize generation quality.
+---
+
+The prompt system converts your catalog into precise instructions for AI models. `buildSystemPrompt` generates the system message describing your components, spec format, and rules. `buildUserPrompt` wraps user requests with context for fresh generation or refinement.
+
+## Prompt Modes
+
+The `mode` option controls how the AI formats its output:
+
+````ts
+import { buildSystemPrompt } from "@prototyperco/compose/catalog";
+
+// Generate mode (default): AI outputs ONLY JSONL patches, no prose
+const generatePrompt = buildSystemPrompt(catalog, { mode: "generate" });
+
+// Chat mode: AI responds conversationally, wraps JSONL in ```spec fences
+const chatPrompt = buildSystemPrompt(catalog, { mode: "chat" });
+````
+
+**Generate mode** (`"generate"`, default) tells the model to output only valid JSONL patches — one JSON object per line, no explanations, no markdown, no code fences. Use this when piping output directly into a `StreamCompiler`.
+
+**Chat mode** (`"chat"`) tells the model to respond naturally and wrap its JSONL patches inside ` ```spec ` code fences. The model can include explanatory text before and after the fence. Use this when building a conversational UI where the user sees both the AI's explanation and the rendered result.
+
+<TypeTable
+  type={{
+    '"generate"': {
+      type: "default",
+      description:
+        "Raw JSONL output only — no prose, no fences. Feed directly to StreamCompiler.",
+    },
+    '"chat"': {
+      type: "string",
+      description:
+        "Conversational response with JSONL wrapped in ```spec code fences.",
+    },
+  }}
+/>
+
+## Custom Rules
+
+Append domain-specific rules to the system prompt with `customRules`. Each string becomes a bullet point in the RULES section the AI sees:
+
+```ts
+const prompt = buildSystemPrompt(catalog, {
+  customRules: [
+    "Always use the Card component as the root element",
+    "Prefer dark variant for all buttons",
+    "Include at least 3 sample items in any list",
+  ],
+});
+```
+
+Custom rules appear after the built-in rules (use only catalog components, always include a root, use flat keys, etc.), so they can refine or constrain the default behavior without overriding it.
+
+## Custom System Introduction
+
+Override the default system introduction with the `system` option. This replaces the opening paragraph that describes the AI's role:
+
+```ts
+const prompt = buildSystemPrompt(catalog, {
+  system:
+    "You are a dashboard builder. Generate admin interfaces using JSON Patch format. Focus on data tables and charts.",
+});
+```
+
+The default introduction is:
+
+> You are a UI generator that outputs JSON. You generate user interfaces by producing a flat UI spec in JSONL (streaming JSON Patch) format.
+
+Everything after the introduction (output format, spec structure, component catalog, rules) is still generated automatically from your catalog.
+
+## Custom Prompt Templates
+
+For full control over the system prompt, pass a `template` function. It receives a `PromptContext` with the catalog, component names, and the default prompt as a starting point:
+
+```ts
+import type { PromptContext } from "@prototyperco/compose/catalog";
+
+const prompt = buildSystemPrompt(catalog, {
+  template: (ctx: PromptContext) => {
+    // Start with the default prompt, then append custom sections
+    return `${ctx.defaultPrompt}
+
+## BRAND GUIDELINES
+- Use blue (#2563eb) as the primary action color
+- All headings must use sentence case
+- Maximum 3 levels of nesting
+`;
+  },
+});
+```
+
+The `PromptContext` object exposes:
+
+<TypeTable
+  type={{
+    catalog: {
+      type: "Catalog",
+      description: "The full catalog instance with components and actions",
+    },
+    componentNames: {
+      type: "string[]",
+      description: "All registered component type names",
+    },
+    actionNames: {
+      type: "string[]",
+      description: "All registered action names",
+    },
+    options: {
+      type: "PromptOptions",
+      description: "The options passed to buildSystemPrompt",
+    },
+    formatZodType: {
+      type: "(schema: z.ZodType) => string",
+      description: "Format a Zod schema into a human-readable string",
+    },
+    defaultPrompt: {
+      type: "string",
+      description: "The full default prompt (before template is applied)",
+    },
+  }}
+/>
+
+You can also build a prompt from scratch using `ctx.catalog` and `ctx.formatZodType`:
+
+```ts
+const prompt = buildSystemPrompt(catalog, {
+  template: (ctx) => {
+    const components = ctx.componentNames
+      .map((name) => {
+        const def = ctx.catalog.components[name]!;
+        return `- ${name}: ${ctx.formatZodType(def.props)}`;
+      })
+      .join("\n");
+
+    return `You are a form builder. Only use these components:\n${components}\n\nOutput JSONL patches.`;
+  },
+});
+```
+
+## User Prompts and Refinement
+
+`buildUserPrompt` wraps a user's request with context about the current spec and application state. It has two modes depending on whether you pass a `currentSpec`:
+
+### Fresh Generation
+
+When no `currentSpec` is provided, the prompt reminds the model to stream patches progressively:
+
+```ts
+import { buildUserPrompt } from "@prototyperco/compose/catalog";
+
+const prompt = buildUserPrompt("Build a pricing page with three tiers");
+```
+
+### Refinement Mode
+
+When you pass an existing spec, the prompt includes the full spec as JSON and instructs the model to output only the patches needed to make the requested change — not a full regeneration:
+
+```ts
+const prompt = buildUserPrompt("Add a free trial toggle to the header", {
+  currentSpec: existingSpec,
+});
+```
+
+The model receives the current spec and instructions like:
+
+- To add a new element: `{"op":"add","path":"/elements/new-key","value":{...}}`
+- To modify an existing element: `{"op":"replace","path":"/elements/existing-key","value":{...}}`
+- To remove an element: `{"op":"remove","path":"/elements/old-key"}`
+
+This keeps refinement responses fast and focused.
+
+### State Context
+
+Provide application data so the model can generate data-driven UIs:
+
+```ts
+const prompt = buildUserPrompt("Show a table of these users", {
+  stateContext: {
+    users: [
+      { id: 1, name: "Alice", role: "Admin" },
+      { id: 2, name: "Bob", role: "Editor" },
+    ],
+    currency: "USD",
+  },
+});
+```
+
+The state context is included as a JSON block with instructions to reference it via `$state` expressions.
+
+### Prompt Length Limits
+
+Truncate user input to avoid exceeding model context limits:
+
+```ts
+const prompt = buildUserPrompt(veryLongUserInput, {
+  maxPromptLength: 2000, // Truncates the user's text to 2000 characters
+});
+```
+
+### UserPromptOptions
+
+<TypeTable
+  type={{
+    currentSpec: {
+      type: "Spec | null",
+      description:
+        "When provided, enables refinement mode — model outputs only patches to modify the existing spec",
+    },
+    stateContext: {
+      type: "Record<string, unknown>",
+      description:
+        "Application data included as context for data-driven generation",
+    },
+    maxPromptLength: {
+      type: "number",
+      description: "Truncate the user's prompt text to this character length",
+    },
+  }}
+/>
+
+## Token Budgeting
+
+The system prompt includes your entire component catalog — every component's name, props schema, description, events, and slots. For large catalogs, this can consume significant tokens.
+
+**Strategies to reduce token usage:**
+
+1. **Keep descriptions concise.** Each component's `description` field appears verbatim in the prompt.
+2. **Use `example` props.** When provided, the prompt uses your example instead of auto-generating one from the schema.
+3. **Split catalogs.** Create focused sub-catalogs for different use cases instead of one catalog with everything:
+
+```ts
+const formCatalog = defineCatalog({
+  components: { Input, Select, Checkbox, RadioGroup, Button },
+});
+
+const dashboardCatalog = defineCatalog({
+  components: { Card, Heading, Text, Table, Chart, Badge },
+});
+
+// Use the right catalog for the task
+const prompt = buildSystemPrompt(formCatalog);
+```
+
+4. **Use a template to trim sections.** If you know the model already understands certain concepts, use a `template` to remove sections like the dynamic values reference or the repeat/list docs.
+
+**Approximate token sizes** (varies by catalog):
+
+- Base prompt (format, rules, examples): ~800 tokens
+- Per component: ~30–80 tokens depending on schema complexity
+- State/expressions/actions reference: ~400 tokens
+
+## Structured Outputs vs Streaming
+
+Compose supports two approaches for AI-generated UIs:
+
+|                           | **JSONL Streaming**                        | **Structured Output (JSON Schema)**                       |
+| ------------------------- | ------------------------------------------ | --------------------------------------------------------- |
+| **Format**                | Newline-delimited JSON Patch operations    | Single JSON object matching the full spec schema          |
+| **Progressive rendering** | Yes — UI fills in as patches arrive        | No — UI renders only after full response                  |
+| **Refinement**            | Patches modify existing spec incrementally | Full spec must be regenerated                             |
+| **Model support**         | Any model that outputs text                | Models with structured output support (OpenAI, Anthropic) |
+| **Validation**            | Per-line — malformed lines are skipped     | Schema-enforced by the model provider                     |
+| **Token efficiency**      | Lower for refinements (patches only)       | Higher for refinements (full spec each time)              |
+| **Setup**                 | `buildSystemPrompt` + `StreamCompiler`     | `catalog.jsonSchema()` + provider's structured output API |
+
+**Use JSONL streaming** (the default) when you want progressive rendering, efficient refinement, and maximum model compatibility.
+
+**Use structured outputs** when you need guaranteed schema compliance and don't need progressive rendering. Export the schema with:
+
+```ts
+const jsonSchema = catalog.jsonSchema();
+// Pass to OpenAI's response_format, Anthropic's tool_use, etc.
+```
+
+## API Endpoints
+
+The docs site exposes three endpoints for external tooling:
+
+### GET /compose/prompt.txt
+
+Returns the full system prompt as plain text. Supports query parameters:
+
+| Parameter | Type                   | Description                         |
+| --------- | ---------------------- | ----------------------------------- |
+| `mode`    | `"generate" \| "chat"` | Prompt mode (default: `"generate"`) |
+| `rules`   | `string`               | Comma-separated custom rules        |
+
+```bash
+# Default generate mode
+curl https://prototyper-ui.com/compose/prompt.txt
+
+# Chat mode with custom rules
+curl "https://prototyper-ui.com/compose/prompt.txt?mode=chat&rules=Use%20dark%20theme,Max%203%20elements"
+```
+
+### GET /compose/schema.json
+
+Returns the full JSON Schema for the spec format, derived from all catalog component and action Zod schemas:
+
+```bash
+curl https://prototyper-ui.com/compose/schema.json
+```
+
+Use this with OpenAI's `response_format: { type: "json_schema", json_schema: schema }` or similar structured output APIs.
+
+### POST /compose/validate
+
+Validates a spec against the catalog. Optionally auto-fixes common issues:
+
+```bash
+curl -X POST https://prototyper-ui.com/compose/validate \
+  -H "Content-Type: application/json" \
+  -d '{"spec": {"root": "main", "elements": {"main": {"type": "Card", "props": {}}}}, "autofix": true}'
+```
+
+**Request body:**
+
+| Field     | Type      | Description                                                                   |
+| --------- | --------- | ----------------------------------------------------------------------------- |
+| `spec`    | `object`  | The spec to validate                                                          |
+| `autofix` | `boolean` | When `true` and spec is invalid, return a corrected spec with a list of fixes |
+
+**Response:**
+
+```json
+{
+  "valid": true,
+  "issues": [],
+  "fixed": {
+    "spec": { "...": "..." },
+    "fixes": ["Added missing children array to element 'main'"]
+  }
+}
+```
+
+The `fixed` field is only present when `autofix: true` and the spec had issues.
+
+## Best Practices
+
+**Start with the defaults.** The built-in prompt covers the spec format, all dynamic expressions, repeat/list rendering, visibility conditions, events, actions, and your full component catalog. Most use cases need only `buildSystemPrompt(catalog)`.
+
+**Use refinement mode for edits.** When the user wants to modify an existing UI, always pass `currentSpec` to `buildUserPrompt`. This produces smaller, faster responses because the model outputs only the patches needed.
+
+**Provide state context for data-driven UIs.** When your app has data the UI should display, pass it as `stateContext` so the model can reference it with `$state` expressions instead of inventing placeholder data.
+
+**Test prompts with the API endpoints.** Fetch `/compose/prompt.txt` to see exactly what the model receives. This is the fastest way to debug generation issues — if the prompt is wrong, the output will be wrong.
+
+**Validate after generation.** Use `catalog.validate(spec)` or the `/compose/validate` endpoint to catch issues in generated specs before rendering. The `autofix` option can correct common structural problems automatically.
+
+**Prefer chat mode for user-facing conversations.** If your product shows the AI's response alongside the rendered UI, use `mode: "chat"` so the model can explain its changes. If the AI's response goes directly to a renderer, use `mode: "generate"`.
+
+## Next Steps
+
+- [Component Catalog](/docs/compose/catalog) — Define components and actions for the prompt system
+- [Streaming](/docs/compose/streaming) — Connect prompts to the streaming pipeline
+- [Validation](/docs/compose/validation) — Validate generated specs against your catalog
+- [API Reference](/docs/compose/api-reference) — Full API reference for all exports

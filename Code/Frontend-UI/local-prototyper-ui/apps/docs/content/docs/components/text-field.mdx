@@ -1,0 +1,259 @@
+---
+title: TextField
+description: A text input with label and validation built on Base UI
+links:
+  source: registry/ui/text-field.tsx
+  baseui: https://base-ui.com/react/components/field
+---
+
+<ComponentPreview name="text-field-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add text-field",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/text-field.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/text-field.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/text-field.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/text-field.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/text-field.tsx`
+
+> **Note:** This component depends on [Field](/docs/components/field). It will be installed automatically.
+
+## Usage
+
+```tsx
+import { TextField, Input } from "@/components/ui/text-field";
+import { FieldLabel } from "@/components/ui/field";
+
+<TextField>
+  <FieldLabel>Name</FieldLabel>
+  <Input placeholder="Enter your name" />
+</TextField>;
+```
+
+## Anatomy
+
+```tsx
+<TextField>
+  <FieldLabel />
+  <Input />
+  <FieldDescription />
+  <FieldError />
+</TextField>
+```
+
+Or with `TextArea`:
+
+```tsx
+<TextField>
+  <FieldLabel />
+  <TextArea />
+  <FieldDescription />
+  <FieldError />
+</TextField>
+```
+
+| Sub-component      | `data-slot`         | Purpose                                   | Required |
+| ------------------ | ------------------- | ----------------------------------------- | -------- |
+| `TextField`        | `text-field`        | Root field wrapper, provides form context | Yes      |
+| `Input`            | `input`             | Single-line text input                    | Yes\*    |
+| `TextArea`         | `textarea`          | Multi-line text input                     | Yes\*    |
+| `FieldLabel`       | `field-label`       | Label for the text field                  | No       |
+| `FieldDescription` | `field-description` | Descriptive helper text                   | No       |
+| `FieldError`       | `field-error`       | Validation error message                  | No       |
+
+\* Use either `Input` or `TextArea`, not both.
+
+## Examples
+
+### Description
+
+<ComponentPreview name="text-field-description" />
+
+### Disabled
+
+<ComponentPreview name="text-field-disabled" />
+
+### Multiline
+
+<ComponentPreview name="text-field-multiline" />
+
+### Read Only
+
+<ComponentPreview name="text-field-readonly" />
+
+### Reusable
+
+<ComponentPreview name="text-field-reusable" />
+
+### Validation
+
+<ComponentPreview name="text-field-validation" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the text field:
+
+| Slot name    | Element                     |
+| ------------ | --------------------------- |
+| `text-field` | Root wrapper (`Field.Root`) |
+| `input`      | The `<input>` element       |
+| `textarea`   | The `<textarea>` element    |
+
+### Customization Examples
+
+```css
+/* Remove border and shadow from all inputs */
+[data-slot="input"] {
+  @apply border-0 shadow-none;
+}
+
+/* Custom focus ring color */
+[data-slot="input"]:focus {
+  @apply ring-2 ring-blue-500;
+}
+```
+
+```tsx
+{
+  /* Override size via className */
+}
+<Input className="h-12 text-lg" placeholder="Large input" />;
+```
+
+## API Reference
+
+### TextField
+
+Root wrapper that provides form field context. Built on Base UI `Field.Root`.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Field content (label, input, etc.)",
+    },
+  }}
+/>
+
+All [Base UI Field props](https://base-ui.com/react/components/field) are forwarded via `...props`.
+
+### Input
+
+A styled single-line text input built on Base UI `Input`.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"sm" | "default" | "lg"',
+      default: '"default"',
+      description: "Size of the input",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Input props](https://base-ui.com/react/components/input) are forwarded via `...props`.
+
+### TextArea
+
+A styled multi-line text area using a native `<textarea>` element.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All native `textarea` props are forwarded via `...props`.
+
+### ProtoTextField
+
+A convenience wrapper that composes `TextField`, `Input`/`TextArea`, `FieldLabel`, `FieldDescription`, and `FieldError` into a single component.
+
+<TypeTable
+  type={{
+    label: {
+      type: "string",
+      description: "Label text for the field",
+    },
+    description: {
+      type: "string",
+      description: "Helper description text",
+    },
+    errorMessage: {
+      type: "string",
+      description: "Validation error message",
+    },
+    textArea: {
+      type: "boolean",
+      description: "Render a TextArea instead of Input",
+    },
+    inputProps: {
+      type: "InputPrimitive.Props & VariantProps",
+      description: "Props passed to the Input sub-component",
+    },
+    textAreaProps: {
+      type: 'React.ComponentProps<"textarea">',
+      description: "Props passed to the TextArea sub-component",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Custom content (replaces Input/TextArea)",
+    },
+  }}
+/>
+
+All [Base UI Field props](https://base-ui.com/react/components/field) are forwarded via `...props`.
+
+### inputVariants
+
+A `cva` helper exported for applying input styles outside of the `<Input>` component.
+
+```tsx
+import { inputVariants } from "@/components/ui/text-field";
+
+<input className={inputVariants({ size: "sm" })} />;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                               |
+| ----- | ------------------------------------ |
+| `Tab` | Moves focus into or out of the input |
+
+### ARIA Attributes
+
+- `TextField` renders as a Base UI `Field.Root`, automatically associating the label, description, and error message with the input via `aria-labelledby`, `aria-describedby`, and `aria-errormessage`.
+- When validation fails, `data-invalid` is set on the input and the field root.
+- `data-disabled` is set when the field is disabled.
+- Screen readers announce the label, description, and any error messages associated with the input.
+
+## Related
+
+<RelatedComponents name="text-field" />

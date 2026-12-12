@@ -1,0 +1,57 @@
+{
+  "$schema": "https://prototyper-ui.com/schema/registry-item.json",
+  "author": "Prototyper UI (https://prototyper-ui.com)",
+  "catalog": {
+    "events": [
+      "change",
+      "Selection changes",
+      "{ value: string }",
+      "focus",
+      "Input focused",
+      "{}",
+      "blur",
+      "Input blurred",
+      "{}"
+    ],
+    "example": {
+      "label": "Assignee",
+      "options": [
+        {
+          "label": "Ada",
+          "value": "ada"
+        },
+        {
+          "label": "Grace",
+          "value": "grace"
+        }
+      ],
+      "placeholder": "Search teammates…"
+    },
+    "props": {
+      "type": "object",
+      "x-zod-source": "z.object({\n    label: z.string().optional(),\n    placeholder: z.string().optional(),\n    options: z.array(\n      z.object({\n        label: z.string(),\n        value: z.string(),\n      }),\n    ),\n    value: z.string().optional(),\n    disabled: z.boolean().optional(),\n  })"
+    },
+    "slots": []
+  },
+  "category": "Forms",
+  "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+  ],
+  "description": "A text input with suggestions that allows free-form input built on Base UI.",
+  "devDependencies": [],
+  "docs": "Requires Prototyper UI design tokens. Run `bunx @prototyperco/cli init` first.",
+  "files": [
+    {
+      "content": "\"use client\";\n\nimport * as React from \"react\";\nimport { Autocomplete as AutocompletePrimitive } from \"@base-ui/react/autocomplete\";\nimport { ChevronDownIcon } from \"lucide-react\";\n\nimport { cn } from \"@/lib/utils\";\nimport { InputGroup, InputGroupAddon, InputGroupButton } from \"@/components/proto/input-group\";\n\nfunction Autocomplete({ ...props }: AutocompletePrimitive.Root.Props<any>) {\n  return <AutocompletePrimitive.Root {...props} />;\n}\n\nfunction AutocompleteInput({\n  className,\n  showTrigger = false,\n  children,\n  ...props\n}: AutocompletePrimitive.Input.Props & {\n  showTrigger?: boolean;\n}) {\n  return (\n    <InputGroup className=\"no-highlight transition-[color,background-color,border-color,box-shadow,opacity] duration-150 ease-smooth motion-reduce:transition-none hover-only:border-field-border-hover data-[invalid]:border-field-border-invalid\">\n      <AutocompletePrimitive.Input\n        data-slot=\"input-group-control\"\n        className={cn(\n          \"flex-1 rounded-none border-0 bg-transparent px-3 py-2 text-sm shadow-none outline-none\",\n          \"placeholder:text-muted-foreground\",\n          \"focus-visible:ring-0\",\n          \"data-disabled:status-disabled\",\n          className,\n        )}\n        {...props}\n      />\n      {showTrigger && (\n        <InputGroupAddon align=\"inline-end\">\n          <AutocompleteTrigger />\n        </InputGroupAddon>\n      )}\n      {children}\n    </InputGroup>\n  );\n}\n\nfunction AutocompleteTrigger({\n  className,\n  children,\n  ...props\n}: AutocompletePrimitive.Trigger.Props) {\n  return (\n    <AutocompletePrimitive.Trigger\n      data-slot=\"autocomplete-trigger\"\n      aria-label=\"Toggle options\"\n      {...props}\n      render={\n        <InputGroupButton\n          variant=\"ghost\"\n          size=\"icon-xs\"\n          className={cn(\"group\", className)}\n        />\n      }\n    >\n      {children ?? (\n        <ChevronDownIcon className=\"size-3.5 transition-transform duration-150 ease-smooth group-data-[open]:rotate-180 motion-reduce:transition-none\" />\n      )}\n    </AutocompletePrimitive.Trigger>\n  );\n}\n\nfunction AutocompleteValue({ ...props }: AutocompletePrimitive.Value.Props) {\n  return (\n    <AutocompletePrimitive.Value data-slot=\"autocomplete-value\" {...props} />\n  );\n}\n\nfunction AutocompleteContent({\n  className,\n  side = \"bottom\",\n  sideOffset = 4,\n  align = \"start\",\n  alignOffset = 0,\n  anchor,\n  ...props\n}: AutocompletePrimitive.Popup.Props &\n  Pick<\n    AutocompletePrimitive.Positioner.Props,\n    \"side\" | \"align\" | \"sideOffset\" | \"alignOffset\" | \"anchor\"\n  >) {\n  return (\n    <AutocompletePrimitive.Portal>\n      <AutocompletePrimitive.Positioner\n        side={side}\n        sideOffset={sideOffset}\n        align={align}\n        alignOffset={alignOffset}\n        anchor={anchor}\n        className=\"isolate z-50\"\n      >\n        <AutocompletePrimitive.Popup\n          data-slot=\"autocomplete-content\"\n          className={cn(\n            \"group/autocomplete-content\",\n            \"min-w-[8rem] overflow-hidden rounded-xl border border-border-light bg-overlay text-overlay-foreground shadow-overlay outline-none\",\n            \"data-open:animate-in data-open:duration-200 data-open:[animation-timing-function:var(--ease-out-fluid)] data-closed:animate-out data-closed:duration-100 data-closed:[animation-timing-function:var(--ease-in-quart)] data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-open:zoom-in-95\",\n            \"data-entering:will-change-[opacity,transform] data-exiting:will-change-[opacity,transform]\",\n            \"data-[side=bottom]:slide-in-from-top-1 data-[side=left]:slide-in-from-right-1 data-[side=right]:slide-in-from-left-1 data-[side=top]:slide-in-from-bottom-1\",\n            \"max-h-(--available-height) w-(--anchor-width) origin-(--transform-origin) overflow-y-auto overscroll-contain\",\n            \"motion-reduce:animate-none motion-reduce:transition-none\",\n            className,\n          )}\n          {...props}\n        />\n      </AutocompletePrimitive.Positioner>\n    </AutocompletePrimitive.Portal>\n  );\n}\n\nfunction AutocompleteList({\n  className,\n  ...props\n}: AutocompletePrimitive.List.Props) {\n  return (\n    <AutocompletePrimitive.List\n      data-slot=\"autocomplete-list\"\n      className={cn(\n        \"scroll-py-1 overflow-y-auto overscroll-contain p-1\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteItem({\n  className,\n  children,\n  ...props\n}: AutocompletePrimitive.Item.Props) {\n  return (\n    <AutocompletePrimitive.Item\n      data-slot=\"autocomplete-item\"\n      className={cn(\n        \"no-highlight relative flex w-full cursor-default select-none items-center gap-2 rounded-sm py-1.5 px-2 text-sm outline-none transition-colors duration-150 ease-smooth motion-reduce:transition-none\",\n        \"data-highlighted:bg-primary-soft data-highlighted:text-foreground\",\n        \"data-disabled:status-disabled\",\n        className,\n      )}\n      {...props}\n    >\n      {children}\n    </AutocompletePrimitive.Item>\n  );\n}\n\nfunction AutocompleteEmpty({\n  className,\n  ...props\n}: AutocompletePrimitive.Empty.Props) {\n  return (\n    <AutocompletePrimitive.Empty\n      data-slot=\"autocomplete-empty\"\n      className={cn(\n        \"empty:hidden py-6 text-center text-sm text-muted-foreground\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteGroup({\n  className,\n  ...props\n}: AutocompletePrimitive.Group.Props) {\n  return (\n    <AutocompletePrimitive.Group\n      data-slot=\"autocomplete-group\"\n      className={cn(\"p-1\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteGroupLabel({\n  className,\n  ...props\n}: AutocompletePrimitive.GroupLabel.Props) {\n  return (\n    <AutocompletePrimitive.GroupLabel\n      data-slot=\"autocomplete-group-label\"\n      className={cn(\n        \"px-2 py-1.5 text-xs font-medium text-muted-foreground\",\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteSeparator({\n  className,\n  ...props\n}: React.ComponentProps<typeof AutocompletePrimitive.Separator>) {\n  return (\n    <AutocompletePrimitive.Separator\n      data-slot=\"autocomplete-separator\"\n      className={cn(\"-mx-1 my-1 h-px bg-border-light\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteIcon({\n  className,\n  ...props\n}: AutocompletePrimitive.Icon.Props) {\n  return (\n    <AutocompletePrimitive.Icon\n      data-slot=\"autocomplete-icon\"\n      className={cn(\"\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteStatus({\n  className,\n  ...props\n}: AutocompletePrimitive.Status.Props) {\n  return (\n    <AutocompletePrimitive.Status\n      data-slot=\"autocomplete-status\"\n      className={cn(\"sr-only\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteArrow({\n  className,\n  ...props\n}: AutocompletePrimitive.Arrow.Props) {\n  return (\n    <AutocompletePrimitive.Arrow\n      data-slot=\"autocomplete-arrow\"\n      className={cn(\"fill-overlay stroke-border\", className)}\n      {...props}\n    />\n  );\n}\n\nfunction AutocompleteBackdrop({\n  className,\n  ...props\n}: AutocompletePrimitive.Backdrop.Props) {\n  return (\n    <AutocompletePrimitive.Backdrop\n      data-slot=\"autocomplete-backdrop\"\n      className={cn(\"fixed inset-0 z-50\", className)}\n      {...props}\n    />\n  );\n}\n\nconst AutocompleteCollection = AutocompletePrimitive.Collection;\n\nconst useAutocompleteFilter = AutocompletePrimitive.useFilter;\n\nexport {\n  Autocomplete,\n  AutocompleteCollection,\n  AutocompleteInput,\n  AutocompleteContent,\n  AutocompleteList,\n  AutocompleteItem,\n  AutocompleteEmpty,\n  AutocompleteGroup,\n  AutocompleteGroupLabel,\n  AutocompleteSeparator,\n  AutocompleteTrigger,\n  AutocompleteValue,\n  AutocompleteIcon,\n  AutocompleteStatus,\n  AutocompleteArrow,\n  AutocompleteBackdrop,\n  useAutocompleteFilter,\n};\n\nexport type AutocompleteProps = React.ComponentProps<typeof Autocomplete>;\nexport type AutocompleteInputProps = React.ComponentProps<\n  typeof AutocompleteInput\n>;\nexport type AutocompleteContentProps = React.ComponentProps<\n  typeof AutocompleteContent\n>;\nexport type AutocompleteItemProps = React.ComponentProps<\n  typeof AutocompleteItem\n>;\n",
+      "path": "ui/autocomplete.tsx",
+      "target": "components/proto/autocomplete.tsx",
+      "type": "registry:ui"
+    }
+  ],
+  "name": "autocomplete",
+  "registryDependencies": [
+    "https://prototyper-ui.com/r/utils.json"
+  ],
+  "type": "registry:ui"
+}

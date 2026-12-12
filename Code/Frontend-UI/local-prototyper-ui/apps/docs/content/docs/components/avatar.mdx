@@ -1,0 +1,265 @@
+---
+title: Avatar
+description: visual representation of a user with image and fallback support
+links:
+  source: registry/ui/avatar.tsx
+  baseui: https://base-ui.com/react/components/avatar
+---
+
+<ComponentPreview name="avatar-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add avatar",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/avatar.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/avatar.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/avatar.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/avatar.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/avatar.tsx`
+
+## Usage
+
+```tsx
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+
+<Avatar>
+  <AvatarImage src="/avatar.png" alt="User" />
+  <AvatarFallback>AB</AvatarFallback>
+</Avatar>;
+```
+
+## Examples
+
+### Fallback
+
+<ComponentPreview name="avatar-fallback" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the avatar:
+
+| Slot name            | Element                             |
+| -------------------- | ----------------------------------- |
+| `avatar`             | Root container                      |
+| `avatar-image`       | The `<img>` element                 |
+| `avatar-fallback`    | Fallback content (initials or icon) |
+| `avatar-badge`       | Status badge indicator              |
+| `avatar-group`       | Group wrapper for multiple avatars  |
+| `avatar-group-count` | Overflow count element in a group   |
+
+### Customization Examples
+
+```css
+/* Make all avatars larger */
+[data-slot="avatar"] {
+  @apply size-12 rounded-lg after:rounded-lg;
+}
+
+/* Custom fallback color */
+[data-slot="avatar-fallback"] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Avatar className="size-12 rounded-lg after:rounded-lg">
+  <AvatarImage src="/avatar.png" alt="User" />
+  <AvatarFallback className="rounded-lg">AB</AvatarFallback>
+</Avatar>;
+```
+
+## API Reference
+
+### Avatar
+
+Root component that wraps the avatar image and fallback. Supports three sizes via the `size` prop.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"default" | "sm" | "lg"',
+      default: '"default"',
+      description: "Size of the avatar (sm: 24px, default: 32px, lg: 40px)",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Avatar content (image, fallback, badge)",
+    },
+  }}
+/>
+
+All [Base UI Avatar.Root props](https://base-ui.com/react/components/avatar) are forwarded via `...props`.
+
+### AvatarImage
+
+Displays the user's image. Automatically hidden when the image fails to load.
+
+<TypeTable
+  type={{
+    src: {
+      type: "string",
+      description: "Image source URL",
+    },
+    alt: {
+      type: "string",
+      description: "Accessible alt text for the image",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Avatar.Image props](https://base-ui.com/react/components/avatar) are forwarded via `...props`.
+
+### AvatarFallback
+
+Displayed when no image is provided or while the image is loading. Typically renders initials or an icon.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Fallback content (initials, icon, etc.)",
+    },
+  }}
+/>
+
+All [Base UI Avatar.Fallback props](https://base-ui.com/react/components/avatar) are forwarded via `...props`.
+
+### AvatarBadge
+
+A small status indicator positioned at the bottom-right corner of the avatar. Size adapts to the parent avatar's size.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Badge content (typically an icon)",
+    },
+  }}
+/>
+
+All standard `span` props are forwarded via `...props`.
+
+### AvatarGroup
+
+Wraps multiple avatars in an overlapping horizontal stack.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Avatar components to stack",
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+### AvatarGroupCount
+
+Displays the count of remaining avatars that are not shown in the group.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: 'Count content (e.g. "+3")',
+    },
+  }}
+/>
+
+All standard `div` props are forwarded via `...props`.
+
+## Accessibility
+
+### ARIA Attributes
+
+- The `AvatarImage` renders a standard `<img>` element. Always provide a descriptive `alt` attribute for screen readers.
+- When no image is available, `AvatarFallback` content (initials or icon) serves as the visual representation. Ensure the fallback is meaningful.
+- `AvatarBadge` is decorative by default. Add `aria-label` if the badge conveys important status information.
+- `AvatarGroup` uses standard `div` semantics. Consider adding `role="group"` and `aria-label` for groups of avatars.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="avatar.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A circular avatar displaying a user image or fallback initials",
+  props: z.object({
+    src: z.string().optional().describe("URL of the avatar image"),
+    fallback: z
+      .string()
+      .describe(
+        "Fallback text shown when image is unavailable (typically initials)",
+      ),
+    alt: z.string().optional().describe("Alt text for the avatar image"),
+    size: z.enum(["sm", "default", "lg"]).optional().describe("Avatar size"),
+  }),
+  events: [],
+  example: { fallback: "JD", size: "default" },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "avatar",
+  "elements": {
+    "avatar": {
+      "type": "Avatar",
+      "props": {
+        "fallback": "JD",
+        "size": "default"
+      }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="avatar" />

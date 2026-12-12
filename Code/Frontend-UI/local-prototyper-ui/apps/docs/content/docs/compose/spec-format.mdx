@@ -1,0 +1,387 @@
+---
+title: Spec Format
+description: The flat JSON structure that describes a Compose interface
+---
+
+A **spec** is the JSON document that describes an entire UI. Compose uses a deliberately flat structure optimized for streaming and efficient patching.
+
+## The Spec Type
+
+Every spec has three fields:
+
+```ts
+interface Spec {
+  /** Key of the root element in the elements map. */
+  root: string;
+  /** Flat map of element keys to element definitions. */
+  elements: Record<string, UIElement>;
+  /** Optional initial state model. */
+  state?: Record<string, unknown>;
+}
+```
+
+| Field      | Required | Description                                                         |
+| ---------- | -------- | ------------------------------------------------------------------- |
+| `root`     | Yes      | The key in `elements` that serves as the tree root.                 |
+| `elements` | Yes      | A flat dictionary of all UI elements, keyed by unique string IDs.   |
+| `state`    | No       | Initial state values, readable and writable via JSON Pointer paths. |
+
+## UIElement Fields
+
+Each element in the `elements` map is a `UIElement`:
+
+```ts
+interface UIElement {
+  /** Component type from the registry (e.g. "Button", "Card", "Input"). */
+  type: string;
+  /** Component props — may contain dynamic expressions. */
+  props: Record<string, unknown>;
+  /** Ordered array of child element keys. */
+  children?: string[];
+  /** Visibility condition — controls conditional rendering. */
+  visible?: VisibilityCondition;
+  /** Event bindings — maps event names to action bindings. */
+  on?: Record<string, ActionBinding>;
+  /** Repeat over items in a state array. */
+  repeat?: RepeatBinding;
+  /** State paths to watch for triggering side effects. */
+  watch?: string[];
+}
+```
+
+| Field      | Required | Description                                                                                                                         |
+| ---------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `type`     | Yes      | Component type name matching a key in the component registry.                                                                       |
+| `props`    | Yes      | Props object passed to the component. Values can be literals or [expressions](/docs/compose/expressions).                           |
+| `children` | No       | Array of element keys rendered as children, in order.                                                                               |
+| `visible`  | No       | A [visibility condition](/docs/compose/visibility) controlling whether this element renders. Defaults to `true`.                    |
+| `on`       | No       | Event-to-[action](/docs/compose/actions) map. Keys are event names (`press`, `change`, `blur`), values are `ActionBinding` objects. |
+| `repeat`   | No       | Binds the element to iterate over items in a state array. Children are rendered once per item.                                      |
+| `watch`    | No       | Array of state paths. When a watched value changes, the `watch:<path>` event fires.                                                 |
+
+## Why Flat (Not Nested)?
+
+Compose uses a flat element map instead of a nested tree for three key reasons:
+
+### 1. Streaming-Optimized
+
+A flat structure lets the model output elements in any order. Each JSON Patch targets a specific element by key:
+
+```json
+{
+  "op": "add",
+  "path": "/elements/email-input",
+  "value": { "type": "Input", "props": { "label": "Email" } }
+}
+```
+
+With nested trees, adding a deeply nested element requires the model to output the full path through all ancestors.
+
+### 2. Efficient Patching
+
+Updating a single element only requires a patch to `/elements/<key>`. Siblings and parents are untouched. React re-renders only the affected subtree.
+
+### 3. Independent Updates
+
+Elements can be added, removed, or modified independently. An element's children are references (string keys), not inline definitions, so restructuring the tree only requires changing `children` arrays.
+
+## Element Keys
+
+Keys are semantic string identifiers. Use descriptive names that reflect the element's purpose:
+
+```json
+{
+  "root": "login-card",
+  "elements": {
+    "login-card": {
+      "type": "Card",
+      "props": {},
+      "children": ["heading", "form-fields", "submit-btn"]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": { "text": "Sign In", "level": 2 }
+    },
+    "form-fields": {
+      "type": "Card",
+      "props": {},
+      "children": ["email-input", "password-input"]
+    },
+    "email-input": {
+      "type": "Input",
+      "props": { "label": "Email", "type": "email" }
+    },
+    "password-input": {
+      "type": "Input",
+      "props": { "label": "Password", "type": "password" }
+    },
+    "submit-btn": { "type": "Button", "props": { "label": "Sign In" } }
+  }
+}
+```
+
+<OpenInPlayground
+  spec={{
+    root: "login-card",
+    elements: {
+      "login-card": {
+        type: "Card",
+        props: {},
+        children: ["heading", "form-fields", "submit-btn"],
+      },
+      heading: { type: "Heading", props: { text: "Sign In", level: 2 } },
+      "form-fields": {
+        type: "Card",
+        props: {},
+        children: ["email-input", "password-input"],
+      },
+      "email-input": {
+        type: "Input",
+        props: { label: "Email", type: "email" },
+      },
+      "password-input": {
+        type: "Input",
+        props: { label: "Password", type: "password" },
+      },
+      "submit-btn": { type: "Button", props: { label: "Sign In" } },
+    },
+  }}
+/>
+
+Conventions:
+
+- Use lowercase kebab-case: `email-input`, `submit-btn`, `login-card`
+- Name elements by role, not type: `heading` not `heading-1`, `submit-btn` not `button-3`
+- Keep keys short but unambiguous within the spec
+
+## Repeat Binding
+
+The `repeat` field binds an element to iterate over a state array:
+
+```ts
+interface RepeatBinding {
+  /** JSON Pointer path to a state array in the state model. */
+  source: string;
+  /** Field on each item to use as the React key (optional). */
+  itemKey?: string;
+}
+```
+
+When `repeat` is set, the element's `children` are rendered once for each item in the source array. Inside the repeat scope, child elements can use `$item` and `$index` expressions.
+
+```json
+{
+  "root": "list",
+  "elements": {
+    "list": {
+      "type": "Card",
+      "props": {},
+      "children": ["item-text"],
+      "repeat": { "source": "/todos", "itemKey": "id" }
+    },
+    "item-text": {
+      "type": "Text",
+      "props": { "content": { "$item": "title" } }
+    }
+  },
+  "state": {
+    "todos": [
+      { "id": "1", "title": "Buy groceries" },
+      { "id": "2", "title": "Walk the dog" }
+    ]
+  }
+}
+```
+
+## The `nestedToFlat()` Utility
+
+If you prefer writing nested trees for convenience, the `nestedToFlat()` function converts them to the flat format:
+
+```tsx
+import { nestedToFlat } from "@prototyperco/compose/core";
+
+const spec = nestedToFlat({
+  state: { name: "World" },
+  root: {
+    type: "Card",
+    props: {},
+    children: [
+      { type: "Heading", props: { text: "Hello", level: 2 } },
+      { type: "Text", props: { content: "Welcome" } },
+      {
+        type: "Button",
+        props: { label: "Click" },
+        on: {
+          press: {
+            action: "setState",
+            params: { path: "/clicked", value: true },
+          },
+        },
+      },
+    ],
+  },
+});
+```
+
+The converter auto-generates element keys (`el-0`, `el-1`, ...) and preserves all fields including `visible`, `on`, `repeat`, and `watch`.
+
+## Full Annotated Example
+
+Here is a complete spec for a contact form with validation and conditional state:
+
+```json
+{
+  "root": "form-card",
+  "elements": {
+    "form-card": {
+      "type": "Card",
+      "props": {},
+      "children": [
+        "heading",
+        "name-input",
+        "email-input",
+        "message-input",
+        "submit-btn",
+        "success-msg"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": { "text": "Contact Us", "level": 2 }
+    },
+    "name-input": {
+      "type": "Input",
+      "props": {
+        "label": "Name",
+        "placeholder": "Your name",
+        "value": { "$bindState": "/form/name" }
+      }
+    },
+    "email-input": {
+      "type": "Input",
+      "props": {
+        "label": "Email",
+        "type": "email",
+        "placeholder": "you@example.com",
+        "value": { "$bindState": "/form/email" }
+      }
+    },
+    "message-input": {
+      "type": "Textarea",
+      "props": {
+        "label": "Message",
+        "placeholder": "How can we help?",
+        "value": { "$bindState": "/form/message" }
+      }
+    },
+    "submit-btn": {
+      "type": "Button",
+      "props": { "label": "Send Message" },
+      "on": {
+        "press": {
+          "action": "setState",
+          "params": { "path": "/submitted", "value": true }
+        }
+      },
+      "visible": { "$state": "/submitted", "not": true }
+    },
+    "success-msg": {
+      "type": "Alert",
+      "props": {
+        "title": "Message sent!",
+        "description": {
+          "$template": "Thanks ${/form/name}, we'll get back to you at ${/form/email}."
+        }
+      },
+      "visible": { "$state": "/submitted" }
+    }
+  },
+  "state": {
+    "form": { "name": "", "email": "", "message": "" },
+    "submitted": false
+  }
+}
+```
+
+This example demonstrates:
+
+- **Two-way binding** with `$bindState` on form inputs
+- **Visibility conditions** to toggle between the form and success message
+- **Template expressions** for dynamic text interpolation
+- **Action binding** on the submit button
+
+<OpenInPlayground
+  spec={{
+    root: "form-card",
+    elements: {
+      "form-card": {
+        type: "Card",
+        props: {},
+        children: [
+          "heading",
+          "name-input",
+          "email-input",
+          "message-input",
+          "submit-btn",
+          "success-msg",
+        ],
+      },
+      heading: { type: "Heading", props: { text: "Contact Us", level: 2 } },
+      "name-input": {
+        type: "Input",
+        props: {
+          label: "Name",
+          placeholder: "Your name",
+          value: { $bindState: "/form/name" },
+        },
+      },
+      "email-input": {
+        type: "Input",
+        props: {
+          label: "Email",
+          type: "email",
+          placeholder: "you@example.com",
+          value: { $bindState: "/form/email" },
+        },
+      },
+      "message-input": {
+        type: "Textarea",
+        props: {
+          label: "Message",
+          placeholder: "How can we help?",
+          value: { $bindState: "/form/message" },
+        },
+      },
+      "submit-btn": {
+        type: "Button",
+        props: { label: "Send Message" },
+        on: {
+          press: {
+            action: "setState",
+            params: { path: "/submitted", value: true },
+          },
+        },
+        visible: { $state: "/submitted", not: true },
+      },
+      "success-msg": {
+        type: "Alert",
+        props: {
+          title: "Message sent!",
+          description: {
+            $template:
+              "Thanks ${/form/name}, we'll get back to you at ${/form/email}.",
+          },
+        },
+        visible: { $state: "/submitted" },
+      },
+    },
+    state: { form: { name: "", email: "", message: "" }, submitted: false },
+  }}
+/>
+
+## Next Steps
+
+- [Expressions](/docs/compose/expressions) — All dynamic value types
+- [Visibility](/docs/compose/visibility) — Conditional rendering in depth
+- [Actions](/docs/compose/actions) — Event handling and state mutations
+- [Streaming](/docs/compose/streaming) — How patches build specs incrementally

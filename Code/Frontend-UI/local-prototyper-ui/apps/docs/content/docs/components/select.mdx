@@ -1,0 +1,490 @@
+---
+title: Select
+description: A dropdown select input built on Base UI
+links:
+  source: registry/ui/select.tsx
+  baseui: https://base-ui.com/react/components/select
+---
+
+<ComponentPreview name="select-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add select",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/select.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/select.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/select.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/select.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/select.tsx`
+
+## Usage
+
+```tsx
+import {
+  Select,
+  SelectTrigger,
+  SelectValue,
+  SelectContent,
+  SelectItem,
+} from "@/components/ui/select";
+
+<Select>
+  <SelectTrigger>
+    <SelectValue placeholder="Select an option" />
+  </SelectTrigger>
+  <SelectContent>
+    <SelectItem value="option-1">Option 1</SelectItem>
+    <SelectItem value="option-2">Option 2</SelectItem>
+  </SelectContent>
+</Select>;
+```
+
+## Anatomy
+
+```tsx
+<Select>
+  <SelectTrigger>
+    <SelectValue />
+  </SelectTrigger>
+  <SelectContent>
+    <SelectGroup>
+      <SelectLabel />
+      <SelectItem />
+    </SelectGroup>
+    <SelectSeparator />
+  </SelectContent>
+</Select>
+```
+
+| Sub-component            | `data-slot`                 | Purpose                                    | Required |
+| ------------------------ | --------------------------- | ------------------------------------------ | -------- |
+| `Select`                 | `select`                    | Root provider, manages selection state     | Yes      |
+| `SelectTrigger`          | `select-trigger`            | Button that opens the dropdown             | Yes      |
+| `SelectValue`            | `select-value`              | Displays the currently selected value      | Yes      |
+| `SelectContent`          | `select-content`            | Popup container for items                  | Yes      |
+| `SelectItem`             | `select-item`               | An individual selectable option            | Yes      |
+| `SelectGroup`            | `select-group`              | Groups related items together              | No       |
+| `SelectLabel`            | `select-label`              | Label for a group of items                 | No       |
+| `SelectSeparator`        | `select-separator`          | Visual divider between items or groups     | No       |
+| `SelectScrollUpButton`   | `select-scroll-up-button`   | Scroll indicator at the top of the list    | No       |
+| `SelectScrollDownButton` | `select-scroll-down-button` | Scroll indicator at the bottom of the list | No       |
+
+## Examples
+
+### Content
+
+<ComponentPreview name="select-content" />
+
+### Description
+
+<ComponentPreview name="select-description" />
+
+### Disabled
+
+<ComponentPreview name="select-disabled" />
+
+### Disabled Items
+
+<ComponentPreview name="select-disabled-items" />
+
+### Links
+
+<ComponentPreview name="select-links" />
+
+### Reusable
+
+<ComponentPreview name="select-reusable" />
+
+### Sections
+
+<ComponentPreview name="select-sections" />
+
+### Sections Dynamic
+
+<ComponentPreview name="select-sections-dynamic" />
+
+### Text Slots
+
+<ComponentPreview name="select-text-slots" />
+
+### Validation
+
+<ComponentPreview name="select-validation" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the select:
+
+| Slot name                   | Element                         |
+| --------------------------- | ------------------------------- |
+| `select`                    | Root provider                   |
+| `select-trigger`            | The trigger button              |
+| `select-value`              | Displayed selected value text   |
+| `select-content`            | The dropdown popup panel        |
+| `select-item`               | An individual option            |
+| `select-group`              | Group wrapper for related items |
+| `select-label`              | Label for a group               |
+| `select-separator`          | Visual divider                  |
+| `select-scroll-up-button`   | Top scroll indicator            |
+| `select-scroll-down-button` | Bottom scroll indicator         |
+
+### Customization Examples
+
+```css
+/* Make the trigger wider */
+[data-slot="select-trigger"] {
+  @apply w-64;
+}
+
+/* Custom highlight color for items */
+[data-slot="select-item"][data-highlighted] {
+  @apply bg-primary text-primary-foreground;
+}
+```
+
+```tsx
+{
+  /* Override trigger size via className */
+}
+<SelectTrigger className="w-80">
+  <SelectValue placeholder="Choose..." />
+</SelectTrigger>;
+```
+
+## API Reference
+
+### Select
+
+Root component that manages selection state and context.
+
+<TypeTable
+  type={{
+    defaultValue: {
+      type: "any",
+      description: "Initial value for uncontrolled usage",
+    },
+    value: {
+      type: "any",
+      description: "Controlled selected value",
+    },
+    onValueChange: {
+      type: "(value: any) => void",
+      description: "Callback when the selected value changes",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the select is disabled",
+    },
+  }}
+/>
+
+All [Base UI Select.Root props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectTrigger
+
+Button that opens the dropdown when clicked.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"default" | "sm" | "lg"',
+      default: '"default"',
+      description: "Size of the trigger",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Trigger content",
+    },
+  }}
+/>
+
+All [Base UI Select.Trigger props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectValue
+
+Displays the currently selected value or a placeholder.
+
+<TypeTable
+  type={{
+    placeholder: {
+      type: "string",
+      description: "Text shown when no value is selected",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Select.Value props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectContent
+
+The dropdown popup panel rendered inside a portal with positioning.
+
+<TypeTable
+  type={{
+    side: {
+      type: '"top" | "bottom" | "left" | "right"',
+      default: '"bottom"',
+      description: "Preferred side of the trigger to render",
+    },
+    sideOffset: {
+      type: "number",
+      default: "4",
+      description: "Distance from the trigger in pixels",
+    },
+    align: {
+      type: '"start" | "center" | "end"',
+      default: '"center"',
+      description: "Alignment relative to the trigger",
+    },
+    alignOffset: {
+      type: "number",
+      default: "0",
+      description: "Offset from the alignment edge in pixels",
+    },
+    alignItemWithTrigger: {
+      type: "boolean",
+      default: "true",
+      description: "Align the selected item with the trigger",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Dropdown content",
+    },
+  }}
+/>
+
+All [Base UI Select.Popup props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectItem
+
+An individual selectable option within the dropdown.
+
+<TypeTable
+  type={{
+    value: {
+      type: "any",
+      description: "The value of this item",
+    },
+    disabled: {
+      type: "boolean",
+      default: "false",
+      description: "Whether the item is disabled",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Item label content",
+    },
+  }}
+/>
+
+All [Base UI Select.Item props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectGroup
+
+Groups related items together with optional label.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Group content",
+    },
+  }}
+/>
+
+All [Base UI Select.Group props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectLabel
+
+Label for a group of items.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Select.GroupLabel props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectSeparator
+
+Visual divider between items or groups.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Select.Separator props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectScrollUpButton
+
+Scroll indicator at the top of the dropdown list.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Select.ScrollUpArrow props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### SelectScrollDownButton
+
+Scroll indicator at the bottom of the dropdown list.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Select.ScrollDownArrow props](https://base-ui.com/react/components/select) are forwarded via `...props`.
+
+### selectTriggerVariants
+
+A `cva` helper exported for use outside of the `<SelectTrigger>` component (e.g., applying select trigger styles to custom elements).
+
+```tsx
+import { selectTriggerVariants } from "@/components/ui/select";
+
+<div className={selectTriggerVariants({ size: "sm" })}>Custom trigger</div>;
+```
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key         | Action                                                     |
+| ----------- | ---------------------------------------------------------- |
+| `Space`     | Opens the dropdown or selects the highlighted item         |
+| `Enter`     | Opens the dropdown or selects the highlighted item         |
+| `ArrowDown` | Opens the dropdown or moves highlight to the next item     |
+| `ArrowUp`   | Opens the dropdown or moves highlight to the previous item |
+| `Home`      | Moves highlight to the first item                          |
+| `End`       | Moves highlight to the last item                           |
+| `Escape`    | Closes the dropdown                                        |
+| `Tab`       | Closes the dropdown and moves focus to the next element    |
+
+### ARIA Attributes
+
+- The trigger renders with `role="combobox"` and `aria-haspopup="listbox"`.
+- `aria-expanded` is set to `true` when the dropdown is open.
+- The popup receives `role="listbox"`.
+- Each item receives `role="option"` with `aria-selected` indicating the current selection.
+- `aria-disabled` is set on disabled items.
+- Screen readers announce the currently selected value from the trigger.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="select.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A dropdown select field for choosing from a list of options",
+  props: z.object({
+    label: z.string().optional().describe("Label displayed above the select"),
+    placeholder: z
+      .string()
+      .optional()
+      .describe("Placeholder text when no value is selected"),
+    options: z
+      .array(
+        z.object({
+          label: z.string().describe("Display text for the option"),
+          value: z.string().describe("Value of the option"),
+        }),
+      )
+      .describe("List of selectable options"),
+    value: z.string().optional().describe("Currently selected value"),
+    disabled: z.boolean().optional().describe("Whether the select is disabled"),
+  }),
+  events: ["change"],
+  example: {
+    label: "Country",
+    placeholder: "Select a country...",
+    options: [
+      { label: "United States", value: "us" },
+      { label: "Canada", value: "ca" },
+      { label: "United Kingdom", value: "uk" },
+    ],
+  },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "countrySelect",
+  "elements": {
+    "countrySelect": {
+      "type": "Select",
+      "props": {
+        "label": "Country",
+        "placeholder": "Select a country...",
+        "options": [
+          { "label": "United States", "value": "us" },
+          { "label": "Canada", "value": "ca" },
+          { "label": "United Kingdom", "value": "uk" }
+        ]
+      },
+      "$bindState": { "path": "/country", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="select" />

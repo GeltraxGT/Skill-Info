@@ -1,0 +1,147 @@
+---
+title: Textarea
+description: a multi-line text input with validation styling
+links:
+  source: registry/ui/textarea.tsx
+---
+
+<ComponentPreview name="textarea-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add textarea",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/textarea.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/textarea.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/textarea.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/textarea.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/textarea.tsx`
+
+## Usage
+
+```tsx
+import { Textarea } from "@/components/ui/textarea";
+```
+
+```tsx
+<Textarea placeholder="Type your message here." />
+```
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the textarea in CSS:
+
+| Slot name  | Element               |
+| ---------- | --------------------- |
+| `textarea` | The `<textarea>` root |
+
+### Customization Examples
+
+```css
+/* Make all textareas taller */
+[data-slot="textarea"] {
+  @apply min-h-32 text-lg;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<Textarea className="rounded-xl px-5" placeholder="Custom textarea" />;
+```
+
+## API Reference
+
+### Textarea
+
+A styled multi-line text input.
+
+<TypeTable
+  type={{
+    placeholder: {
+      type: "string",
+      description: "Placeholder text shown when empty.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes.",
+    },
+  }}
+/>
+
+All native `textarea` props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                                  |
+| ----- | --------------------------------------- |
+| `Tab` | Moves focus into or out of the textarea |
+
+### ARIA Attributes
+
+- Renders as a native `<textarea>` element.
+- `aria-invalid` styling is applied when the textarea has validation errors.
+- Pair with a `<label>` or `aria-label` to ensure the textarea is accessible to screen readers.
+
+## Compose
+
+This component is available in [`@prototyperco/compose`](/docs/compose).
+
+### Catalog Definition
+
+```typescript title="textarea.catalog.ts"
+import { z } from "zod";
+import { defineComponent } from "@prototyperco/compose/catalog";
+
+export default defineComponent({
+  description: "A multi-line text area for longer form input",
+  props: z.object({
+    label: z.string().optional().describe("Label displayed above the textarea"),
+    placeholder: z.string().optional().describe("Placeholder text"),
+    value: z.string().optional().describe("Controlled textarea value"),
+    rows: z.number().optional().describe("Number of visible text rows"),
+    disabled: z
+      .boolean()
+      .optional()
+      .describe("Whether the textarea is disabled"),
+  }),
+  events: ["change", "blur", "focus"],
+  example: { label: "Message", placeholder: "Type your message...", rows: 3 },
+});
+```
+
+### Example Spec
+
+```json
+{
+  "root": "messageArea",
+  "elements": {
+    "messageArea": {
+      "type": "Textarea",
+      "props": {
+        "label": "Message",
+        "placeholder": "Type your message...",
+        "rows": 3
+      },
+      "$bindState": { "path": "/message", "event": "change" }
+    }
+  }
+}
+```
+
+Learn more in the [Compose documentation](/docs/compose).
+
+## Related
+
+<RelatedComponents name="textarea" />

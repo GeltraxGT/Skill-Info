@@ -1,0 +1,201 @@
+---
+title: Resizable Panel
+description: Resizable split panels with drag handles for flexible layouts
+links:
+  source: registry/ui/resizable-panel.tsx
+---
+
+<ComponentPreview name="resizable-panel-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add resizable-panel",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/resizable-panel.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/resizable-panel.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/resizable-panel.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/resizable-panel.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/resizable-panel.tsx`
+
+### Dependencies
+
+This component uses [`react-resizable-panels`](https://github.com/bvaughn/react-resizable-panels) under the hood. It will be installed automatically.
+
+## Usage
+
+```tsx
+import {
+  ResizablePanelGroup,
+  ResizablePanel,
+  ResizableHandle,
+} from "@/components/ui/resizable-panel";
+
+<ResizablePanelGroup orientation="horizontal">
+  <ResizablePanel defaultSize="50%">Left panel content</ResizablePanel>
+  <ResizableHandle withHandle />
+  <ResizablePanel defaultSize="50%">Right panel content</ResizablePanel>
+</ResizablePanelGroup>;
+```
+
+## Anatomy
+
+```tsx
+<ResizablePanelGroup>
+  <ResizablePanel />
+  <ResizableHandle />
+  <ResizablePanel />
+</ResizablePanelGroup>
+```
+
+| Sub-component         | `data-slot`             | Purpose                              | Required |
+| --------------------- | ----------------------- | ------------------------------------ | -------- |
+| `ResizablePanelGroup` | `resizable-panel-group` | Container that manages panel layout  | Yes      |
+| `ResizablePanel`      | `resizable-panel`       | Individual panel with resizable size | Yes      |
+| `ResizableHandle`     | `resizable-handle`      | Drag handle between panels           | Yes      |
+
+## Examples
+
+### Vertical orientation
+
+```tsx
+<ResizablePanelGroup orientation="vertical" className="min-h-[300px]">
+  <ResizablePanel defaultSize="60%">Top</ResizablePanel>
+  <ResizableHandle />
+  <ResizablePanel defaultSize="40%">Bottom</ResizablePanel>
+</ResizablePanelGroup>
+```
+
+### Three panels
+
+```tsx
+<ResizablePanelGroup orientation="horizontal">
+  <ResizablePanel defaultSize="25%" minSize="15%">
+    Sidebar
+  </ResizablePanel>
+  <ResizableHandle withHandle />
+  <ResizablePanel defaultSize="50%">Main</ResizablePanel>
+  <ResizableHandle withHandle />
+  <ResizablePanel defaultSize="25%" minSize="15%">
+    Inspector
+  </ResizablePanel>
+</ResizablePanelGroup>
+```
+
+## Styling
+
+### Data Slots
+
+| Slot name               | Element                       |
+| ----------------------- | ----------------------------- |
+| `resizable-panel-group` | Flex container for all panels |
+| `resizable-panel`       | Individual panel              |
+| `resizable-handle`      | Drag handle separator         |
+
+### Customization Examples
+
+```css
+/* Custom handle color */
+[data-slot="resizable-handle"] {
+  @apply bg-primary/20;
+}
+
+/* Wider drag zone */
+[data-slot="resizable-handle"]::after {
+  left: -4px;
+  right: -4px;
+}
+```
+
+## API Reference
+
+### ResizablePanelGroup
+
+Container that manages layout of child panels. Wraps `react-resizable-panels` `Group`.
+
+<TypeTable
+  type={{
+    orientation: {
+      type: '"horizontal" | "vertical"',
+      default: '"horizontal"',
+      description: "Panel layout direction",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [`react-resizable-panels` Group props](https://github.com/bvaughn/react-resizable-panels) are forwarded.
+
+### ResizablePanel
+
+Individual resizable panel. Wraps `react-resizable-panels` `Panel`.
+
+<TypeTable
+  type={{
+    defaultSize: {
+      type: "string",
+      description: 'Initial size as percentage (e.g. "50%")',
+    },
+    minSize: {
+      type: "string",
+      description: "Minimum size as percentage",
+    },
+    maxSize: {
+      type: "string",
+      description: "Maximum size as percentage",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [`react-resizable-panels` Panel props](https://github.com/bvaughn/react-resizable-panels) are forwarded.
+
+### ResizableHandle
+
+Drag handle between panels. Wraps `react-resizable-panels` `Separator`.
+
+<TypeTable
+  type={{
+    withHandle: {
+      type: "boolean",
+      default: "false",
+      description: "Show a visual grip icon on the handle",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [`react-resizable-panels` Separator props](https://github.com/bvaughn/react-resizable-panels) are forwarded.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key          | Action                                      |
+| ------------ | ------------------------------------------- |
+| `ArrowLeft`  | Shrinks the panel to the left of the handle |
+| `ArrowRight` | Grows the panel to the left of the handle   |
+| `ArrowUp`    | Shrinks the panel above the handle          |
+| `ArrowDown`  | Grows the panel above the handle            |
+| `Home`       | Collapses the panel to its minimum size     |
+| `End`        | Expands the panel to its maximum size       |
+
+Keyboard interactions are provided by the underlying `react-resizable-panels` library.
+
+## Related
+
+<RelatedComponents name="resizable-panel" />

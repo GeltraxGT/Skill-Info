@@ -1,0 +1,256 @@
+---
+title: InputGroup
+description: a composable input group with addons, buttons, and text
+links:
+  source: registry/ui/input-group.tsx
+---
+
+<ComponentPreview name="input-group-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add input-group",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/input-group.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/input-group.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/input-group.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/input-group.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/input-group.tsx`
+
+> **Note:** This component depends on [Button](/docs/components/button), [Input](/docs/components/input), and Textarea. They will be installed automatically.
+
+## Usage
+
+```tsx
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupButton,
+  InputGroupInput,
+} from "@/components/ui/input-group";
+
+<InputGroup>
+  <InputGroupInput placeholder="Search..." />
+  <InputGroupAddon align="inline-end">
+    <InputGroupButton>Go</InputGroupButton>
+  </InputGroupAddon>
+</InputGroup>;
+```
+
+## Anatomy
+
+```tsx
+<InputGroup>
+  <InputGroupAddon>
+    <InputGroupText />
+    <InputGroupButton />
+  </InputGroupAddon>
+  <InputGroupInput />
+</InputGroup>
+```
+
+Or with a textarea:
+
+```tsx
+<InputGroup>
+  <InputGroupAddon>
+    <InputGroupText />
+  </InputGroupAddon>
+  <InputGroupTextarea />
+</InputGroup>
+```
+
+| Sub-component        | `data-slot`           | Purpose                                          | Required |
+| -------------------- | --------------------- | ------------------------------------------------ | -------- |
+| `InputGroup`         | `input-group`         | Root wrapper, provides group styling context     | Yes      |
+| `InputGroupAddon`    | `input-group-addon`   | Container for icons, text, buttons, or kbd hints | No       |
+| `InputGroupButton`   | -                     | A compact button styled for use inside the group | No       |
+| `InputGroupText`     | -                     | Inline text or icon container                    | No       |
+| `InputGroupInput`    | `input-group-control` | Single-line text input (borderless)              | Yes\*    |
+| `InputGroupTextarea` | `input-group-control` | Multi-line textarea (borderless)                 | Yes\*    |
+
+\* Use either `InputGroupInput` or `InputGroupTextarea`, not both.
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target specific parts of the input group:
+
+| Slot name             | Element                          |
+| --------------------- | -------------------------------- |
+| `input-group`         | Root wrapper `<div>`             |
+| `input-group-addon`   | Addon container (icons, buttons) |
+| `input-group-control` | The input or textarea element    |
+
+### Customization Examples
+
+```css
+/* Remove border from all input groups */
+[data-slot="input-group"] {
+  @apply border-0 shadow-none;
+}
+
+/* Style addons */
+[data-slot="input-group-addon"] {
+  @apply text-foreground;
+}
+```
+
+```tsx
+{
+  /* Override styles via className */
+}
+<InputGroup className="rounded-full">
+  <InputGroupInput placeholder="Pill input group" />
+</InputGroup>;
+```
+
+## API Reference
+
+### InputGroup
+
+Root wrapper that provides grouped styling and focus management.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Group content (addons, input, buttons)",
+    },
+  }}
+/>
+
+All native `div` props are forwarded via `...props`.
+
+### InputGroupAddon
+
+Container for icons, text, buttons, or keyboard shortcut hints.
+
+<TypeTable
+  type={{
+    align: {
+      type: '"inline-start" | "inline-end" | "block-start" | "block-end"',
+      default: '"inline-start"',
+      description: "Position of the addon relative to the input",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Addon content (icons, text, buttons)",
+    },
+  }}
+/>
+
+All native `div` props are forwarded via `...props`.
+
+### InputGroupButton
+
+A compact button styled for use inside the input group. Extends [Button](/docs/components/button) props.
+
+<TypeTable
+  type={{
+    size: {
+      type: '"xs" | "sm" | "icon-xs" | "icon-sm"',
+      default: '"xs"',
+      description: "Size of the button",
+    },
+    variant: {
+      type: 'ButtonProps["variant"]',
+      default: '"ghost"',
+      description: "Visual style variant (from Button)",
+    },
+    type: {
+      type: '"button" | "submit" | "reset"',
+      default: '"button"',
+      description: "HTML button type",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Button](/docs/components/button) props (except `size` and `type`) are forwarded via `...props`.
+
+### InputGroupText
+
+Inline text or icon container for display content inside the group.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Text or icon content",
+    },
+  }}
+/>
+
+All native `span` props are forwarded via `...props`.
+
+### InputGroupInput
+
+A borderless single-line input styled for use inside the group. Built on [Input](/docs/components/input).
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All native `input` props are forwarded via `...props`.
+
+### InputGroupTextarea
+
+A borderless multi-line textarea styled for use inside the group. Built on Textarea.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All native `textarea` props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+| Key   | Action                                        |
+| ----- | --------------------------------------------- |
+| `Tab` | Moves focus into or out of the input/textarea |
+
+### ARIA Attributes
+
+- `InputGroup` renders with `role="group"` to associate the input with its addons.
+- `InputGroupAddon` renders with `role="group"` for semantic grouping.
+- Clicking an addon area focuses the input for better usability.
+- Pair with a `<label>` or `aria-label` on the input to ensure accessibility.
+
+## Related
+
+<RelatedComponents name="input-group" />

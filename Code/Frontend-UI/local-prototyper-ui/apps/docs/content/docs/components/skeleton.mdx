@@ -1,0 +1,113 @@
+---
+title: Skeleton
+description: An animated pulse placeholder for loading states
+links:
+  source: registry/ui/skeleton.tsx
+---
+
+Skeletons stand in for content while it's still loading. They preserve the layout of the real UI so the page doesn't jump when data arrives, and the soft pulse animation signals that something is happening without demanding attention. Use skeletons in place of spinners when you can predict the rough shape of the incoming content — a card, a row, an avatar — because matching the final layout reduces perceived wait time more than a generic loader.
+
+<ComponentPreview name="skeleton-demo" />
+
+### When to use
+
+- The shape of the data is known ahead of time (lists, cards, profile headers, table rows).
+- The wait is long enough to be noticed (roughly 300ms or more) but short enough that a full-page state would be overkill.
+- You want to avoid layout shift when content swaps in.
+
+Prefer a spinner or progress indicator when the loading duration is unpredictable, when the layout cannot be approximated, or when the user has just triggered an explicit action like a form submission.
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add skeleton",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/skeleton.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/skeleton.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/skeleton.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/skeleton.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/skeleton.tsx`
+
+## Usage
+
+```tsx
+import { Skeleton } from "@/components/ui/skeleton";
+
+<Skeleton className="h-4 w-[200px]" />;
+```
+
+## Examples
+
+### Card
+
+<ComponentPreview name="skeleton-card" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the skeleton in CSS:
+
+| Slot name  | Element          |
+| ---------- | ---------------- |
+| `skeleton` | The `<div>` root |
+
+### Customization Examples
+
+```css
+/* Change animation to a shimmer */
+[data-slot="skeleton"] {
+  @apply animate-shimmer;
+}
+```
+
+```tsx
+{
+  /* Size and shape via className */
+}
+<Skeleton className="size-12 rounded-full" />;
+```
+
+## API Reference
+
+### Skeleton
+
+An animated loading placeholder.
+
+<TypeTable
+  type={{
+    className: {
+      type: "string",
+      description:
+        "Controls dimensions and shape. Use Tailwind utilities like h-4 w-[200px] rounded-full.",
+    },
+    children: {
+      type: "React.ReactNode",
+      description: "Optional content (typically empty).",
+    },
+  }}
+/>
+
+Extends `React.ComponentProps<"div">`. All standard div props are forwarded via `...props`.
+
+## Accessibility
+
+### Keyboard Interactions
+
+Skeleton is a non-interactive presentational element and does not have keyboard interactions.
+
+### ARIA Attributes
+
+- Skeleton renders as a plain `<div>` with no implicit ARIA role.
+- For screen readers, set `aria-busy="true"` on the parent container while loading and remove it when content arrives.
+- If the skeleton represents content that will be announced (such as a status message), pair it with `aria-live="polite"` on the same container so assistive tech picks up the final value once it swaps in.
+- Respect `prefers-reduced-motion`: the default pulse animation is subtle, but you can disable it entirely by overriding the animation utility for users who opt out.
+
+## Related
+
+<RelatedComponents name="skeleton" />

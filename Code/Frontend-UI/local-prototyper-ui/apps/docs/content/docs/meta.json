@@ -1,0 +1,29 @@
+{
+  "title": "Documentation",
+  "pages": [
+    "---Getting Started---",
+    "index",
+    "getting-started",
+    "installation",
+    "cli",
+    "machine-mode",
+    "theming",
+    "forms",
+    "design-principles",
+    "tokens",
+    "---For AI Agents---",
+    "agent-setup",
+    "for-agents/llms-txt",
+    "for-agents/mcp-server",
+    "for-agents/skills",
+    "---Live Canvas---",
+    "design-bridge",
+    "...design-bridge",
+    "---Compose---",
+    "...compose",
+    "---Components---",
+    "...components",
+    "------",
+    "changelog"
+  ]
+}

@@ -1,0 +1,122 @@
+---
+title: Form
+description: form with consolidated error handling on Base UI
+links:
+  source: registry/ui/form.tsx
+  baseui: https://base-ui.com/react/components/form
+---
+
+<ComponentPreview name="form-demo" />
+
+## Installation
+
+<PackageManagers
+  commands={{
+    cli: "bunx @prototyperco/cli add form",
+    pnpm: "pnpm dlx shadcn@latest add https://prototyper-ui.com/r/form.json",
+    npm: "npx shadcn@latest add https://prototyper-ui.com/r/form.json",
+    yarn: "yarn dlx shadcn@latest add https://prototyper-ui.com/r/form.json",
+    bun: "bunx --bun shadcn@latest add https://prototyper-ui.com/r/form.json",
+  }}
+/>
+
+This will add the following files to your project:
+
+- `components/ui/form.tsx`
+
+## Usage
+
+```tsx
+import { Form } from "@/components/ui/form";
+
+<Form onFormSubmit={(formValues) => console.log(formValues)}>
+  {/* Field components */}
+  <button type="submit">Submit</button>
+</Form>;
+```
+
+## Examples
+
+### Server Errors
+
+<ComponentPreview name="form-server-errors" />
+
+### Validation Modes
+
+<ComponentPreview name="form-validation-modes" />
+
+## Styling
+
+### Data Slots
+
+Use `data-slot` attributes to target the form:
+
+| Slot name | Element           |
+| --------- | ----------------- |
+| `form`    | Root form element |
+
+### Customization Examples
+
+```css
+/* Custom form layout */
+[data-slot="form"] {
+  @apply gap-4;
+}
+```
+
+```tsx
+{
+  /* Override gap spacing */
+}
+<Form className="gap-8">{/* ... */}</Form>;
+```
+
+## API Reference
+
+### Form
+
+Root form element with consolidated error handling. Renders a `<form>` element.
+
+<TypeTable
+  type={{
+    errors: {
+      type: "Record<string, string | string[]>",
+      description:
+        "Validation errors returned externally (e.g. from server). Keys correspond to field `name` attributes.",
+    },
+    validationMode: {
+      type: '"onSubmit" | "onBlur" | "onChange"',
+      default: '"onSubmit"',
+      description: "When the form fields should be validated",
+    },
+    onFormSubmit: {
+      type: "(formValues: FormValues, eventDetails: SubmitEventDetails) => void",
+      description:
+        "Event handler called when the form is submitted. preventDefault is called automatically.",
+    },
+    actionsRef: {
+      type: "React.RefObject<{ validate: (fieldName?: string) => void } | null>",
+      description:
+        "Ref to imperative actions. Call validate() to trigger validation programmatically.",
+    },
+    className: {
+      type: "string",
+      description: "Additional CSS classes",
+    },
+  }}
+/>
+
+All [Base UI Form props](https://base-ui.com/react/components/form) are forwarded via `...props`.
+
+## Accessibility
+
+### ARIA Attributes
+
+- Renders a native `<form>` element with proper form semantics.
+- Error messages are associated with fields via `aria-describedby`.
+- `aria-invalid` is set on fields with validation errors.
+- The `errors` prop triggers `aria-errormessage` associations on matching fields.
+
+## Related
+
+<RelatedComponents name="form" />
