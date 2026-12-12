@@ -1,0 +1,31 @@
+/**
+ * SquareType (sharp-fill) from @keyline-icons/react 3.5.0, MIT License.
+ * Extracted as data from the package dist; path data and root attributes are
+ * verbatim. Equivalent package import: import { SquareType } from "@keyline-icons/react/sharp/fill"
+ * See ../LICENSE-Keyline-Icons.md
+ */
+import type { SVGProps } from "react";
+
+export type IconProps = Omit<SVGProps<SVGSVGElement>, "children"> & {
+  /** Rendered box in px, set as both width and height. Defaults to 24. */
+  size?: number | string;
+};
+
+export function SquareType({ size = 24, ...props }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+      fill="none"
+      {...props}
+    >
+      <path d="M12 2L21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2ZM11 16L9.5 16L8.5 16L8.5 18L9.5 18L14.5 18L15.5 18L15.5 16L14.5 16L13 16L13 8L16 8L16 9L16 10L18 10L18 9L18 7C18 6.4477 17.5523 6 17 6L7 6C6.4477 6 6 6.4477 6 7L6 9L6 10L8 10L8 9L8 8L11 8Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd" />
+    </svg>
+  );
+}
+
+export default SquareType;
